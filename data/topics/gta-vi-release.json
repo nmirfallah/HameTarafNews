@@ -1,0 +1,41 @@
+{
+  "topic": "GTA VI release",
+  "has_distinct_framings": true,
+  "framings": [
+    {
+      "id": "f1",
+      "label": "Record-breaking commercial and economic phenomenon",
+      "description": "Coverage treats the launch as a financial and industry milestone, citing billions in sales, preorder totals, comparisons to film releases, and spillover benefits such as delivery apps and the content-creator economy."
+    },
+    {
+      "id": "f2",
+      "label": "Cultural event and shared excitement",
+      "description": "Posts present the release as a long-awaited zeitgeist moment after a 13-year wait, emphasizing hype, rave reviews, gamer reactions, and the game's pull on daily life and local communities."
+    },
+    {
+      "id": "f3",
+      "label": "Practical guides, tips and game content",
+      "description": "Articles serve players with launch-day explainers, gameplay tips, settings recommendations, soundtrack and radio listings, voice cast, plot details, and PC release questions."
+    },
+    {
+      "id": "f4",
+      "label": "Launch problems and unofficial access",
+      "description": "Items focus on technical friction around the release, including a PSN outage, widespread bugs and glitch videos, and leaked or unofficial builds aimed at a PC port."
+    },
+    {
+      "id": "f5",
+      "label": "Social concerns and industry costs",
+      "description": "Posts frame the game through wider worries: copycat stunts and parental conversations about teens, developer working conditions, and threats to physical game retail and collecting."
+    }
+  ],
+  "created": "2026-11-20",
+  "history": [
+    {
+      "date": "2026-11-20",
+      "verdict": "strong",
+      "kappa": 0.75,
+      "n_items": 160,
+      "n_framed": 93
+    }
+  ]
+}

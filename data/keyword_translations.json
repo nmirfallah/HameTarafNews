@@ -619,5 +619,227 @@
       "SpaceX Starship yakalama",
       "Starship Uçuş 15"
     ]
+  },
+  "trump-xi-putin-shenzhen-summit": {
+    "ar": [
+      "قمة ترامب شي بوتين شنزهن",
+      "قمة شنزهن",
+      "قمة آبيك"
+    ],
+    "de": [
+      "Trump Xi Putin Shenzhen Gipfel",
+      "Gipfel Shenzhen",
+      "APEC-Gipfel"
+    ],
+    "fa": [
+      "نشست ترامپ شی پوتین شنزن",
+      "نشست شنزن",
+      "اجلاس آپک"
+    ],
+    "fr": [
+      "sommet Trump Xi Poutine Shenzhen",
+      "sommet Shenzhen",
+      "sommet APEC"
+    ],
+    "he": [
+      "פסגת טראמפ שי פוטין שנזן",
+      "פסגת שנזן",
+      "פסגת APEC"
+    ],
+    "ru": [
+      "саммит Трамп Си Цзиньпин Путин Шэньчжэнь",
+      "саммит Шэньчжэнь",
+      "саммит АТЭС"
+    ],
+    "tr": [
+      "Trump Şi Putin Shenzhen zirvesi",
+      "Shenzhen zirvesi",
+      "APEC zirvesi"
+    ]
+  },
+  "anthropic-ipo-and-tech-sell-off": {
+    "ar": [
+      "طرح أسهم Anthropic",
+      "انهيار أسهم التكنولوجيا",
+      "ناسداك الذكاء الاصطناعي"
+    ],
+    "de": [
+      "Anthropic Börsengang",
+      "Ausverkauf Tech-Aktien",
+      "Nasdaq KI-Aktien Kursverluste"
+    ],
+    "fa": [
+      "عرضه اولیه سهام Anthropic",
+      "ریزش سهام فناوری",
+      "نزدک سهام هوش مصنوعی"
+    ],
+    "fr": [
+      "introduction en bourse Anthropic",
+      "krach valeurs technologiques",
+      "Nasdaq chute actions IA"
+    ],
+    "he": [
+      "הנפקת מניות Anthropic",
+      "מכירת מניות טכנולוגיה",
+      "נאסד\"ק מניות בינה מלאכותית"
+    ],
+    "ru": [
+      "IPO Anthropic",
+      "распродажа технологических акций",
+      "Nasdaq акции ИИ падение"
+    ],
+    "tr": [
+      "Anthropic halka arz",
+      "teknoloji hisseleri satış",
+      "Nasdaq yapay zeka hisseleri düşüş"
+    ]
+  },
+  "gta-vi-release": {
+    "ar": [
+      "GTA 6 موعد الإصدار",
+      "جراند ثفت أوتو 6",
+      "روكستار"
+    ],
+    "de": [
+      "GTA 6 Release",
+      "Grand Theft Auto 6 Erscheinungstermin",
+      "Rockstar GTA 6"
+    ],
+    "fa": [
+      "انتشار GTA 6",
+      "جی تی ای ۶",
+      "راکستار"
+    ],
+    "fr": [
+      "GTA 6 date de sortie",
+      "Grand Theft Auto VI sortie",
+      "Rockstar GTA 6"
+    ],
+    "he": [
+      "GTA 6 תאריך יציאה",
+      "גרנד תפט אוטו 6",
+      "רוקסטאר"
+    ],
+    "ru": [
+      "GTA 6 дата выхода",
+      "Grand Theft Auto VI релиз",
+      "Rockstar GTA 6"
+    ],
+    "tr": [
+      "GTA 6 çıkış tarihi",
+      "Grand Theft Auto 6 çıkış",
+      "Rockstar GTA 6"
+    ]
+  },
+  "uk-eu-reset-deal": {
+    "ar": [
+      "اتفاق إعادة ضبط العلاقات بين بريطانيا والاتحاد الأوروبي",
+      "بريكست",
+      "حرية تنقل الشباب بين بريطانيا والاتحاد الأوروبي"
+    ],
+    "de": [
+      "Neustart-Abkommen Großbritannien EU",
+      "Brexit Neustart",
+      "Jugendmobilität Großbritannien EU"
+    ],
+    "fa": [
+      "توافق بازنگری روابط بریتانیا و اتحادیه اروپا",
+      "برگزیت",
+      "تحرک جوانان بریتانیا و اتحادیه اروپا"
+    ],
+    "fr": [
+      "accord de relance Royaume-Uni UE",
+      "Brexit relance",
+      "mobilité des jeunes Royaume-Uni UE"
+    ],
+    "he": [
+      "הסכם האיפוס בין בריטניה לאיחוד האירופי",
+      "ברקזיט",
+      "ניידות צעירים בריטניה האיחוד האירופי"
+    ],
+    "ru": [
+      "соглашение о перезагрузке отношений Великобритании и ЕС",
+      "Брексит перезагрузка",
+      "мобильность молодёжи Великобритания ЕС"
+    ],
+    "tr": [
+      "Birleşik Krallık AB yeniden başlatma anlaşması",
+      "Brexit yeniden başlatma",
+      "gençlerin hareketliliği İngiltere AB"
+    ]
+  },
+  "riemann-hypothesis-proof-claim": {
+    "ar": [
+      "فرضية ريمان",
+      "إثبات فرضية ريمان",
+      "ليفنت ألبوغي"
+    ],
+    "de": [
+      "Riemann-Hypothese",
+      "Beweis Riemann-Hypothese",
+      "Levent Alpöge"
+    ],
+    "fa": [
+      "فرضیه ریمان",
+      "اثبات فرضیه ریمان",
+      "لونت آلپوگه"
+    ],
+    "fr": [
+      "hypothèse de Riemann",
+      "preuve hypothèse de Riemann",
+      "Levent Alpöge"
+    ],
+    "he": [
+      "השערת רימן",
+      "הוכחה השערת רימן",
+      "לבנט אלפוגה"
+    ],
+    "ru": [
+      "гипотеза Римана",
+      "доказательство гипотезы Римана",
+      "Левент Алпёге"
+    ],
+    "tr": [
+      "Riemann hipotezi",
+      "Riemann hipotezi ispat",
+      "Levent Alpöge"
+    ]
+  },
+  "robert-pattinson-and-next-james-bond": {
+    "ar": [
+      "روبرت باتينسون جيمس بوند",
+      "جيمس بوند 007",
+      "باتينسون 007"
+    ],
+    "de": [
+      "Robert Pattinson James Bond",
+      "Pattinson neuer Bond",
+      "James Bond 007 Nachfolger"
+    ],
+    "fa": [
+      "رابرت پتینسون جیمز باند",
+      "جیمز باند ۰۰۷",
+      "پتینسون باند بعدی"
+    ],
+    "fr": [
+      "Robert Pattinson James Bond",
+      "Pattinson nouveau James Bond",
+      "James Bond 007 acteur"
+    ],
+    "he": [
+      "רוברט פטינסון ג'יימס בונד",
+      "ג'יימס בונד 007",
+      "פטינסון בונד"
+    ],
+    "ru": [
+      "Роберт Паттинсон Джеймс Бонд",
+      "Паттинсон новый Бонд",
+      "Джеймс Бонд 007"
+    ],
+    "tr": [
+      "Robert Pattinson James Bond",
+      "Pattinson yeni James Bond",
+      "James Bond 007 oyuncu"
+    ]
   }
 }

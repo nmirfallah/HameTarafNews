@@ -43,6 +43,13 @@
       "kappa": 0.39,
       "n_items": 160,
       "n_framed": 38
+    },
+    {
+      "date": "2026-11-20",
+      "verdict": "unreliable",
+      "kappa": 0.42,
+      "n_items": 160,
+      "n_framed": 40
     }
   ]
 }

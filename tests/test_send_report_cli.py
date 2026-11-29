@@ -10,6 +10,7 @@ import helpers
 import run as run_cli
 import send_report as cli
 from trendwatch import emailer
+from trendwatch.emailer import RealNet
 
 
 class SendReportCliTests(unittest.TestCase):
@@ -43,11 +44,11 @@ class SendReportCliTests(unittest.TestCase):
         self.assertIn("email-preview.html", text)
 
     def test_a_real_send_reports_who_got_it(self):
-        with mock.patch.object(cli, "send_report", return_value={"sent": 2, "recipients": ["a@x.com", "b@x.com"],
+        with mock.patch.object(cli, "send_report", return_value={"sent": 2, "port": 465, "recipients": ["a@x.com", "b@x.com"],
                                                                    "subject": "S"}) as sr:
             text = self.main("--to", "a@x.com", "--date", "2026-11-10")
         self.assertEqual(sr.call_args[1], {"day": "2026-11-10", "to": "a@x.com", "dry_run": False})
-        self.assertIn("Sent to 2 recipient(s): a@x.com, b@x.com", text)
+        self.assertIn("Sent to 2 recipient(s) via port 465: a@x.com, b@x.com", text)
 
     def test_a_switched_off_file_says_so_and_exits_normally(self):
         with open(self.yaml, "w", encoding="utf-8") as f:
@@ -67,6 +68,24 @@ class SendReportCliTests(unittest.TestCase):
         with self.assertRaises(SystemExit) as cm:
             self.main("--dry-run")
         self.assertIn("nope", str(cm.exception))
+
+
+class DiagnoseCliTests(unittest.TestCase):
+    def test_diagnose_prints_the_report_and_sends_nothing(self):
+        out = io.StringIO()
+        with mock.patch.object(cli, "diagnose", return_value="DIAGNOSIS TEXT") as d, \
+                mock.patch.object(cli, "send_report", side_effect=AssertionError("must not send")), \
+                mock.patch.dict(os.environ, {"SMTP_HOST": "smtp.example.com"}), contextlib.redirect_stdout(out):
+            cli.main(["--diagnose"])
+        self.assertEqual(d.call_args[0], ("smtp.example.com",))
+        self.assertIsInstance(d.call_args[1]["net"], RealNet)       # the real network, so each address is tested
+        self.assertIn("DIAGNOSIS TEXT", out.getvalue())
+
+    def test_diagnose_defaults_to_gmail_and_needs_no_report_or_credentials(self):
+        with mock.patch.dict(os.environ, {}, clear=True), mock.patch.object(cli, "diagnose", return_value="x") as d, \
+                contextlib.redirect_stdout(io.StringIO()):
+            cli.main(["--diagnose", "--data-dir", "/nonexistent"])
+        self.assertEqual(d.call_args[0], ("smtp.gmail.com",))
 
 
 class RunEmailFlagTests(unittest.TestCase):

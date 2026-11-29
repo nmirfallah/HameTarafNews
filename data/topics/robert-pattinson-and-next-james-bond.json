@@ -1,0 +1,41 @@
+{
+  "topic": "Robert Pattinson and next James Bond",
+  "has_distinct_framings": true,
+  "framings": [
+    {
+      "id": "f1",
+      "label": "Straight casting announcement news",
+      "description": "Wire-style items report the confirmation that Pattinson is the next Bond, replacing Daniel Craig, with Amazon and Villeneuve named as the people behind it."
+    },
+    {
+      "id": "f2",
+      "label": "Reactions from Bond alumni and celebrities",
+      "description": "Posts relay responses to the casting from former Bonds, ex-Bond girls, public figures and Pattinson himself, including his 'honour of a lifetime' remark."
+    },
+    {
+      "id": "f3",
+      "label": "Speculation on Bond girls and villains",
+      "description": "Listicles, opinion pieces and viral comments propose who should fill the next Bond girl and villain roles, and a few actors lobby for parts."
+    },
+    {
+      "id": "f4",
+      "label": "Commercial and brand angle",
+      "description": "Articles treat the casting as a market event, covering luxury brands competing for 007 tie-ins, the watch question (Omega vs. Jaeger-LeCoultre) and Google's Easter egg."
+    },
+    {
+      "id": "f5",
+      "label": "Cultural and career-narrative analysis",
+      "description": "Commentary places the casting in a wider story, such as Hollywood's generational shift, Pattinson's career leverage and how the screen tests and Amazon execs shaped the choice, with at least one piece disputing his fit and another stretching the topic to the EU."
+    }
+  ],
+  "created": "2026-11-20",
+  "history": [
+    {
+      "date": "2026-11-20",
+      "verdict": "strong",
+      "kappa": 0.63,
+      "n_items": 160,
+      "n_framed": 60
+    }
+  ]
+}

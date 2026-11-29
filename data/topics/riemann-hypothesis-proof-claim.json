@@ -1,0 +1,41 @@
+{
+  "topic": "Riemann hypothesis proof claim",
+  "has_distinct_framings": true,
+  "framings": [
+    {
+      "id": "f1",
+      "label": "Breakthrough announcement of AI-assisted proof",
+      "description": "Headlines relay the claim largely at face value, presenting Claude helping solve the 167-year-old, most famous problem in math as a milestone news event attributed to an Anthropic mathematician."
+    },
+    {
+      "id": "f2",
+      "label": "Unverified claim, awaiting expert checking",
+      "description": "Coverage stresses that the proof is only claimed, unconfirmed and pending expert review, using wording like 'allegedly', 'unverified', 'what we know' and 'hold the confetti'."
+    },
+    {
+      "id": "f3",
+      "label": "Technical verification via Lean",
+      "description": "Articles focus on how the proof could be checked, explaining the Lean proof checker, Claude's code, and what formal verification can and cannot establish."
+    },
+    {
+      "id": "f4",
+      "label": "Business and market angle",
+      "description": "Posts frame the claim through its commercial side, such as Anthropic's share movement and the cost or prize-money dimension of an AI producing the proof."
+    },
+    {
+      "id": "f5",
+      "label": "Reconsidering expertise and human credit",
+      "description": "Pieces use the claim to reflect on how expertise should be rewarded and on the roles of human and AI in producing mathematical results."
+    }
+  ],
+  "created": "2026-11-20",
+  "history": [
+    {
+      "date": "2026-11-20",
+      "verdict": "unreliable",
+      "kappa": 0.33,
+      "n_items": 160,
+      "n_framed": 28
+    }
+  ]
+}

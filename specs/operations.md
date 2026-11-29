@@ -30,6 +30,9 @@ minute timeout; no overlapping runs; user inputs reach the shell only through en
 step runs last and only after success; the report is shown in the job summary and kept as an artifact.
 
 ## Email notes
+2026-11-19: a first real attempt failed with "Connection unexpectedly closed" on port 587 from a Windows PC. The sender now names the
+stage that failed, retries 587 then 465 (only while connecting, never after login, so no duplicate sends), and
+`send_report.py --diagnose` shows which step is blocked. The first diagnosis printed `timed out` on both ports (connection made, no greeting), which the tool had wrongly called an instant close; it now tests each IP address, tells a stall from a close, and the sender retries over IPv4 only. Open question: still unresolved on that PC; if it is antivirus or the network, sending from GitHub Actions avoids it, and an HTTPS email API (port 443) would too. If it turns out to be antivirus mail scanning, document the exact setting.
 Gmail is the default (`smtp.gmail.com`, port 587 STARTTLS, app password with 2-Step Verification). Ideas for later:
 per-recipient options (topics of interest, language, only-when-something-changes), a plain "nothing new today"
 mode, delivery to a team chat, an unsubscribe note when addresses beyond your own are added, and a provider with

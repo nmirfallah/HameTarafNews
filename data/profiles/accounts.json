@@ -30,13 +30,22 @@
       },
       "iran-war": {
         "counts": {
-          "f1": 4
+          "f1": 9,
+          "none": 1,
+          "f2": 1
         },
         "seen": [
           "cff0cbf07138",
           "a2620ff7b59e",
           "235531c4c9ed",
-          "dcd4ca168c5e"
+          "dcd4ca168c5e",
+          "078eb43cddbe",
+          "c8f9cbbe12d5",
+          "9bb4665d58dc",
+          "3701cb08ae77",
+          "69a8ca67c28f",
+          "b023ab2f3b5e",
+          "56f7c898c76d"
         ],
         "evidence": [
           {
@@ -58,6 +67,11 @@
             "framing": "f1",
             "quote": "Reports of explosions in the Strait of Hormuz",
             "url": "https://social.vir.group/@analytics/117571098055814059"
+          },
+          {
+            "framing": "f1",
+            "quote": "Iranian Army claims to have shot down a US MQ-9 reconnaissance drone",
+            "url": "https://social.vir.group/@analytics/117637233968258095"
           }
         ]
       }
@@ -133,7 +147,7 @@
       },
       "iran-war": {
         "counts": {
-          "f1": 3,
+          "f1": 10,
           "f2": 1,
           "none": 1,
           "f3": 2
@@ -145,7 +159,14 @@
           "f6cd3fc5e1c5",
           "f3e4f78753cf",
           "d4e67eb43ab3",
-          "b802acdcd4e3"
+          "b802acdcd4e3",
+          "aa9243de1e0e",
+          "ad496303298c",
+          "6ad36cd3fbb2",
+          "b6d691a91d61",
+          "ef0ba7fc4f0b",
+          "3d07865966c3",
+          "920b297721bf"
         ],
         "evidence": [
           {
@@ -263,6 +284,28 @@
             "url": "https://mastodon.social/@elfolio/117614503793023076"
           }
         ]
+      },
+      "anthropic-ipo-and-tech-sell-off": {
+        "counts": {
+          "f1": 1,
+          "f4": 1
+        },
+        "seen": [
+          "ade8ed560919",
+          "38bf55f95f7e"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "El Ibex pierde los 19.000 puntos, Europa encadena fuertes caídas",
+            "url": "https://mastodon.social/@elfolio/117649807716702727"
+          },
+          {
+            "framing": "f4",
+            "quote": "The largest stock market flotation in history opens a new stage",
+            "url": "https://mastodon.social/@elfolio/117644507476863588"
+          }
+        ]
       }
     }
   },
@@ -310,6 +353,15 @@
             "url": "https://mastodon.social/@publicnewsfeed/117551632554009607"
           }
         ]
+      },
+      "uk-eu-reset-deal": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "c145cedbe161"
+        ],
+        "evidence": []
       }
     }
   },
@@ -381,6 +433,41 @@
             "url": "https://mastodon.social/@Mathrubhumi_English/116667951026420889"
           }
         ]
+      },
+      "trump-xi-putin-shenzhen-summit": {
+        "counts": {
+          "f3": 1,
+          "none": 1
+        },
+        "seen": [
+          "9a0b11625f05",
+          "085690fd100d"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "concluded a historic trilateral meeting in Shenzhen",
+            "url": "https://mastodon.social/@Mathrubhumi_English/117643120125176732"
+          }
+        ]
+      },
+      "anthropic-ipo-and-tech-sell-off": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "baaa16929458"
+        ],
+        "evidence": []
+      },
+      "iran-war": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "1706c36f3b32"
+        ],
+        "evidence": []
       }
     }
   },
@@ -462,6 +549,23 @@
             "framing": "f1",
             "quote": "Zelensky wil referendum",
             "url": "https://mastodon.social/@desnips/117614535595800310"
+          }
+        ]
+      },
+      "anthropic-ipo-and-tech-sell-off": {
+        "counts": {
+          "f1": 1,
+          "none": 1
+        },
+        "seen": [
+          "d00c8893cc7c",
+          "0da5173067af"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Nvidia-koersval na opstappen Huang overschaduwt gigantische Anthropic-beursgang",
+            "url": "https://mastodon.social/@desnips/117624502452149415"
           }
         ]
       }
@@ -583,6 +687,21 @@
             "framing": "f5",
             "quote": "“End of an error” # Tesla # CyberTruck # ElonMusk",
             "url": "https://mastodon.social/@rameshgupta/117570080689136393"
+          }
+        ]
+      },
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "9865f9622c16"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "Nvidia stock suddenly tumbled even further and is now under $130.",
+            "url": "https://mastodon.social/@rameshgupta/117650428407714124"
           }
         ]
       }
@@ -828,12 +947,27 @@
       },
       "iran-war": {
         "counts": {
-          "none": 1
+          "none": 2,
+          "f1": 2
         },
         "seen": [
-          "003912a43b8e"
+          "003912a43b8e",
+          "7cee97102065",
+          "954589f0177e",
+          "93aabef579be"
         ],
-        "evidence": []
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Iran's attacks on oil tankers crossing the Strait of Hormuz are getting more intense",
+            "url": "https://mastodon.social/@thejapantimes/117646098546083631"
+          },
+          {
+            "framing": "f1",
+            "quote": "following a U.S. strike on Iran's Qeshm Island",
+            "url": "https://mastodon.social/@thejapantimes/117637380982322293"
+          }
+        ]
       }
     }
   },
@@ -1006,12 +1140,13 @@
       "iran-war": {
         "counts": {
           "f1": 1,
-          "none": 2
+          "none": 3
         },
         "seen": [
           "958f51438505",
           "ed4f8460eabf",
-          "bf024827240f"
+          "bf024827240f",
+          "276edf79d4d9"
         ],
         "evidence": [
           {
@@ -1027,6 +1162,25 @@
         },
         "seen": [
           "fcb97bfb5647"
+        ],
+        "evidence": []
+      },
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "de20661453fa"
+        ],
+        "evidence": []
+      },
+      "robert-pattinson-and-next-james-bond": {
+        "counts": {
+          "none": 2
+        },
+        "seen": [
+          "ddfcc34b0593",
+          "fabe23b6e5a0"
         ],
         "evidence": []
       }
@@ -1136,12 +1290,13 @@
       "iran-war": {
         "counts": {
           "f3": 1,
-          "f5": 2
+          "f5": 3
         },
         "seen": [
           "af1e4b98a3d5",
           "fc0968f56e2e",
-          "aac007be2f6d"
+          "aac007be2f6d",
+          "049105a0812e"
         ],
         "evidence": [
           {
@@ -1158,6 +1313,11 @@
             "framing": "f5",
             "quote": "The current 'status quo' is actively pushing Iran towards escalation",
             "url": "https://toad.social/@KimPerales/117615694823312381"
+          },
+          {
+            "framing": "f5",
+            "quote": "any stmt made by Trump & other Am ofcls right now are nothing but smoke & mirrors",
+            "url": "https://toad.social/@KimPerales/117649541003850985"
           }
         ]
       },
@@ -1286,6 +1446,31 @@
             "url": "https://mastodon.social/@deadline/117577089474803464"
           }
         ]
+      },
+      "anthropic-ipo-and-tech-sell-off": {
+        "counts": {
+          "none": 2
+        },
+        "seen": [
+          "67eb4d96cc39",
+          "ba47709e82af"
+        ],
+        "evidence": []
+      },
+      "robert-pattinson-and-next-james-bond": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "0000fd15b877"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "International Insider: Pattinson Becomes Bond; SkyShowtime Shutting Down",
+            "url": "https://mastodon.social/@deadline/117649147007441306"
+          }
+        ]
       }
     }
   },
@@ -1384,6 +1569,15 @@
             "url": "https://mas.to/@vnzn/117571213741573759"
           }
         ]
+      },
+      "riemann-hypothesis-proof-claim": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "e1f6d57a47e5"
+        ],
+        "evidence": []
       }
     }
   },
@@ -1640,7 +1834,7 @@
       "iran-war": {
         "counts": {
           "none": 1,
-          "f3": 7
+          "f3": 9
         },
         "seen": [
           "6254abeeaa7e",
@@ -1650,7 +1844,9 @@
           "98074ca34fce",
           "0e224745dc09",
           "9629feadb97d",
-          "79708cafbbf9"
+          "79708cafbbf9",
+          "6bc735c14848",
+          "9379f1af4282"
         ],
         "evidence": [
           {
@@ -1880,6 +2076,17 @@
           "ad8e494b715f"
         ],
         "evidence": []
+      },
+      "uk-eu-reset-deal": {
+        "counts": {
+          "none": 3
+        },
+        "seen": [
+          "626f51d69d29",
+          "3803a6455d82",
+          "bd6bce057666"
+        ],
+        "evidence": []
       }
     }
   },
@@ -2068,12 +2275,28 @@
       },
       "nvidia-investigates-jensen-huang": {
         "counts": {
-          "none": 1
+          "none": 2,
+          "f4": 1,
+          "f5": 1
         },
         "seen": [
-          "1c26182a2b15"
+          "1c26182a2b15",
+          "fe917afaa849",
+          "f1db077c3c45",
+          "a2860e33adba"
         ],
-        "evidence": []
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "The Nvidia sell-off refuses to let up in the post Jensen Huang era.",
+            "url": "https://mastodon.social/@top_news/117650320766641354"
+          },
+          {
+            "framing": "f5",
+            "quote": "threw tantrums in the office, dressed down tech execs",
+            "url": "https://mastodon.social/@top_news/117649687343523983"
+          }
+        ]
       },
       "donbas-for-nato-proposal": {
         "counts": {
@@ -2128,6 +2351,21 @@
             "url": "https://mastodon.social/@top_news/117618151370140080"
           }
         ]
+      },
+      "uk-eu-reset-deal": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "874518a10e2e"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "the debate over the UK being part of the EU is back on the agenda",
+            "url": "https://mastodon.social/@top_news/117644366941624500"
+          }
+        ]
       }
     }
   },
@@ -2135,11 +2373,12 @@
     "topics": {
       "2026-us-midterm-elections": {
         "counts": {
-          "f3": 2
+          "f3": 3
         },
         "seen": [
           "7467e0dae267",
-          "c1e54cb5c31a"
+          "c1e54cb5c31a",
+          "d224cc0318ea"
         ],
         "evidence": [
           {
@@ -2151,6 +2390,11 @@
             "framing": "f3",
             "quote": "The reckoning for Donald Trump s Cabinet has begun following the Midterms",
             "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:bgse2k6gs72yadkmdvftbk6y/post/3n22lwyh74k2z"
+          },
+          {
+            "framing": "f3",
+            "quote": "Elon Musk Abandons MAGA After Midterms Blowout",
+            "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:bgse2k6gs72yadkmdvftbk6y/post/3n2pjbaffd22r"
           }
         ]
       }
@@ -2363,16 +2607,24 @@
       },
       "iran-war": {
         "counts": {
-          "f1": 1
+          "f1": 2,
+          "none": 1
         },
         "seen": [
-          "185924ceb97f"
+          "185924ceb97f",
+          "d87d21a46aab",
+          "1da46e541109"
         ],
         "evidence": [
           {
             "framing": "f1",
             "quote": "US struck Qeshm again and put $20 million on Iran's nuclear program",
             "url": "https://mastodon.social/@astigdotph/117574618502752978"
+          },
+          {
+            "framing": "f1",
+            "quote": "US jets hit an IRGC missile site on Qeshm",
+            "url": "https://mastodon.social/@astigdotph/117634073642099507"
           }
         ]
       }
@@ -2401,6 +2653,15 @@
         },
         "seen": [
           "e70a4953e4ae"
+        ],
+        "evidence": []
+      },
+      "trump-xi-putin-shenzhen-summit": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "6fae68ae8b5d"
         ],
         "evidence": []
       }
@@ -2962,6 +3223,16 @@
             "url": "https://mastodon.social/@akerix/117577177142638561"
           }
         ]
+      },
+      "trump-xi-putin-shenzhen-summit": {
+        "counts": {
+          "none": 2
+        },
+        "seen": [
+          "966b8f25d529",
+          "5fcc81602544"
+        ],
+        "evidence": []
       }
     }
   },
@@ -3012,16 +3283,30 @@
       },
       "iran-war": {
         "counts": {
-          "f3": 1
+          "f3": 1,
+          "f2": 1,
+          "f1": 1
         },
         "seen": [
-          "9c36f13d8314"
+          "9c36f13d8314",
+          "22eb23be9199",
+          "fbcddb5101d5"
         ],
         "evidence": [
           {
             "framing": "f3",
             "quote": "Trump bluntly tells JD Vance to shift focus from Iran",
             "url": "https://www.urbanmind.net/display/f7dd981d-ab447a2e-7d86961f8004169f"
+          },
+          {
+            "framing": "f2",
+            "quote": "agreed to seek reforms at the United Nations",
+            "url": "https://www.urbanmind.net/display/f7dd981d-089d3469-83acabb2ff0d4cf7"
+          },
+          {
+            "framing": "f1",
+            "quote": "US military returns to 2 aircraft carriers",
+            "url": "https://www.urbanmind.net/display/f7dd981d-6cf1e067-780722a77e18f36f"
           }
         ]
       }
@@ -3092,6 +3377,50 @@
             "url": "https://mastodon.social/@variety_feed/117616823751393268"
           }
         ]
+      },
+      "gta-vi-release": {
+        "counts": {
+          "f1": 1,
+          "f3": 1
+        },
+        "seen": [
+          "d3a55774c4e1",
+          "f314e6bd8a45"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "GTA 6 Hits Massive $3.79 Billion in First-Day Sales",
+            "url": "https://mastodon.social/@variety_feed/117650404455033313"
+          },
+          {
+            "framing": "f3",
+            "quote": "First Half-Hour Reveals Major Plot Twist Rockstar Has Managed to Keep Secret",
+            "url": "https://mastodon.social/@variety_feed/117650129361530241"
+          }
+        ]
+      },
+      "robert-pattinson-and-next-james-bond": {
+        "counts": {
+          "f5": 1,
+          "f2": 1
+        },
+        "seen": [
+          "d557349f1f32",
+          "b67aca8fdcb0"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "How Pricey Screen Tests and Amazon Execs Landed a Starry 007",
+            "url": "https://mastodon.social/@variety_feed/117649543980852780"
+          },
+          {
+            "framing": "f2",
+            "quote": "Prince Harry Gives New James Bond Robert Pattinson the Royal Seal of Approval",
+            "url": "https://mastodon.social/@variety_feed/117649301578532988"
+          }
+        ]
       }
     }
   },
@@ -3151,6 +3480,21 @@
           "d7d51cfc021b"
         ],
         "evidence": []
+      },
+      "robert-pattinson-and-next-james-bond": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "4e82debdb1f5"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "Google introduced a new Bond-themed Easter egg",
+            "url": "https://rbfirehose.com/2026/11/19/mashable-google-commemorates-robert-pattinsons-james-bond-casting-with-a-sneaky-easter-egg/"
+          }
+        ]
       }
     }
   },
@@ -4169,12 +4513,15 @@
     "topics": {
       "iran-war": {
         "counts": {
-          "f3": 3
+          "f3": 4,
+          "f5": 1
         },
         "seen": [
           "87a6bb1e5b05",
           "c6501cecea86",
-          "fb99a4759567"
+          "fb99a4759567",
+          "992f59e30843",
+          "97cc79dbf490"
         ],
         "evidence": [
           {
@@ -4191,6 +4538,16 @@
             "framing": "f3",
             "quote": "The election results were not what we hoped for; Republicans could have investigated Trump's corruption",
             "url": "https://mastodon.social/@RonSupportsYou/117606109146491093"
+          },
+          {
+            "framing": "f3",
+            "quote": "Senator-elect Adam Hamilton immediately said on MSNOW we need to end the IranWar",
+            "url": "https://mastodon.social/@RonSupportsYou/117649008501226670"
+          },
+          {
+            "framing": "f5",
+            "quote": "OperationEpicFailure quagmire",
+            "url": "https://mastodon.social/@RonSupportsYou/117649000655592565"
           }
         ]
       },
@@ -4224,16 +4581,22 @@
     "topics": {
       "iran-war": {
         "counts": {
-          "f1": 1
+          "f1": 2
         },
         "seen": [
-          "735cc5bd7e1c"
+          "735cc5bd7e1c",
+          "526434a96217"
         ],
         "evidence": [
           {
             "framing": "f1",
             "quote": "Suspected missile explosion leaves one seafarer dead in Persian Gulf",
             "url": "https://bsky.brid.gy/r/https://bsky.app/profile/did:plc:xyb7mhgqqxwsz6if4jmtfext/post/3mzny5zy3x22k"
+          },
+          {
+            "framing": "f1",
+            "quote": "Second Strike on LPG Tanker in Strait of Hormuz",
+            "url": "https://bsky.brid.gy/r/https://bsky.app/profile/did:plc:xyb7mhgqqxwsz6if4jmtfext/post/3n2jk3cat4f2k"
           }
         ]
       }
@@ -4282,19 +4645,34 @@
       "iran-war": {
         "counts": {
           "none": 1,
-          "f1": 1
+          "f1": 2
         },
         "seen": [
           "7868abce7d14",
-          "22102f3b449d"
+          "22102f3b449d",
+          "155193c7f1cf"
         ],
         "evidence": [
           {
             "framing": "f1",
             "quote": "U.S. forces disable a blockade-runner",
             "url": "https://mastodon.social/@agilefactor/117610252494110196"
+          },
+          {
+            "framing": "f1",
+            "quote": "U.S. jets struck Qeshm Island after a tanker was hit in Hormuz",
+            "url": "https://mastodon.social/@agilefactor/117649881825520322"
           }
         ]
+      },
+      "anthropic-ipo-and-tech-sell-off": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "a1334a5537e9"
+        ],
+        "evidence": []
       }
     }
   },
@@ -4334,12 +4712,41 @@
     "topics": {
       "iran-war": {
         "counts": {
-          "none": 1
+          "none": 1,
+          "f1": 2
         },
         "seen": [
-          "59dba6649bb3"
+          "59dba6649bb3",
+          "037329658338",
+          "1a5efe57187c"
         ],
-        "evidence": []
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Netanyahu urging Washington to join 4–7 day Iran air campaign",
+            "url": "https://www.israelhayom.com/2026/11/19/trump-weighs-new-iran-strikes/"
+          },
+          {
+            "framing": "f1",
+            "quote": "Iran says it targeted US sites at Kuwaiti base",
+            "url": "https://www.israelhayom.com/2026/11/18/gulf-states-intercept-iran-houthi-missiles/"
+          }
+        ]
+      },
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "859f787de659"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Nvidia chips and the Chinese military: What did Jensen know?",
+            "url": "https://www.israelhayom.com/2026/11/19/alibaba-megaspeed-nvidia-ai-chips-china/"
+          }
+        ]
       }
     }
   },
@@ -4348,13 +4755,15 @@
       "iran-war": {
         "counts": {
           "f1": 3,
-          "f2": 1
+          "f2": 1,
+          "none": 1
         },
         "seen": [
           "99ee9e474fb2",
           "b842d442d8df",
           "14729488ac60",
-          "cf60673ba029"
+          "cf60673ba029",
+          "d869f9fcc479"
         ],
         "evidence": [
           {
@@ -4378,6 +4787,31 @@
             "url": "https://fed.brid.gy/r/https://dailytimes.com.pk/1530907/us-strikes-iran-irgc-targets-after-missile-attack/"
           }
         ]
+      },
+      "gta-vi-release": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "c6459e0daba7"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Rockstar projects $8 billion revenue surge from GTA VI launch",
+            "url": "https://fed.brid.gy/r/https://dailytimes.com.pk/1509931/rockstar-projects-8-billion-revenue-surge-from-gta-vi-launch/"
+          }
+        ]
+      },
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "none": 2
+        },
+        "seen": [
+          "14002d99292b",
+          "e35c29c484a6"
+        ],
+        "evidence": []
       }
     }
   },
@@ -4617,16 +5051,29 @@
     "topics": {
       "2026-us-midterm-elections": {
         "counts": {
-          "f2": 1
+          "f2": 2,
+          "f3": 1
         },
         "seen": [
-          "38a5f44cf232"
+          "38a5f44cf232",
+          "b9ad6c218dcf",
+          "6103c61f2f6c"
         ],
         "evidence": [
           {
             "framing": "f2",
             "quote": "Suddenly they are talking Constitutional limits",
             "url": "https://mastodon.social/@myrtlewyckoff/117598906802049022"
+          },
+          {
+            "framing": "f3",
+            "quote": "All Brump wanted was a photo op with his pals",
+            "url": "https://mastodon.social/@myrtlewyckoff/117645431295072060"
+          },
+          {
+            "framing": "f2",
+            "quote": "will Democrats really be able to start to reverse this come January",
+            "url": "https://mastodon.social/@myrtlewyckoff/117644155174601980"
           }
         ]
       }
@@ -5823,10 +6270,12 @@
     "topics": {
       "nvidia-investigates-jensen-huang": {
         "counts": {
-          "f5": 1
+          "f5": 1,
+          "none": 1
         },
         "seen": [
-          "3417df52ca18"
+          "3417df52ca18",
+          "7e56f5e82d88"
         ],
         "evidence": [
           {
@@ -5852,6 +6301,21 @@
             "framing": "f4",
             "quote": "expõe 5 riscos para a indústria de IA",
             "url": "https://mastodon.social/@newsevoce/117615758537880169"
+          }
+        ]
+      },
+      "robert-pattinson-and-next-james-bond": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "d43f276643b1"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "American magazine puts Fernanda Torres on list of villains of the new James Bond",
+            "url": "https://mastodon.social/@newsevoce/117644395908499987"
           }
         ]
       }
@@ -6171,6 +6635,21 @@
             "url": "https://masto.es/@aidoo/117616826077375896"
           }
         ]
+      },
+      "gta-vi-release": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "ac7364ec88a0"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "the mode is not official and has bugs",
+            "url": "https://masto.es/@aidoo/117648920386965467"
+          }
+        ]
       }
     }
   },
@@ -6188,6 +6667,21 @@
             "framing": "f1",
             "quote": "Washington no lo confirma",
             "url": "https://mastodon.social/@aidoo/117616826014847134"
+          }
+        ]
+      },
+      "gta-vi-release": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "7587f66f4d53"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "the mode is not official and has bugs",
+            "url": "https://mastodon.social/@aidoo/117648920343639649"
           }
         ]
       }
@@ -6514,6 +7008,36 @@
           "840ae29c045b"
         ],
         "evidence": []
+      },
+      "anthropic-ipo-and-tech-sell-off": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "8b9b81680f81"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Nasdaq pierde un 1,51% ante fuerte caída de Anthropic",
+            "url": "https://mastodon.cl/@biobiochile/117649602066769682"
+          }
+        ]
+      },
+      "uk-eu-reset-deal": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "cd33174f8e7c"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Boris Johnson says the UK would vote for Brexit again",
+            "url": "https://mastodon.cl/@biobiochile/117624946217603299"
+          }
+        ]
       }
     }
   },
@@ -6572,16 +7096,23 @@
     "topics": {
       "iran-war": {
         "counts": {
-          "f2": 1
+          "f2": 1,
+          "f5": 1
         },
         "seen": [
-          "e378246970f6"
+          "e378246970f6",
+          "c5b89843cb7d"
         ],
         "evidence": [
           {
             "framing": "f2",
             "quote": "Walk Away (quietly)",
             "url": "https://mas.to/@gkmizuno/117605233797673106"
+          },
+          {
+            "framing": "f5",
+            "quote": "The timing of the leak seems intended to try to get Americans on board",
+            "url": "https://mas.to/@gkmizuno/117641381472331033"
           }
         ]
       }
@@ -6646,6 +7177,21 @@
           "f82469ca4614"
         ],
         "evidence": []
+      },
+      "anthropic-ipo-and-tech-sell-off": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "6bdf4abbef6d"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "Closing this before Anthropic publishes its financials is a calculated defense.",
+            "url": "https://mastodon.social/@zubiqo/117471732056607667"
+          }
+        ]
       }
     }
   },
@@ -7111,6 +7657,21 @@
             "url": "https://news.ycombinator.com/item?id=50416671"
           }
         ]
+      },
+      "trump-xi-putin-shenzhen-summit": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "b0eaea749d36"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Xi, very clearly established his position in ALL of the ongoing",
+            "url": "https://news.ycombinator.com/item?id=50566509"
+          }
+        ]
       }
     }
   },
@@ -7201,6 +7762,2321 @@
           "3c3cf40795d7"
         ],
         "evidence": []
+      }
+    }
+  },
+  "mastodon:AGT@mastodon.scot": {
+    "topics": {
+      "trump-xi-putin-shenzhen-summit": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "708dc2fe3eae"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Has there ever been such blatant hypocrisy?",
+            "url": "https://mastodon.scot/@AGT/117644675694901091"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:tageschau@friendicadev.sekretaerbaer.de": {
+    "topics": {
+      "trump-xi-putin-shenzhen-summit": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "2e433326d4b6"
+        ],
+        "evidence": []
+      },
+      "uk-eu-reset-deal": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "8e89cd0ae6b1"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Some even already dream of Great Britain returning to the EU",
+            "url": "https://friendicadev.sekretaerbaer.de/display/faccf368-59ccc9e9-059a86c2cd9c22aa"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:viajeinteligencia": {
+    "topics": {
+      "trump-xi-putin-shenzhen-summit": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "5c5dbbc2349c"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:df@mastodon.cl": {
+    "topics": {
+      "trump-xi-putin-shenzhen-summit": {
+        "counts": {
+          "none": 2
+        },
+        "seen": [
+          "7f8f1fe16dd2",
+          "a243f9eba3b1"
+        ],
+        "evidence": []
+      },
+      "anthropic-ipo-and-tech-sell-off": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "cc125174e9b1"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:elnacional.com@web.brid.gy": {
+    "topics": {
+      "trump-xi-putin-shenzhen-summit": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "5022371a7c1a"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:elmostrador@mastodon.cl": {
+    "topics": {
+      "trump-xi-putin-shenzhen-summit": {
+        "counts": {
+          "none": 2
+        },
+        "seen": [
+          "df2a485e1d29",
+          "b8ea75a43fa1"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:24horas@mastodon.cl": {
+    "topics": {
+      "trump-xi-putin-shenzhen-summit": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "7cddefb10b53"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:El_Ciudadano@mastox.eu": {
+    "topics": {
+      "trump-xi-putin-shenzhen-summit": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "fb9222abbed8"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "concluded with a key dialogue between China, the US and Russia",
+            "url": "https://mastox.eu/@El_Ciudadano/117649709618851719"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:mateloos.be@bsky.brid.gy": {
+    "topics": {
+      "trump-xi-putin-shenzhen-summit": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "01bef4468a27"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:rob@boriken.social": {
+    "topics": {
+      "trump-xi-putin-shenzhen-summit": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "37e07bfb4eba"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "China's AI Rise Is Fracturing Silicon Valley",
+            "url": "https://boriken.social/@rob/117646838664233838"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:brasildefato.com.br@web.brid.gy": {
+    "topics": {
+      "trump-xi-putin-shenzhen-summit": {
+        "counts": {
+          "f4": 1,
+          "f3": 1
+        },
+        "seen": [
+          "b881f1b8cab8",
+          "0534f66297ca"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "A Apec pode impedir que a rivalidade geopolítica destrua a cooperação econômica",
+            "url": "https://www.brasildefato.com.br/2026/11/19/a-apec-pode-impedir-que-a-rivalidade-geopolitica-destrua-a-cooperacao-economica-afirma-professora-filipina/"
+          },
+          {
+            "framing": "f3",
+            "quote": "é só sinalização diplomática, diz analista",
+            "url": "https://www.brasildefato.com.br/2026/11/19/declaracao-de-xi-trump-e-putin-sobre-armas-nucleares-e-so-sinalizacao-diplomatica-diz-analista/"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:unofficialnewsasfacts@mastodon.world": {
+    "topics": {
+      "trump-xi-putin-shenzhen-summit": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "51b04202d5dd"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:rod2ik.bsky.social@bsky.brid.gy": {
+    "topics": {
+      "trump-xi-putin-shenzhen-summit": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "b3d86358ddf7"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Trump, the useful idiot to represent the Occident",
+            "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:epi5fsta2mfja2jqbua4dl2f/post/3n2ozte3mwc2t"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:PruebaPublica": {
+    "topics": {
+      "trump-xi-putin-shenzhen-summit": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "bbd350932816"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:lassegismo@lassegismo-social.dnsuser.info": {
+    "topics": {
+      "trump-xi-putin-shenzhen-summit": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "6ffbcc99c124"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:rod2ik": {
+    "topics": {
+      "trump-xi-putin-shenzhen-summit": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "427b8c743729"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "hackernews:factorialboy": {
+    "topics": {
+      "trump-xi-putin-shenzhen-summit": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "d942aaca69e9"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Trump's imposing tariffs on India -while- sucking up to Xi and Putin",
+            "url": "https://news.ycombinator.com/item?id=50560454"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:grey-area": {
+    "topics": {
+      "trump-xi-putin-shenzhen-summit": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "61c6aeaac304"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Trump seems beholden to Putin somehow",
+            "url": "https://news.ycombinator.com/item?id=50537564"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:shevy-java": {
+    "topics": {
+      "trump-xi-putin-shenzhen-summit": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "df9d374c2a07"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "his strange addiction to Putin",
+            "url": "https://news.ycombinator.com/item?id=50469043"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:skrellm": {
+    "topics": {
+      "trump-xi-putin-shenzhen-summit": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "5fa04ca2bdf9"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Putin just made a fool of Trump",
+            "url": "https://news.ycombinator.com/item?id=50349833"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:MindTGap": {
+    "topics": {
+      "anthropic-ipo-and-tech-sell-off": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "64d3a9206e21"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Multiple Arrests Reported at Anthropic's IPO",
+            "url": "https://mastodon.social/@MindTGap/117644741316619367"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:DailyCyberSecurity@infosec.exchange": {
+    "topics": {
+      "anthropic-ipo-and-tech-sell-off": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "9d06cee2d751"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Analysts slam the upcoming $2 trillion Anthropic IPO valuation as ridiculous",
+            "url": "https://infosec.exchange/@DailyCyberSecurity/117407613820102184"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:thesis9.com@thesis9.com": {
+    "topics": {
+      "anthropic-ipo-and-tech-sell-off": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "5febee29eb0f"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:ppcland": {
+    "topics": {
+      "anthropic-ipo-and-tech-sell-off": {
+        "counts": {
+          "none": 3
+        },
+        "seen": [
+          "180bafdeead0",
+          "ab428f3e31d3",
+          "db585a9de476"
+        ],
+        "evidence": []
+      },
+      "robert-pattinson-and-next-james-bond": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "f8957b803eaf"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Robert Pattinson wins the 007 role, becoming the seventh official Bond",
+            "url": "https://mastodon.social/@ppcland/117644913187799442"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:techlensmedia": {
+    "topics": {
+      "anthropic-ipo-and-tech-sell-off": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "5989a7d5c428"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:newisty": {
+    "topics": {
+      "anthropic-ipo-and-tech-sell-off": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "a31f2506b609"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Crypto futures on Hyperliquid suggest Anthropic stock could drop 5%",
+            "url": "https://mastodon.social/@newisty/117647738023370895"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:nelbytes": {
+    "topics": {
+      "anthropic-ipo-and-tech-sell-off": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "65c889b124b7"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:vggonz@mastodon.denibol.com": {
+    "topics": {
+      "gta-vi-release": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "19bbfb825222"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "firing the people who did the crunch",
+            "url": "https://mastodon.denibol.com/@vggonz/117644977723796672"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:majorlinux@toot.majorshouse.com": {
+    "topics": {
+      "gta-vi-release": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "2dd96d429cfd"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Rockstar Devs Call for Union Recognition",
+            "url": "https://toot.majorshouse.com/@majorlinux/117642980375255329"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:gamerstemple": {
+    "topics": {
+      "gta-vi-release": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "fd41b0d09148"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Grand Theft Auto VI: The Album was released today.",
+            "url": "https://mastodon.social/@gamerstemple/117650038410825151"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:IliusZeusson": {
+    "topics": {
+      "gta-vi-release": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "1c2947d06e82"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Embrace the Madness",
+            "url": "https://mastodon.social/@IliusZeusson/117644346760469434"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:tugatech@masto.pt": {
+    "topics": {
+      "gta-vi-release": {
+        "counts": {
+          "f1": 2,
+          "f3": 2
+        },
+        "seen": [
+          "d429db1842f5",
+          "090fd9a2959c",
+          "ffd012e1b8e8",
+          "b246a269c569"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "breaks the Twitch record with 3.3 million simultaneous viewers",
+            "url": "https://masto.pt/@tugatech/117642644037257848"
+          },
+          {
+            "framing": "f3",
+            "quote": "Giant GTA 6 map hides closed zones",
+            "url": "https://masto.pt/@tugatech/117643474427463653"
+          },
+          {
+            "framing": "f1",
+            "quote": "historic record occurs with the start of early game downloads",
+            "url": "https://masto.pt/@tugatech/117643046986091114"
+          },
+          {
+            "framing": "f3",
+            "quote": "turning it into a real object that does not pause the action",
+            "url": "https://masto.pt/@tugatech/117643492225002030"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:gamerscorebr": {
+    "topics": {
+      "gta-vi-release": {
+        "counts": {
+          "f1": 1,
+          "f5": 1
+        },
+        "seen": [
+          "d270f49b268b",
+          "3a9b4696ae12"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "GTA VI Sells Horrors and Store Gifts Employees",
+            "url": "https://mastodon.social/@gamerscorebr/117645003324071333"
+          },
+          {
+            "framing": "f5",
+            "quote": "Digital Code Dilemma in Physical Boxes and Your Rights",
+            "url": "https://mastodon.social/@gamerscorebr/117650191355280185"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:filmstories.co.uk@web.brid.gy": {
+    "topics": {
+      "gta-vi-release": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "c8e9acc75091"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:codorco": {
+    "topics": {
+      "gta-vi-release": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "482a44fd1b72"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "In GTA 6, chapter one includes the optional mission of repairing Jason's house",
+            "url": "https://mastodon.social/@codorco/117650358738357341"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:cgudrian@social.tchncs.de": {
+    "topics": {
+      "gta-vi-release": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "db9be1b87515"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:games@wakoka.com": {
+    "topics": {
+      "gta-vi-release": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "d376f7992ed3"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "シニアカーでマップ一周してみた結果",
+            "url": "https://wakoka.com/@games/117650329793439123"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:Linda-chan@juick.com": {
+    "topics": {
+      "gta-vi-release": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "4a8caf621c63"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Hype level: dad asks what 'GTA' is",
+            "url": "https://juick.com/m/3094016"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:iivoltagewolf@bark.lgbt": {
+    "topics": {
+      "gta-vi-release": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "443d040c78f4"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "If Rockstar doesn't pay up to fursuit makers for designs",
+            "url": "https://bark.lgbt/@iivoltagewolf/117650273635065394"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:podviinyi_click": {
+    "topics": {
+      "gta-vi-release": {
+        "counts": {
+          "f4": 2
+        },
+        "seen": [
+          "8c0f780c0dd3",
+          "70769e33c530"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "Xbox build of GTA VI labeled 1.0.2.1 is circulating",
+            "url": "https://mastodon.social/@podviinyi_click/117650194095249239"
+          },
+          {
+            "framing": "f4",
+            "quote": "GTA VI players have shown a glitch that leaves the first-person camera active",
+            "url": "https://mastodon.social/@podviinyi_click/117650075655494710"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:techkrams": {
+    "topics": {
+      "gta-vi-release": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "3495a2a761c1"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "official album features 34 original songs",
+            "url": "https://mastodon.social/@techkrams/117650190979615332"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:spaziogames": {
+    "topics": {
+      "gta-vi-release": {
+        "counts": {
+          "f4": 1,
+          "none": 1
+        },
+        "seen": [
+          "11986c33dad2",
+          "a3c2c47ba036"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "alleged crashes on PS5: is liquid metal really responsible",
+            "url": "https://mastodon.social/@spaziogames/117650168998560348"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:dawnoftimebc": {
+    "topics": {
+      "gta-vi-release": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "e3470691c37a"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "New VOD - Home Improvement, a Rum Run and Car Theft",
+            "url": "https://mastodon.social/@dawnoftimebc/117650164048723974"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:actualtplus": {
+    "topics": {
+      "gta-vi-release": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "5512158516db"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "PEGI rating is now online: violence, sex, drugs",
+            "url": "https://mastodon.social/@actualtplus/117650160750310533"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:themoviejunkie": {
+    "topics": {
+      "gta-vi-release": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "2b64ba3fafbc"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Anyone buy PS5 JUST to play GTA 6?",
+            "url": "https://mastodon.social/@themoviejunkie/117650113710684591"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:walesingames.com@bsky.brid.gy": {
+    "topics": {
+      "gta-vi-release": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "cff9d6267e53"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "The Welsh word twmffat appears in GTA6",
+            "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:unnyld5y6yjdobxsho3bmcf4/post/3n2r5ebkrhs2m"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:gameranx.com@web.brid.gy": {
+    "topics": {
+      "gta-vi-release": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "b978028b5d9a"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "Cyberleek Is Leaking GTA 6's XBOX Build",
+            "url": "https://gameranx.com/updates/id/564525/article/cyberleek-is-leaking-gta-6s-xbox-build-to-raise-his-crypto-to-15-million/"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:wired.com@web.brid.gy": {
+    "topics": {
+      "gta-vi-release": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "24634009b553"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Is a Perfect Game. Rushing Through It Would Be a Mistake",
+            "url": "https://www.wired.com/story/gta-vi-is-finally-out-dont-rush-it/"
+          }
+        ]
+      },
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "02dcdc0dd6f4"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Don't Bring Jensen Back",
+            "url": "https://www.wired.com/story/dont-bring-jensen-back/"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:technews@eicker.news": {
+    "topics": {
+      "gta-vi-release": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "dc3a123c2df1"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "GTA6 centres on Jason and Lucia, whose relationship and car-based exploration define",
+            "url": "https://eicker.news/@technews/117644541496033667"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:gymbrowan.bsky.social@bsky.brid.gy": {
+    "topics": {
+      "gta-vi-release": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "a07905994fe2"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Happy #GTAVI day, everyone!",
+            "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:rmqahs4r3ogkejvkixv37epu/post/3n2op57afus2g"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:ofihombre@mastodon.gamedev.place": {
+    "topics": {
+      "gta-vi-release": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "d296fa39281f"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "The color palette was based on sepia, brown, and ochre filters",
+            "url": "https://mastodon.gamedev.place/@ofihombre/117643541843391650"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:Ofihombre": {
+    "topics": {
+      "gta-vi-release": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "09c4b5307097"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "The color palette was based on sepia, brown, and ochre filters",
+            "url": "https://mastodon.social/@Ofihombre/117643537385786762"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:gastautor.in@extradienst.net": {
+    "topics": {
+      "gta-vi-release": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "dc354be328ad"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "the people who built it are fighting for their rights in court",
+            "url": "https://extradienst.net/2026/11/19/games-branche-arbeitskampf-bei-gta-vi/"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:Luminous_J@beige.party": {
+    "topics": {
+      "gta-vi-release": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "f1c1922525a6"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "These GTA 6 glitches are hilarious",
+            "url": "https://beige.party/@Luminous_J/117643056637530903"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:bdjogos": {
+    "topics": {
+      "gta-vi-release": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "8cfbddac44fd"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:terviral": {
+    "topics": {
+      "gta-vi-release": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "bc1923e5e84d"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "one of the biggest launches in the industry",
+            "url": "https://mastodon.social/@terviral/117642820962019068"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:notexx": {
+    "topics": {
+      "gta-vi-release": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "2ab9b695ca38"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "The standard edition costs 79.99 euros",
+            "url": "https://mastodon.social/@notexx/117641889155646736"
+          }
+        ]
+      },
+      "robert-pattinson-and-next-james-bond": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "4dd5a1bf33b5"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Pierce Brosnan has congratulated Robert Pattinson on Instagram",
+            "url": "https://mastodon.social/@notexx/117642927150007668"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:jcrabapple@dmv.community": {
+    "topics": {
+      "2026-us-midterm-elections": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "5f3eb041e0be"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Democrats flipped 45 House districts",
+            "url": "https://dmv.community/@jcrabapple/117620879071263584"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:matt_dragon@ioc.exchange": {
+    "topics": {
+      "2026-us-midterm-elections": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "498a4b3fd9d8"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Tell your Congress Members not to support Jeffries nor Schumer",
+            "url": "https://ioc.exchange/@matt_dragon/117643032450298989"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:WernerBeinhart": {
+    "topics": {
+      "2026-us-midterm-elections": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "11e1c22dab87"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "MAGA didn't work, money didn't work and his buddy Trump is a lame, dozy duck",
+            "url": "https://mastodon.social/@WernerBeinhart/117648835728385909"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:DieFischerinW@ruhr.social": {
+    "topics": {
+      "2026-us-midterm-elections": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "89b40393d9cb"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Elon findet es doof, nix für sein Geld zu kriegen",
+            "url": "https://ruhr.social/@DieFischerinW/117643105889324843"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:DigitalNaiv": {
+    "topics": {
+      "2026-us-midterm-elections": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "2a637d2d549d"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Alle drei verloren",
+            "url": "https://mastodon.social/@DigitalNaiv/117643094542185488"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:cweigelmeier": {
+    "topics": {
+      "2026-us-midterm-elections": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "3fcd20da284c"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Jetzt auf einmal bereut man es, wo das ganze nach hinten los ging",
+            "url": "https://mastodon.social/@cweigelmeier/117642617802321846"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:WiRu@ruhr.social": {
+    "topics": {
+      "2026-us-midterm-elections": {
+        "counts": {
+          "f2": 2
+        },
+        "seen": [
+          "784cb088f509",
+          "238df8396cd8"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Investigations can also move quickly, given the obvious examples of corruption",
+            "url": "https://ruhr.social/@WiRu/117642321766829004"
+          },
+          {
+            "framing": "f2",
+            "quote": "keep the republic on the rails",
+            "url": "https://ruhr.social/@WiRu/117642280393651422"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:motherjones.com@web.brid.gy": {
+    "topics": {
+      "2026-us-midterm-elections": {
+        "counts": {
+          "f5": 2,
+          "f2": 1
+        },
+        "seen": [
+          "53c7a10aa17e",
+          "4b79c61f88dd",
+          "5596cd4e2099"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "What Mary Peltola's Historic Senate Win Means for Alaska Natives",
+            "url": "https://www.motherjones.com/politics/2026/11/aarigaa-mary-peltola-senate-victory-alaska-natives-celebrate/"
+          },
+          {
+            "framing": "f5",
+            "quote": "How Randy Villegas Pulled Off a Historic Landslide in the Central Valley",
+            "url": "https://www.motherjones.com/politics/2026/11/randy-villegas-david-valdao-central-valley-california-latino-voters/"
+          },
+          {
+            "framing": "f2",
+            "quote": "The Democratic Tsunami Is a Sea Change for Reproductive Rights",
+            "url": "https://www.motherjones.com/politics/2026/11/the-democratic-tsunami-is-a-sea-change-for-reproductive-rights/"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:lincolnchronicle.org@web.brid.gy": {
+    "topics": {
+      "2026-us-midterm-elections": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "9b81b7b676d6"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:pasquines.us@bsky.brid.gy": {
+    "topics": {
+      "2026-us-midterm-elections": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "864b64cc0da7"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:tbbusiness": {
+    "topics": {
+      "2026-us-midterm-elections": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "9410b8ea167d"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:parismarx@mastodon.online": {
+    "topics": {
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "e49ffb25d71e"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "it could have fatal consequences for the bet on generative AI",
+            "url": "https://mastodon.online/@parismarx/117645522560969270"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:AAKL@infosec.exchange": {
+    "topics": {
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "b789b63449e3"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Madison, and Jensen's other children, were treated like a 'royal family'",
+            "url": "https://infosec.exchange/@AAKL/117650132091052309"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:notanewsfeed": {
+    "topics": {
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "0c44485ee8c0"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:clarinette@mastodon.online": {
+    "topics": {
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "7c914a6fe2d0"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:kralcttam": {
+    "topics": {
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "78cd4319e98e"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "No way # nvidia brings this guy back.",
+            "url": "https://mastodon.social/@kralcttam/117649573879469984"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:dbdhaber": {
+    "topics": {
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "8c6d643fc53a"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:techdirt.com@web.brid.gy": {
+    "topics": {
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "b5f8a716af91"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Nvidia And The Trump Administration Begin Investigating Themselves",
+            "url": "https://www.techdirt.com/2026/11/19/nvidia-and-the-trump-administration-begin-investigating-themselves-in-wake-of-blossoming-scandal/"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:gracion@social.linux.pizza": {
+    "topics": {
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "a0516af21241"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Steven Levy makes a fitting comparison to Shakespeare's Julius Caesar",
+            "url": "https://social.linux.pizza/@gracion/117650416217697611"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:spookyd": {
+    "topics": {
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "643338040a6a"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:GameTrekker": {
+    "topics": {
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "739399edca12"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "New drop in the Nvidia stock this Friday",
+            "url": "https://mastodon.social/@GameTrekker/117649820381109755"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:Markoff": {
+    "topics": {
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "5ec5b99d212e"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "his surrender late Wednesday night was unconditional",
+            "url": "https://news.ycombinator.com/item?id=50480665"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:atdt": {
+    "topics": {
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "3968648027e9"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "hackernews:JumpCrisscross": {
+    "topics": {
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "3b433a306a0b"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "He then had spokespeople say the company that employed Ms. Huang, Megaspeed, was like any other regional customer",
+            "url": "https://news.ycombinator.com/item?id=50420934"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:jacqui76@mastodon.ie": {
+    "topics": {
+      "uk-eu-reset-deal": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "8fdf77908008"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "those howling at the moon; Reform PLC or Badenoch",
+            "url": "https://mastodon.ie/@jacqui76/114533596496714544"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:cpb@pub.communistparty.org.uk": {
+    "topics": {
+      "uk-eu-reset-deal": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "87be5d17e223"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "On joblessness and Brexit, Burnham's solutions prop up a broken system",
+            "url": "https://pub.communistparty.org.uk/@cpb/117631027311110566"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:RichRARobi": {
+    "topics": {
+      "uk-eu-reset-deal": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "57bcb44409e5"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Expired and failed Thatcherite Blairist pseudo-Tory Starmer clones need to butt-out",
+            "url": "https://mastodon.social/@RichRARobi/117630951359908379"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:Soweitsogut@troet.cafe": {
+    "topics": {
+      "uk-eu-reset-deal": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "a4c1c38accb5"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:frumble@chaos.social": {
+    "topics": {
+      "uk-eu-reset-deal": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "e6190421b385"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "An EU return will likely be in Labour's next election manifesto",
+            "url": "https://chaos.social/@frumble/117625919036966544"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:AlbertBorneo@framapiaf.org": {
+    "topics": {
+      "uk-eu-reset-deal": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "abfc13cc966f"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "is halfway through its process of regretting Brexit and will conclude a new agreement",
+            "url": "https://framapiaf.org/@AlbertBorneo/117625648159760096"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:rawfeednews@mastodon.world": {
+    "topics": {
+      "uk-eu-reset-deal": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "7d1357e8c7f9"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "hackernews:roywiggins": {
+    "topics": {
+      "uk-eu-reset-deal": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "744f30a5893e"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:tomkalei@mathe.social": {
+    "topics": {
+      "riemann-hypothesis-proof-claim": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "f167ff759dc3"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "claims Riemann Hypothesis with only a lean proof",
+            "url": "https://mathe.social/@tomkalei/117649389528334658"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:daniel@colquitt.xyz": {
+    "topics": {
+      "riemann-hypothesis-proof-claim": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "88f1c6f358dd"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:oswaldosrm@hachyderm.io": {
+    "topics": {
+      "riemann-hypothesis-proof-claim": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "2a2a1457a0d0"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "but it is not a proof",
+            "url": "https://hachyderm.io/@oswaldosrm/117234299954326424"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:johnlogic@sfba.social": {
+    "topics": {
+      "riemann-hypothesis-proof-claim": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "955c9474db06"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:cortexdrifter@mathstodon.xyz": {
+    "topics": {
+      "riemann-hypothesis-proof-claim": {
+        "counts": {
+          "none": 5
+        },
+        "seen": [
+          "952b3a2eea20",
+          "6eab2cf8c4cd",
+          "ac1a1fb63a0a",
+          "91e0a4236e0d",
+          "0febc1069cd3"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:precinctroom@infosec.exchange": {
+    "topics": {
+      "riemann-hypothesis-proof-claim": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "8e8712803161"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "It has not been independently verified yet.",
+            "url": "https://infosec.exchange/@precinctroom/117650430923582141"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:josealvarez": {
+    "topics": {
+      "riemann-hypothesis-proof-claim": {
+        "counts": {
+          "f3": 1,
+          "none": 2
+        },
+        "seen": [
+          "2f8b0f2e2d5b",
+          "d91be5956aff",
+          "3724b7c1a800"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Lean can establish something very specific: the formal proof file compiles",
+            "url": "https://mastodon.social/@josealvarez/117524562565709039"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:pustam_egr@mathstodon.xyz": {
+    "topics": {
+      "riemann-hypothesis-proof-claim": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "5b4badb597bf"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "hackernews:stratos123": {
+    "topics": {
+      "riemann-hypothesis-proof-claim": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "f1aba90401fb"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "hackernews:Jweb_Guru": {
+    "topics": {
+      "riemann-hypothesis-proof-claim": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "4e192c1a1b85"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "hadn't been seriously checked by any human",
+            "url": "https://news.ycombinator.com/item?id=50576769"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:pfdietz": {
+    "topics": {
+      "riemann-hypothesis-proof-claim": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "a01ff53d0f46"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "there is no serious belief it's wrong",
+            "url": "https://news.ycombinator.com/item?id=50329020"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:goodmythical": {
+    "topics": {
+      "riemann-hypothesis-proof-claim": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "7f4eace693d6"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "hackernews:kristintynski": {
+    "topics": {
+      "riemann-hypothesis-proof-claim": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "e0278da8a812"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "hackernews:jebarker": {
+    "topics": {
+      "riemann-hypothesis-proof-claim": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "5a510ce10a22"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "hackernews:spekcular": {
+    "topics": {
+      "riemann-hypothesis-proof-claim": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "63de9ef9d2e2"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "hackernews:smokel": {
+    "topics": {
+      "riemann-hypothesis-proof-claim": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "ddc7f31495a7"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "hackernews:croes": {
+    "topics": {
+      "riemann-hypothesis-proof-claim": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "41b54c43e854"
+        ],
+        "evidence": []
+      },
+      "robert-pattinson-and-next-james-bond": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "eb8eaaf99710"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "hackernews:maplet": {
+    "topics": {
+      "riemann-hypothesis-proof-claim": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "7f1d62ff1212"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:Tesseks": {
+    "topics": {
+      "robert-pattinson-and-next-james-bond": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "b4dc1ee6d972"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "he didn't truely get picked for the part on his own talent alone",
+            "url": "https://mastodon.social/@Tesseks/117645803851167343"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:comingsoon.net@web.brid.gy": {
+    "topics": {
+      "robert-pattinson-and-next-james-bond": {
+        "counts": {
+          "f3": 2
+        },
+        "seen": [
+          "97aa3ed47d71",
+          "19424030237f"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "John Travolta Wants to Be James Bond's Next Villain: 'I Would Rock It'",
+            "url": "https://www.comingsoon.net/movies/news/2227841-john-travolta-james-bond-villain-role"
+          },
+          {
+            "framing": "f3",
+            "quote": "Bond Girl Speculation Heats Up",
+            "url": "https://www.comingsoon.net/movies/news/2227196-sydney-sweeney-new-james-bond-girl-robert-pattinson-movie"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:theguardian_us_culture@halo.nu": {
+    "topics": {
+      "robert-pattinson-and-next-james-bond": {
+        "counts": {
+          "f5": 1,
+          "none": 1
+        },
+        "seen": [
+          "57c43121d108",
+          "1fb83d3f5f20"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Delays mean Robert Pattinson doesn't have to do a third Batman movie",
+            "url": "https://halo.nu/@theguardian_us_culture/117649639554899998"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:IngridHbn@mastodon.online": {
+    "topics": {
+      "robert-pattinson-and-next-james-bond": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "65f0fc8fa9ce"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:RollingStoneES": {
+    "topics": {
+      "robert-pattinson-and-next-james-bond": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "b612ac52078d"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "I was very involved: Jeff Bezos on the choice of Robert Pattinson",
+            "url": "https://mastodon.social/@RollingStoneES/117644960923526889"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:movizark@mastodon.world": {
+    "topics": {
+      "robert-pattinson-and-next-james-bond": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "9d1d8ba414ab"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Sydney Sweeney's Bond Girl Buzz Rises Following Robert Pattinson's 007 Casting",
+            "url": "https://mastodon.world/@movizark/117644179911508595"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:isadorad": {
+    "topics": {
+      "robert-pattinson-and-next-james-bond": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "5e1eb498eef0"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Let James be the next Bond girl for a change!",
+            "url": "https://mastodon.social/@isadorad/117650372908025612"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:QuirkyFilms@c.im": {
+    "topics": {
+      "robert-pattinson-and-next-james-bond": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "e2e52bac10d2"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:metro.co.uk@web.brid.gy": {
+    "topics": {
+      "robert-pattinson-and-next-james-bond": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "4e529af8446e"
+        ],
+        "evidence": []
+      },
+      "iran-war": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "e746efa5e2da"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "tanker crew missing after vessel explodes in fireball attack",
+            "url": "https://metro.co.uk/2026/11/17/oil-tanker-sailing-strait-hormuz-explodes-fireball-attack-29799665/"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:ksymph": {
+    "topics": {
+      "robert-pattinson-and-next-james-bond": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "0430799a1b67"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Pattinson is 40 which is a little old to be starting",
+            "url": "https://news.ycombinator.com/item?id=50518983"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:villebooks": {
+    "topics": {
+      "iran-war": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "f5c5c0740d7a"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "interception and destruction of one more US MQ-9 drone",
+            "url": "https://mastodon.social/@villebooks/117637349798723225"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:palmoildetectives@mastodonapp.uk": {
+    "topics": {
+      "iran-war": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "f1b498bb0246"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "The IranWar is a war for greed and oil that is torching our planet",
+            "url": "https://mastodonapp.uk/@palmoildetectives/117641503239351601"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:Jorro@universeodon.com": {
+    "topics": {
+      "iran-war": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "d0fbc0d3c33c"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "he doesn't want to answer to congress, he thinks we are stupid",
+            "url": "https://universeodon.com/@Jorro/117640582005247931"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:carolpeters@kolektiva.social": {
+    "topics": {
+      "iran-war": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "1c440ce1f8c3"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "HakeemJeffries fails his first test",
+            "url": "https://kolektiva.social/@carolpeters/117648548359124576"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:palmoildetect.bsky.social@bsky.brid.gy": {
+    "topics": {
+      "iran-war": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "b962c6657c3e"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "war for greed and oil that is torching our planet",
+            "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:l5fq7xd3z4citquu7hzv7ypf/post/3n2nedyadcv2z"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:angrybeast.bsky.social@bsky.brid.gy": {
+    "topics": {
+      "iran-war": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "1c70606ca6ae"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:theguardian_us_environment@halo.nu": {
+    "topics": {
+      "iran-war": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "8c62f907a5ce"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:nomi78": {
+    "topics": {
+      "iran-war": {
+        "counts": {
+          "f1": 2
+        },
+        "seen": [
+          "67d1a2997cf0",
+          "08328ded48e1"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "two more supertankers caught fire after hitting naval mines",
+            "url": "https://mastodon.social/@nomi78/117644875488619014"
+          },
+          {
+            "framing": "f1",
+            "quote": "US military has carried out new airstrikes on Iran",
+            "url": "https://mastodon.social/@nomi78/117634026243530428"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:nytimes.com@web.brid.gy": {
+    "topics": {
+      "iran-war": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "5537057f960c"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Iran Is Emboldened After Trump and GOP's Election Losses",
+            "url": "https://www.nytimes.com/2026/11/17/us/politics/iran-trump-midterms.html"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:rsoto2": {
+    "topics": {
+      "iran-war": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "62008ba5de74"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "it was just Israeli propaganda to promote war",
+            "url": "https://news.ycombinator.com/item?id=50580387"
+          }
+        ]
       }
     }
   }

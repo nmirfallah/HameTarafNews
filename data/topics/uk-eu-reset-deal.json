@@ -1,0 +1,41 @@
+{
+  "topic": "UK-EU reset deal",
+  "has_distinct_framings": true,
+  "framings": [
+    {
+      "id": "f1",
+      "label": "Official 'decade of drift' ending",
+      "description": "Presents the deal as a government-led achievement that ends years of strained relations and delivers cost cuts, a claimed £17bn boost and opportunities for young people."
+    },
+    {
+      "id": "f2",
+      "label": "Brexit reversal by stealth",
+      "description": "Frames the deal as the start of unpicking Brexit, with critics casting it as a step back toward the EU and some commentary calling it a landmark unwinding."
+    },
+    {
+      "id": "f3",
+      "label": "Incremental and unresolved details",
+      "description": "Emphasises limits and gaps such as the unresolved tuition fees issue, undecided costs, doubts that lower prices will follow, and the shortcomings of incrementalism."
+    },
+    {
+      "id": "f4",
+      "label": "Sector-specific practical impacts",
+      "description": "Explains what the deal means in concrete areas such as food and farming, carbon markets, youth mobility, drug discovery and pharma, and trade."
+    },
+    {
+      "id": "f5",
+      "label": "Domestic politics and immigration",
+      "description": "Treats the deal through UK party politics, including reassurances on illegal immigration, the EU's wish to see a UK election, and Brexit as a persistent political fault line."
+    }
+  ],
+  "created": "2026-11-20",
+  "history": [
+    {
+      "date": "2026-11-20",
+      "verdict": "strong",
+      "kappa": 0.72,
+      "n_items": 149,
+      "n_framed": 40
+    }
+  ]
+}

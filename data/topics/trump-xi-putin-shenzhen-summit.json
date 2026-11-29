@@ -1,0 +1,41 @@
+{
+  "topic": "Trump-Xi-Putin Shenzhen summit",
+  "has_distinct_framings": true,
+  "framings": [
+    {
+      "id": "f1",
+      "label": "Critique of Trump's deference to autocrats",
+      "description": "Opinion and analysis pieces cast Trump as ignorant, embarrassed or deferential toward adversaries, treating this as a diplomatic failure and a source of political trouble at home."
+    },
+    {
+      "id": "f2",
+      "label": "Xi and Putin gain; new world order",
+      "description": "Coverage presents China and Russia as the main beneficiaries, with Xi at center stage and the summit advancing a multipolar order, including UN revamp and ICC criticism."
+    },
+    {
+      "id": "f3",
+      "label": "Historic spectacle but few breakthroughs",
+      "description": "Takeaway-style and news pieces stress the unprecedented nature of the three-way meeting and its symbolic peace and anti-nuclear declaration while noting no major deals or resolution on Ukraine."
+    },
+    {
+      "id": "f4",
+      "label": "Great-power peace dialogue and stability",
+      "description": "Some pieces treat the summit as opening a door to great-power dialogue and cooperation, including Wang Yi's praise of APEC, and discuss both the powers' influence and its limits."
+    },
+    {
+      "id": "f5",
+      "label": "Shenzhen as showcase of Chinese modernity",
+      "description": "Lifestyle and feature pieces use the host city to highlight China's tech, growth, culture and ambitions, apart from the diplomatic substance."
+    }
+  ],
+  "created": "2026-11-20",
+  "history": [
+    {
+      "date": "2026-11-20",
+      "verdict": "strong",
+      "kappa": 0.67,
+      "n_items": 160,
+      "n_framed": 42
+    }
+  ]
+}

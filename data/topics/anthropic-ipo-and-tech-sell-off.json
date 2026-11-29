@@ -1,0 +1,41 @@
+{
+  "topic": "Anthropic IPO and tech sell-off",
+  "has_distinct_framings": true,
+  "framings": [
+    {
+      "id": "f1",
+      "label": "Market-moves tape reporting",
+      "description": "Reports index, futures and share-price moves, stressing that the Anthropic IPO failed to stop the AI and tech sell-off, with the Nasdaq erasing its 2026 gains."
+    },
+    {
+      "id": "f2",
+      "label": "Is this the AI top?",
+      "description": "Treats the sell-off and Anthropic's slide as a test of the AI trade, asking what went wrong and whether it is a washout, a deeper unwind or a market top, often quoting analysts who disagree."
+    },
+    {
+      "id": "f3",
+      "label": "Wealth and venture windfall",
+      "description": "Focuses on the money the record IPO created: founder cash-outs, new billionaires, venture capital's changed playbook and regional wealth inflows such as L.A. and South Florida."
+    },
+    {
+      "id": "f4",
+      "label": "Company rivalry and backstory",
+      "description": "Presents the IPO as a milestone in Anthropic's story, covering how it beat OpenAI to market, how past views of the company proved wrong, and the ceremonial listing."
+    },
+    {
+      "id": "f5",
+      "label": "Social and environmental scrutiny",
+      "description": "Raises concerns outside price action, such as the climate question hanging over the IPO and protesters at the Nasdaq and Anthropic's headquarters."
+    }
+  ],
+  "created": "2026-11-20",
+  "history": [
+    {
+      "date": "2026-11-20",
+      "verdict": "one-sided",
+      "kappa": 0.5,
+      "n_items": 160,
+      "n_framed": 51
+    }
+  ]
+}
