@@ -33,3 +33,4 @@ Disputes go side by side: add the report and the denial as two lines.
 
 <!-- Bullets below this line are imported. Examples inside code fences are ignored. -->
 
+- Iran International | funded_by | Israel | reported | me | note=Added by the maintainer; source not recorded in this repo.

@@ -8,9 +8,11 @@ covers:
   - "[[generated/state/Iran|Iran]]"
 funded_by:
   - "[[generated/state/Saudi Arabia|Saudi Arabia]]"
+  - "[[generated/state/Israel|Israel]]"
 tags:
   - outlet
   - country/iran
+  - country/israel
 ---
 
 # Iran International
@@ -26,6 +28,7 @@ tags:
 ### reported
 
 - funded_by [[generated/state/Saudi Arabia|Saudi Arabia]] (said by The Guardian) - Reported in 2018 as funded by a firm whose director has ties to Saudi Arabia's de facto ruler; owner Volant Media. This is Saudi-linked private funding as reported, not proof of state funding. Exact date and source URL still to be added.
+- funded_by [[generated/state/Israel|Israel]] (said by me; added by hand) - Added by the maintainer; source not recorded in this repo.
 
 ## Observed
 

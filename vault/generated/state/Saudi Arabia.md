@@ -5,6 +5,7 @@ country: "Saudi Arabia"
 tags:
   - state
   - country/iran
+  - country/israel
 ---
 
 # Saudi Arabia

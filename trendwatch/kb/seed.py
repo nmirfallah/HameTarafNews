@@ -77,6 +77,33 @@ def seed_config(kb, cfg):
             kb.upsert_entity("outlet", names[0], names[1:])
 
 
+SEED_OUTLETS = "HameTarafNews config (obsidian outlets)"
+
+
+def seed_config_outlets(kb, cfg):
+    """Turn the outlet lists under `obsidian:` in config.yaml into claims: `outlets` -> based_in, `covers` -> covers.
+    Seeded claims are `reported` and say where they came from. A claim is skipped when the knowledge base already
+    holds the same subject, predicate and object from anyone, so hand-added claims are never duplicated."""
+    section = cfg.get("obsidian") or {}
+    for key, predicate in (("outlets", "based_in"), ("covers", "covers")):
+        for country, names in (section.get(key) or {}).items():
+            states = kb.find_exact(country, "state")
+            state = states[0] if states else kb.upsert_entity("state", country, STATE_ALIASES.get(country, []), country=country)[0]
+            for name in names or []:
+                hits = kb.find_exact(name, "outlet")
+                if len(hits) > 1:
+                    log.warning("outlet %r in the obsidian config matches several outlets; skipped", name)
+                    continue
+                outlet = hits[0] if hits else kb.upsert_entity("outlet", name)[0]
+                if any(c["predicate"] == predicate and c["object"] == state["id"] for c in kb.claims_of(outlet["id"], "out")):
+                    continue
+                note = ("Taken from the outlet list in config.yaml; verify against a primary source."
+                        if predicate == "based_in" else
+                        "Taken from the outlet list in config.yaml (an outlet about this country, not necessarily based there).")
+                kb.add_claim(outlet["id"], predicate, state["id"], status="reported", asserted_by=SEED_OUTLETS,
+                             note=note, added_by="seed:config-outlets")
+
+
 def _leaning_sources(root, cfg):
     path = os.path.join(root, "outlet_leanings.json")
     cache = {}
@@ -110,6 +137,7 @@ def seed_all(root, cfg):
     before = (len(kb.entities), len(kb.claims))
     seed_agencies(kb)
     seed_config(kb, cfg)
+    seed_config_outlets(kb, cfg)
     seed_leanings(kb, root, cfg)
     if kb.dirty:
         kb.save()

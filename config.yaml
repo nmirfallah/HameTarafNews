@@ -177,13 +177,19 @@ outlet_leanings:
 obsidian:
   focus: [Iran, United States, Canada, Russia, China, Israel]
   hops: 2
+  # Based in the country. The daily run records each one as a reported `based_in` claim, which draws the edge.
   outlets:
-    Iran: [Tasnim News Agency, Fars News Agency, IRNA, Press TV, Hamshahri Online, Iran International,
-           Radio Farda, Radio Zamaneh, IranWire, BBC Persian]
+    Iran: [Tasnim News Agency, Fars News Agency, IRNA, Press TV, Hamshahri Online]
     United States: [NPR, PBS NewsHour, The New York Times, The Washington Post, CNN, The Wall Street Journal,
                     Fox News, New York Post, The Daily Wire, Mother Jones, Axios, Politico, Associated Press, MSNBC]
     Canada: [CBC News, The Globe and Mail, Toronto Sun, Toronto Star, National Post, The Canadian Press, The Tyee,
              The Logic]
-    Russia: [RT, TASS, The Grayzone]
+    Russia: [RT, TASS]
     China: [Xinhua News Agency]
     Israel: [Haaretz, The Times of Israel]
+  # About the country but based elsewhere (recorded as a `covers` claim).
+  covers:
+    Iran: [Iran International, Radio Farda, Radio Zamaneh, IranWire, BBC Persian]
+  # Shown and colored for the country, with no claim recorded (the link is a claim you add yourself).
+  shown:
+    Russia: [The Grayzone]

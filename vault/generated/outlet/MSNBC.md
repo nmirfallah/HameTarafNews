@@ -2,6 +2,8 @@
 id: "outlet:msnbc"
 type: outlet
 country: ""
+based_in:
+  - "[[generated/state/United States|United States]]"
 tags:
   - outlet
   - country/united-states
@@ -15,4 +17,5 @@ tags:
 
 ### reported
 
+- based_in [[generated/state/United States|United States]] (said by HameTarafNews config (obsidian outlets)) - Taken from the outlet list in config.yaml; verify against a primary source.
 - leaning **left** (said by user (config.yaml))

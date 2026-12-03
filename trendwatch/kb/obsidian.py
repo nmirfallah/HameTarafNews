@@ -120,13 +120,14 @@ def country_tag(name):
     return "country/" + (norm(name).replace(" ", "-") or "x")
 
 
-def focus_entities(kb, countries, outlets=None, hops=2):
+def focus_entities(kb, countries, outlets=(), hops=2):
     """Which entities get a note when the vault is narrowed to some countries: a dict of entity id -> the list of
     focus countries it connects to (empty for an included entity that connects to none). None means no narrowing.
 
     For each country the notes are: the country itself, everything linked to it by claims within `hops` links (an
     outlet based in Iran, a company that owns it, the state that funds that company), and outlets whose country
-    field names it, and the outlets you assigned to it in `outlets` (country -> outlet names, from config.yaml).
+    field names it, and the outlets you assigned to it in `outlets` (a list of country -> outlet names maps from
+    config.yaml: the `outlets`, `covers` and `shown` lists).
     Also included, with no country unless one applies: everything you added by hand in the inbox."""
     countries = [c for c in (countries or []) if str(c).strip()]
     if not countries:
@@ -143,8 +144,9 @@ def focus_entities(kb, countries, outlets=None, hops=2):
         key = norm(country)
         keep = {e["id"] for e in kb.find_exact(country, "state")}
         keep |= {e["id"] for e in kb.entities.values() if norm(e.get("country", "")) == key}
-        for name in (outlets or {}).get(country, ()):
-            keep |= {e["id"] for e in kb.find_exact(name, "outlet")}
+        for group in outlets or ():
+            for name in group.get(country) or ():
+                keep |= {e["id"] for e in kb.find_exact(name, "outlet")}
         frontier = set(keep)
         for _ in range(max(0, int(hops))):
             frontier = {n for f in frontier for n in adjacent.get(f, ())} - keep

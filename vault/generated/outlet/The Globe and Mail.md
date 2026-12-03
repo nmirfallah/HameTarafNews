@@ -2,6 +2,8 @@
 id: "outlet:the-globe-and-mail"
 type: outlet
 country: ""
+based_in:
+  - "[[generated/state/Canada|Canada]]"
 tags:
   - outlet
   - country/canada
@@ -15,6 +17,7 @@ tags:
 
 ### reported
 
+- based_in [[generated/state/Canada|Canada]] (said by HameTarafNews config (obsidian outlets)) - Taken from the outlet list in config.yaml; verify against a primary source.
 - leaning **center** (said by user (config.yaml))
 
 ## Observed

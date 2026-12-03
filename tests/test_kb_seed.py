@@ -210,3 +210,45 @@ class SeedLeaningTests(SeedCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ConfigOutletSeedTests(unittest.TestCase):
+    CFG = {"obsidian": {"outlets": {"United States": ["The New York Times"]},
+                        "covers": {"Iran": ["Iran International"]},
+                        "shown": {"Russia": ["The Grayzone"]}}}
+
+    def setUp(self):
+        self._tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self._tmp.cleanup)
+        self.kb = KBStore(self._tmp.name)
+
+    def claims(self, name):
+        (outlet,) = self.kb.find_exact(name, "outlet")
+        return [(c["predicate"], self.kb.entities[c["object"]]["name"], c["status"], c["asserted_by"])
+                for c in self.kb.claims_of(outlet["id"], "out")]
+
+    def test_outlets_become_based_in_and_covers_lists_become_covers_claims(self):
+        seed.seed_config_outlets(self.kb, self.CFG)
+        self.assertEqual(self.claims("The New York Times"),
+                         [("based_in", "United States", "reported", seed.SEED_OUTLETS)])
+        self.assertEqual(self.claims("Iran International"), [("covers", "Iran", "reported", seed.SEED_OUTLETS)])
+
+    def test_shown_outlets_get_no_claim_and_no_entity_is_invented_for_them(self):
+        seed.seed_config_outlets(self.kb, self.CFG)
+        self.assertEqual(self.kb.find_exact("The Grayzone", "outlet"), [])
+
+    def test_seeding_twice_adds_nothing_and_an_existing_claim_from_anyone_is_respected(self):
+        iran, _ = self.kb.upsert_entity("state", "Iran")
+        outlet, _ = self.kb.upsert_entity("outlet", "Iran International")
+        self.kb.add_claim(outlet["id"], "covers", iran["id"], status="self_described", asserted_by="Iran International")
+        seed.seed_config_outlets(self.kb, self.CFG)
+        before = len(self.kb.claims)
+        seed.seed_config_outlets(self.kb, self.CFG)
+        self.assertEqual(len(self.kb.claims), before)
+        self.assertEqual(self.claims("Iran International"), [("covers", "Iran", "self_described", "Iran International")])
+
+    def test_an_ambiguous_outlet_name_is_skipped(self):
+        self.kb.upsert_entity("outlet", "Daily Wire", aliases=["The Daily Wire"])
+        self.kb.upsert_entity("outlet", "Daily Wire Network", aliases=["The Daily Wire"])
+        seed.seed_config_outlets(self.kb, {"obsidian": {"outlets": {"United States": ["The Daily Wire"]}}})
+        self.assertEqual([c for c in self.kb.claims.values() if c["predicate"] == "based_in"], [])

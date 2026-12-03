@@ -1,19 +1,22 @@
 # Knowledge base
 
-39 of 1112 entities shown (852 claims in all). Generated; add claims in [[inbox/claims]].
+46 of 1138 entities shown (934 claims in all). Generated; add claims in [[inbox/claims]].
 
 See also [[generated/_import-report|the last import report]].
 
-## outlet (32)
+## outlet (39)
 
 - [[generated/outlet/Associated Press|Associated Press]]
 - [[generated/outlet/Axios|Axios]]
+- [[generated/outlet/BBC Persian|BBC Persian]]
 - [[generated/outlet/CBC News|CBC News]]
 - [[generated/outlet/CNN|CNN]]
 - [[generated/outlet/Fars News Agency|Fars News Agency]]
 - [[generated/outlet/Fox News|Fox News]]
 - [[generated/outlet/Haaretz|Haaretz]]
+- [[generated/outlet/Hamshahri Online|Hamshahri Online]]
 - [[generated/outlet/Iran International|Iran International]]
+- [[generated/outlet/IranWire|IranWire]]
 - [[generated/outlet/IRNA|IRNA]]
 - [[generated/outlet/Mother Jones|Mother Jones]]
 - [[generated/outlet/MSNBC|MSNBC]]
@@ -22,6 +25,9 @@ See also [[generated/_import-report|the last import report]].
 - [[generated/outlet/NPR|NPR]]
 - [[generated/outlet/PBS NewsHour|PBS NewsHour]]
 - [[generated/outlet/Politico|Politico]]
+- [[generated/outlet/Press TV|Press TV]]
+- [[generated/outlet/Radio Farda|Radio Farda]]
+- [[generated/outlet/Radio Zamaneh|Radio Zamaneh]]
 - [[generated/outlet/RT|RT]]
 - [[generated/outlet/Saudi Press Agency|Saudi Press Agency]]
 - [[generated/outlet/Tasnim News Agency|Tasnim News Agency]]
@@ -30,6 +36,7 @@ See also [[generated/_import-report|the last import report]].
 - [[generated/outlet/The Daily Wire|The Daily Wire]]
 - [[generated/outlet/The Globe and Mail|The Globe and Mail]]
 - [[generated/outlet/The Grayzone|The Grayzone]]
+- [[generated/outlet/The Logic|The Logic]]
 - [[generated/outlet/The New York Times|The New York Times]]
 - [[generated/outlet/The Times of Israel|The Times of Israel]]
 - [[generated/outlet/The Tyee|The Tyee]]

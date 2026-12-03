@@ -2,8 +2,11 @@
 id: "outlet:haaretz"
 type: outlet
 country: ""
+based_in:
+  - "[[generated/state/Israel|Israel]]"
 tags:
   - outlet
+  - country/iran
   - country/israel
 ---
 
@@ -12,6 +15,10 @@ tags:
 > Generated from the knowledge base. Do not edit: changes are overwritten. Add claims in `inbox/claims.md` instead.
 
 ## Claims about it
+
+### reported
+
+- based_in [[generated/state/Israel|Israel]] (said by HameTarafNews config (obsidian outlets)) - Taken from the outlet list in config.yaml; verify against a primary source.
 
 ### inferred
 

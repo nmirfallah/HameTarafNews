@@ -179,11 +179,11 @@ class FocusTests(VaultCase):
         kb.save()
 
     def focus(self, **kw):
-        return obsidian.focus_entities(self.kb, ["Iran", "Canada"], kw.get("outlets", {"Canada": ["CBC News"]}),
+        return obsidian.focus_entities(self.kb, ["Iran", "Canada"], kw.get("outlets", [{"Canada": ["CBC News"]}]),
                                        kw.get("hops", 2))
 
     def test_no_countries_means_no_narrowing(self):
-        self.assertIsNone(obsidian.focus_entities(self.kb, [], {}))
+        self.assertIsNone(obsidian.focus_entities(self.kb, [], []))
 
     def test_countries_links_country_field_and_listed_outlets_are_kept_with_their_country(self):
         f = self.focus()

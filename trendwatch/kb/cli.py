@@ -162,7 +162,8 @@ def cmd_remove_claim(kb, ix, args):
 
 
 def cmd_seed(kb, ix, args):
-    summary = seed_all(args.data_dir, build_config({}))
+    path = args.config or os.path.join(os.path.dirname(os.path.abspath(args.data_dir)), "config.yaml")
+    summary = seed_all(args.data_dir, load_config(path) if os.path.exists(path) else build_config({}))
     return f"Seeded: {summary['entities_added']} entities and {summary['claims_added']} claims added."
 
 
@@ -189,8 +190,8 @@ def _focus(kb, args):
     cfg = load_config(path)
     section = cfg.get("obsidian") or {}
     focus = list(section.get("focus") or [])
-    outlets = {c: list(names or []) for c, names in (section.get("outlets") or {}).items()}
-    return obsidian.focus_entities(kb, focus, outlets, section.get("hops", 2)), focus
+    groups = [section.get(k) or {} for k in ("outlets", "covers", "shown")]
+    return obsidian.focus_entities(kb, focus, groups, section.get("hops", 2)), focus
 
 
 def cmd_export_obsidian(kb, ix, args):
