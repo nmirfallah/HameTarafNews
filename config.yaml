@@ -20,7 +20,7 @@ discovery:
   min_news_outlets: 5            # ...or by being covered by this many different news outlets
   google_trends_geo: US
   headlines_per_feed: 30
-  top_news_editions: [US, GB, IL, IN, AU]   # Google News top stories as seen from these countries
+  top_news_editions: [US, CA, GB, IL]       # Google News top stories as seen from these countries
   top_news_sections: ["", WORLD, NATION]    # "" = top stories
   # Standing topics that are analysed every day, trending or not. Add the long-running stories you follow.
   watchlist:
@@ -34,7 +34,7 @@ collection:
   max_posts: 80
   # Each edition shows Google News as seen from that country, giving different outlets.
   # Some combinations may return nothing; remove any that do.
-  google_news_editions: [US, GB, IL, IN, AU]
+  google_news_editions: [US, CA, GB, IL]
 
 # Your own left/right ratings win over the AI's estimate. Scale: left, center-left, center,
 # center-right, right. Outlets you leave out get a labelled AI estimate (or none if unsure).
@@ -51,12 +51,14 @@ languages:
   # Google News editions to search in their own language. Not every country/language pair exists;
   # pairs that return nothing are harmless. Replace the whole list to change it.
   editions:
-    - {country: EG, lang: ar}
+    # Trimmed to the Iran / USA / Canada focus. Persian has no Google News edition, so Iranian outlets are
+    # reached through news_sites below (searched in English and Persian).
     - {country: IL, lang: he}
-    - {country: RU, lang: ru}
-    - {country: TR, lang: tr}
-    - {country: DE, lang: de}
-    - {country: FR, lang: fr}
+    # - {country: EG, lang: ar}
+    # - {country: RU, lang: ru}
+    # - {country: TR, lang: tr}
+    # - {country: DE, lang: de}
+    # - {country: FR, lang: fr}
     # - {country: ES, lang: es}
     # - {country: JP, lang: ja}
 
@@ -77,3 +79,92 @@ analysis:
 # news_feeds:
 #   - {name: "BBC News", url: "http://feeds.bbci.co.uk/news/world/rss.xml"}
 #   - {name: "Some Outlet", url: "https://example.com/rss", group: "Iranian media"}
+
+# ---- Focus: Iran, USA and Canada ---------------------------------------------------------------------
+# Feeds are read directly. The wording "Search" means Google News with a site: filter, used for outlets
+# whose own feed is missing, blocked or unverified. Run `python check_sources.py` to see what returns results.
+news_feeds:
+  # USA
+  - {name: "NPR", url: "https://feeds.npr.org/1001/rss.xml"}
+  - {name: "PBS NewsHour", url: "https://www.pbs.org/newshour/feeds/rss/headlines"}
+  - {name: "The New York Times", url: "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"}
+  - {name: "The Washington Post", url: "https://feeds.washingtonpost.com/rss/world"}
+  - {name: "CNN", url: "http://rss.cnn.com/rss/edition_world.rss"}
+  - {name: "The Wall Street Journal", url: "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"}
+  - {name: "Fox News", url: "https://moxie.foxnews.com/google-publisher/latest.xml"}
+  - {name: "New York Post", url: "https://nypost.com/feed/"}
+  - {name: "The Daily Wire", url: "https://www.dailywire.com/feeds/rss.xml"}
+  - {name: "Mother Jones", url: "https://www.motherjones.com/feed/"}
+  - {name: "Axios", url: "https://api.axios.com/feed/"}
+  - {name: "Politico", url: "https://rss.politico.com/politics-news.xml"}
+  # Canada
+  - {name: "CBC News", url: "https://www.cbc.ca/webfeed/rss/rss-topstories"}
+  - {name: "The Globe and Mail", url: "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/world/"}
+  - {name: "Toronto Sun", url: "https://torontosun.com/feed"}
+  # Iran and the region
+  - {name: "IRNA", url: "https://en.irna.ir/rss", group: "Iran state-linked media"}
+  - {name: "Hamshahri Online", url: "https://www.hamshahrionline.ir/rss"}
+  - {name: "BBC Persian", url: "https://feeds.bbci.co.uk/persian/rss.xml"}
+  - {name: "IranWire", url: "https://iranwire.com/en/feed/"}
+  - {name: "Al-Monitor", url: "https://www.al-monitor.com/rss"}
+  - {name: "The Times of Israel", url: "https://www.timesofisrael.com/feed/"}
+  - {name: "Haaretz", url: "https://www.haaretz.com/srv/haaretz-latest-headlines"}
+  - {name: "Al Jazeera", url: "https://www.aljazeera.com/xml/rss/all.xml"}
+  # Outside comparison points
+  - {name: "BBC News", url: "http://feeds.bbci.co.uk/news/world/rss.xml"}
+  - {name: "The Guardian", url: "https://www.theguardian.com/world/rss"}
+  - {name: "RT", url: "https://rt-english.com/rss/"}
+  - {name: "The Grayzone", url: "https://thegrayzone.com/feed/"}
+
+# Outlets reached by Google News search with a site: filter (no feed needed). Each one costs a few requests a day.
+news_sites:
+  - {name: "Tasnim News Agency", site: "tasnimnews.ir", langs: [en, fa]}
+  - {name: "Fars News Agency", site: "farsnews.ir", langs: [en, fa]}
+  - {name: "Press TV", site: "presstv.ir"}
+  - {name: "Iran International", site: "iranintl.com", langs: [en, fa]}
+  - {name: "Radio Farda", site: "radiofarda.com", langs: [fa]}
+  - {name: "Radio Zamaneh", site: "radiozamaneh.com", langs: [fa]}
+  - {name: "The Grayzone", site: "thegrayzone.com"}
+  - {name: "Associated Press", site: "apnews.com"}
+  - {name: "Reuters", site: "reuters.com"}
+  - {name: "MSNBC", site: "msnbc.com"}
+  - {name: "The Canadian Press", site: "thecanadianpress.com"}
+  - {name: "Toronto Star", site: "thestar.com"}
+  - {name: "National Post", site: "nationalpost.com"}
+  - {name: "The Tyee", site: "thetyee.ca"}
+  - {name: "The Logic", site: "thelogic.co"}
+
+# Groups the list forces. (The Grayzone and Iran state-linked groups replace the built-in lists, so every name is here.)
+outlet_groups:
+  "Iran state-linked media": ["Tasnim News Agency", "Tasnim", "Fars News Agency", "Fars News", "IRNA", "Press TV"]
+  "The Grayzone": ["The Grayzone", "Grayzone", "thegrayzone.com"]
+
+# Searching the ~60 national agencies in agencies.py makes dozens of extra requests a day. Keep the list for
+# grouping and labelling, but do not search it. Set search: true to bring the broad coverage back.
+agencies:
+  enabled: true
+  search: false
+
+# Your own ratings win over the AI estimate. These are rough, editable judgments, not facts.
+outlet_leanings:
+  "The New York Times": center-left
+  "The Washington Post": center-left
+  "CNN": center-left
+  "MSNBC": left
+  "Mother Jones": left
+  "NPR": center-left
+  "PBS NewsHour": center
+  "Associated Press": center
+  "Reuters": center
+  "Axios": center
+  "Politico": center
+  "The Wall Street Journal": center-right
+  "Fox News": right
+  "New York Post": right
+  "The Daily Wire": right
+  "CBC News": center-left
+  "The Globe and Mail": center
+  "Toronto Star": center-left
+  "National Post": center-right
+  "Toronto Sun": right
+  "The Tyee": left
