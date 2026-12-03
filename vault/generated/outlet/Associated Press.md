@@ -1,0 +1,30 @@
+---
+id: "outlet:associated-press"
+type: outlet
+country: "United States"
+aliases:
+  - "AP"
+  - "AP News"
+  - "apnews.com"
+  - "The Associated Press"
+tags:
+  - outlet
+---
+
+# Associated Press
+
+> Generated from the knowledge base. Do not edit: changes are overwritten. Add claims in `inbox/claims.md` instead.
+
+## Claims about it
+
+### reported
+
+- based_in [[generated/state/United States|United States]] (said by HameTarafNews agency list)
+
+### inferred
+
+- leaning **center** (said by HameTarafNews AI estimate)
+
+## Observed
+
+5 labelled items on 5 topic(s) over 1 day(s). Framings seen: Market-moves tape reporting (1), Cultural event and shared excitement (1), Diplomacy and de-escalation tracks (1), Straight casting announcement news (1), Historic spectacle but few breakthroughs (1)

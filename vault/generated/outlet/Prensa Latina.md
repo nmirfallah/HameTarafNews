@@ -1,0 +1,21 @@
+---
+id: "outlet:prensa-latina"
+type: outlet
+country: "Cuba"
+aliases:
+  - "plenglish.com"
+  - "prensa-latina.cu"
+tags:
+  - outlet
+---
+
+# Prensa Latina
+
+> Generated from the knowledge base. Do not edit: changes are overwritten. Add claims in `inbox/claims.md` instead.
+
+## Claims about it
+
+### reported
+
+- based_in [[generated/state/Cuba|Cuba]] (said by HameTarafNews agency list)
+- state_linked [[generated/state/Cuba|Cuba]] (said by HameTarafNews agency list) - Described as state-run, state-owned or state-affiliated in the agency list; the exact relation is not specified. Verify against a primary source.

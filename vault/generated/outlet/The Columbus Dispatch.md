@@ -1,0 +1,17 @@
+---
+id: "outlet:the-columbus-dispatch"
+type: outlet
+country: ""
+tags:
+  - outlet
+---
+
+# The Columbus Dispatch
+
+> Generated from the knowledge base. Do not edit: changes are overwritten. Add claims in `inbox/claims.md` instead.
+
+## Claims about it
+
+### inferred
+
+- leaning **center-right** (said by HameTarafNews AI estimate)
