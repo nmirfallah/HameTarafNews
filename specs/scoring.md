@@ -99,7 +99,7 @@ Always shown with a **basis tag** and an interval.
   non-overlapping intervals, when its top-aligned claimer changes, or when a new documented claim is added.
   Debounced, listed in a "Shifts" section of the daily report; extra channel (GitHub issue, email) is open.
 - **Knowledge base feed:** alignment results are written as claims with predicate `narrative_aligned_with`,
-  status `inferred`, asserted by "HameNews scoring vN", with pointers to the observations. They are
+  status `inferred`, asserted by "HameTarafNews scoring vN", with pointers to the observations. They are
   excluded from the structural score and from position cards, so they can never prove themselves. A person can
   promote a claim only by attaching an independent source.
 

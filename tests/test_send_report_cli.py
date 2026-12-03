@@ -38,9 +38,9 @@ class SendReportCliTests(unittest.TestCase):
     def test_dry_run_prints_what_would_be_sent_and_where_the_preview_is(self):
         text = self.main("--dry-run")
         self.assertIn("Dry run: nothing was sent.", text)
-        self.assertIn("HameNews 2026-11-10: Midterms", text)
+        self.assertIn("HameTarafNews 2026-11-10: Midterms", text)
         self.assertIn("a@example.com", text)
-        self.assertIn("HameNews-2026-11-10.html", text)
+        self.assertIn("HameTarafNews-2026-11-10.html", text)
         self.assertIn("email-preview.html", text)
 
     def test_a_real_send_reports_who_got_it(self):

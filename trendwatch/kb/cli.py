@@ -166,7 +166,7 @@ def cmd_seed(kb, ix, args):
 
 
 def build_parser():
-    ap = argparse.ArgumentParser(prog="kb.py", description="HameNews knowledge base: who is connected to whom, with sources.")
+    ap = argparse.ArgumentParser(prog="kb.py", description="HameTarafNews knowledge base: who is connected to whom, with sources.")
     ap.add_argument("--data-dir", default="data", help="the data folder (default: data)")
     sub = ap.add_subparsers(dest="command", required=True)
 

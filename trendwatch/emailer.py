@@ -20,7 +20,7 @@ import yaml
 from .util import log
 
 ADDRESS = re.compile(r"^[^@\s,;<>()\[\]\"']+@[^@\s,;<>()\[\]\"']+\.[^@\s,;<>()\[\]\"']{2,}$")
-DEFAULTS = {"enabled": True, "subject_prefix": "HameNews", "topics_in_subject": 3, "attach": ["html"]}
+DEFAULTS = {"enabled": True, "subject_prefix": "HameTarafNews", "topics_in_subject": 3, "attach": ["html"]}
 ATTACHMENTS = {"html": ("text/html", ".html"), "markdown": ("text/markdown", ".md")}
 
 
@@ -335,7 +335,7 @@ def _verdict(addr_by_port, probes):
         v6_bad = any(r["family"] == "IPv6" and r["stage"] for r in flat)
         if answered and v4_ok and v6_bad:
             return ("IPv4 works but IPv6 does not: connections over IPv6 are accepted and then nothing comes back, so a "
-                    "normal connection that picks IPv6 stalls. HameNews now retries over IPv4 only automatically, so "
+                    "normal connection that picks IPv6 stalls. HameTarafNews now retries over IPv4 only automatically, so "
                     "sending should work. You can also fix it at the source by turning off IPv6 for your network adapter.")
         if not answered:
             errors = " ".join(r["error"].lower() for r in flat if r["stage"] == "greeting")
@@ -429,10 +429,10 @@ def send_report(data_dir, settings_path, environ=None, day=None, to=None, dry_ru
         mime, ext = ATTACHMENTS[kind]
         source = report["html"] if kind == "html" else report["md"]
         if os.path.exists(source):
-            attachments.append((f"HameNews-{report['day']}{ext}", _read(source, binary=True), mime))
+            attachments.append((f"HameTarafNews-{report['day']}{ext}", _read(source, binary=True), mime))
 
     if dry_run:     # no credentials needed: build the message and save a preview you can open
-        sender = (environ if environ is not None else os.environ).get("MAIL_FROM") or "hamenews@example.invalid"
+        sender = (environ if environ is not None else os.environ).get("MAIL_FROM") or "HameTarafNews@example.invalid"
         message = build_message(sender, recipients[0], subject, text, html, attachments)
         os.makedirs(data_dir, exist_ok=True)
         preview = os.path.join(data_dir, "email-preview.html")

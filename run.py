@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""HameNews: what is trending, and what each side says about it.
+"""HameTarafNews: what is trending, and what each side says about it.
 
   python run.py                              # auto-discover today's trending topics
   python run.py --subject "AI regulation"    # analyse one subject you choose

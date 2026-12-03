@@ -206,7 +206,7 @@ def translate_rows(llm, cfg, store, items, use_cache=True):
     languages.annotate(items)
     detected = {it.id: it.lang for it in items}
     cfg = dict(cfg, languages=dict(cfg.get("languages", {}), translate=True))   # these sources are always translated
-    tstore = store if use_cache else Store(tempfile.mkdtemp(prefix="hamenews-nocache-"))
+    tstore = store if use_cache else Store(tempfile.mkdtemp(prefix="HameTarafNews-nocache-"))
     languages.translate_items(llm, items, tstore, cfg)
 
     rows = []

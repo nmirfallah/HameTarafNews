@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Email the newest HameNews report to the people listed in emails.yaml.
+"""Email the newest HameTarafNews report to the people listed in emails.yaml.
 
   python send_report.py --dry-run                 # build the email, save a preview, send nothing
   python send_report.py --to you@example.com      # send only to this address (a test)
@@ -19,7 +19,7 @@ from trendwatch.emailer import EmailError, RealNet, diagnose, send_report
 
 
 def main(argv=None):
-    ap = argparse.ArgumentParser(description="Email the newest HameNews report.")
+    ap = argparse.ArgumentParser(description="Email the newest HameTarafNews report.")
     ap.add_argument("--recipients", default="emails.yaml", help="the recipients file (default emails.yaml)")
     ap.add_argument("--data-dir", default="data")
     ap.add_argument("--date", help="send the report for this date (YYYY-MM-DD) instead of the newest")

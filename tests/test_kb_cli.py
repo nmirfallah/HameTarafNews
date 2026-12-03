@@ -61,7 +61,7 @@ class ReadCommandTests(CliCase):
         self.assertIn("Tasnim News Agency  (outlet, id outlet:tasnim-news-agency)", out)
         self.assertIn("Also known as: Tasnim, tasnimnews.ir", out)
         self.assertIn("Country: Iran", out)
-        self.assertIn("state_linked Iran  [reported]  said by HameNews agency list", out)
+        self.assertIn("state_linked Iran  [reported]  said by HameTarafNews agency list", out)
         self.assertIn("note: Described as state-run", out)
         self.assertNotIn("Disputed", out)
 

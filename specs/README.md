@@ -1,6 +1,6 @@
 # Specs
 
-Planning documents for HameNews, one file per subject. Code and the main README describe what exists today;
+Planning documents for HameTarafNews, one file per subject. Code and the main README describe what exists today;
 these describe what is planned, why, and what was decided.
 
 | Spec | Subject | Status |

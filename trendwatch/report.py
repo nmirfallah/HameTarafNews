@@ -142,7 +142,7 @@ def _ranked_titles(results, also):
 
 
 def render(day, results, also=(), focus=None):
-    head = [f"# HameNews report {day}", "", f"_{NOTE}_", "", "## Trending now", ""]
+    head = [f"# HameTarafNews report {day}", "", f"_{NOTE}_", "", "## Trending now", ""]
     head += [f"{rank}. {title}{tag}" for rank, title, tag in _ranked_titles(results, also)] + [""]
     head += _focus_summary_md(focus)
     out = head + [render_topic(r) for r in results]
@@ -317,8 +317,8 @@ def render_html(day, results, also=(), focus=None):
                 + "".join(_also_html(a) for a in also))
     return ("<!doctype html><html lang='en'><head><meta charset='utf-8'>"
             "<meta name='viewport' content='width=device-width, initial-scale=1'>"
-            f"<title>HameNews {_e(day)}</title><style>{CSS}</style></head><body><main>"
-            f"<h1>HameNews</h1><p class='muted'>{_e(day)}</p><p class='note'>{_e(NOTE)}</p>"
+            f"<title>HameTarafNews {_e(day)}</title><style>{CSS}</style></head><body><main>"
+            f"<h1>HameTarafNews</h1><p class='muted'>{_e(day)}</p><p class='note'>{_e(NOTE)}</p>"
             f"<h3>Trending now</h3><ol class='toc'>{toc}</ol>"
             + _focus_summary_html(focus) + "".join(_topic_html(r) for r in results) + more + "</main></body></html>")
 
@@ -404,7 +404,7 @@ def render_email_html(day, results, also=(), focus=None):
     toc = "".join(f'<li value="{_e(rank)}" style="margin:0 0 3px">{_e(title)}'
                   f'<span style="{_MUTED}">{_e(tag)}</span></li>' for rank, title, tag in _ranked_titles(results, also))
     parts = [f'<div style="{_FONT};max-width:680px;margin:0 auto;padding:16px;color:#1c1c1e;font-size:15px">',
-             '<h1 style="font-size:22px;margin:0 0 2px">HameNews</h1>',
+             '<h1 style="font-size:22px;margin:0 0 2px">HameTarafNews</h1>',
              f'<p style="{_MUTED};margin:0 0 10px">{_e(day)}</p>',
              f'<p style="{_MUTED};font-size:12px;margin:0 0 14px">{_e(NOTE)}</p>',
              '<h2 style="font-size:17px;margin:14px 0 6px">Trending now</h2>'
@@ -426,5 +426,5 @@ def render_email_html(day, results, also=(), focus=None):
                          + (f'<ul style="margin:2px 0 0;padding-left:20px">{heads}</ul>' if heads else "") + "</div>")
     parts.append(f'<p style="{_MUTED};font-size:12px;margin-top:18px">The full report with tables is attached.</p></div>')
     return ('<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, '
-            f'initial-scale=1"><title>HameNews {_e(day)}</title></head><body style="margin:0;background:#ffffff">'
+            f'initial-scale=1"><title>HameTarafNews {_e(day)}</title></head><body style="margin:0;background:#ffffff">'
             + "".join(parts) + "</body></html>")

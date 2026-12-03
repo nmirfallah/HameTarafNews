@@ -70,7 +70,7 @@ jobs:
         if: success()
         uses: actions/upload-artifact@v4
         with:
-          name: hamenews-report
+          name: HameTarafNews-report
           path: data/reports/*.html
           retention-days: 14
           if-no-files-found: ignore

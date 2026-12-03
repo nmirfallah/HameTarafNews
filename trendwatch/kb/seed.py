@@ -11,7 +11,7 @@ from ..util import log
 from .schema import norm
 from .store import KBStore
 
-SEED_AGENCY = "HameNews agency list"
+SEED_AGENCY = "HameTarafNews agency list"
 STATE_ALIASES = {
     "United States": ["USA", "US", "United States of America"], "United Kingdom": ["UK", "Britain", "Great Britain"],
     "Russia": ["Russian Federation"], "Iran": ["Islamic Republic of Iran"], "South Korea": ["Republic of Korea"],
@@ -91,7 +91,7 @@ def _leaning_sources(root, cfg):
 
 
 def seed_leanings(kb, root, cfg):
-    asserted = {"AI estimate": "HameNews AI estimate", "config": "user (config.yaml)"}
+    asserted = {"AI estimate": "HameTarafNews AI estimate", "config": "user (config.yaml)"}
     for name, (leaning, source) in _leaning_sources(root, cfg).items():
         if not leaning:
             continue

@@ -1,6 +1,6 @@
-# HameNews
+# HameTarafNews
 
-HameNews watches what is trending in the news and on social media, then answers a harder
+HameTarafNews watches what is trending in the news and on social media, then answers a harder
 question: **do different groups talk about it differently, and who is saying what?**
 
 Once a day it finds the topics people are talking about (or takes a subject you choose),
@@ -104,8 +104,8 @@ Requires [Python 3.10+](https://www.python.org/downloads/windows/) (tick "Add py
 in the installer) and [Git for Windows](https://git-scm.com/download/win).
 
 ```powershell
-git clone https://github.com/YOUR_USERNAME/HameNews.git
-cd HameNews
+git clone https://github.com/YOUR_USERNAME/HameTarafNews.git
+cd HameTarafNews
 
 python -m venv .venv
 .venv\Scripts\Activate.ps1
@@ -185,7 +185,7 @@ recipients:
   - s.n.mirfallah@gmail.com
   # - address: someone@example.com
   #   name: Someone Else
-subject_prefix: HameNews
+subject_prefix: HameTarafNews
 topics_in_subject: 3
 attach: [html]          # html = full readable report, markdown = plain-text copy, [] = none
 ```
@@ -193,7 +193,7 @@ attach: [html]          # html = full readable report, markdown = plain-text cop
 Add addresses under `recipients` and commit. Each person gets their own message, so nobody sees anyone
 else's address. The email contains the main story, how each side differs and the points of disagreement for
 every analysed topic, plus the "Also trending" headlines; the full report with its tables is attached as an
-HTML file. The subject reads `HameNews 2026-11-10: <top topics>`. Keep the repository private: the addresses are
+HTML file. The subject reads `HameTarafNews 2026-11-10: <top topics>`. Keep the repository private: the addresses are
 stored in it. Set `enabled: false` to pause emails without touching the workflow.
 
 **One-time setup with Gmail** (any SMTP provider works; change `SMTP_HOST` and `SMTP_PORT`):
@@ -328,7 +328,7 @@ Run `python check_sources.py` to see which agencies actually return results.
 
 ## Other languages
 
-HameNews reads sources in any language the AI model understands.
+HameTarafNews reads sources in any language the AI model understands.
 
 1. **Detect.** Each article or post gets a language code. The source's own metadata is trusted first (Bluesky
    and Mastodon posts carry a language, RSS feeds can declare one, and Google News editions have one). Only

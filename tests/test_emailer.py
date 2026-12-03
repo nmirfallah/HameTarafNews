@@ -64,7 +64,7 @@ class FilesCase(unittest.TestCase):
         base = os.path.join(self.data, "reports", day)
         write(base + ".json", json.dumps([{"topic": t, "rank": i} for i, t in enumerate(topics, 1)]))
         if md:
-            write(base + ".md", "# HameNews\n\nplain text body é")
+            write(base + ".md", "# HameTarafNews\n\nplain text body é")
         if html:
             write(base + ".html", "<html>full report é</html>")
         if email_html:
@@ -82,7 +82,7 @@ class LoadSettingsTests(FilesCase):
     def test_defaults_apply_to_a_minimal_file(self):
         s = emailer.load_settings(self.settings("recipients: [a@example.com]"))
         self.assertEqual((s["enabled"], s["subject_prefix"], s["topics_in_subject"], s["attach"]),
-                         (True, "HameNews", 3, ["html"]))
+                         (True, "HameTarafNews", 3, ["html"]))
 
     def test_strings_and_name_address_entries_are_both_accepted(self):
         s = emailer.load_settings(self.settings(
@@ -195,14 +195,14 @@ class FindReportTests(FilesCase):
 class SubjectAndMessageTests(unittest.TestCase):
     def test_subject_lists_the_top_topics(self):
         results = [{"topic": t} for t in ("Midterms", "Krakow shooting", "Stephen Miller", "Fourth")]
-        self.assertEqual(emailer.make_subject("HameNews", "2026-11-10", results, 3),
-                         "HameNews 2026-11-10: Midterms, Krakow shooting, Stephen Miller")
-        self.assertEqual(emailer.make_subject("HameNews", "2026-11-10", results, 1), "HameNews 2026-11-10: Midterms")
+        self.assertEqual(emailer.make_subject("HameTarafNews", "2026-11-10", results, 3),
+                         "HameTarafNews 2026-11-10: Midterms, Krakow shooting, Stephen Miller")
+        self.assertEqual(emailer.make_subject("HameTarafNews", "2026-11-10", results, 1), "HameTarafNews 2026-11-10: Midterms")
 
     def test_subject_without_topics_and_with_hostile_text(self):
-        self.assertEqual(emailer.make_subject("HameNews", "2026-11-10", [], 3), "HameNews 2026-11-10")
+        self.assertEqual(emailer.make_subject("HameTarafNews", "2026-11-10", [], 3), "HameTarafNews 2026-11-10")
         self.assertEqual(emailer.make_subject("X", "d", [{"topic": "a\nBcc: x@y.com"}], 3), "X d: a Bcc: x@y.com")
-        long = emailer.make_subject("HameNews", "d", [{"topic": "x" * 500}] * 5, 5)
+        long = emailer.make_subject("HameTarafNews", "d", [{"topic": "x" * 500}] * 5, 5)
         self.assertLessEqual(len(long), 150)
 
     def test_the_message_has_plain_and_html_parts_attachments_and_clean_headers(self):
@@ -242,7 +242,7 @@ class SendReportTests(FilesCase):
         self.assertEqual([str(m["To"]) for m in sent], ["a@example.com", "b@example.com"])
         for m in sent:
             self.assertNotIn("b@example.com" if "a@example.com" in str(m["To"]) else "a@example.com", bytes(m).decode("utf-8", "ignore"))
-            self.assertEqual(m["Subject"], "HameNews 2026-11-10: Midterms, Krakow shooting")
+            self.assertEqual(m["Subject"], "HameTarafNews 2026-11-10: Midterms, Krakow shooting")
             self.assertEqual(m["From"], "sender@gmail.com")
 
     def test_connection_login_and_cleanup(self):
@@ -261,14 +261,14 @@ class SendReportTests(FilesCase):
         self.assertIn("email body é", msg.get_body(("html",)).get_content())
         self.assertIn("plain text body é", msg.get_body(("plain",)).get_content())
         names = [a.get_filename() for a in msg.iter_attachments()]
-        self.assertEqual(names, ["HameNews-2026-11-10.html"])
+        self.assertEqual(names, ["HameTarafNews-2026-11-10.html"])
         self.assertIn("full report", next(msg.iter_attachments()).get_content())
 
     def test_attachments_follow_the_settings(self):
         self.settings("recipients: [a@example.com]\nattach: [html, markdown]")
         _, log = self.send()
         names = [a.get_filename() for a in [x[1] for x in log if x[0] == "send"][0].iter_attachments()]
-        self.assertEqual(names, ["HameNews-2026-11-10.html", "HameNews-2026-11-10.md"])
+        self.assertEqual(names, ["HameTarafNews-2026-11-10.html", "HameTarafNews-2026-11-10.md"])
         self.settings("recipients: [a@example.com]\nattach: []")
         _, log = self.send()
         self.assertEqual(list([x[1] for x in log if x[0] == "send"][0].iter_attachments()), [])
@@ -814,13 +814,13 @@ class DryRunTests(FilesCase):
         self.assertEqual(log, [])
         self.assertTrue(summary["dry_run"])
         self.assertEqual((summary["subject"], summary["recipients"], summary["attachments"]),
-                         ("HameNews 2026-11-10: Midterms, Krakow shooting", ["a@example.com"], ["HameNews-2026-11-10.html"]))
+                         ("HameTarafNews 2026-11-10: Midterms, Krakow shooting", ["a@example.com"], ["HameTarafNews-2026-11-10.html"]))
 
     def test_it_saves_a_preview_page_and_the_raw_message(self):
         summary = emailer.send_report(self.data, self.yaml, environ={}, dry_run=True)
         self.assertIn("email body", open(summary["preview"], encoding="utf-8").read())
         raw = open(os.path.join(self.data, "email-preview.eml"), "rb").read()
-        self.assertIn(b"Subject: HameNews 2026-11-10", raw)
+        self.assertIn(b"Subject: HameTarafNews 2026-11-10", raw)
 
 
 if __name__ == "__main__":

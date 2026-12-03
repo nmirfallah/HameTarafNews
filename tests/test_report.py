@@ -40,7 +40,7 @@ def result(**over):
 class MarkdownTests(unittest.TestCase):
     def test_report_header_and_ranked_list(self):
         md = report.render("2026-01-01", [result(), result(topic="Other", rank=2)])
-        self.assertIn("# HameNews report 2026-01-01", md)
+        self.assertIn("# HameTarafNews report 2026-01-01", md)
         self.assertIn("## Trending now", md)
         self.assertIn("1. Album Launch", md)
         self.assertIn("2. Other", md)
@@ -281,7 +281,7 @@ class EmailHtmlTests(unittest.TestCase):
 
     def test_no_topics_still_renders(self):
         html = report.render_email_html("2026-11-10", [])
-        self.assertIn("HameNews", html)
+        self.assertIn("HameTarafNews", html)
         self.assertNotIn("Also trending", html)
 
     def test_it_is_far_smaller_than_the_full_report_because_tables_stay_in_the_attachment(self):
@@ -293,7 +293,7 @@ class HtmlTests(unittest.TestCase):
     def test_page_structure(self):
         html = report.render_html("2026-01-01", [result(), result(topic="Other", rank=2)])
         self.assertTrue(html.startswith("<!doctype html>"))
-        self.assertIn("<title>HameNews 2026-01-01</title>", html)
+        self.assertIn("<title>HameTarafNews 2026-01-01</title>", html)
         self.assertIn("width=device-width", html)
         self.assertIn("prefers-color-scheme:dark", html)
         self.assertIn("<li value='1'>Album Launch", html)

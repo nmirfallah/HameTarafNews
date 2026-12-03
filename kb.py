@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Query and edit the HameNews knowledge base. Examples:
+"""Query and edit the HameTarafNews knowledge base. Examples:
 
   python kb.py seed                                   # load the agency list etc. (the daily run does this too)
   python kb.py show "Tasnim News Agency"

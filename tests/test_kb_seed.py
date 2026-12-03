@@ -167,7 +167,7 @@ class SeedLeaningTests(SeedCase):
         self.write_cache({"Foo Daily": {"leaning": "right", "source": "AI estimate"}, "Bar Post": "center-left",
                           "Unsure": {"leaning": "", "source": "AI estimate"}, "Baz": {"leaning": "unknown"}})
         kb = self.seeded(cfg(outlet_leanings={"Qux Times": "Left"}))
-        self.assertEqual(self.leanings(kb, "Foo Daily"), [("right", "inferred", "HameNews AI estimate")])
+        self.assertEqual(self.leanings(kb, "Foo Daily"), [("right", "inferred", "HameTarafNews AI estimate")])
         self.assertEqual(self.leanings(kb, "Bar Post"), [("center-left", "reported", "user (outlet_leanings.json)")])
         self.assertEqual(self.leanings(kb, "Qux Times"), [("left", "reported", "user (config.yaml)")])
         self.assertEqual(kb.find_exact("Unsure"), [])
@@ -176,7 +176,7 @@ class SeedLeaningTests(SeedCase):
     def test_a_leaning_for_a_known_alias_lands_on_the_existing_outlet(self):
         self.write_cache({"AP News": {"leaning": "center", "source": "AI estimate"}})
         kb = self.seeded()
-        self.assertEqual(self.leanings(kb, "Associated Press"), [("center", "inferred", "HameNews AI estimate")])
+        self.assertEqual(self.leanings(kb, "Associated Press"), [("center", "inferred", "HameTarafNews AI estimate")])
         self.assertEqual(len([e for e in kb.entities.values() if e["name"] == "AP News"]), 0)
 
     def test_a_changed_estimate_adds_a_claim_and_keeps_the_history(self):
