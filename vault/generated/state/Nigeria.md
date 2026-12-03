@@ -15,4 +15,6 @@ tags:
 ### reported
 
 - [[generated/outlet/News Agency of Nigeria|News Agency of Nigeria]] based_in this (said by HameTarafNews agency list)
+- [[generated/outlet/News Agency of Nigeria|News Agency of Nigeria]] based_in this (said by HameTarafNews agency list)
+- [[generated/outlet/News Agency of Nigeria|News Agency of Nigeria]] state_linked this (said by HameTarafNews agency list) - Described as state-run, state-owned or state-affiliated in the agency list; the exact relation is not specified. Verify against a primary source.
 - [[generated/outlet/News Agency of Nigeria|News Agency of Nigeria]] state_linked this (said by HameTarafNews agency list) - Described as state-run, state-owned or state-affiliated in the agency list; the exact relation is not specified. Verify against a primary source.

@@ -15,7 +15,8 @@ tags:
 ### inferred
 
 - leaning **center-right** (said by HameTarafNews AI estimate)
+- leaning **center-right** (said by HameTarafNews AI estimate)
 
 ## Observed
 
-3 labelled items on 3 topic(s) over 1 day(s). Framings seen: National security and espionage threat (1), Breakthrough announcement of AI-assisted proof (1), Straight casting announcement news (1)
+4 labelled items on 4 topic(s) over 2 day(s). Framings seen: National security and espionage threat (1), Breakthrough announcement of AI-assisted proof (1), Straight casting announcement news (1), Personal life and offbeat trivia (1)

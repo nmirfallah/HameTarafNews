@@ -12,10 +12,14 @@ tags:
 
 ## Claims about it
 
+### reported
+
+- leaning **center-left** (said by user (config.yaml))
+
 ### inferred
 
 - leaning **center-left** (said by HameTarafNews AI estimate)
 
 ## Observed
 
-3 labelled items on 3 topic(s) over 1 day(s). Framings seen: Voter blocs and long-term political shifts (1), Company rivalry and backstory (1), Straight casting announcement news (1)
+7 labelled items on 7 topic(s) over 2 day(s). Framings seen: none (2), Voter blocs and long-term political shifts (1), Company rivalry and backstory (1), Straight casting announcement news (1), Accountability and legal limits (1), Breaking death announcements (1)

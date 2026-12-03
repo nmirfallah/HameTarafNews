@@ -15,7 +15,8 @@ tags:
 ### inferred
 
 - leaning **left** (said by HameTarafNews AI estimate)
+- leaning **left** (said by HameTarafNews AI estimate)
 
 ## Observed
 
-1 labelled items on 1 topic(s) over 1 day(s). Framings seen: Domestic politics and midterm fallout (1)
+2 labelled items on 1 topic(s) over 2 day(s). Framings seen: Domestic politics and midterm fallout (1), Skeptical assessments of war outcomes (1)

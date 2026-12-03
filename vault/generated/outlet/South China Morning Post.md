@@ -14,4 +14,4 @@ tags:
 
 ## Observed
 
-4 labelled items on 4 topic(s) over 1 day(s). Framings seen: none (2), Personal affair and human interest (1), Breakthrough announcement of AI-assisted proof (1)
+5 labelled items on 5 topic(s) over 2 day(s). Framings seen: none (2), Personal affair and human interest (1), Breakthrough announcement of AI-assisted proof (1), Personal life and offbeat trivia (1)

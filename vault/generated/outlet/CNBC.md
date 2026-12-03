@@ -15,7 +15,8 @@ tags:
 ### inferred
 
 - leaning **center** (said by HameTarafNews AI estimate)
+- leaning **center** (said by HameTarafNews AI estimate)
 
 ## Observed
 
-5 labelled items on 5 topic(s) over 1 day(s). Framings seen: Live results and vote tracking (1), Is this the AI top? (1), Record-breaking commercial and economic phenomenon (1), Straight casting announcement news (1), none (1)
+9 labelled items on 9 topic(s) over 2 day(s). Framings seen: none (3), Live results and vote tracking (1), Is this the AI top? (1), Record-breaking commercial and economic phenomenon (1), Straight casting announcement news (1), Political and congressional fallout (1), Urgent big-tech and government alarm (1)

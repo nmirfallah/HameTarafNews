@@ -12,10 +12,14 @@ tags:
 
 ## Claims about it
 
+### reported
+
+- leaning **center** (said by user (config.yaml))
+
 ### inferred
 
 - leaning **center** (said by HameTarafNews AI estimate)
 
 ## Observed
 
-2 labelled items on 2 topic(s) over 1 day(s). Framings seen: Domestic politics and midterm fallout (1), none (1)
+3 labelled items on 2 topic(s) over 2 day(s). Framings seen: Domestic politics and midterm fallout (2), none (1)

@@ -19,3 +19,4 @@ tags:
 ### reported
 
 - based_in [[generated/state/Germany|Germany]] (said by HameTarafNews agency list)
+- based_in [[generated/state/Germany|Germany]] (said by HameTarafNews agency list)

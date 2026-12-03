@@ -15,3 +15,4 @@ tags:
 ### inferred
 
 - leaning **left** (said by HameTarafNews AI estimate)
+- leaning **left** (said by HameTarafNews AI estimate)

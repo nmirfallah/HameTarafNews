@@ -15,3 +15,8 @@ tags:
 ### inferred
 
 - leaning **right** (said by HameTarafNews AI estimate)
+- leaning **right** (said by HameTarafNews AI estimate)
+
+## Observed
+
+1 labelled items on 1 topic(s) over 1 day(s). Framings seen: none (1)

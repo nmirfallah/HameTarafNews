@@ -15,3 +15,4 @@ tags:
 ### reported
 
 - [[generated/outlet/Algemeen Nederlands Persbureau|Algemeen Nederlands Persbureau]] based_in this (said by HameTarafNews agency list)
+- [[generated/outlet/Algemeen Nederlands Persbureau|Algemeen Nederlands Persbureau]] based_in this (said by HameTarafNews agency list)

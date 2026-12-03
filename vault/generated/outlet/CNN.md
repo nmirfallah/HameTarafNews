@@ -12,10 +12,14 @@ tags:
 
 ## Claims about it
 
+### reported
+
+- leaning **center-left** (said by user (config.yaml))
+
 ### inferred
 
 - leaning **center-left** (said by HameTarafNews AI estimate)
 
 ## Observed
 
-4 labelled items on 4 topic(s) over 1 day(s). Framings seen: Market-moves tape reporting (1), none (1), Xi and Putin gain; new world order (1), Brexit reversal by stealth (1)
+8 labelled items on 8 topic(s) over 2 day(s). Framings seen: Market-moves tape reporting (1), none (1), Xi and Putin gain; new world order (1), Brexit reversal by stealth (1), Humanitarian need and contested narratives (1), Explainer and insider perspective (1), Breaking death announcements (1), Investing legend and capitalism icon (1)

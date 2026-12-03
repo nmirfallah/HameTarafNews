@@ -20,11 +20,14 @@ tags:
 ### reported
 
 - based_in [[generated/state/United States|United States]] (said by HameTarafNews agency list)
+- based_in [[generated/state/United States|United States]] (said by HameTarafNews agency list)
+- leaning **center** (said by user (config.yaml))
 
 ### inferred
 
 - leaning **center** (said by HameTarafNews AI estimate)
+- leaning **center** (said by HameTarafNews AI estimate)
 
 ## Observed
 
-5 labelled items on 5 topic(s) over 1 day(s). Framings seen: Market-moves tape reporting (1), Cultural event and shared excitement (1), Diplomacy and de-escalation tracks (1), Straight casting announcement news (1), Historic spectacle but few breakthroughs (1)
+10 labelled items on 9 topic(s) over 2 day(s). Framings seen: none (2), Market-moves tape reporting (1), Cultural event and shared excitement (1), Diplomacy and de-escalation tracks (1), Straight casting announcement news (1), Historic spectacle but few breakthroughs (1), Operational rollout and troop logistics (1), Personal affair and human interest (1)

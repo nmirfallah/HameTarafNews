@@ -14,4 +14,4 @@ tags:
 
 ## Observed
 
-1 labelled items on 1 topic(s) over 1 day(s). Framings seen: Corporate governance and internal probe (1)
+2 labelled items on 1 topic(s) over 2 day(s). Framings seen: Corporate governance and internal probe (2)

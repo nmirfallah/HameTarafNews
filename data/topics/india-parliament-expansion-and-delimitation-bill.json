@@ -1,0 +1,41 @@
+{
+  "topic": "India parliament expansion and delimitation bill",
+  "has_distinct_framings": true,
+  "framings": [
+    {
+      "id": "f1",
+      "label": "Power grab and gerrymandering warning",
+      "description": "Frames the expansion and redrawn map as a move that benefits Modi and the ruling party at the expense of rivals, often citing opposition warnings of gerrymandering."
+    },
+    {
+      "id": "f2",
+      "label": "Historic reform and women's representation",
+      "description": "Presents the bills as a landmark restructuring that enlarges the Lok Sabha and reserves 33% of seats for women, echoing the government's celebratory language such as 'Day to be remembered'."
+    },
+    {
+      "id": "f3",
+      "label": "Federal balance and minority concerns",
+      "description": "Asks how reallocating seats affects states' shares of representation and whether Muslims and marginalised groups could lose out, treating the bill as a question of federalism and inclusion."
+    },
+    {
+      "id": "f4",
+      "label": "Vote tallies and parliamentary procedure",
+      "description": "Reports the passage step by step through vote counts, cross-voting, pink slips, sessions and speaker remarks, focusing on how the votes happened and who voted which way."
+    },
+    {
+      "id": "f5",
+      "label": "Explainers on size and practical effects",
+      "description": "Offers explanatory or analytical pieces on what an 815-850 seat house means, what to expect next and whether a larger parliament will work, including critiques that it will be unwieldy."
+    }
+  ],
+  "created": "2026-12-03",
+  "history": [
+    {
+      "date": "2026-12-03",
+      "verdict": "unreliable",
+      "kappa": 0.43,
+      "n_items": 160,
+      "n_framed": 35
+    }
+  ]
+}

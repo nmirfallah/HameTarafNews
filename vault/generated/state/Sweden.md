@@ -15,3 +15,4 @@ tags:
 ### reported
 
 - [[generated/outlet/Tidningarnas Telegrambyrå|Tidningarnas Telegrambyrå]] based_in this (said by HameTarafNews agency list)
+- [[generated/outlet/Tidningarnas Telegrambyrå|Tidningarnas Telegrambyrå]] based_in this (said by HameTarafNews agency list)

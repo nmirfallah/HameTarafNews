@@ -15,3 +15,4 @@ tags:
 ### reported
 
 - [[generated/outlet/The Canadian Press|The Canadian Press]] based_in this (said by HameTarafNews agency list)
+- [[generated/outlet/The Canadian Press|The Canadian Press]] based_in this (said by HameTarafNews agency list)

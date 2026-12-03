@@ -15,3 +15,4 @@ tags:
 ### reported
 
 - [[generated/outlet/Belga News Agency|Belga News Agency]] based_in this (said by HameTarafNews agency list)
+- [[generated/outlet/Belga News Agency|Belga News Agency]] based_in this (said by HameTarafNews agency list)

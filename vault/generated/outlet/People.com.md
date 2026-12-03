@@ -12,4 +12,4 @@ tags:
 
 ## Observed
 
-1 labelled items on 1 topic(s) over 1 day(s). Framings seen: Practical guides, tips and game content (1)
+4 labelled items on 4 topic(s) over 2 day(s). Framings seen: Practical guides, tips and game content (1), Celebrity and colleague tributes (1), Personal affair and human interest (1), Philanthropy and fortune's destination (1)

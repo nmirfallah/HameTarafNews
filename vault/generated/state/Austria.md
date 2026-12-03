@@ -15,3 +15,4 @@ tags:
 ### reported
 
 - [[generated/outlet/Austria Presse Agentur|Austria Presse Agentur]] based_in this (said by HameTarafNews agency list)
+- [[generated/outlet/Austria Presse Agentur|Austria Presse Agentur]] based_in this (said by HameTarafNews agency list)

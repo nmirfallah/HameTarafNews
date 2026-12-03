@@ -15,7 +15,8 @@ tags:
 ### inferred
 
 - leaning **center** (said by HameTarafNews AI estimate)
+- leaning **center** (said by HameTarafNews AI estimate)
 
 ## Observed
 
-2 labelled items on 2 topic(s) over 1 day(s). Framings seen: Republican and Trump fallout (1), Domestic politics and midterm fallout (1)
+4 labelled items on 4 topic(s) over 2 day(s). Framings seen: Republican and Trump fallout (1), Domestic politics and midterm fallout (1), none (1), Personal life and offbeat trivia (1)

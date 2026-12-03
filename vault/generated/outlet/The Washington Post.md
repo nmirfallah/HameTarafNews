@@ -12,10 +12,14 @@ tags:
 
 ## Claims about it
 
+### reported
+
+- leaning **center-left** (said by user (config.yaml))
+
 ### inferred
 
 - leaning **center-left** (said by HameTarafNews AI estimate)
 
 ## Observed
 
-3 labelled items on 3 topic(s) over 1 day(s). Framings seen: none (1), Practical guides, tips and game content (1), Xi and Putin gain; new world order (1)
+6 labelled items on 6 topic(s) over 2 day(s). Framings seen: none (1), Practical guides, tips and game content (1), Xi and Putin gain; new world order (1), Live military operations and blockade (1), Explainer: how worried to be (1), Personal remembrance and local roots (1)

@@ -15,3 +15,4 @@ tags:
 ### reported
 
 - [[generated/outlet/Beta News Agency|Beta News Agency]] based_in this (said by HameTarafNews agency list)
+- [[generated/outlet/Beta News Agency|Beta News Agency]] based_in this (said by HameTarafNews agency list)

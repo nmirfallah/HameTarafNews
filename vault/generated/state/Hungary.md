@@ -15,4 +15,6 @@ tags:
 ### reported
 
 - [[generated/outlet/Magyar Távirati Iroda|Magyar Távirati Iroda]] based_in this (said by HameTarafNews agency list)
+- [[generated/outlet/Magyar Távirati Iroda|Magyar Távirati Iroda]] based_in this (said by HameTarafNews agency list)
+- [[generated/outlet/Magyar Távirati Iroda|Magyar Távirati Iroda]] publicly_funded_by this (said by HameTarafNews agency list) - Described as a public or publicly funded agency in the agency list. Verify against a primary source.
 - [[generated/outlet/Magyar Távirati Iroda|Magyar Távirati Iroda]] publicly_funded_by this (said by HameTarafNews agency list) - Described as a public or publicly funded agency in the agency list. Verify against a primary source.

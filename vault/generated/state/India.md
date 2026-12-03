@@ -15,3 +15,4 @@ tags:
 ### reported
 
 - [[generated/outlet/Press Trust of India|Press Trust of India]] based_in this (said by HameTarafNews agency list)
+- [[generated/outlet/Press Trust of India|Press Trust of India]] based_in this (said by HameTarafNews agency list)

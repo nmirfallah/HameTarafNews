@@ -15,7 +15,8 @@ tags:
 ### inferred
 
 - leaning **center-left** (said by HameTarafNews AI estimate)
+- leaning **center-left** (said by HameTarafNews AI estimate)
 
 ## Observed
 
-3 labelled items on 3 topic(s) over 1 day(s). Framings seen: none (2), Corporate governance and internal probe (1)
+6 labelled items on 6 topic(s) over 2 day(s). Framings seen: none (3), Corporate governance and internal probe (1), Economic growth and investment boost (1), Celebrity and colleague tributes (1)

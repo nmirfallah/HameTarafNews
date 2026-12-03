@@ -19,3 +19,4 @@ tags:
 ### reported
 
 - [[generated/outlet/Associated Press|Associated Press]] based_in this (said by HameTarafNews agency list)
+- [[generated/outlet/Associated Press|Associated Press]] based_in this (said by HameTarafNews agency list)

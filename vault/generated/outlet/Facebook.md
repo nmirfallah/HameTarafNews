@@ -14,4 +14,4 @@ tags:
 
 ## Observed
 
-2 labelled items on 2 topic(s) over 1 day(s). Framings seen: Record-breaking commercial and economic phenomenon (1), Reactions from Bond alumni and celebrities (1)
+4 labelled items on 4 topic(s) over 2 day(s). Framings seen: Record-breaking commercial and economic phenomenon (1), Reactions from Bond alumni and celebrities (1), Breaking death announcements (1), none (1)

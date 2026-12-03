@@ -14,4 +14,4 @@ tags:
 
 ## Observed
 
-1 labelled items on 1 topic(s) over 1 day(s). Framings seen: Unverified claim, awaiting expert checking (1)
+2 labelled items on 2 topic(s) over 2 day(s). Framings seen: Unverified claim, awaiting expert checking (1), Limits on legal challenges for opponents (1)

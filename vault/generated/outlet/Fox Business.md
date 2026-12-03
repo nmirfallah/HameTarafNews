@@ -15,7 +15,8 @@ tags:
 ### inferred
 
 - leaning **right** (said by HameTarafNews AI estimate)
+- leaning **right** (said by HameTarafNews AI estimate)
 
 ## Observed
 
-1 labelled items on 1 topic(s) over 1 day(s). Framings seen: Wealth and venture windfall (1)
+2 labelled items on 2 topic(s) over 2 day(s). Framings seen: Wealth and venture windfall (1), none (1)

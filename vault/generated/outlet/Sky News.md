@@ -14,4 +14,4 @@ tags:
 
 ## Observed
 
-3 labelled items on 3 topic(s) over 1 day(s). Framings seen: Live results and vote tracking (1), Straight casting announcement news (1), none (1)
+4 labelled items on 4 topic(s) over 2 day(s). Framings seen: none (2), Live results and vote tracking (1), Straight casting announcement news (1)

@@ -14,4 +14,4 @@ tags:
 
 ## Observed
 
-1 labelled items on 1 topic(s) over 1 day(s). Framings seen: Reactions from Bond alumni and celebrities (1)
+2 labelled items on 2 topic(s) over 2 day(s). Framings seen: Reactions from Bond alumni and celebrities (1), Personal life and offbeat trivia (1)

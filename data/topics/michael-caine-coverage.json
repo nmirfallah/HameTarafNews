@@ -1,0 +1,41 @@
+{
+  "topic": "Michael Caine coverage",
+  "has_distinct_framings": true,
+  "framings": [
+    {
+      "id": "f1",
+      "label": "Breaking death announcements",
+      "description": "Straight news reports of Caine's death at 93, stating his Oscar wins, career length and film count in a factual, wire-style format."
+    },
+    {
+      "id": "f2",
+      "label": "Celebrity and colleague tributes",
+      "description": "Pieces compiling grief and praise from co-stars and collaborators such as Nolan, Jackman, Vin Diesel, Steve Martin, Sandra Bullock and Aubrey Plaza, focusing on personal warmth and friendship."
+    },
+    {
+      "id": "f3",
+      "label": "Career retrospectives and best-of rankings",
+      "description": "Listicles, guides and role-by-role reviews that survey or rank his performances and film career across nearly eight decades."
+    },
+    {
+      "id": "f4",
+      "label": "Working-class icon and British identity",
+      "description": "Essays that place Caine in the context of British class and cultural history, presenting him as a singular working-class hero and a voice of his country."
+    },
+    {
+      "id": "f5",
+      "label": "Personal life and offbeat trivia",
+      "description": "Lighter or tangential items about his marriage to Shakira, his favorite sandwich, odd or notorious film moments, business lessons, and tributes like a TCM film series."
+    }
+  ],
+  "created": "2026-12-03",
+  "history": [
+    {
+      "date": "2026-12-03",
+      "verdict": "strong",
+      "kappa": 0.76,
+      "n_items": 154,
+      "n_framed": 94
+    }
+  ]
+}

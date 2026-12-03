@@ -17,3 +17,4 @@ tags:
 ### reported
 
 - based_in [[generated/state/Switzerland|Switzerland]] (said by HameTarafNews agency list)
+- based_in [[generated/state/Switzerland|Switzerland]] (said by HameTarafNews agency list)

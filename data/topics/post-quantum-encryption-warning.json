@@ -1,0 +1,41 @@
+{
+  "topic": "Post-quantum encryption warning",
+  "has_distinct_framings": true,
+  "framings": [
+    {
+      "id": "f1",
+      "label": "Urgent big-tech and government alarm",
+      "description": "News reports relay the NSA's call for immediate migration and the joint backing of major tech companies, using urgent quotes like 'do not ignore this' and 'no longer a drill' and tying the warning to AI and quantum threats."
+    },
+    {
+      "id": "f2",
+      "label": "Practical how-to and migration guidance",
+      "description": "Posts treat the warning as a to-do list for organizations, offering steps to find, prioritize and replace vulnerable cryptography, along with explainers and guidance on what to do this week."
+    },
+    {
+      "id": "f3",
+      "label": "Crypto market impact and dispute",
+      "description": "Coverage connects the warning to bitcoin and blockchain risk, including the price drop, calls of 'code red' from exchange leaders, and pushback from crypto figures saying there is no need to panic."
+    },
+    {
+      "id": "f4",
+      "label": "Explainer: how worried to be",
+      "description": "Explanatory pieces unpack what post-quantum cryptography is, what the threat to online security involves, and how much concern is warranted, interpreting the warnings for general readers."
+    },
+    {
+      "id": "f5",
+      "label": "Industry roadmaps and technical progress",
+      "description": "Company and standards-body posts describe concrete transition plans and milestones, such as Cloudflare's 2027 target, Mozilla's acceleration, NIST standards, TLS guidance and Ethereum preparation."
+    }
+  ],
+  "created": "2026-12-03",
+  "history": [
+    {
+      "date": "2026-12-03",
+      "verdict": "unreliable",
+      "kappa": 0.33,
+      "n_items": 160,
+      "n_framed": 34
+    }
+  ]
+}

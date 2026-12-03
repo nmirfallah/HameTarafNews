@@ -14,4 +14,4 @@ tags:
 
 ## Observed
 
-2 labelled items on 2 topic(s) over 1 day(s). Framings seen: none (1), Speculation on Bond girls and villains (1)
+4 labelled items on 4 topic(s) over 2 day(s). Framings seen: none (1), Speculation on Bond girls and villains (1), Personal life and offbeat trivia (1), Personal remembrance and local roots (1)

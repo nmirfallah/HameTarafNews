@@ -15,3 +15,4 @@ tags:
 ### reported
 
 - [[generated/outlet/STT|STT]] based_in this (said by HameTarafNews agency list)
+- [[generated/outlet/STT|STT]] based_in this (said by HameTarafNews agency list)

@@ -15,3 +15,8 @@ tags:
 ### inferred
 
 - leaning **center** (said by HameTarafNews AI estimate)
+- leaning **center** (said by HameTarafNews AI estimate)
+
+## Observed
+
+2 labelled items on 2 topic(s) over 1 day(s). Framings seen: Local and sector-specific consequences (1), none (1)

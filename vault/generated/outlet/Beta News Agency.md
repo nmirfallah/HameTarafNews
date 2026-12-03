@@ -17,3 +17,4 @@ tags:
 ### reported
 
 - based_in [[generated/state/Serbia|Serbia]] (said by HameTarafNews agency list)
+- based_in [[generated/state/Serbia|Serbia]] (said by HameTarafNews agency list)

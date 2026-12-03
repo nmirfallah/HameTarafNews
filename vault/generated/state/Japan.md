@@ -15,3 +15,4 @@ tags:
 ### reported
 
 - [[generated/outlet/Kyodo News|Kyodo News]] based_in this (said by HameTarafNews agency list)
+- [[generated/outlet/Kyodo News|Kyodo News]] based_in this (said by HameTarafNews agency list)

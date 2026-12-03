@@ -1,0 +1,41 @@
+{
+  "topic": "Warren Buffett dies",
+  "has_distinct_framings": true,
+  "framings": [
+    {
+      "id": "f1",
+      "label": "Investing legend and capitalism icon",
+      "description": "Obituary-style pieces present Buffett as the 'Oracle of Omaha' and a singular figure in US capitalism, centered on Berkshire Hathaway and his wealth."
+    },
+    {
+      "id": "f2",
+      "label": "Practical lessons for investors",
+      "description": "Posts treat his death as an occasion to extract investing advice and lessons ordinary people can apply, including warnings about imitating him."
+    },
+    {
+      "id": "f3",
+      "label": "Personal remembrance and local roots",
+      "description": "Tributes and anecdotes stress his Omaha home, frugal habits like burgers, friendships such as LeBron James, and personal memories, as well as reactions from public figures."
+    },
+    {
+      "id": "f4",
+      "label": "Philanthropy and fortune's destination",
+      "description": "Coverage looks at where his roughly $160 billion fortune will go, his giving, his heirs, and what other billionaires could learn from him."
+    },
+    {
+      "id": "f5",
+      "label": "Critical and policy-angled takes",
+      "description": "Some pieces use his death to raise critiques or issues, such as profiting from climate-linked industries, his warnings on national debt, and the limits of preventive medicine in longevity."
+    }
+  ],
+  "created": "2026-12-03",
+  "history": [
+    {
+      "date": "2026-12-03",
+      "verdict": "strong",
+      "kappa": 0.73,
+      "n_items": 160,
+      "n_framed": 55
+    }
+  ]
+}

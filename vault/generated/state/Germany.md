@@ -15,3 +15,4 @@ tags:
 ### reported
 
 - [[generated/outlet/Deutsche Presse-Agentur|Deutsche Presse-Agentur]] based_in this (said by HameTarafNews agency list)
+- [[generated/outlet/Deutsche Presse-Agentur|Deutsche Presse-Agentur]] based_in this (said by HameTarafNews agency list)

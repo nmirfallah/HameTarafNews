@@ -12,6 +12,10 @@ tags:
 
 ## Claims about it
 
+### reported
+
+- leaning **right** (said by user (config.yaml))
+
 ### inferred
 
 - leaning **right** (said by HameTarafNews AI estimate)

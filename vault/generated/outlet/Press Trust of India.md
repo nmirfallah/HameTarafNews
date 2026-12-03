@@ -18,3 +18,4 @@ tags:
 ### reported
 
 - based_in [[generated/state/India|India]] (said by HameTarafNews agency list)
+- based_in [[generated/state/India|India]] (said by HameTarafNews agency list)

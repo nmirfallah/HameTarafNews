@@ -14,4 +14,4 @@ tags:
 
 ## Observed
 
-3 labelled items on 3 topic(s) over 1 day(s). Framings seen: Markets, business and economy (1), Market-moves tape reporting (1), Record-breaking commercial and economic phenomenon (1)
+4 labelled items on 4 topic(s) over 2 day(s). Framings seen: Markets, business and economy (1), Market-moves tape reporting (1), Record-breaking commercial and economic phenomenon (1), none (1)

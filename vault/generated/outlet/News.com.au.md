@@ -15,3 +15,8 @@ tags:
 ### inferred
 
 - leaning **center-right** (said by HameTarafNews AI estimate)
+- leaning **center-right** (said by HameTarafNews AI estimate)
+
+## Observed
+
+1 labelled items on 1 topic(s) over 1 day(s). Framings seen: Personal life and offbeat trivia (1)

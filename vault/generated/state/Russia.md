@@ -18,5 +18,13 @@ tags:
 
 - [[generated/outlet/TASS|TASS]] based_in this (said by HameTarafNews agency list)
 - [[generated/outlet/RT|RT]] based_in this (said by HameTarafNews agency list)
+- [[generated/outlet/RT|RT]] based_in this (said by HameTarafNews agency list)
+- [[generated/outlet/TASS|TASS]] based_in this (said by HameTarafNews agency list)
 - [[generated/outlet/TASS|TASS]] state_linked this (said by HameTarafNews agency list) - Described as state-run, state-owned or state-affiliated in the agency list; the exact relation is not specified. Verify against a primary source.
 - [[generated/outlet/RT|RT]] state_linked this (said by HameTarafNews agency list) - Described as state-run, state-owned or state-affiliated in the agency list; the exact relation is not specified. Verify against a primary source.
+- [[generated/outlet/TASS|TASS]] state_linked this (said by HameTarafNews agency list) - Described as state-run, state-owned or state-affiliated in the agency list; the exact relation is not specified. Verify against a primary source.
+- [[generated/outlet/RT|RT]] state_linked this (said by HameTarafNews agency list) - Described as state-run, state-owned or state-affiliated in the agency list; the exact relation is not specified. Verify against a primary source.
+
+### alleged
+
+- [[generated/outlet/The Grayzone|The Grayzone]] funded_by this (said by user (HameTarafNews owner)) - Added by the project owner without a source URL; add a source and upgrade the status if it can be documented.

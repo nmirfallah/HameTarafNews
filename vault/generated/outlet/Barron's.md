@@ -15,7 +15,8 @@ tags:
 ### inferred
 
 - leaning **center** (said by HameTarafNews AI estimate)
+- leaning **center** (said by HameTarafNews AI estimate)
 
 ## Observed
 
-2 labelled items on 2 topic(s) over 1 day(s). Framings seen: Market-moves tape reporting (1), Market and industry risk (1)
+3 labelled items on 3 topic(s) over 2 day(s). Framings seen: Market-moves tape reporting (1), Market and industry risk (1), none (1)

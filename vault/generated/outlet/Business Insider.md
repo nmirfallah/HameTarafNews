@@ -15,7 +15,8 @@ tags:
 ### inferred
 
 - leaning **center-left** (said by HameTarafNews AI estimate)
+- leaning **center-left** (said by HameTarafNews AI estimate)
 
 ## Observed
 
-3 labelled items on 3 topic(s) over 1 day(s). Framings seen: Market-moves tape reporting (1), Social concerns and industry costs (1), Breakthrough announcement of AI-assisted proof (1)
+4 labelled items on 4 topic(s) over 2 day(s). Framings seen: Market-moves tape reporting (1), Social concerns and industry costs (1), Breakthrough announcement of AI-assisted proof (1), Personal remembrance and local roots (1)

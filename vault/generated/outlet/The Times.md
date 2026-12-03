@@ -15,7 +15,8 @@ tags:
 ### inferred
 
 - leaning **center-right** (said by HameTarafNews AI estimate)
+- leaning **center-right** (said by HameTarafNews AI estimate)
 
 ## Observed
 
-2 labelled items on 2 topic(s) over 1 day(s). Framings seen: Market-moves tape reporting (1), Personal affair and human interest (1)
+3 labelled items on 2 topic(s) over 2 day(s). Framings seen: Market-moves tape reporting (1), Personal affair and human interest (1), none (1)

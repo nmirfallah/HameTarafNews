@@ -15,3 +15,4 @@ tags:
 ### reported
 
 - [[generated/outlet/ANSA|ANSA]] based_in this (said by HameTarafNews agency list)
+- [[generated/outlet/ANSA|ANSA]] based_in this (said by HameTarafNews agency list)

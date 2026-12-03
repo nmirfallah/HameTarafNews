@@ -50,6 +50,13 @@
       "kappa": 0.65,
       "n_items": 160,
       "n_framed": 73
+    },
+    {
+      "date": "2026-12-03",
+      "verdict": "strong",
+      "kappa": 0.63,
+      "n_items": 160,
+      "n_framed": 63
     }
   ]
 }

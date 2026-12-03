@@ -1,0 +1,41 @@
+{
+  "topic": "Energy permitting overhaul signed",
+  "has_distinct_framings": true,
+  "framings": [
+    {
+      "id": "f1",
+      "label": "Economic growth and investment boost",
+      "description": "Presents the law as a way to fast-track energy production and infrastructure, citing figures like $1.5T in investment and benefits for the energy economy, gas and data centers."
+    },
+    {
+      "id": "f2",
+      "label": "Bipartisan legislative achievement celebrated",
+      "description": "Frames the law as a landmark, bipartisan win, with press releases from lawmakers and advocacy groups applauding passage and the signing."
+    },
+    {
+      "id": "f3",
+      "label": "Environmental concerns and split advocates",
+      "description": "Highlights division among environmental groups and worries about ecological impact, including a gas boom and limits on lawsuits."
+    },
+    {
+      "id": "f4",
+      "label": "Limits on legal challenges for opponents",
+      "description": "Focuses on procedural changes such as faster reviews and a tighter clock for project opponents to sue."
+    },
+    {
+      "id": "f5",
+      "label": "Local and sector-specific consequences",
+      "description": "Explains what the law means for particular places and sectors, such as Texas, Virginia's data center boom, Alabama's delegation votes, and renewables."
+    }
+  ],
+  "created": "2026-12-03",
+  "history": [
+    {
+      "date": "2026-12-03",
+      "verdict": "weak",
+      "kappa": 0.63,
+      "n_items": 113,
+      "n_framed": 24
+    }
+  ]
+}

@@ -15,7 +15,8 @@ tags:
 ### inferred
 
 - leaning **center** (said by HameTarafNews AI estimate)
+- leaning **center** (said by HameTarafNews AI estimate)
 
 ## Observed
 
-1 labelled items on 1 topic(s) over 1 day(s). Framings seen: Speculation on Bond girls and villains (1)
+2 labelled items on 2 topic(s) over 2 day(s). Framings seen: Speculation on Bond girls and villains (1), Personal life and offbeat trivia (1)

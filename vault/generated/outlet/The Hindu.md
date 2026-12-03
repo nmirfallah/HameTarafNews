@@ -14,4 +14,4 @@ tags:
 
 ## Observed
 
-3 labelled items on 3 topic(s) over 1 day(s). Framings seen: Market-moves tape reporting (1), Market and industry risk (1), Straight casting announcement news (1)
+5 labelled items on 5 topic(s) over 2 day(s). Framings seen: Market-moves tape reporting (1), Market and industry risk (1), Straight casting announcement news (1), Operational rollout and troop logistics (1), Vote tallies and parliamentary procedure (1)

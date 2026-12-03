@@ -17,4 +17,6 @@ tags:
 ### reported
 
 - based_in [[generated/state/Malaysia|Malaysia]] (said by HameTarafNews agency list)
+- based_in [[generated/state/Malaysia|Malaysia]] (said by HameTarafNews agency list)
+- publicly_funded_by [[generated/state/Malaysia|Malaysia]] (said by HameTarafNews agency list) - Described as a public or publicly funded agency in the agency list. Verify against a primary source.
 - publicly_funded_by [[generated/state/Malaysia|Malaysia]] (said by HameTarafNews agency list) - Described as a public or publicly funded agency in the agency list. Verify against a primary source.

@@ -15,3 +15,4 @@ tags:
 ### reported
 
 - [[generated/outlet/Australian Associated Press|Australian Associated Press]] based_in this (said by HameTarafNews agency list)
+- [[generated/outlet/Australian Associated Press|Australian Associated Press]] based_in this (said by HameTarafNews agency list)

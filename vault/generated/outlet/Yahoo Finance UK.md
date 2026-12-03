@@ -14,4 +14,4 @@ tags:
 
 ## Observed
 
-1 labelled items on 1 topic(s) over 1 day(s). Framings seen: Market-moves tape reporting (1)
+3 labelled items on 3 topic(s) over 2 day(s). Framings seen: Market-moves tape reporting (1), none (1), Investing legend and capitalism icon (1)

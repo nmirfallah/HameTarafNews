@@ -15,4 +15,6 @@ tags:
 ### reported
 
 - [[generated/outlet/Agência Brasil|Agência Brasil]] based_in this (said by HameTarafNews agency list)
+- [[generated/outlet/Agência Brasil|Agência Brasil]] based_in this (said by HameTarafNews agency list)
+- [[generated/outlet/Agência Brasil|Agência Brasil]] publicly_funded_by this (said by HameTarafNews agency list) - Described as a public or publicly funded agency in the agency list. Verify against a primary source.
 - [[generated/outlet/Agência Brasil|Agência Brasil]] publicly_funded_by this (said by HameTarafNews agency list) - Described as a public or publicly funded agency in the agency list. Verify against a primary source.

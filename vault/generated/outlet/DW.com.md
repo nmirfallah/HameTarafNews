@@ -15,7 +15,8 @@ tags:
 ### inferred
 
 - leaning **center** (said by HameTarafNews AI estimate)
+- leaning **center** (said by HameTarafNews AI estimate)
 
 ## Observed
 
-2 labelled items on 2 topic(s) over 1 day(s). Framings seen: Is this the AI top? (1), none (1)
+7 labelled items on 6 topic(s) over 2 day(s). Framings seen: none (5), Is this the AI top? (1), Humanitarian need and contested narratives (1)

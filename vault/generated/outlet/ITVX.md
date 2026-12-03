@@ -14,4 +14,4 @@ tags:
 
 ## Observed
 
-1 labelled items on 1 topic(s) over 1 day(s). Framings seen: Record-breaking commercial and economic phenomenon (1)
+2 labelled items on 2 topic(s) over 2 day(s). Framings seen: Record-breaking commercial and economic phenomenon (1), Breaking death announcements (1)

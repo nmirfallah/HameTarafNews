@@ -18,5 +18,7 @@ tags:
 
 ### reported
 
+- [[generated/outlet/Reuters|Reuters]] based_in this (said by HameTarafNews agency list)
+- [[generated/outlet/PA Media|PA Media]] based_in this (said by HameTarafNews agency list)
 - [[generated/outlet/PA Media|PA Media]] based_in this (said by HameTarafNews agency list)
 - [[generated/outlet/Reuters|Reuters]] based_in this (said by HameTarafNews agency list)

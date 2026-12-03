@@ -15,7 +15,8 @@ tags:
 ### inferred
 
 - leaning **center** (said by HameTarafNews AI estimate)
+- leaning **center** (said by HameTarafNews AI estimate)
 
 ## Observed
 
-4 labelled items on 4 topic(s) over 1 day(s). Framings seen: Live results and vote tracking (1), Market-moves tape reporting (1), Corporate governance and internal probe (1), none (1)
+6 labelled items on 5 topic(s) over 2 day(s). Framings seen: none (3), Live results and vote tracking (1), Market-moves tape reporting (1), Corporate governance and internal probe (1)

@@ -17,6 +17,8 @@ tags:
 ### reported
 
 - based_in [[generated/state/United Kingdom|United Kingdom]] (said by HameTarafNews agency list)
+- based_in [[generated/state/United Kingdom|United Kingdom]] (said by HameTarafNews agency list)
+- leaning **center** (said by user (config.yaml))
 
 ### inferred
 
@@ -24,4 +26,4 @@ tags:
 
 ## Observed
 
-5 labelled items on 5 topic(s) over 1 day(s). Framings seen: Cultural event and shared excitement (1), Domestic politics and midterm fallout (1), Commercial and brand angle (1), Critique of Trump's deference to autocrats (1), none (1)
+12 labelled items on 10 topic(s) over 2 day(s). Framings seen: none (5), Cultural event and shared excitement (1), Domestic politics and midterm fallout (1), Commercial and brand angle (1), Critique of Trump's deference to autocrats (1), Breaking death announcements (1), Urgent big-tech and government alarm (1), Investing legend and capitalism icon (1)

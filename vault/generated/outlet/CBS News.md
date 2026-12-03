@@ -15,7 +15,8 @@ tags:
 ### inferred
 
 - leaning **center** (said by HameTarafNews AI estimate)
+- leaning **center** (said by HameTarafNews AI estimate)
 
 ## Observed
 
-3 labelled items on 3 topic(s) over 1 day(s). Framings seen: Live results and vote tracking (1), Wealth and venture windfall (1), none (1)
+8 labelled items on 8 topic(s) over 2 day(s). Framings seen: none (5), Live results and vote tracking (1), Wealth and venture windfall (1), Breaking death announcements (1)

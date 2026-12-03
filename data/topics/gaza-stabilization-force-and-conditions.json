@@ -1,0 +1,41 @@
+{
+  "topic": "Gaza stabilization force and conditions",
+  "has_distinct_framings": true,
+  "framings": [
+    {
+      "id": "f1",
+      "label": "Operational rollout and troop logistics",
+      "description": "Coverage reports the force as a practical deployment, giving troop numbers, timelines, commanders, funding, Rafah as a starting point, and which countries are signing on or likely to send soldiers."
+    },
+    {
+      "id": "f2",
+      "label": "Conditions and security prerequisites",
+      "description": "Analysis and think-tank pieces set out what must be in place for the force to work, such as mandate clarity, Hamas disarmament, a political horizon, and Israel's requirement of 'friendly nations'."
+    },
+    {
+      "id": "f3",
+      "label": "Skepticism and risk of failure",
+      "description": "Pieces question whether the plan is workable, pointing to countries hesitating over clashes with Hamas, objections from Russia, China and Arab states, a deadlocked peace plan, and a 'gamble' or 'unworkable' framing."
+    },
+    {
+      "id": "f4",
+      "label": "International legitimacy and diplomacy",
+      "description": "Items focus on the UN Security Council resolution, calls for Council approval, contributor states' own conditions, and the roles of Turkey, the US and other governments in shaping the force."
+    },
+    {
+      "id": "f5",
+      "label": "Humanitarian need and contested narratives",
+      "description": "Items center on conditions for civilians, including flooding, tent camps, food and fuel shortages and hopes of ending displacement, while Israeli officials and Palestinian or aid sources dispute who is responsible and what the evidence shows."
+    }
+  ],
+  "created": "2026-12-03",
+  "history": [
+    {
+      "date": "2026-12-03",
+      "verdict": "strong",
+      "kappa": 0.62,
+      "n_items": 149,
+      "n_framed": 58
+    }
+  ]
+}

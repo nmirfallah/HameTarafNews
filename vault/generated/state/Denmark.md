@@ -15,3 +15,4 @@ tags:
 ### reported
 
 - [[generated/outlet/Ritzau|Ritzau]] based_in this (said by HameTarafNews agency list)
+- [[generated/outlet/Ritzau|Ritzau]] based_in this (said by HameTarafNews agency list)

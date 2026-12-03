@@ -14,4 +14,4 @@ tags:
 
 ## Observed
 
-2 labelled items on 2 topic(s) over 1 day(s). Framings seen: Practical guides, tips and game content (1), Cultural and career-narrative analysis (1)
+3 labelled items on 3 topic(s) over 2 day(s). Framings seen: Practical guides, tips and game content (1), Cultural and career-narrative analysis (1), Breaking death announcements (1)

@@ -15,4 +15,6 @@ tags:
 ### reported
 
 - [[generated/outlet/Bernama|Bernama]] based_in this (said by HameTarafNews agency list)
+- [[generated/outlet/Bernama|Bernama]] based_in this (said by HameTarafNews agency list)
+- [[generated/outlet/Bernama|Bernama]] publicly_funded_by this (said by HameTarafNews agency list) - Described as a public or publicly funded agency in the agency list. Verify against a primary source.
 - [[generated/outlet/Bernama|Bernama]] publicly_funded_by this (said by HameTarafNews agency list) - Described as a public or publicly funded agency in the agency list. Verify against a primary source.

@@ -1,0 +1,21 @@
+---
+id: "outlet:the-globe-and-mail"
+type: outlet
+country: ""
+tags:
+  - outlet
+---
+
+# The Globe and Mail
+
+> Generated from the knowledge base. Do not edit: changes are overwritten. Add claims in `inbox/claims.md` instead.
+
+## Claims about it
+
+### reported
+
+- leaning **center** (said by user (config.yaml))
+
+## Observed
+
+4 labelled items on 4 topic(s) over 1 day(s). Framings seen: none (2), Crypto market impact and dispute (1), Investing legend and capitalism icon (1)

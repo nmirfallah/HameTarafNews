@@ -18,3 +18,4 @@ tags:
 ### reported
 
 - based_in [[generated/state/Sweden|Sweden]] (said by HameTarafNews agency list)
+- based_in [[generated/state/Sweden|Sweden]] (said by HameTarafNews agency list)
