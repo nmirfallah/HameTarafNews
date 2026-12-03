@@ -4,6 +4,7 @@ type: outlet
 country: ""
 tags:
   - outlet
+  - country/canada
 ---
 
 # The Globe and Mail

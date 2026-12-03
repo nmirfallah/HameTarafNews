@@ -5,8 +5,13 @@ country: "Russia"
 aliases:
   - "TASS Russian News Agency"
   - "tass.com"
+based_in:
+  - "[[generated/state/Russia|Russia]]"
+state_linked:
+  - "[[generated/state/Russia|Russia]]"
 tags:
   - outlet
+  - country/russia
 ---
 
 # TASS

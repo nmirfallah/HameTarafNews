@@ -6,6 +6,7 @@ aliases:
   - "Islamic Republic of Iran"
 tags:
   - state
+  - country/iran
 ---
 
 # Iran

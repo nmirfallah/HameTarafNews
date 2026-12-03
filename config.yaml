@@ -168,3 +168,21 @@ outlet_leanings:
   "National Post": center-right
   "Toronto Sun": right
   "The Tyee": left
+
+# Which entities get a note in vault/generated/, and what color they have in Obsidian's graph. Empty focus = everything.
+# Each focus country gets a color, shared by everything connected to it: the country itself, entities linked to it
+# by claims within `hops` links, and the outlets you list for it under `outlets`. Outlets that belong to none of
+# these countries are left out unless a claim connects them. Your claims in vault/inbox/ always show.
+# The knowledge base itself still stores everything.
+obsidian:
+  focus: [Iran, United States, Canada, Russia, China]
+  hops: 2
+  outlets:
+    Iran: [Tasnim News Agency, Fars News Agency, IRNA, Press TV, Hamshahri Online, Iran International,
+           Radio Farda, Radio Zamaneh, IranWire, BBC Persian]
+    United States: [NPR, PBS NewsHour, The New York Times, The Washington Post, CNN, The Wall Street Journal,
+                    Fox News, New York Post, The Daily Wire, Mother Jones, Axios, Politico, Associated Press, MSNBC]
+    Canada: [CBC News, The Globe and Mail, Toronto Sun, Toronto Star, National Post, The Canadian Press, The Tyee,
+             The Logic]
+    Russia: [RT, TASS, The Grayzone]
+    China: [Xinhua News Agency]

@@ -5,8 +5,11 @@ country: ""
 aliases:
   - "Grayzone"
   - "thegrayzone.com"
+funded_by:
+  - "[[generated/state/Russia|Russia]]"
 tags:
   - outlet
+  - country/russia
 ---
 
 # The Grayzone

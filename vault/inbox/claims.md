@@ -16,7 +16,7 @@ One bullet per claim. Fields are separated by ` | `:
 - **subject, object**: an existing entity, by name or alias (the name must match exactly one entity).
   For the `leaning` predicate the object is a value: left, center-left, center, center-right, right.
 - **predicate**: based_in, owned_by, funded_by, affiliated_with, part_of, state_linked, publicly_funded_by,
-  employs, regulated_by, sanctioned_by, narrative_aligned_with, leaning.
+  employs, regulated_by, sanctioned_by, covers (what an outlet is about), narrative_aligned_with, leaning.
 - **status**: documented, self_described, reported, inferred, alleged, denied.
 - **asserted by**: who says it (an outlet, a government, `me`, ...). Required.
 - **Options, last**: `source=`, `published=` (YYYY-MM-DD), `from=`, `to=` (validity dates), `note=`.

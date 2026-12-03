@@ -3,7 +3,7 @@ import argparse
 import os
 import sys
 
-from ..config import build_config
+from ..config import build_config, load_config
 from . import obsidian
 from .index import KBIndex
 from .schema import DEFAULT_INCLUDE, ENTITY_TYPES, PREDICATES, STATUSES, KBError
@@ -181,21 +181,36 @@ def cmd_import_obsidian(kb, ix, args):
     return _import_text(obsidian.import_inbox(kb, _vault(args)))
 
 
+def _focus(kb, args):
+    """The entity ids to show in the vault, from the `obsidian:` section of config.yaml (None = everything)."""
+    path = args.config or os.path.join(os.path.dirname(os.path.abspath(args.data_dir)), "config.yaml")
+    if not os.path.exists(path):
+        return None, []
+    cfg = load_config(path)
+    section = cfg.get("obsidian") or {}
+    focus = list(section.get("focus") or [])
+    outlets = {c: list(names or []) for c, names in (section.get("outlets") or {}).items()}
+    return obsidian.focus_entities(kb, focus, outlets, section.get("hops", 2)), focus
+
+
 def cmd_export_obsidian(kb, ix, args):
-    n = obsidian.export_vault(kb, _vault(args))
+    only, colors = _focus(kb, args)
+    n = obsidian.export_vault(kb, _vault(args), only=only, colors=colors)
     return f"Wrote {n} changed note(s) to {os.path.join(_vault(args), obsidian.GENERATED)}."
 
 
 def cmd_sync_obsidian(kb, ix, args):
     """Import the inbox, then rebuild the generated notes (what the daily run does)."""
     summary = obsidian.import_inbox(kb, _vault(args))
-    n = obsidian.export_vault(kb, _vault(args), summary)
+    only, colors = _focus(kb, args)
+    n = obsidian.export_vault(kb, _vault(args), summary, only=only, colors=colors)
     return f"{_import_text(summary)}\nWrote {n} changed note(s)."
 
 
 def build_parser():
     ap = argparse.ArgumentParser(prog="kb.py", description="HameTarafNews knowledge base: who is connected to whom, with sources.")
     ap.add_argument("--data-dir", default="data", help="the data folder (default: data)")
+    ap.add_argument("--config", help="config.yaml, for the obsidian: focus (default: next to the data folder)")
     ap.add_argument("--vault", help="the Obsidian vault folder (default: 'vault' next to the data folder)")
     sub = ap.add_subparsers(dest="command", required=True)
 

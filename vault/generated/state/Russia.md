@@ -6,6 +6,7 @@ aliases:
   - "Russian Federation"
 tags:
   - state
+  - country/russia
 ---
 
 # Russia

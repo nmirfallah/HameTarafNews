@@ -30,6 +30,7 @@ PREDICATES = {
     "employs": "entity",              # patron -> person; not a tie in the other direction
     "regulated_by": "entity",
     "sanctioned_by": "entity",
+    "covers": "entity",               # what an outlet is about (an Iranian-affairs outlet covers Iran); not a tie
     "narrative_aligned_with": "entity",   # behavioural and inferred (scoring); never a documented tie
     "leaning": "value",               # the object is one of left .. right
 }

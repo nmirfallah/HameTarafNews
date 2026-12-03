@@ -7,8 +7,13 @@ aliases:
   - "Xinhua"
   - "Xinhua Net"
   - "xinhuanet.com"
+based_in:
+  - "[[generated/state/China|China]]"
+state_linked:
+  - "[[generated/state/China|China]]"
 tags:
   - outlet
+  - country/china
 ---
 
 # Xinhua News Agency

@@ -4,6 +4,7 @@ type: outlet
 country: ""
 tags:
   - outlet
+  - country/united-states
 ---
 
 # The New York Times

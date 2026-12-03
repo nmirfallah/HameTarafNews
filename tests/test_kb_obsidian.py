@@ -134,6 +134,119 @@ class ExportTests(VaultCase):
         self.assertIn("Atlantis", self.note("generated/_import-report"))
 
 
+class TypedLinkTests(VaultCase):
+    def test_each_relationship_becomes_its_own_property_and_denials_are_left_out(self):
+        self.kb.upsert_entity("state", "Iran")
+        self.kb.add_claim("outlet:iran-international", "funded_by", "state:saudi-arabia", status="alleged", asserted_by="G")
+        self.kb.add_claim("outlet:iran-international", "covers", "state:iran", status="self_described", asserted_by="x")
+        self.kb.add_claim("outlet:iran-international", "based_in", "state:iran", status="denied", asserted_by="x")
+        self.kb.save()
+        obsidian.export_vault(self.kb, self.vault)
+        front = self.note("generated/outlet/Iran International").split("---")[1]
+        self.assertIn('covers:\n  - "[[generated/state/Iran|Iran]]"', front)
+        self.assertIn('funded_by:\n  - "[[generated/state/Saudi Arabia|Saudi Arabia]]"', front)
+        self.assertNotIn("based_in", front)
+
+    def test_a_target_without_a_note_is_not_linked(self):
+        self.kb.upsert_entity("state", "Iran")
+        self.kb.add_claim("outlet:iran-international", "covers", "state:iran", status="self_described", asserted_by="x")
+        self.kb.save()
+        obsidian.export_vault(self.kb, self.vault, only={"outlet:iran-international": []})
+        self.assertNotIn("covers:", self.note("generated/outlet/Iran International"))
+
+    def test_covers_can_be_added_from_the_inbox(self):
+        self.kb.upsert_entity("state", "Iran")
+        self.kb.save()
+        self.inbox("- Iran International | covers | Iran | self_described | Iran International\n")
+        self.assertEqual(obsidian.import_inbox(self.kb, self.vault)["errors"], [])
+
+
+class FocusTests(VaultCase):
+    def setUp(self):
+        super().setUp()
+        kb = self.kb
+        kb.upsert_entity("state", "Iran")
+        kb.upsert_entity("state", "Canada")
+        kb.upsert_entity("company", "Holding Co")
+        kb.upsert_entity("outlet", "Tasnim")
+        kb.upsert_entity("outlet", "CBC News")
+        kb.upsert_entity("outlet", "Faraway Gazette")
+        kb.upsert_entity("outlet", "Local Paper", country="Canada")
+        kb.add_claim("outlet:tasnim", "based_in", "state:iran", status="reported", asserted_by="x")
+        kb.add_claim("outlet:faraway-gazette", "owned_by", "company:holding-co", status="reported", asserted_by="x")
+        kb.add_claim("company:holding-co", "owned_by", "state:iran", status="reported", asserted_by="x")
+        kb.add_claim("outlet:iran-international", "funded_by", "state:saudi-arabia", status="reported", asserted_by="x")
+        kb.save()
+
+    def focus(self, **kw):
+        return obsidian.focus_entities(self.kb, ["Iran", "Canada"], kw.get("outlets", {"Canada": ["CBC News"]}),
+                                       kw.get("hops", 2))
+
+    def test_no_countries_means_no_narrowing(self):
+        self.assertIsNone(obsidian.focus_entities(self.kb, [], {}))
+
+    def test_countries_links_country_field_and_listed_outlets_are_kept_with_their_country(self):
+        f = self.focus()
+        self.assertEqual(f["state:iran"], ["Iran"])
+        self.assertEqual(f["outlet:tasnim"], ["Iran"])
+        self.assertEqual(f["outlet:cbc-news"], ["Canada"])
+        self.assertEqual(f["outlet:local-paper"], ["Canada"])
+        self.assertEqual(f["outlet:faraway-gazette"], ["Iran"])          # two links away, through its owner
+        self.assertNotIn("outlet:iran-international", f)                 # linked only to a country outside the focus
+        self.assertNotIn("state:saudi-arabia", f)
+
+    def test_hops_limit_how_far_the_connection_reaches(self):
+        self.assertNotIn("outlet:faraway-gazette", self.focus(hops=1))
+        self.assertIn("company:holding-co", self.focus(hops=1))
+
+    def test_hand_added_claims_always_show_without_a_country(self):
+        self.inbox("- Iran International | funded_by | Saudi Arabia | reported | The Guardian\n")
+        obsidian.import_inbox(self.kb, self.vault)
+        f = self.focus()
+        self.assertEqual((f["outlet:iran-international"], f["state:saudi-arabia"]), ([], []))
+
+    def test_an_entity_linked_to_two_countries_carries_both_tags(self):
+        self.kb.add_claim("outlet:tasnim", "affiliated_with", "state:canada", status="alleged", asserted_by="x")
+        self.assertEqual(self.focus()["outlet:tasnim"], ["Iran", "Canada"])
+
+    def test_export_writes_only_focused_notes_with_country_tags_and_graph_colors(self):
+        obsidian.export_vault(self.kb, self.vault, only=self.focus(), colors=["Iran", "Canada"])
+        names = sorted(os.listdir(os.path.join(self.vault, "generated", "outlet")))
+        self.assertIn("Tasnim.md", names)
+        self.assertNotIn("Iran International.md", names)
+        self.assertIn("  - country/iran", self.note("generated/outlet/Tasnim"))
+        import json
+        with open(os.path.join(self.vault, ".obsidian", "graph.json"), encoding="utf-8") as f:
+            groups = json.load(f)["colorGroups"]
+        self.assertEqual([g["query"] for g in groups], ["tag:#country/iran", "tag:#country/canada"])
+        self.assertNotEqual(groups[0]["color"], groups[1]["color"])
+
+    def test_graph_colors_keep_the_users_other_graph_settings(self):
+        import json
+        os.makedirs(os.path.join(self.vault, ".obsidian"))
+        path = os.path.join(self.vault, ".obsidian", "graph.json")
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump({"showOrphans": False, "colorGroups": [{"query": "old"}]}, f)
+        obsidian.write_graph_colors(self.vault, ["Iran"])
+        with open(path, encoding="utf-8") as f:
+            saved = json.load(f)
+        self.assertFalse(saved["showOrphans"])
+        self.assertEqual(len(saved["colorGroups"]), 1)
+        self.assertIn("-file:_index", saved["search"])
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump({"search": "tag:#mine"}, f)
+        obsidian.write_graph_colors(self.vault, ["Iran"])
+        with open(path, encoding="utf-8") as f:
+            self.assertEqual(json.load(f)["search"], "tag:#mine")
+
+    def test_the_command_reads_the_focus_from_config_yaml_next_to_the_data_folder(self):
+        with open(os.path.join(self._tmp.name, "config.yaml"), "w", encoding="utf-8") as f:
+            f.write("obsidian:\n  focus: [Iran]\n  hops: 1\n  outlets: {Iran: [Tasnim]}\n")
+        kb_cli.execute(["--data-dir", self.data, "export-obsidian"])
+        self.assertTrue(os.path.exists(os.path.join(self.vault, "generated", "outlet", "Tasnim.md")))
+        self.assertFalse(os.path.exists(os.path.join(self.vault, "generated", "outlet", "CBC News.md")))
+
+
 class CommandTests(VaultCase):
     def test_sync_command_imports_then_exports(self):
         self.inbox("- Iran International | funded_by | Saudi Arabia | reported | The Guardian\n")

@@ -5,8 +5,13 @@ country: "Iran"
 aliases:
   - "irna.ir"
   - "Islamic Republic News Agency"
+based_in:
+  - "[[generated/state/Iran|Iran]]"
+state_linked:
+  - "[[generated/state/Iran|Iran]]"
 tags:
   - outlet
+  - country/iran
 ---
 
 # IRNA

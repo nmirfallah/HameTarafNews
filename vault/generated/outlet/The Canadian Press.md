@@ -5,8 +5,11 @@ country: "Canada"
 aliases:
   - "Canadian Press"
   - "thecanadianpress.com"
+based_in:
+  - "[[generated/state/Canada|Canada]]"
 tags:
   - outlet
+  - country/canada
 ---
 
 # The Canadian Press

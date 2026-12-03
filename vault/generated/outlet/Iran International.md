@@ -6,6 +6,7 @@ aliases:
   - "iranintl.com"
 tags:
   - outlet
+  - country/iran
 ---
 
 # Iran International

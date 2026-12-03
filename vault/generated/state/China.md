@@ -7,6 +7,7 @@ aliases:
   - "PRC"
 tags:
   - state
+  - country/china
 ---
 
 # China

@@ -7,8 +7,11 @@ aliases:
   - "AP News"
   - "apnews.com"
   - "The Associated Press"
+based_in:
+  - "[[generated/state/United States|United States]]"
 tags:
   - outlet
+  - country/united-states
 ---
 
 # Associated Press

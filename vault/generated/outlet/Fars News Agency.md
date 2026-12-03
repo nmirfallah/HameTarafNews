@@ -5,8 +5,13 @@ country: "Iran"
 aliases:
   - "Fars News"
   - "farsnews.ir"
+based_in:
+  - "[[generated/state/Iran|Iran]]"
+state_linked:
+  - "[[generated/state/Iran|Iran]]"
 tags:
   - outlet
+  - country/iran
 ---
 
 # Fars News Agency

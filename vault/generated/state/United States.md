@@ -8,6 +8,7 @@ aliases:
   - "USA"
 tags:
   - state
+  - country/united-states
 ---
 
 # United States

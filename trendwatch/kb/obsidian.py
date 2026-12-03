@@ -11,7 +11,7 @@ import os
 import re
 
 from .index import KBIndex
-from .schema import ENTITY_TYPES, PREDICATES, STATUSES, KBError
+from .schema import ENTITY_TYPES, PREDICATES, STATUSES, KBError, norm
 
 GENERATED = "generated"
 INBOX = "inbox"
@@ -116,7 +116,73 @@ def _safe(name):
     return " ".join(_BAD_FILENAME.sub(" ", name).split()) or "unnamed"
 
 
-def _paths(kb):
+def country_tag(name):
+    return "country/" + (norm(name).replace(" ", "-") or "x")
+
+
+def focus_entities(kb, countries, outlets=None, hops=2):
+    """Which entities get a note when the vault is narrowed to some countries: a dict of entity id -> the list of
+    focus countries it connects to (empty for an included entity that connects to none). None means no narrowing.
+
+    For each country the notes are: the country itself, everything linked to it by claims within `hops` links (an
+    outlet based in Iran, a company that owns it, the state that funds that company), and outlets whose country
+    field names it, and the outlets you assigned to it in `outlets` (country -> outlet names, from config.yaml).
+    Also included, with no country unless one applies: everything you added by hand in the inbox."""
+    countries = [c for c in (countries or []) if str(c).strip()]
+    if not countries:
+        return None
+    adjacent, by_hand = {}, set()
+    for c in kb.claims.values():
+        if c.get("object_kind") == "entity":
+            adjacent.setdefault(c["subject"], set()).add(c["object"])
+            adjacent.setdefault(c["object"], set()).add(c["subject"])
+        if c.get("added_by") == "obsidian":
+            by_hand |= {c["subject"]} | ({c["object"]} if c.get("object_kind") == "entity" else set())
+    result = {}
+    for country in countries:
+        key = norm(country)
+        keep = {e["id"] for e in kb.find_exact(country, "state")}
+        keep |= {e["id"] for e in kb.entities.values() if norm(e.get("country", "")) == key}
+        for name in (outlets or {}).get(country, ()):
+            keep |= {e["id"] for e in kb.find_exact(name, "outlet")}
+        frontier = set(keep)
+        for _ in range(max(0, int(hops))):
+            frontier = {n for f in frontier for n in adjacent.get(f, ())} - keep
+            keep |= frontier
+        for eid in keep:
+            result.setdefault(eid, []).append(country)
+    for eid in by_hand:
+        result.setdefault(eid, [])
+    return result
+
+
+# Distinct on dark and light themes; one per country, in the order the countries are listed.
+PALETTE = (0xE5484D, 0x3E63DD, 0xE54666, 0x30A46C, 0xF5A524, 0x8E4EC6, 0x12A594, 0xF76B15)
+
+
+def graph_color_groups(countries):
+    return [{"query": f"tag:#{country_tag(c)}", "color": {"a": 1, "rgb": PALETTE[i % len(PALETTE)]}}
+            for i, c in enumerate(countries)]
+
+
+def write_graph_colors(vault, countries):
+    """Set the graph's color groups (one per country) in vault/.obsidian/graph.json, keeping every other setting.
+    A filter you set yourself is kept; otherwise the navigation notes are hidden from the graph."""
+    import json
+    path = os.path.join(vault, ".obsidian", "graph.json")
+    try:
+        with open(path, encoding="utf-8") as f:
+            settings = json.load(f)
+    except (FileNotFoundError, ValueError):
+        settings = {}
+    settings["colorGroups"] = graph_color_groups(countries)
+    if not settings.get("search"):        # hide the navigation notes, which link to everything and make a star
+        settings["search"] = "-file:_index -file:_import-report -file:claims"
+    text = json.dumps(settings, indent=2, ensure_ascii=False) + "\n"
+    return _write_if_changed(path, text)
+
+
+def _paths(kb, only=None):
     """Entity id -> vault-relative note path (without .md), for every entity that gets a note."""
     has_claim = set()
     for c in kb.claims.values():
@@ -125,6 +191,8 @@ def _paths(kb):
             has_claim.add(c["object"])
     chosen, used = {}, set()
     for e in sorted(kb.entities.values(), key=lambda e: e["id"]):
+        if only is not None and e["id"] not in only:
+            continue
         if e["type"] == "account" and e["id"] not in has_claim:
             continue        # most accounts only carry observations and would flood the vault
         path = f"{GENERATED}/{e['type']}/{_safe(e['name'])}"
@@ -178,14 +246,31 @@ def _group_by_status(kb, paths, claims, perspective):
     return out
 
 
-def render_entity(kb, ix, paths, eid):
+def typed_links(kb, paths, claims):
+    """Frontmatter lines that give each relationship its own property (funded_by, covers, ...), so a graph plugin
+    can style edges by type. A denied claim is left out: it is not a link."""
+    by_predicate = {}
+    for c in claims:
+        if c.get("object_kind") == "entity" and c["status"] != "denied" and c["object"] in paths:
+            link = f"[[{paths[c['object']]}|{kb.entities[c['object']]['name']}]]"
+            if link not in by_predicate.setdefault(c["predicate"], []):
+                by_predicate[c["predicate"]].append(link)
+    lines = []
+    for predicate in sorted(by_predicate):
+        lines.append(f"{predicate}:")
+        lines += [f"  - {_yaml(link)}" for link in by_predicate[predicate]]
+    return lines
+
+
+def render_entity(kb, ix, paths, eid, countries=()):
     e = kb.entities[eid]
     p = ix.profile(eid)
     lines = ["---", f"id: {_yaml(eid)}", f"type: {e['type']}", f"country: {_yaml(e.get('country', ''))}"]
     if e["aliases"]:
         lines.append("aliases:")
         lines += [f"  - {_yaml(a)}" for a in e["aliases"]]
-    lines += ["tags:", f"  - {e['type']}", "---", "", f"# {e['name']}", "",
+    lines += typed_links(kb, paths, p["out"])
+    lines += ["tags:", f"  - {e['type']}"] + [f"  - {country_tag(c)}" for c in countries] + ["---", "", f"# {e['name']}", "",
               "> Generated from the knowledge base. Do not edit: changes are overwritten. "
               "Add claims in `inbox/claims.md` instead.", ""]
     if e.get("notes"):
@@ -214,7 +299,7 @@ def render_index(kb, paths):
     for eid, path in paths.items():
         by_type.setdefault(kb.entities[eid]["type"], []).append(eid)
     lines = ["# Knowledge base", "",
-             f"{len(kb.entities)} entities, {len(kb.claims)} claims. Generated; add claims in "
+             f"{len(paths)} of {len(kb.entities)} entities shown ({len(kb.claims)} claims in all). Generated; add claims in "
              "[[inbox/claims]].", ""]
     lines += ["See also [[generated/_import-report|the last import report]].", ""]
     for type_ in ENTITY_TYPES:
@@ -249,14 +334,17 @@ def _write_if_changed(path, text):
     return True
 
 
-def export_vault(kb, vault, summary=None):
+def export_vault(kb, vault, summary=None, only=None, colors=()):
     """Rewrite vault/generated/ from the store: changed notes are rewritten, stale ones deleted. Never touches
-    vault/inbox/. Returns the number of notes written."""
+    vault/inbox/. `only` (from focus_entities) limits the notes and tags them by country; `colors` lists the countries to give graph colors. Returns the number written."""
     ix = KBIndex(kb)
-    paths = _paths(kb)
+    if colors:
+        write_graph_colors(vault, colors)
+    paths = _paths(kb, only)
     wanted = {}
     for eid, rel in paths.items():
-        wanted[os.path.normpath(os.path.join(vault, rel + ".md"))] = render_entity(kb, ix, paths, eid)
+        wanted[os.path.normpath(os.path.join(vault, rel + ".md"))] = render_entity(
+            kb, ix, paths, eid, (only or {}).get(eid, ()))
     wanted[os.path.normpath(os.path.join(vault, GENERATED, "_index.md"))] = render_index(kb, paths)
     report = os.path.normpath(os.path.join(vault, GENERATED, REPORT_NAME + ".md"))
     if summary is not None or not os.path.exists(report):      # an export alone keeps the last import report

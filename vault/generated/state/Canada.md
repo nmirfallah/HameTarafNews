@@ -4,6 +4,7 @@ type: state
 country: "Canada"
 tags:
   - state
+  - country/canada
 ---
 
 # Canada

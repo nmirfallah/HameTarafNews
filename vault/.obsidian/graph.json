@@ -1,0 +1,58 @@
+{
+  "collapse-filter": false,
+  "search": "-file:_index -file:_import-report -file:claims",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "collapse-color-groups": true,
+  "colorGroups": [
+    {
+      "query": "tag:#country/iran",
+      "color": {
+        "a": 1,
+        "rgb": 15026253
+      }
+    },
+    {
+      "query": "tag:#country/united-states",
+      "color": {
+        "a": 1,
+        "rgb": 4088797
+      }
+    },
+    {
+      "query": "tag:#country/canada",
+      "color": {
+        "a": 1,
+        "rgb": 15025766
+      }
+    },
+    {
+      "query": "tag:#country/russia",
+      "color": {
+        "a": 1,
+        "rgb": 3187820
+      }
+    },
+    {
+      "query": "tag:#country/china",
+      "color": {
+        "a": 1,
+        "rgb": 16098596
+      }
+    }
+  ],
+  "collapse-display": true,
+  "showArrow": false,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": true,
+  "centerStrength": 0.518713248970312,
+  "repelStrength": 10,
+  "linkStrength": 1,
+  "linkDistance": 250,
+  "scale": 0.7132754626224357,
+  "close": true
+}

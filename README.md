@@ -439,6 +439,13 @@ Open the `vault/` folder as an Obsidian vault. It has two parts, each with one w
 | `vault/generated/` | the pipeline (GitHub Actions) | One note per outlet, state and other entity, with its claims grouped by status, links in both directions, disputes, and a summary of what it was observed saying. Rebuilt every run: **do not edit**. |
 | `vault/inbox/` | you | `claims.md` is where you add sourced claims by hand. |
 
+**What it shows, and the colors.** The vault is narrowed by the `obsidian:` section of `config.yaml`: the `focus`
+countries (Iran, United States, Canada, Russia, China), everything connected to them by claims within `hops` links, and
+the outlets you list for each country under `outlets`. Everything else stays in the knowledge base but gets no note.
+Every note is tagged with the countries it connects to (for example `country/iran`), and the export writes one
+graph color per country into `vault/.obsidian/graph.json`, so a country and its connected news share a color.
+An empty `focus` shows everything. To follow another country, add it to `focus` and list its outlets.
+
 Add a claim as one bullet in `vault/inbox/claims.md`, fields separated by ` | `:
 
 ```

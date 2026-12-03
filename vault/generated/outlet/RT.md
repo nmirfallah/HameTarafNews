@@ -8,8 +8,13 @@ aliases:
   - "rt-english.com"
   - "rt.com"
   - "Russia Today"
+based_in:
+  - "[[generated/state/Russia|Russia]]"
+state_linked:
+  - "[[generated/state/Russia|Russia]]"
 tags:
   - outlet
+  - country/russia
 ---
 
 # RT
