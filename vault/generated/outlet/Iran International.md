@@ -1,14 +1,13 @@
 ---
-id: outlet:iran-international
+id: "outlet:iran-international"
 type: outlet
 country: ""
 aliases:
-  - iranintl.com
+  - "iranintl.com"
 covers:
   - "[[generated/state/Iran|Iran]]"
 funded_by:
   - "[[generated/state/Saudi Arabia|Saudi Arabia]]"
-  - "["
 tags:
   - outlet
   - country/iran

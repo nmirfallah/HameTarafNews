@@ -1,10 +1,10 @@
 # Knowledge base
 
-36 of 1111 entities shown (852 claims in all). Generated; add claims in [[inbox/claims]].
+39 of 1112 entities shown (852 claims in all). Generated; add claims in [[inbox/claims]].
 
 See also [[generated/_import-report|the last import report]].
 
-## outlet (30)
+## outlet (32)
 
 - [[generated/outlet/Associated Press|Associated Press]]
 - [[generated/outlet/Axios|Axios]]
@@ -12,6 +12,7 @@ See also [[generated/_import-report|the last import report]].
 - [[generated/outlet/CNN|CNN]]
 - [[generated/outlet/Fars News Agency|Fars News Agency]]
 - [[generated/outlet/Fox News|Fox News]]
+- [[generated/outlet/Haaretz|Haaretz]]
 - [[generated/outlet/Iran International|Iran International]]
 - [[generated/outlet/IRNA|IRNA]]
 - [[generated/outlet/Mother Jones|Mother Jones]]
@@ -30,6 +31,7 @@ See also [[generated/_import-report|the last import report]].
 - [[generated/outlet/The Globe and Mail|The Globe and Mail]]
 - [[generated/outlet/The Grayzone|The Grayzone]]
 - [[generated/outlet/The New York Times|The New York Times]]
+- [[generated/outlet/The Times of Israel|The Times of Israel]]
 - [[generated/outlet/The Tyee|The Tyee]]
 - [[generated/outlet/The Wall Street Journal|The Wall Street Journal]]
 - [[generated/outlet/The Washington Post|The Washington Post]]
@@ -37,11 +39,12 @@ See also [[generated/_import-report|the last import report]].
 - [[generated/outlet/Toronto Sun|Toronto Sun]]
 - [[generated/outlet/Xinhua News Agency|Xinhua News Agency]]
 
-## state (6)
+## state (7)
 
 - [[generated/state/Canada|Canada]]
 - [[generated/state/China|China]]
 - [[generated/state/Iran|Iran]]
+- [[generated/state/Israel|Israel]]
 - [[generated/state/Russia|Russia]]
 - [[generated/state/Saudi Arabia|Saudi Arabia]]
 - [[generated/state/United States|United States]]
