@@ -61,6 +61,18 @@ def load_settings(path):
     return settings
 
 
+def env_recipients(environ=None):
+    """Extra recipients from the EMAIL_RECIPIENTS environment variable (a GitHub secret), separated by commas,
+    semicolons or whitespace. They are added to emails.yaml's list, so addresses can stay out of the repository."""
+    environ = os.environ if environ is None else environ
+    found = [a for a in re.split(r"[,;\s]+", environ.get("EMAIL_RECIPIENTS") or "") if a]
+    bad = [a for a in found if not ADDRESS.match(a)]
+    if bad:
+        raise EmailError("EMAIL_RECIPIENTS has entries that do not look like email addresses (check the secret): "
+                         + ", ".join(f"entry {i}" for i, a in enumerate(found, 1) if a in bad))
+    return [{"address": a, "name": ""} for a in found]
+
+
 def smtp_settings(environ=None):
     """SMTP login details from the environment; raises with exact instructions when something is missing."""
     environ = os.environ if environ is None else environ
@@ -409,11 +421,18 @@ def send_report(data_dir, settings_path, environ=None, day=None, to=None, dry_ru
     settings = load_settings(settings_path)
     if not settings["enabled"] and not to:
         return {"sent": 0, "skipped": f"emails are switched off in {settings_path} (enabled: false)"}
-    recipients = [{"address": to, "name": ""}] if to else settings["recipients"]
+    if to:
+        recipients = [{"address": to, "name": ""}]
+    else:
+        recipients, seen = [], set()
+        for r in settings["recipients"] + env_recipients(environ):
+            if r["address"].lower() not in seen:
+                seen.add(r["address"].lower())
+                recipients.append(r)
     if to and not ADDRESS.match(to):
         raise EmailError(f"{to!r} does not look like an email address.")
     if not recipients:
-        raise EmailError(f"No recipients in {settings_path}. Add at least one address under 'recipients'.")
+        raise EmailError(f"No recipients in {settings_path} or the EMAIL_RECIPIENTS secret. Add at least one address.")
 
     report = find_report(data_dir, day)
     results = json.loads(_read(report["json"])) if os.path.exists(report["json"]) else []

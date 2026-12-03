@@ -299,6 +299,24 @@ class SendReportTests(FilesCase):
         self.assertIn("switched off", summary["skipped"])
         self.assertEqual(self.send(to="me@example.com")[0]["sent"], 1)
 
+    def test_secret_recipients_are_added_without_duplicates(self):
+        env = dict(ENV, EMAIL_RECIPIENTS="c@example.com; B@example.com,\nd@example.com")
+        summary, log = self.send(environ=env)
+        self.assertEqual(summary["recipients"], ["a@example.com", "b@example.com", "c@example.com", "d@example.com"])
+        self.assertEqual(len([x for x in log if x[0] == "send"]), 4)
+
+    def test_secret_alone_is_enough_and_a_bad_entry_is_named_without_echoing_it(self):
+        self.settings("recipients: []")
+        self.assertEqual(self.send(environ=dict(ENV, EMAIL_RECIPIENTS="c@example.com"))[0]["sent"], 1)
+        with self.assertRaises(EmailError) as cm:
+            self.send(environ=dict(ENV, EMAIL_RECIPIENTS="c@example.com secret-typo"))
+        self.assertIn("entry 2", str(cm.exception))
+        self.assertNotIn("secret-typo", str(cm.exception))
+
+    def test_to_ignores_the_secret(self):
+        summary, _ = self.send(environ=dict(ENV, EMAIL_RECIPIENTS="c@example.com"), to="me@example.com")
+        self.assertEqual(summary["recipients"], ["me@example.com"])
+
     def test_no_recipients_is_an_error(self):
         self.settings("recipients: []")
         with self.assertRaises(EmailError) as cm:

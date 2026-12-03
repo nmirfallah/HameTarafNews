@@ -177,6 +177,10 @@ Cost: GitHub Actions minutes are free for this (a private repo has 2,000 a month
 
 ## Email the report
 
+**Keeping addresses out of the repository:** add a repository secret named `EMAIL_RECIPIENTS` holding addresses
+separated by commas, semicolons or spaces. The daily job adds them to the people listed in `emails.yaml`
+(duplicates are ignored), so `emails.yaml` can stay empty.
+
 After every daily run the workflow emails the report to the people listed in `emails.yaml`:
 
 ```yaml
@@ -426,6 +430,30 @@ Posts and individual accounts get no leaning.
 If you use ratings from AllSides, Media Bias/Fact Check or Ad Fontes, check each organisation's licence
 first, and enter them as your own ratings.
 
+## Browsing the knowledge base in Obsidian
+
+Open the `vault/` folder as an Obsidian vault. It has two parts, each with one writer, so git never conflicts:
+
+| Folder | Written by | What it is |
+|---|---|---|
+| `vault/generated/` | the pipeline (GitHub Actions) | One note per outlet, state and other entity, with its claims grouped by status, links in both directions, disputes, and a summary of what it was observed saying. Rebuilt every run: **do not edit**. |
+| `vault/inbox/` | you | `claims.md` is where you add sourced claims by hand. |
+
+Add a claim as one bullet in `vault/inbox/claims.md`, fields separated by ` | `:
+
+```
+- Iran International | funded_by | Saudi Arabia | reported | The Guardian | source=https://example.com/a | published=2018-10-31
+- Iran International | funded_by | Saudi Arabia | denied | Iran International | source=https://example.com/statement
+- entity | outlet | The Grayzone | country=US | alias=Grayzone
+```
+
+After you push, the **Sync Obsidian vault** workflow validates each line and imports it into `data/kb/claims.jsonl`
+(the daily run does the same). Lines it cannot import are listed in `generated/_import-report`, with the reason.
+Importing a line twice does nothing; deleting a line does not delete the claim (`python kb.py remove-claim <id>`).
+Run `git pull --rebase` before you push, because the pipeline commits to the same branch.
+You can run the same step on your machine with `python kb.py sync-obsidian`; `import-obsidian` and
+`export-obsidian` do each half alone. The JSONL files remain the source of truth, and the notes are a view of them.
+
 ## What you get
 
 ```
@@ -461,7 +489,7 @@ trendwatch/
   narratives.py             the "According to X..." summaries
   report.py, pipeline.py    report rendering (Markdown, HTML, email) and the daily flow
   emailer.py + send_report.py + emails.yaml   emailing the report to the people listed
-  kb/ and kb.py             the knowledge base (entities, claims, observations) and its command
+  kb/ and kb.py             the knowledge base (entities, claims, observations), its command and the Obsidian export/import
   prompts.py                every prompt in one place
   llm/                      model-independent AI layer and providers
   sources/                  one module per data source

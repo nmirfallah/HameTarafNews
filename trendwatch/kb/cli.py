@@ -4,6 +4,7 @@ import os
 import sys
 
 from ..config import build_config
+from . import obsidian
 from .index import KBIndex
 from .schema import DEFAULT_INCLUDE, ENTITY_TYPES, PREDICATES, STATUSES, KBError
 from .seed import seed_all
@@ -165,9 +166,37 @@ def cmd_seed(kb, ix, args):
     return f"Seeded: {summary['entities_added']} entities and {summary['claims_added']} claims added."
 
 
+def _vault(args):
+    return args.vault or os.path.join(os.path.dirname(os.path.abspath(args.data_dir)), "vault")
+
+
+def _import_text(summary):
+    text = f"Inbox: {summary['added']} imported, {summary['existing']} already known, {len(summary['errors'])} problem(s)."
+    for e in summary["errors"]:
+        text += f"\n  - {e['file']} line {e['line']}: {e['error']}"
+    return text
+
+
+def cmd_import_obsidian(kb, ix, args):
+    return _import_text(obsidian.import_inbox(kb, _vault(args)))
+
+
+def cmd_export_obsidian(kb, ix, args):
+    n = obsidian.export_vault(kb, _vault(args))
+    return f"Wrote {n} changed note(s) to {os.path.join(_vault(args), obsidian.GENERATED)}."
+
+
+def cmd_sync_obsidian(kb, ix, args):
+    """Import the inbox, then rebuild the generated notes (what the daily run does)."""
+    summary = obsidian.import_inbox(kb, _vault(args))
+    n = obsidian.export_vault(kb, _vault(args), summary)
+    return f"{_import_text(summary)}\nWrote {n} changed note(s)."
+
+
 def build_parser():
     ap = argparse.ArgumentParser(prog="kb.py", description="HameTarafNews knowledge base: who is connected to whom, with sources.")
     ap.add_argument("--data-dir", default="data", help="the data folder (default: data)")
+    ap.add_argument("--vault", help="the Obsidian vault folder (default: 'vault' next to the data folder)")
     sub = ap.add_subparsers(dest="command", required=True)
 
     def add(name, fn, help_):
@@ -176,6 +205,9 @@ def build_parser():
         return p
 
     add("seed", cmd_seed, "load the agency list, outlet leanings and config into the knowledge base (safe to repeat)")
+    add("import-obsidian", cmd_import_obsidian, "validate and import claims typed in vault/inbox/")
+    add("export-obsidian", cmd_export_obsidian, "rebuild the generated notes in vault/generated/")
+    add("sync-obsidian", cmd_sync_obsidian, "import the inbox, then rebuild the generated notes")
     add("stats", cmd_stats, "how much is stored")
     add("check", cmd_check, "validate the data (dangling links, bad statuses, ...)")
     add("disputed", cmd_disputed, "claims that have a denial next to them")

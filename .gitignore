@@ -3,3 +3,5 @@ __pycache__/
 .env
 data/email-preview.*
 data/kb/*.tmp
+vault/.obsidian/
+vault/**/.trash/

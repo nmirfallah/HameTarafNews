@@ -146,6 +146,30 @@ class DailyWorkflowTests(unittest.TestCase):
         self.assertEqual(upload["with"]["path"], "data/reports/*.html")
 
 
+class VaultSyncWorkflowTests(unittest.TestCase):
+    def setUp(self):
+        self.wf = load("vault-sync.yml")
+
+    def test_only_the_inbox_triggers_it_so_its_own_commit_cannot_loop(self):
+        on = self.wf[True] if True in self.wf else self.wf["on"]
+        self.assertEqual(on["push"]["paths"], ["vault/inbox/**"])
+
+    def test_it_shares_the_daily_reports_lock_and_may_push(self):
+        self.assertEqual(self.wf["concurrency"]["group"], "daily-report")
+        self.assertFalse(self.wf["concurrency"]["cancel-in-progress"])
+        self.assertEqual(self.wf["permissions"], {"contents": "write"})
+        commit = step(self.wf, "Commit results")["run"]
+        self.assertIn("git add data vault", commit)
+        self.assertLess(commit.index("git pull --rebase"), commit.index("git push"))
+
+    def test_the_daily_report_syncs_the_vault_before_committing(self):
+        daily = load("daily.yml")
+        names = [s.get("name", s.get("uses", "")) for s in steps(daily)]
+        self.assertLess(names.index("Run analysis"), names.index("Sync the Obsidian vault"))
+        self.assertLess(names.index("Sync the Obsidian vault"), names.index("Commit results"))
+        self.assertIn("git add data vault", step(daily, "Commit results")["run"])
+
+
 class TestsWorkflowTests(unittest.TestCase):
     def test_the_test_workflow_needs_no_secrets_and_runs_the_whole_suite(self):
         wf = load("tests.yml")

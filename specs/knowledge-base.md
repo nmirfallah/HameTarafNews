@@ -54,6 +54,14 @@ such as outlet -> owner company -> shareholder -> state -> other outlets tied to
 - The Iran International style of case (reported funding, a denial, allegations by interested parties) is supported by adding each as its own claim with
   `kb.py add-claim` and reading them together with `kb.py disputed`. No such claims are seeded because none have a verified source yet.
 
+## Obsidian (2026-12-03)
+- The vault `vault/` is a view of the JSONL, not a second store. `vault/generated/` is written only by CI/`kb.py`;
+  `vault/inbox/` is written only by the user. One writer per file means no merge conflicts.
+- Hand-curated claims are typed as pipe-separated bullets in `vault/inbox/claims.md`, validated by the same rules as
+  `kb.py add-claim`, stored with `added_by: obsidian`. Bad lines go to `generated/_import-report`, never lost silently.
+- Accounts with no claims get no note (they only carry observations); observations appear as a one-paragraph summary.
+- Workflows: the daily run and `vault-sync.yml` (triggered by pushes to `vault/inbox/**`) share one concurrency group.
+
 ## Decisions
 - Model it as a graph of entities and claims, whatever the engine.
 - Revised after comparing engines: claims live as JSONL files in the repo; DuckDB is the query layer, using
