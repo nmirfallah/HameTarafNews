@@ -15,6 +15,10 @@ tags:
 
 ## Claims pointing to it
 
+### self_described
+
+- [[generated/outlet/Iran International|Iran International]] covers this (said by Iran International) - Added at the project owner's request; an Iran-focused outlet. Add a source URL if wanted.
+
 ### reported
 
 - [[generated/outlet/Fars News Agency|Fars News Agency]] based_in this (said by HameTarafNews agency list)

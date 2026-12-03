@@ -1,10 +1,10 @@
 # Knowledge base
 
-34 of 1111 entities shown (850 claims in all). Generated; add claims in [[inbox/claims]].
+36 of 1111 entities shown (852 claims in all). Generated; add claims in [[inbox/claims]].
 
 See also [[generated/_import-report|the last import report]].
 
-## outlet (29)
+## outlet (30)
 
 - [[generated/outlet/Associated Press|Associated Press]]
 - [[generated/outlet/Axios|Axios]]
@@ -22,6 +22,7 @@ See also [[generated/_import-report|the last import report]].
 - [[generated/outlet/PBS NewsHour|PBS NewsHour]]
 - [[generated/outlet/Politico|Politico]]
 - [[generated/outlet/RT|RT]]
+- [[generated/outlet/Saudi Press Agency|Saudi Press Agency]]
 - [[generated/outlet/Tasnim News Agency|Tasnim News Agency]]
 - [[generated/outlet/TASS|TASS]]
 - [[generated/outlet/The Canadian Press|The Canadian Press]]
@@ -36,10 +37,11 @@ See also [[generated/_import-report|the last import report]].
 - [[generated/outlet/Toronto Sun|Toronto Sun]]
 - [[generated/outlet/Xinhua News Agency|Xinhua News Agency]]
 
-## state (5)
+## state (6)
 
 - [[generated/state/Canada|Canada]]
 - [[generated/state/China|China]]
 - [[generated/state/Iran|Iran]]
 - [[generated/state/Russia|Russia]]
+- [[generated/state/Saudi Arabia|Saudi Arabia]]
 - [[generated/state/United States|United States]]

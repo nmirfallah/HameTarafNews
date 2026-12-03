@@ -175,7 +175,7 @@ outlet_leanings:
 # these countries are left out unless a claim connects them. Your claims in vault/inbox/ always show.
 # The knowledge base itself still stores everything.
 obsidian:
-  focus: [Iran, United States, Canada, Russia, China]
+  focus: [Iran, United States, Canada, Russia, China, Israel]
   hops: 2
   outlets:
     Iran: [Tasnim News Agency, Fars News Agency, IRNA, Press TV, Hamshahri Online, Iran International,
