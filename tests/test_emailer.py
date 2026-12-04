@@ -73,9 +73,9 @@ class FilesCase(unittest.TestCase):
 
 
 class LoadSettingsTests(FilesCase):
-    def test_the_shipped_file_has_the_requested_recipient(self):
+    def test_the_shipped_file_keeps_no_addresses_because_the_repo_is_public(self):
         s = emailer.load_settings(os.path.join(helpers.ROOT, "emails.yaml"))
-        self.assertEqual([r["address"] for r in s["recipients"]], ["s.n.mirfallah@gmail.com"])
+        self.assertEqual(s["recipients"], [])          # addresses come from the EMAIL_RECIPIENTS secret
         self.assertTrue(s["enabled"])
         self.assertEqual(s["attach"], ["html"])
 

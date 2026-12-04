@@ -2,11 +2,10 @@
 #
 # Add one address per line under "recipients" (or use address/name for a display name).
 # Each person gets their own message, so recipients never see each other's addresses.
-# Keep this repository PRIVATE: these addresses are stored in it.
+# This repository is public, so do not put addresses here: set the EMAIL_RECIPIENTS secret instead.
 enabled: true                 # set to false to pause emails without touching the workflow
 
-recipients:
-  - s.n.mirfallah@gmail.com
+recipients: []                # addresses live in the EMAIL_RECIPIENTS GitHub secret (comma or newline separated), not here
   # - address: someone@example.com
   #   name: Someone Else
 
