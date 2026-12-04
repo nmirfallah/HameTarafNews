@@ -11,49 +11,49 @@
       "query": "tag:#country/iran",
       "color": {
         "a": 1,
-        "rgb": 15026253
+        "rgb": 6483238
       }
     },
     {
       "query": "tag:#country/united-states",
       "color": {
         "a": 1,
-        "rgb": 4088797
+        "rgb": 10354688
       }
     },
     {
       "query": "tag:#country/canada",
       "color": {
         "a": 1,
-        "rgb": 15025766
+        "rgb": 14961103
       }
     },
     {
       "query": "tag:#country/russia",
       "color": {
         "a": 1,
-        "rgb": 3187820
+        "rgb": 3069651
       }
     },
     {
       "query": "tag:#country/china",
       "color": {
         "a": 1,
-        "rgb": 16098596
+        "rgb": 150275
       }
     },
     {
       "query": "tag:#country/israel",
       "color": {
         "a": 1,
-        "rgb": 9326278
+        "rgb": 5639319
       }
     },
     {
       "query": "tag:#country/saudi-arabia",
       "color": {
         "a": 1,
-        "rgb": 1222036
+        "rgb": 10841874
       }
     }
   ],
