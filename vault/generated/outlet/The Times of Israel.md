@@ -6,7 +6,6 @@ based_in:
   - "[[generated/state/Israel|Israel]]"
 tags:
   - outlet
-  - country/iran
   - country/israel
 ---
 

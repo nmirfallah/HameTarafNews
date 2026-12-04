@@ -12,7 +12,6 @@ funded_by:
 tags:
   - outlet
   - country/iran
-  - country/israel
 ---
 
 # Iran International

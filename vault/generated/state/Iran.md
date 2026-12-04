@@ -7,7 +7,6 @@ aliases:
 tags:
   - state
   - country/iran
-  - country/israel
 ---
 
 # Iran

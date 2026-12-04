@@ -10,7 +10,7 @@ state_linked:
   - "[[generated/state/Saudi Arabia|Saudi Arabia]]"
 tags:
   - outlet
-  - country/iran
+  - country/saudi-arabia
 ---
 
 # Saudi Press Agency

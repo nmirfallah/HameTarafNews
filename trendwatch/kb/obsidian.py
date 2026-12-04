@@ -139,7 +139,7 @@ def focus_entities(kb, countries, outlets=(), hops=2):
             adjacent.setdefault(c["object"], set()).add(c["subject"])
         if c.get("added_by") == "obsidian":
             by_hand |= {c["subject"]} | ({c["object"]} if c.get("object_kind") == "entity" else set())
-    result = {}
+    result, nearest = {}, {}
     for country in countries:
         key = norm(country)
         keep = {e["id"] for e in kb.find_exact(country, "state")}
@@ -147,12 +147,20 @@ def focus_entities(kb, countries, outlets=(), hops=2):
         for group in outlets or ():
             for name in group.get(country) or ():
                 keep |= {e["id"] for e in kb.find_exact(name, "outlet")}
+        dist = {eid: 0 for eid in keep}
         frontier = set(keep)
-        for _ in range(max(0, int(hops))):
+        for step in range(1, max(0, int(hops)) + 1):
             frontier = {n for f in frontier for n in adjacent.get(f, ())} - keep
             keep |= frontier
-        for eid in keep:
-            result.setdefault(eid, []).append(country)
+            dist.update({eid: step for eid in frontier})
+        for eid, d in dist.items():
+            nearest.setdefault(eid, []).append((d, country))
+    # Obsidian colors a note by the first matching group, so a note tagged with several countries always takes the
+    # first one's color. Tag each note with only its closest countries (the country itself and its listed outlets
+    # are at distance 0), which gives Israel and Saudi Arabia their own color instead of Iran's.
+    for eid, found in nearest.items():
+        best = min(d for d, _ in found)
+        result[eid] = [c for d, c in found if d == best]
     for eid in by_hand:
         result.setdefault(eid, [])
     return result

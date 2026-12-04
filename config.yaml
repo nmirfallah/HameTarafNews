@@ -133,6 +133,15 @@ news_sites:
   - {name: "National Post", site: "nationalpost.com"}
   - {name: "The Tyee", site: "thetyee.ca"}
   - {name: "The Logic", site: "thelogic.co"}
+  # Israel, Russia, Saudi Arabia
+  - {name: "The Jerusalem Post", site: "jpost.com"}
+  - {name: "Israel Hayom", site: "israelhayom.com"}
+  - {name: "TASS", site: "tass.com"}
+  - {name: "The Moscow Times", site: "themoscowtimes.com"}
+  - {name: "Arab News", site: "arabnews.com"}
+  - {name: "Saudi Gazette", site: "saudigazette.com.sa"}
+  - {name: "Al Arabiya English", site: "english.alarabiya.net"}
+  - {name: "Asharq Al-Awsat", site: "english.aawsat.com"}
 
 # Groups the list forces. (The Grayzone and Iran state-linked groups replace the built-in lists, so every name is here.)
 outlet_groups:
@@ -175,7 +184,7 @@ outlet_leanings:
 # these countries are left out unless a claim connects them. Your claims in vault/inbox/ always show.
 # The knowledge base itself still stores everything.
 obsidian:
-  focus: [Iran, United States, Canada, Russia, China, Israel]
+  focus: [Iran, United States, Canada, Russia, China, Israel, Saudi Arabia]
   hops: 2
   # Based in the country. The daily run records each one as a reported `based_in` claim, which draws the edge.
   outlets:
@@ -184,12 +193,14 @@ obsidian:
                     Fox News, New York Post, The Daily Wire, Mother Jones, Axios, Politico, Associated Press, MSNBC]
     Canada: [CBC News, The Globe and Mail, Toronto Sun, Toronto Star, National Post, The Canadian Press, The Tyee,
              The Logic]
-    Russia: [RT, TASS]
+    Russia: [RT, TASS, The Moscow Times]
     China: [Xinhua News Agency]
-    Israel: [Haaretz, The Times of Israel]
+    Israel: [Haaretz, The Times of Israel, The Jerusalem Post, Israel Hayom]
+    Saudi Arabia: [Arab News, Saudi Gazette]
   # About the country but based elsewhere (recorded as a `covers` claim).
   covers:
     Iran: [Iran International, Radio Farda, Radio Zamaneh, IranWire, BBC Persian]
   # Shown and colored for the country, with no claim recorded (the link is a claim you add yourself).
   shown:
     Russia: [The Grayzone]
+    Saudi Arabia: [Al Arabiya English, Asharq Al-Awsat]

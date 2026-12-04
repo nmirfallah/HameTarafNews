@@ -4,8 +4,7 @@ type: state
 country: "Saudi Arabia"
 tags:
   - state
-  - country/iran
-  - country/israel
+  - country/saudi-arabia
 ---
 
 # Saudi Arabia
@@ -16,8 +15,10 @@ tags:
 
 ### reported
 
+- [[generated/outlet/Saudi Gazette|Saudi Gazette]] based_in this (said by HameTarafNews config (obsidian outlets)) - Taken from the outlet list in config.yaml; verify against a primary source.
 - [[generated/outlet/Saudi Press Agency|Saudi Press Agency]] based_in this (said by HameTarafNews agency list)
 - [[generated/outlet/Saudi Press Agency|Saudi Press Agency]] based_in this (said by HameTarafNews agency list)
+- [[generated/outlet/Arab News|Arab News]] based_in this (said by HameTarafNews config (obsidian outlets)) - Taken from the outlet list in config.yaml; verify against a primary source.
 - [[generated/outlet/Iran International|Iran International]] funded_by this (said by The Guardian) - Reported in 2018 as funded by a firm whose director has ties to Saudi Arabia's de facto ruler; owner Volant Media. This is Saudi-linked private funding as reported, not proof of state funding. Exact date and source URL still to be added.
 - [[generated/outlet/Saudi Press Agency|Saudi Press Agency]] state_linked this (said by HameTarafNews agency list) - Described as state-run, state-owned or state-affiliated in the agency list; the exact relation is not specified. Verify against a primary source.
 - [[generated/outlet/Saudi Press Agency|Saudi Press Agency]] state_linked this (said by HameTarafNews agency list) - Described as state-run, state-owned or state-affiliated in the agency list; the exact relation is not specified. Verify against a primary source.
