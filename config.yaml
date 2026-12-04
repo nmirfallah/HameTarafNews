@@ -139,7 +139,6 @@ news_sites:
   - {name: "TASS", site: "tass.com"}
   - {name: "The Moscow Times", site: "themoscowtimes.com"}
   - {name: "Arab News", site: "arabnews.com"}
-  - {name: "Saudi Gazette", site: "saudigazette.com.sa"}
   - {name: "Al Arabiya English", site: "english.alarabiya.net"}
   - {name: "Asharq Al-Awsat", site: "english.aawsat.com"}
 
@@ -184,7 +183,7 @@ outlet_leanings:
 # these countries are left out unless a claim connects them. Your claims in vault/inbox/ always show.
 # The knowledge base itself still stores everything.
 obsidian:
-  focus: [Iran, United States, Canada, Russia, China, Israel, Saudi Arabia]
+  focus: [Iran, United States, Canada, Russia, China, Israel, Saudi Arabia, Qatar]
   hops: 2
   # Based in the country. The daily run records each one as a reported `based_in` claim, which draws the edge.
   outlets:
@@ -196,7 +195,8 @@ obsidian:
     Russia: [RT, TASS, The Moscow Times]
     China: [Xinhua News Agency]
     Israel: [Haaretz, The Times of Israel, The Jerusalem Post, Israel Hayom]
-    Saudi Arabia: [Arab News, Saudi Gazette]
+    Saudi Arabia: [Arab News]
+    Qatar: [Al Jazeera]
   # About the country but based elsewhere (recorded as a `covers` claim).
   covers:
     Iran: [Iran International, Radio Farda, Radio Zamaneh, IranWire, BBC Persian]

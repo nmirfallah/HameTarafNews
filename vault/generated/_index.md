@@ -1,12 +1,13 @@
 # Knowledge base
 
-53 of 1138 entities shown (941 claims in all). Generated; add claims in [[inbox/claims]].
+56 of 1138 entities shown (942 claims in all). Generated; add claims in [[inbox/claims]].
 
 See also [[generated/_import-report|the last import report]].
 
-## outlet (46)
+## outlet (48)
 
 - [[generated/outlet/Al Arabiya English|Al Arabiya English]]
+- [[generated/outlet/Al Jazeera|Al Jazeera]]
 - [[generated/outlet/Arab News|Arab News]]
 - [[generated/outlet/ASHARQ AL-AWSAT English|ASHARQ AL-AWSAT English]]
 - [[generated/outlet/Associated Press|Associated Press]]
@@ -30,6 +31,7 @@ See also [[generated/_import-report|the last import report]].
 - [[generated/outlet/PBS NewsHour|PBS NewsHour]]
 - [[generated/outlet/Politico|Politico]]
 - [[generated/outlet/Press TV|Press TV]]
+- [[generated/outlet/Qatar News Agency|Qatar News Agency]]
 - [[generated/outlet/Radio Farda|Radio Farda]]
 - [[generated/outlet/Radio Zamaneh|Radio Zamaneh]]
 - [[generated/outlet/RT|RT]]
@@ -53,12 +55,13 @@ See also [[generated/_import-report|the last import report]].
 - [[generated/outlet/Toronto Sun|Toronto Sun]]
 - [[generated/outlet/Xinhua News Agency|Xinhua News Agency]]
 
-## state (7)
+## state (8)
 
 - [[generated/state/Canada|Canada]]
 - [[generated/state/China|China]]
 - [[generated/state/Iran|Iran]]
 - [[generated/state/Israel|Israel]]
+- [[generated/state/Qatar|Qatar]]
 - [[generated/state/Russia|Russia]]
 - [[generated/state/Saudi Arabia|Saudi Arabia]]
 - [[generated/state/United States|United States]]

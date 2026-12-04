@@ -1,3 +1,3 @@
 # Last inbox import
 
-1 new line(s) imported, 2 already known, 0 with problems.
+0 new line(s) imported, 4 already known, 0 with problems.

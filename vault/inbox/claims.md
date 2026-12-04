@@ -36,3 +36,4 @@ Disputes go side by side: add the report and the denial as two lines.
 - Iran International | funded_by | Israel | reported | me | note=Added by the maintainer; source not recorded in this repo.
 - Al Arabiya English | funded_by | Saudi Arabia | reported | me | note=Added by the maintainer; source not recorded in this repo.
 - Asharq Al-Awsat | funded_by | Saudi Arabia | reported | me | note=Added by the maintainer; source not recorded in this repo.
+- Al Jazeera | funded_by | Qatar | reported | me | note=Added by the maintainer; source not recorded in this repo.

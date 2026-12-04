@@ -55,9 +55,16 @@
         "a": 1,
         "rgb": 10841874
       }
+    },
+    {
+      "query": "tag:#country/qatar",
+      "color": {
+        "a": 1,
+        "rgb": 1954701
+      }
     }
   ],
-  "collapse-display": true,
+  "collapse-display": false,
   "showArrow": false,
   "textFadeMultiplier": 0,
   "nodeSizeMultiplier": 1,
