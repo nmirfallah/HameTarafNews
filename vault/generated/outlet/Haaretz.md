@@ -26,4 +26,4 @@ tags:
 
 ## Observed
 
-2 labelled items on 2 topic(s) over 2 day(s). Framings seen: Skeptical assessments of war outcomes (1), International legitimacy and diplomacy (1)
+3 labelled items on 3 topic(s) over 3 day(s). Framings seen: Skeptical assessments of war outcomes (1), International legitimacy and diplomacy (1), Career retrospectives and best-of rankings (1)

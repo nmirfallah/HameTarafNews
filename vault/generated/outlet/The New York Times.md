@@ -26,4 +26,4 @@ tags:
 
 ## Observed
 
-14 labelled items on 12 topic(s) over 2 day(s). Framings seen: none (4), Domestic politics and midterm fallout (2), Live results and vote tracking (1), Market-moves tape reporting (1), Record-breaking commercial and economic phenomenon (1), Personal affair and human interest (1), Straight casting announcement news (1), Skepticism and risk of failure (1)
+19 labelled items on 14 topic(s) over 3 day(s). Framings seen: none (7), Domestic politics and midterm fallout (3), Live results and vote tracking (1), Market-moves tape reporting (1), Record-breaking commercial and economic phenomenon (1), Personal affair and human interest (1), Straight casting announcement news (1), Skepticism and risk of failure (1)

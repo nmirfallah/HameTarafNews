@@ -22,4 +22,4 @@ tags:
 
 ## Observed
 
-4 labelled items on 4 topic(s) over 1 day(s). Framings seen: none (2), Crypto market impact and dispute (1), Investing legend and capitalism icon (1)
+6 labelled items on 4 topic(s) over 2 day(s). Framings seen: none (3), Crypto market impact and dispute (1), Investing legend and capitalism icon (1), Practical lessons for investors (1)

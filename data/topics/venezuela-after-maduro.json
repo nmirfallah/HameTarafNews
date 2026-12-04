@@ -1,0 +1,41 @@
+{
+  "topic": "Venezuela after Maduro",
+  "has_distinct_framings": true,
+  "framings": [
+    {
+      "id": "f1",
+      "label": "Triumphant homecoming of electoral winner",
+      "description": "Frames González's return as an emotional, celebratory event, with crowds greeting him and his 2024 election victory and exile highlighted."
+    },
+    {
+      "id": "f2",
+      "label": "Return as pressure on new leadership",
+      "description": "Treats the return as a test of Venezuela's post-Maduro authorities, focusing on calls for elections, his mandate, legal risk of arrest, and pardon promises."
+    },
+    {
+      "id": "f3",
+      "label": "Unmet demands on political prisoners",
+      "description": "Presents the transition through the lens of unresolved repression, with Venezuelans arguing that the U.S. and authorities are not doing enough to free detainees."
+    },
+    {
+      "id": "f4",
+      "label": "US-Venezuela security and energy ties",
+      "description": "Covers the post-Maduro period through practical deals, including a military agreement with the U.S. and incoming oil and gas investment."
+    },
+    {
+      "id": "f5",
+      "label": "Analytical assessment of uneven transition",
+      "description": "Offers policy and analytic overviews describing the transition as uneven, with continuing conflict after intervention and U.S. policy questions for Congress."
+    }
+  ],
+  "created": "2026-12-04",
+  "history": [
+    {
+      "date": "2026-12-04",
+      "verdict": "weak",
+      "kappa": 0.63,
+      "n_items": 160,
+      "n_framed": 26
+    }
+  ]
+}

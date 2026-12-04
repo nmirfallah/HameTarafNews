@@ -26,4 +26,4 @@ tags:
 
 ## Observed
 
-3 labelled items on 2 topic(s) over 2 day(s). Framings seen: none (2), Personal remembrance and local roots (1)
+5 labelled items on 3 topic(s) over 3 day(s). Framings seen: none (2), Personal remembrance and local roots (1), Political and congressional fallout (1), Vague or softened official terminology (1)

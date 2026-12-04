@@ -30,9 +30,9 @@
       },
       "iran-war": {
         "counts": {
-          "f1": 29,
-          "none": 1,
-          "f2": 1
+          "f1": 33,
+          "none": 2,
+          "f2": 2
         },
         "seen": [
           "cff0cbf07138",
@@ -65,7 +65,13 @@
           "e175dd9ebc05",
           "b46807b2114f",
           "b969aeb3967c",
-          "c45de2ccf640"
+          "c45de2ccf640",
+          "e607b9dda93e",
+          "7b3624667dd2",
+          "49bcecd812e7",
+          "136fb9661858",
+          "62367f981c5d",
+          "36480a8763a4"
         ],
         "evidence": [
           {
@@ -167,9 +173,9 @@
       },
       "iran-war": {
         "counts": {
-          "f1": 12,
+          "f1": 14,
           "f2": 1,
-          "none": 5,
+          "none": 6,
           "f3": 2
         },
         "seen": [
@@ -192,7 +198,10 @@
           "db578f943cdc",
           "d84d50057866",
           "840bb2823669",
-          "43a78922393a"
+          "43a78922393a",
+          "77435af0ccfc",
+          "2577b9e9cc29",
+          "c8821bc16a81"
         ],
         "evidence": [
           {
@@ -330,6 +339,21 @@
             "framing": "f4",
             "quote": "The largest stock market flotation in history opens a new stage",
             "url": "https://mastodon.social/@elfolio/117644507476863588"
+          }
+        ]
+      },
+      "warren-buffett-dies": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "941e7dd62f9c"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "The man who turned a textile company into an empire",
+            "url": "https://mastodon.social/@elfolio/117715544325479796"
           }
         ]
       }
@@ -578,10 +602,12 @@
       },
       "iran-war": {
         "counts": {
-          "f1": 1
+          "f1": 1,
+          "none": 1
         },
         "seen": [
-          "21e873a3ce5e"
+          "21e873a3ce5e",
+          "7c46598d77a0"
         ],
         "evidence": [
           {
@@ -654,6 +680,21 @@
             "framing": "f1",
             "quote": "Nvidia-koersval na opstappen Huang overschaduwt gigantische Anthropic-beursgang",
             "url": "https://mastodon.social/@desnips/117624502452149415"
+          }
+        ]
+      },
+      "sarov-nuclear-center-blast": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "257dc2df6611"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Five dead in fire at Russian nuclear weapons centre Sarov, no radiation danger",
+            "url": "https://mastodon.social/@desnips/117727951895811524"
           }
         ]
       }
@@ -1271,12 +1312,20 @@
       },
       "nvidia-investigates-jensen-huang": {
         "counts": {
-          "none": 1
+          "none": 1,
+          "f3": 1
         },
         "seen": [
-          "de20661453fa"
+          "de20661453fa",
+          "86c49abb190e"
         ],
-        "evidence": []
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "rare bipartisan unity and fury – this may only be the beginning of congressional action",
+            "url": "https://rssfeed.media/@guardianfeeds/117728320133812693"
+          }
+        ]
       },
       "robert-pattinson-and-next-james-bond": {
         "counts": {
@@ -1290,12 +1339,13 @@
       },
       "michael-caine-coverage": {
         "counts": {
-          "f2": 1,
+          "f2": 2,
           "f3": 1
         },
         "seen": [
           "a3bfdfb537d6",
-          "bfbd4d9f6a89"
+          "bfbd4d9f6a89",
+          "6fcb3009e3b3"
         ],
         "evidence": [
           {
@@ -1307,6 +1357,11 @@
             "framing": "f3",
             "quote": "Guardian writers' 18 favourite Michael Caine performances",
             "url": "https://rssfeed.media/@guardianfeeds/117720888473743132"
+          },
+          {
+            "framing": "f2",
+            "quote": "Co-stars and directors share their memories of working with a master",
+            "url": "https://rssfeed.media/@guardianfeeds/117726393436727455"
           }
         ]
       }
@@ -1394,12 +1449,13 @@
       },
       "ice-enforcement-controversies": {
         "counts": {
-          "f2": 3
+          "f2": 4
         },
         "seen": [
           "19a39a79a304",
           "4a6186856e96",
-          "2dcac24fdb74"
+          "2dcac24fdb74",
+          "769805c5d332"
         ],
         "evidence": [
           {
@@ -1416,6 +1472,11 @@
             "framing": "f2",
             "quote": "inadequate food/med care, torture, death, violent mass deportation machine",
             "url": "https://toad.social/@KimPerales/117724620167273789"
+          },
+          {
+            "framing": "f2",
+            "quote": "ICE is a for-profit scheme, bilking taxpayers to monetize racist propaganda",
+            "url": "https://toad.social/@KimPerales/117728589492925970"
           }
         ]
       },
@@ -1927,6 +1988,21 @@
             "url": "https://mstdn.social/@MaryAustinBooks/117572070297298377"
           }
         ]
+      },
+      "ice-enforcement-controversies": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "698636a0d1d5"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "What they are routinely doing is already forbidden by existing laws and guidelines",
+            "url": "https://mstdn.social/@MaryAustinBooks/117728789875584935"
+          }
+        ]
       }
     }
   },
@@ -2011,7 +2087,8 @@
       "iran-war": {
         "counts": {
           "none": 1,
-          "f3": 13
+          "f3": 18,
+          "f5": 1
         },
         "seen": [
           "6254abeeaa7e",
@@ -2027,7 +2104,13 @@
           "cecc33b7bf3c",
           "654c8a7dfc16",
           "71a6ad51b543",
-          "de3160c9ebff"
+          "de3160c9ebff",
+          "48a1944211d3",
+          "5e5a7f86fc68",
+          "62bed66915ea",
+          "9181de3f92c8",
+          "5f1023e8965b",
+          "96b966d7ba0c"
         ],
         "evidence": [
           {
@@ -2129,10 +2212,12 @@
       },
       "michael-caine-coverage": {
         "counts": {
-          "f3": 1
+          "f3": 1,
+          "none": 1
         },
         "seen": [
-          "489384c19704"
+          "489384c19704",
+          "d7cea1c7816c"
         ],
         "evidence": [
           {
@@ -2324,6 +2409,21 @@
             "framing": "f1",
             "quote": "l'Oracolo di Omaha che ridefinì la finanza mondiale",
             "url": "https://mastodon.ozioso.online/@ItalianNews/117713771701594472"
+          }
+        ]
+      },
+      "sarov-nuclear-center-blast": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "288d07335d86"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Emergency situation at the Sarov nuclear center",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117727388321291522"
           }
         ]
       }
@@ -2578,16 +2678,23 @@
       },
       "iran-war": {
         "counts": {
-          "f3": 1
+          "f3": 1,
+          "f2": 1
         },
         "seen": [
-          "031f14b48f66"
+          "031f14b48f66",
+          "5e5a10f3f9da"
         ],
         "evidence": [
           {
             "framing": "f3",
             "quote": "After President Trump's midterm election losses",
             "url": "https://mastodon.social/@top_news/117618151370140080"
+          },
+          {
+            "framing": "f2",
+            "quote": "Iran insists on peaceful resolution to end war",
+            "url": "https://mastodon.social/@top_news/117728424928421913"
           }
         ]
       },
@@ -2608,12 +2715,14 @@
       },
       "warren-buffett-dies": {
         "counts": {
-          "f3": 3
+          "f3": 3,
+          "f4": 1
         },
         "seen": [
           "662fb3b2067b",
           "8a057f27f5a6",
-          "d7766a23d157"
+          "d7766a23d157",
+          "50cbb0f014a4"
         ],
         "evidence": [
           {
@@ -2630,8 +2739,59 @@
             "framing": "f3",
             "quote": "From Omaha to ukuleles: What set billionaire Buffett apart",
             "url": "https://mastodon.social/@top_news/117714889785576326"
+          },
+          {
+            "framing": "f4",
+            "quote": "What will happen to Warren Buffett's $158 billion fortune?",
+            "url": "https://mastodon.social/@top_news/117723109604372816"
           }
         ]
+      },
+      "sarov-nuclear-center-blast": {
+        "counts": {
+          "f3": 1,
+          "f2": 1
+        },
+        "seen": [
+          "b9e38827647c",
+          "20177f89fb88"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Inside Russia's secret nuclear city scorched by deadly blaze",
+            "url": "https://mastodon.social/@top_news/117728015780772608"
+          },
+          {
+            "framing": "f2",
+            "quote": "accidental gunpowder detonation at nuclear research facility caused fire",
+            "url": "https://mastodon.social/@top_news/117727879502810119"
+          }
+        ]
+      },
+      "michael-caine-coverage": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "9a8afb6b8d88"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "readers tributes to Michael Caine",
+            "url": "https://mastodon.social/@top_news/117723336852070397"
+          }
+        ]
+      },
+      "venezuela-after-maduro": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "301bf6dc102c"
+        ],
+        "evidence": []
       }
     }
   },
@@ -3547,6 +3707,21 @@
           "645d08474344"
         ],
         "evidence": []
+      },
+      "warren-buffett-dies": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "6bf7f3d472f1"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "after turning Berkshire Hathaway into a global investment giant",
+            "url": "https://mastodon.social/@akerix/117715908700215002"
+          }
+        ]
       }
     }
   },
@@ -3600,13 +3775,15 @@
           "f3": 1,
           "f2": 1,
           "f1": 1,
-          "none": 1
+          "none": 1,
+          "f5": 1
         },
         "seen": [
           "9c36f13d8314",
           "22eb23be9199",
           "fbcddb5101d5",
-          "8d5010b49730"
+          "8d5010b49730",
+          "ed8a76c54af4"
         ],
         "evidence": [
           {
@@ -3623,6 +3800,11 @@
             "framing": "f1",
             "quote": "US military returns to 2 aircraft carriers",
             "url": "https://www.urbanmind.net/display/f7dd981d-6cf1e067-780722a77e18f36f"
+          },
+          {
+            "framing": "f5",
+            "quote": "survivors' accounts contradict Army's finding that it made 'every effort'",
+            "url": "https://www.urbanmind.net/display/f7dd981d-15b2ffcc-dc6723ef332fb78b"
           }
         ]
       }
@@ -3845,6 +4027,15 @@
             "url": "https://news.ycombinator.com/item?id=48429521"
           }
         ]
+      },
+      "venezuela-after-maduro": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "fc3e5cfe24c0"
+        ],
+        "evidence": []
       }
     }
   },
@@ -4439,6 +4630,21 @@
             "url": "https://mastodon.social/@touaregtweet/117577247017089261"
           }
         ]
+      },
+      "michael-caine-coverage": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "1f0e1b2617a1"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "overcome a rather British obstacle: the class system",
+            "url": "https://mastodon.social/@touaregtweet/117727340314786102"
+          }
+        ]
       }
     }
   },
@@ -4545,6 +4751,21 @@
             "url": "https://journa.host/@africa/117721096617036925"
           }
         ]
+      },
+      "venezuela-after-maduro": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "def4d6c6e64e"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Crowds welcome Edmundo González home after two years in exile",
+            "url": "https://journa.host/@africa/117727625955484201"
+          }
+        ]
       }
     }
   },
@@ -4612,7 +4833,7 @@
     "topics": {
       "ice-enforcement-controversies": {
         "counts": {
-          "none": 33
+          "none": 57
         },
         "seen": [
           "e0fe65cf22ca",
@@ -4647,7 +4868,31 @@
           "122eccb8dd9c",
           "354cfcd37012",
           "5527c9102ce0",
-          "052f0ff172fc"
+          "052f0ff172fc",
+          "a548393b7100",
+          "fb096ffbb9a8",
+          "3b1f99f3999f",
+          "05016a3815f1",
+          "85a7b31acdbc",
+          "788c729d2eb9",
+          "3dd08130f2b0",
+          "56185ec787c2",
+          "fec86ac377f6",
+          "bd97243a3c03",
+          "ef45ee66e409",
+          "539e38a9bb55",
+          "68cf3404121c",
+          "193e9519e760",
+          "c91568041e26",
+          "4743395d0a08",
+          "9f4336807dba",
+          "d6037764e04e",
+          "531a1e8c4ceb",
+          "c97eefe7dff3",
+          "f61747d719b0",
+          "f606f975e322",
+          "d5a3fc573b4e",
+          "1b1513db19b9"
         ],
         "evidence": []
       }
@@ -4760,6 +5005,16 @@
             "url": "https://fed.brid.gy/r/https://lapatilla.com/2026/11/07/director-ejecutivo-de-la-ufc-rechazo-ser-el-nuevo-portavoz-de-trump-segun-cnn/"
           }
         ]
+      },
+      "venezuela-after-maduro": {
+        "counts": {
+          "none": 2
+        },
+        "seen": [
+          "3555b9cf40c9",
+          "362819761b71"
+        ],
+        "evidence": []
       }
     }
   },
@@ -4833,12 +5088,13 @@
     "topics": {
       "iran-war": {
         "counts": {
-          "none": 3
+          "none": 4
         },
         "seen": [
           "ac55d54a8598",
           "629eb739d4a0",
-          "cd4db76b6bb4"
+          "cd4db76b6bb4",
+          "59075399927b"
         ],
         "evidence": []
       }
@@ -4849,8 +5105,9 @@
       "iran-war": {
         "counts": {
           "f1": 4,
-          "f5": 2,
-          "none": 1
+          "f5": 3,
+          "none": 1,
+          "f3": 1
         },
         "seen": [
           "f921d19ae90e",
@@ -4859,7 +5116,9 @@
           "1a974d1cb177",
           "3bae5ffcf8b4",
           "7bbf52fcc58a",
-          "75bf4502cd4d"
+          "75bf4502cd4d",
+          "6ca07c1984fb",
+          "81812d0f8db9"
         ],
         "evidence": [
           {
@@ -4895,15 +5154,20 @@
     "topics": {
       "iran-war": {
         "counts": {
-          "f3": 4,
-          "f5": 1
+          "f3": 6,
+          "f5": 2,
+          "f2": 1
         },
         "seen": [
           "87a6bb1e5b05",
           "c6501cecea86",
           "fb99a4759567",
           "992f59e30843",
-          "97cc79dbf490"
+          "97cc79dbf490",
+          "0f3fd3a24cf7",
+          "f75e476e95f8",
+          "f73b122aaa9b",
+          "1b934148a0e9"
         ],
         "evidence": [
           {
@@ -5033,12 +5297,13 @@
       "iran-war": {
         "counts": {
           "none": 1,
-          "f1": 2
+          "f1": 3
         },
         "seen": [
           "7868abce7d14",
           "22102f3b449d",
-          "155193c7f1cf"
+          "155193c7f1cf",
+          "540f3ebced14"
         ],
         "evidence": [
           {
@@ -5050,6 +5315,11 @@
             "framing": "f1",
             "quote": "U.S. jets struck Qeshm Island after a tanker was hit in Hormuz",
             "url": "https://mastodon.social/@agilefactor/117649881825520322"
+          },
+          {
+            "framing": "f1",
+            "quote": "U.S. aircraft disabled the blockade-runner Pacific Archer",
+            "url": "https://mastodon.social/@agilefactor/117729140583067885"
           }
         ]
       },
@@ -5238,6 +5508,15 @@
             "url": "https://halo.nu/@theguardian_world_news/117572990165083896"
           }
         ]
+      },
+      "venezuela-after-maduro": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "abbcbf04a064"
+        ],
+        "evidence": []
       }
     }
   },
@@ -5431,6 +5710,21 @@
             "framing": "f5",
             "quote": "Hegseth Escapes Impeachment Vets Deserve Better",
             "url": "https://mstdn.social/@Bongolian/117599176030360041"
+          }
+        ]
+      },
+      "ice-enforcement-controversies": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "22e402d2ff2a"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "So horribly illegal: ICE is using a powerful new tactic",
+            "url": "https://mstdn.social/@Bongolian/117728735029666475"
           }
         ]
       }
@@ -5819,6 +6113,21 @@
             "framing": "f3",
             "quote": "Thank you.",
             "url": "https://mastodon.social/@mjhall/117597758792130618"
+          }
+        ]
+      },
+      "ice-enforcement-controversies": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "787618a2e902"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "bald-faced lies from DHS in the case of MarimarMartinez",
+            "url": "https://mastodon.social/@mjhall/117729054338967238"
           }
         ]
       }
@@ -7475,6 +7784,24 @@
             "url": "https://mastodon.cl/@biobiochile/117624946217603299"
           }
         ]
+      },
+      "sarov-nuclear-center-blast": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "b833608500fb"
+        ],
+        "evidence": []
+      },
+      "venezuela-after-maduro": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "0f85eb278422"
+        ],
+        "evidence": []
       }
     }
   },
@@ -7510,16 +7837,22 @@
       },
       "post-quantum-encryption-warning": {
         "counts": {
-          "f5": 1
+          "f5": 2
         },
         "seen": [
-          "c790142bcb2f"
+          "c790142bcb2f",
+          "4cb059a5c723"
         ],
         "evidence": [
           {
             "framing": "f5",
             "quote": "C2SP's v1.0.1 specification maps ML-DSA-44, ML-DSA-65 and ML-DSA-87",
             "url": "https://manganiello.tech/@nemo/117722330412200539"
+          },
+          {
+            "framing": "f5",
+            "quote": "aiming to secure every product and internal system by 2027",
+            "url": "https://manganiello.tech/@nemo/117727262428136081"
           }
         ]
       }
@@ -7783,11 +8116,13 @@
       "michael-caine-coverage": {
         "counts": {
           "f5": 1,
-          "f2": 1
+          "f2": 1,
+          "f3": 1
         },
         "seen": [
           "e6e17e59c59b",
-          "fa5920ee7629"
+          "fa5920ee7629",
+          "00ecab828412"
         ],
         "evidence": [
           {
@@ -7799,6 +8134,11 @@
             "framing": "f2",
             "quote": "Vin Diesel Remembers Close Friend Michael Caine in Emotional Tribute",
             "url": "https://mastodon.social/@hollywoodreporter/117723288313878019"
+          },
+          {
+            "framing": "f3",
+            "quote": "Michael Caine's Top 12 Performances",
+            "url": "https://mastodon.social/@hollywoodreporter/117724919384699904"
           }
         ]
       }
@@ -8255,6 +8595,21 @@
             "url": "https://mastodon.scot/@AGT/117644675694901091"
           }
         ]
+      },
+      "sarov-nuclear-center-blast": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "0c53103d2951"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "Russian speak for A severe threat to people or the environment",
+            "url": "https://mastodon.scot/@AGT/117727821209423189"
+          }
+        ]
       }
     }
   },
@@ -8286,16 +8641,38 @@
       },
       "warren-buffett-dies": {
         "counts": {
-          "f2": 1
+          "f2": 1,
+          "f1": 1
         },
         "seen": [
-          "52e9b246ec65"
+          "52e9b246ec65",
+          "db7059c1368c"
         ],
         "evidence": [
           {
             "framing": "f2",
             "quote": "What investors can learn from Warren Buffett",
             "url": "https://friendicadev.sekretaerbaer.de/display/faccf368-e443fd86-d6d995f801c44540"
+          },
+          {
+            "framing": "f1",
+            "quote": "His nickname 'Oracle of Omaha' reflected his legendary reputation",
+            "url": "https://friendicadev.sekretaerbaer.de/display/faccf368-ff833370-ddd8eb055fef9434"
+          }
+        ]
+      },
+      "venezuela-after-maduro": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "2486d2d4fc8f"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Several countries saw him as the winner of 2024",
+            "url": "https://friendicadev.sekretaerbaer.de/display/faccf368-e714daee-462e6df022819298"
           }
         ]
       }
@@ -8741,6 +9118,31 @@
             "framing": "f4",
             "quote": "requires his three children to agree on every decision",
             "url": "https://mastodon.social/@newisty/117721543735003199"
+          }
+        ]
+      },
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "none": 2
+        },
+        "seen": [
+          "019fcc2fac8a",
+          "c116214b3e60"
+        ],
+        "evidence": []
+      },
+      "post-quantum-encryption-warning": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "013b8ed8fd74"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "StarkWare plans a January testnet for a new base chain",
+            "url": "https://mastodon.social/@newisty/117728527619610239"
           }
         ]
       }
@@ -9921,6 +10323,21 @@
           "a4c1c38accb5"
         ],
         "evidence": []
+      },
+      "iran-war": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "3eb28c186280"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Eisenkot Must Act Before Netanyahu Turns to War",
+            "url": "https://troet.cafe/@Soweitsogut/117728972820049163"
+          }
+        ]
       }
     }
   },
@@ -10811,16 +11228,23 @@
     "topics": {
       "nvidia-investigates-jensen-huang": {
         "counts": {
-          "f1": 1
+          "f1": 1,
+          "f2": 1
         },
         "seen": [
-          "0faa005b1bec"
+          "0faa005b1bec",
+          "d143bc7eee76"
         ],
         "evidence": [
           {
             "framing": "f1",
             "quote": "Corporate governance is not shareholder democracy",
             "url": "https://news.ycombinator.com/item?id=50614770"
+          },
+          {
+            "framing": "f2",
+            "quote": "She and her husband are suspected of having ties to Chinese state intelligence",
+            "url": "https://news.ycombinator.com/item?id=50623000"
           }
         ]
       }
@@ -11059,16 +11483,23 @@
     "topics": {
       "post-quantum-encryption-warning": {
         "counts": {
-          "f1": 1
+          "f1": 1,
+          "f5": 1
         },
         "seen": [
-          "f89c0ed825fe"
+          "f89c0ed825fe",
+          "2d53937cdcea"
         ],
         "evidence": [
           {
             "framing": "f1",
             "quote": "accelerate post-quantum migration immediately, after frontier AI labs",
             "url": "https://infosec.exchange/@cloud/117722304027516397"
+          },
+          {
+            "framing": "f5",
+            "quote": "Chrome will stop trusting certificate chains whose CA key uses ECDSA P-256",
+            "url": "https://infosec.exchange/@cloud/117729023900107458"
           }
         ]
       }
@@ -11237,6 +11668,21 @@
             "url": "https://mastodon.social/@koshivoicenews/117714477670257661"
           }
         ]
+      },
+      "warren-buffett-dies": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "9d3b2d3756ea"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "2011 में बेंगलुरु में 80 साल के बफे ने मजाक में कहा था",
+            "url": "https://mastodon.social/@koshivoicenews/117725862568996995"
+          }
+        ]
       }
     }
   },
@@ -11365,10 +11811,11 @@
     "topics": {
       "michael-caine-coverage": {
         "counts": {
-          "none": 1
+          "none": 2
         },
         "seen": [
-          "807e648034cd"
+          "807e648034cd",
+          "cbd4e6fa8db2"
         ],
         "evidence": []
       }
@@ -11480,16 +11927,22 @@
     "topics": {
       "michael-caine-coverage": {
         "counts": {
-          "f2": 1
+          "f2": 2
         },
         "seen": [
-          "0d66dbb79a33"
+          "0d66dbb79a33",
+          "2a875aaa48ce"
         ],
         "evidence": [
           {
             "framing": "f2",
             "quote": "Vin Diesel bids farewell to his friend Michael Caine",
             "url": "https://mastodon.social/@people_news_ch/117722408697197552"
+          },
+          {
+            "framing": "f2",
+            "quote": "recall shoots they did together",
+            "url": "https://mastodon.social/@people_news_ch/117728163030784034"
           }
         ]
       }
@@ -11844,10 +12297,11 @@
     "topics": {
       "warren-buffett-dies": {
         "counts": {
-          "none": 1
+          "none": 2
         },
         "seen": [
-          "21daa41806a0"
+          "21daa41806a0",
+          "6a2b840c227b"
         ],
         "evidence": []
       }
@@ -12210,6 +12664,1436 @@
           "292bfa76aef6"
         ],
         "evidence": []
+      }
+    }
+  },
+  "mastodon:tagesschau@ard.social": {
+    "topics": {
+      "warren-buffett-dies": {
+        "counts": {
+          "f2": 1,
+          "f1": 1
+        },
+        "seen": [
+          "a8f3660cb78f",
+          "ae81eae3f630"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "What investors can learn from Warren Buffett.",
+            "url": "https://ard.social/@tagesschau/117718045335731038"
+          },
+          {
+            "framing": "f1",
+            "quote": "His nickname 'Oracle of Omaha' reflected his legendary reputation",
+            "url": "https://ard.social/@tagesschau/117715371465614767"
+          }
+        ]
+      },
+      "venezuela-after-maduro": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "1999d1a552a3"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:mago@climatejustice.social": {
+    "topics": {
+      "warren-buffett-dies": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "d13bab90e949"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "If it had really mattered to him, he would not have been a billionaire",
+            "url": "https://climatejustice.social/@mago/117722510337648997"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:YesterdaysWiki": {
+    "topics": {
+      "warren-buffett-dies": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "8363f6ba9816"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:Jointherich": {
+    "topics": {
+      "warren-buffett-dies": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "4b2b3ffebb09"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "Warren Buffett's kids get less than 1% of his $150B fortune",
+            "url": "https://mastodon.social/@Jointherich/117724819856175033"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:finanu.de@finanu.de": {
+    "topics": {
+      "warren-buffett-dies": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "d9f5259831f7"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "was junge Anleger vom Vermächtnis des Warren Buffett lernen können",
+            "url": "https://finanu.de/2026/12/02/das-orakel-von-omaha-ist-verstummt-was-junge-anleger-vom-vermachtnis-des-warren-buffett-lernen-konnen/"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:startupmac": {
+    "topics": {
+      "warren-buffett-dies": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "82a8c0fcf60a"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "The business world has lost one of its greatest legends",
+            "url": "https://mastodon.social/@startupmac/117715467025815778"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:theguardian_us_opinion@halo.nu": {
+    "topics": {
+      "warren-buffett-dies": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "21126876dda0"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "He had a sense of shame",
+            "url": "https://halo.nu/@theguardian_us_opinion/117727738636243893"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:Trade@epsilon.social": {
+    "topics": {
+      "warren-buffett-dies": {
+        "counts": {
+          "f2": 1,
+          "f1": 1
+        },
+        "seen": [
+          "fa06f686d380",
+          "c5448b8e7792"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "distilled institutional capital allocation into clear rules for ordinary savers",
+            "url": "https://epsilon.social/@Trade/117723238678835083"
+          },
+          {
+            "framing": "f1",
+            "quote": "one of the most consequential chapters in the history of modern capitalism",
+            "url": "https://epsilon.social/@Trade/117723192420128540"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:hadon": {
+    "topics": {
+      "warren-buffett-dies": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "7f7e45e71c5f"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "Buffett leaves fortune to charity",
+            "url": "https://mastodon.social/@hadon/117722485017625882"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:ENTERCO": {
+    "topics": {
+      "warren-buffett-dies": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "068f36fa5c85"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Wall Street pierde a su maestro",
+            "url": "https://mastodon.social/@ENTERCO/117716889988081826"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:sktecharena": {
+    "topics": {
+      "warren-buffett-dies": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "0a560953ea76"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:ippocrate_linuxaro": {
+    "topics": {
+      "warren-buffett-dies": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "29c9092d5625"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "They're watching over us now, laughing at our mistakes",
+            "url": "https://mastodon.social/@ippocrate_linuxaro/117715425748492370"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:jodrellblank": {
+    "topics": {
+      "warren-buffett-dies": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "466079d21702"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Investing? That must be easy, a few videos will educate me",
+            "url": "https://news.ycombinator.com/item?id=50730679"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:killer_rabbit90": {
+    "topics": {
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "f5f1346cbc07"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "The Day Republicans Fell Out of Line",
+            "url": "https://mastodon.social/@killer_rabbit90/117728379697425333"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:alt50501@hear-me.social": {
+    "topics": {
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "ea39d169943a"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "why reps from both parties are pouncing on the NVIDIA CEO",
+            "url": "https://hear-me.social/@alt50501/117728324356760394"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:prospect.org@web.brid.gy": {
+    "topics": {
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "b09a7638f329"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "Masterminded the AI Bubble",
+            "url": "https://prospect.org/2026/12/04/how-biggest-financial-crisis-bond-villain-masterminded-ai-bubble/"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:whyenot": {
+    "topics": {
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "6145e493732f"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "She has been with Jensen Huang all of her adult life",
+            "url": "https://news.ycombinator.com/item?id=50762187"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:ordu": {
+    "topics": {
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "dab3648fc6fa"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Building a company and running a company are different tasks",
+            "url": "https://news.ycombinator.com/item?id=50760010"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:BLKNSLVR": {
+    "topics": {
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "6dd960e156d7"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Nvidia board says there was no influence from the President",
+            "url": "https://news.ycombinator.com/item?id=50759868"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:LZ_Khan": {
+    "topics": {
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "11db91f37c6f"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "where the senators were actually competent, they could have formed a questioning strategy",
+            "url": "https://news.ycombinator.com/item?id=50758650"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:sethmlarson": {
+    "topics": {
+      "post-quantum-encryption-warning": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "4f0d624b6356"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "How to find SSH/PGP keys on your system that use 256-bit elliptic curves",
+            "url": "https://mastodon.social/@sethmlarson/117728928855503957"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:inmarvinwetrust@poliversity.it": {
+    "topics": {
+      "post-quantum-encryption-warning": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "a671f5206bd1"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "let's open the inventory: which algorithms do we use, where, and who can replace them?",
+            "url": "https://poliversity.it/@inmarvinwetrust/117728957508828134"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:crecente@games.ngo": {
+    "topics": {
+      "post-quantum-encryption-warning": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "fe6436db0630"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:edodusi@hachyderm.io": {
+    "topics": {
+      "post-quantum-encryption-warning": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "24b735afebde"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "Maybe, but don't panic. Those who know more say",
+            "url": "https://hachyderm.io/@edodusi/117727989302022225"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:ManiG_Dev": {
+    "topics": {
+      "post-quantum-encryption-warning": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "58e044557c7c"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "What is hype, what is real, and the NIST and NSA deadlines",
+            "url": "https://mastodon.social/@ManiG_Dev/117727651241703145"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:CosicBe": {
+    "topics": {
+      "post-quantum-encryption-warning": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "05db43de5275"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "There is a problem, but there are also already a number of solutions in the works",
+            "url": "https://mastodon.social/@CosicBe/117728025328701089"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:meysam81": {
+    "topics": {
+      "post-quantum-encryption-warning": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "65046bbc9da8"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Per selector, I'd note: key type (rsa or ed25519), size, and who can rotate it",
+            "url": "https://mastodon.social/@meysam81/117726983050217593"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:svachalek": {
+    "topics": {
+      "post-quantum-encryption-warning": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "1b0b6cdbdbae"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "hackernews:ilyagr": {
+    "topics": {
+      "post-quantum-encryption-warning": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "0c5c6018e872"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Found one, linked how-to seems worth reading",
+            "url": "https://news.ycombinator.com/item?id=50762341"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:CER10TY": {
+    "topics": {
+      "post-quantum-encryption-warning": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "50402ab14911"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "hackernews:mort96": {
+    "topics": {
+      "post-quantum-encryption-warning": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "1f5e87dee942"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "hackernews:antiloper": {
+    "topics": {
+      "post-quantum-encryption-warning": {
+        "counts": {
+          "none": 1,
+          "f4": 1
+        },
+        "seen": [
+          "01df897790d7",
+          "07e3e6ecbbfe"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "an attacker can harvest encrypted data now, and decrypt it in the future",
+            "url": "https://news.ycombinator.com/item?id=50761407"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:deskamess": {
+    "topics": {
+      "post-quantum-encryption-warning": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "0cca9ecd4185"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "hackernews:bawolff": {
+    "topics": {
+      "post-quantum-encryption-warning": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "1c3c6cb53b98"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "hackernews:thomashabets2": {
+    "topics": {
+      "post-quantum-encryption-warning": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "db644d70821d"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "hackernews:alex_duf": {
+    "topics": {
+      "post-quantum-encryption-warning": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "362fdc7a70cb"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "hackernews:erk__": {
+    "topics": {
+      "post-quantum-encryption-warning": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "7a00686de8ff"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Here is Firefox's comparable post",
+            "url": "https://news.ycombinator.com/item?id=50757252"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:quotemstr": {
+    "topics": {
+      "post-quantum-encryption-warning": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "4a714adc2f58"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Google must stop obstructing PQC by tying it to Merkle tree certificates",
+            "url": "https://news.ycombinator.com/item?id=50757179"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:heavensteeth": {
+    "topics": {
+      "post-quantum-encryption-warning": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "6ec632e42771"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "A post-quantum crypto website checker?",
+            "url": "https://news.ycombinator.com/item?id=50755692"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:obtener@mastodon.world": {
+    "topics": {
+      "ice-enforcement-controversies": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "92bef902864b"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:howtophil": {
+    "topics": {
+      "ice-enforcement-controversies": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "a1a66b55cce4"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "every single ICE agent being put on trial",
+            "url": "https://mastodon.social/@howtophil/117729054949710603"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:glynmoody": {
+    "topics": {
+      "sarov-nuclear-center-blast": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "cc91333fd39b"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "yeah, they said that about Chernobyl",
+            "url": "https://mastodon.social/@glynmoody/117727398970905614"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:soyarmernio": {
+    "topics": {
+      "sarov-nuclear-center-blast": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "c053430a01ea"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "authorities assure there is no radiological or environmental danger",
+            "url": "https://mastodon.social/@soyarmernio/117728991900946407"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:novinysk@zpravobot.news": {
+    "topics": {
+      "sarov-nuclear-center-blast": {
+        "counts": {
+          "f1": 1,
+          "f5": 1
+        },
+        "seen": [
+          "89d949f3e435",
+          "2adcfdc513c8"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Increased radiation was not recorded",
+            "url": "https://zpravobot.news/@novinysk/117728716976595140"
+          },
+          {
+            "framing": "f5",
+            "quote": "a serious incident occurred",
+            "url": "https://zpravobot.news/@novinysk/117727654011439729"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:Achim@social.anoxinon.de": {
+    "topics": {
+      "sarov-nuclear-center-blast": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "c8cb8fadaecc"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:fili@mastodon.moscow": {
+    "topics": {
+      "sarov-nuclear-center-blast": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "301c9fbd8933"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "no any details concerning",
+            "url": "https://mastodon.moscow/@fili/117727524361218335"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:oger": {
+    "topics": {
+      "sarov-nuclear-center-blast": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "38a7ba0343d8"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "I ran a quick trajectory model for the Sarow incident",
+            "url": "https://news.ycombinator.com/item?id=50758859"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:3sat@zdf.social": {
+    "topics": {
+      "michael-caine-coverage": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "e2c43ac90c77"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Obituary",
+            "url": "https://zdf.social/@3sat/117728398712552021"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:artematiko@mastodon.uno": {
+    "topics": {
+      "michael-caine-coverage": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "c47f2e89100b"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "MichaelCaine loved electronic music",
+            "url": "https://mastodon.uno/@artematiko/117728422514138065"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:viralnewsusa": {
+    "topics": {
+      "michael-caine-coverage": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "e15d559e2d3e"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Sir Michael Caine dies at 93 two Oscars",
+            "url": "https://mastodon.social/@viralnewsusa/117728858796956038"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:prominews": {
+    "topics": {
+      "michael-caine-coverage": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "2eb4b18cbd1c"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "a colleague who impressed with humour, warmth and generosity",
+            "url": "https://mastodon.social/@prominews/117728155971498446"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:kevbob@xoxo.zone": {
+    "topics": {
+      "michael-caine-coverage": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "63f41b96a42b"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "16 films including Harry Brown, Alfie, Dirty Rotten Scoundrels",
+            "url": "https://xoxo.zone/@kevbob/117726686488738749"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:alisonlittleartist": {
+    "topics": {
+      "michael-caine-coverage": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "473fe38f6189"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Want to channel Michael Caine at your next fancy-dress party?",
+            "url": "https://mastodon.social/@alisonlittleartist/117722502466768775"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:bentobean": {
+    "topics": {
+      "michael-caine-coverage": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "4124d2577fbb"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Ruprecht, do you want the genital cuff?",
+            "url": "https://news.ycombinator.com/item?id=50727564"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:louthy": {
+    "topics": {
+      "michael-caine-coverage": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "518c12151dba"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "he goes all-in on the role",
+            "url": "https://news.ycombinator.com/item?id=50726987"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:therockspush": {
+    "topics": {
+      "michael-caine-coverage": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "188e0b05c0e4"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "This is How Michael Caine Speaks from The Trip",
+            "url": "https://news.ycombinator.com/item?id=50725129"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:chasil": {
+    "topics": {
+      "michael-caine-coverage": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "093266d629a5"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Michael Caine's favorite poem",
+            "url": "https://news.ycombinator.com/item?id=50719987"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:mrluckysmith": {
+    "topics": {
+      "michael-caine-coverage": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "d370ade8c8dd"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "hackernews:hinkley": {
+    "topics": {
+      "michael-caine-coverage": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "3fe735ec803c"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Michael Caine married a woman of color in 1973",
+            "url": "https://news.ycombinator.com/item?id=50719308"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:elgringomexicano": {
+    "topics": {
+      "iran-war": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "a3d4ee8ff949"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "whose only purpose in 2026 is to murder brown people",
+            "url": "https://mastodon.social/@elgringomexicano/117723069976146042"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:courtneybrown@mastodon.world": {
+    "topics": {
+      "iran-war": {
+        "counts": {
+          "none": 1,
+          "f4": 1
+        },
+        "seen": [
+          "1aba27f71f2f",
+          "2498a7d16580"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "This was the greatest campaign in the history of the world",
+            "url": "https://mastodon.world/@courtneybrown/117728368329137938"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:iampytest1@infosec.exchange": {
+    "topics": {
+      "iran-war": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "da389ba0ae72"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:ellobito01@european.expert": {
+    "topics": {
+      "iran-war": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "4ea11db507d3"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:wiki_vu@vublox.com": {
+    "topics": {
+      "iran-war": {
+        "counts": {
+          "none": 2
+        },
+        "seen": [
+          "ca4172f21df6",
+          "1c310eaf48d4"
+        ],
+        "evidence": []
+      },
+      "venezuela-after-maduro": {
+        "counts": {
+          "f1": 2
+        },
+        "seen": [
+          "c929d2942b4e",
+          "370be4242775"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "The recognised winner of Venezuela's last presidential election fled the country",
+            "url": "https://www.vublox.com/posts/venezuela-opposition-figure-edmundo-gonzalez-returns-from-exile-after-escaping-maduro-crackdown-aj3xa8"
+          },
+          {
+            "framing": "f1",
+            "quote": "welcomed by cheering supporters and Nobel Peace Prize laureate",
+            "url": "https://www.vublox.com/posts/venezuela-crowds-welcome-edmundo-gonzalez-home-after-two-years-in-exile-69dwub"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:news@wakoka.com": {
+    "topics": {
+      "iran-war": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "495b794da5ad"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:mwcartoons": {
+    "topics": {
+      "iran-war": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "6b71833e7cc3"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "You're fired! It looks like Pete Hegseth has to look for another job",
+            "url": "https://mastodon.social/@mwcartoons/117728973453857821"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:PartialyOnline@unredacted.social": {
+    "topics": {
+      "venezuela-after-maduro": {
+        "counts": {
+          "none": 3
+        },
+        "seen": [
+          "f5f63f54e44f",
+          "baf946cb04d9",
+          "8dc0e2b92f9a"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:canal_televen@mastox.eu": {
+    "topics": {
+      "venezuela-after-maduro": {
+        "counts": {
+          "none": 2
+        },
+        "seen": [
+          "f6a5ebc749fc",
+          "8e4d473591da"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:earthdailyrecordnews": {
+    "topics": {
+      "venezuela-after-maduro": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "b649a003fc7f"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:theorvenus": {
+    "topics": {
+      "venezuela-after-maduro": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "24f6b3654c27"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:NoticiasIndCL@mstdn.social": {
+    "topics": {
+      "venezuela-after-maduro": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "5f0731a33e8c"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:vpitv.com@web.brid.gy": {
+    "topics": {
+      "venezuela-after-maduro": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "21f7b618f521"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:midilibre@lez.ovh": {
+    "topics": {
+      "venezuela-after-maduro": {
+        "counts": {
+          "none": 2
+        },
+        "seen": [
+          "17c31faf88e6",
+          "e6a44407da6f"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:elmundo.es@web.brid.gy": {
+    "topics": {
+      "venezuela-after-maduro": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "c9a7b210cc1b"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Bienvenido, presidente electo!",
+            "url": "https://www.elmundo.es/internacional/2026/12/04/6b125ceee85ecefa338b45b2.html"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:tuwtuwtuwtuw": {
+    "topics": {
+      "venezuela-after-maduro": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "8ba334f8ff0e"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "I don't think anything has changed",
+            "url": "https://news.ycombinator.com/item?id=48831716"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:ErneX": {
+    "topics": {
+      "venezuela-after-maduro": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "68dd19e2e77f"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Maduro imprisoned and sentenced to maximum time (30 years) the son in law",
+            "url": "https://news.ycombinator.com/item?id=46849904"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:lawrencejgd": {
+    "topics": {
+      "venezuela-after-maduro": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "4b91b710081b"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "they are the secret police and the have arrested opposition members",
+            "url": "https://news.ycombinator.com/item?id=46492069"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:leourbina": {
+    "topics": {
+      "venezuela-after-maduro": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "ba9cd53dc966"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "it’s here to line its pockets and that of its shareholders",
+            "url": "https://news.ycombinator.com/item?id=46486988"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:Den_VR": {
+    "topics": {
+      "venezuela-after-maduro": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "0afe343cd82b"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "hackernews:stickfigure": {
+    "topics": {
+      "venezuela-after-maduro": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "9be321806b2b"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "if we want to restore democracy in Venezuela, González would be a natural place to start",
+            "url": "https://news.ycombinator.com/item?id=46485875"
+          }
+        ]
       }
     }
   }

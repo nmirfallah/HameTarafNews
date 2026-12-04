@@ -1,0 +1,41 @@
+{
+  "topic": "Sarov nuclear center blast",
+  "has_distinct_framings": true,
+  "framings": [
+    {
+      "id": "f1",
+      "label": "Casualty report with no-radiation assurance",
+      "description": "Leads with the five deaths at Russia's main nuclear research center and relays officials' statements that no radiation was released."
+    },
+    {
+      "id": "f2",
+      "label": "Cause: gunpowder or munitions detonation",
+      "description": "Focuses on what exploded and why, citing a spontaneous gunpowder charge or munitions blast at an experimental assembly section."
+    },
+    {
+      "id": "f3",
+      "label": "Secret nuclear city explainer",
+      "description": "Presents the event through background on Sarov and its weapons lab, stressing secrecy and mystery and answering 'what to know'."
+    },
+    {
+      "id": "f4",
+      "label": "Transparency and unanswered questions",
+      "description": "Questions whether radiation escaped and whether Russia must disclose more, treating official accounts as incomplete."
+    },
+    {
+      "id": "f5",
+      "label": "Vague or softened official terminology",
+      "description": "Reports the event as an 'incident', 'emergency', 'abnormal situation' or fire at a non-nuclear site, echoing the wording used by authorities."
+    }
+  ],
+  "created": "2026-12-04",
+  "history": [
+    {
+      "date": "2026-12-04",
+      "verdict": "strong",
+      "kappa": 0.67,
+      "n_items": 146,
+      "n_framed": 52
+    }
+  ]
+}

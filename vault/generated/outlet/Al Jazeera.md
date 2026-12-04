@@ -37,4 +37,4 @@ tags:
 
 ## Observed
 
-13 labelled items on 11 topic(s) over 2 day(s). Framings seen: none (5), Market-moves tape reporting (1), Record-breaking commercial and economic phenomenon (1), Historic spectacle but few breakthroughs (1), Official 'decade of drift' ending (1), Operational rollout and troop logistics (1), Federal balance and minority concerns (1), Power grab and gerrymandering warning (1)
+17 labelled items on 13 topic(s) over 3 day(s). Framings seen: none (8), Market-moves tape reporting (1), Record-breaking commercial and economic phenomenon (1), Historic spectacle but few breakthroughs (1), Official 'decade of drift' ending (1), Operational rollout and troop logistics (1), Federal balance and minority concerns (1), Power grab and gerrymandering warning (1)

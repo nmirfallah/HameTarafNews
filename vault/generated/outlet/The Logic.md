@@ -18,3 +18,7 @@ tags:
 ### reported
 
 - based_in [[generated/state/Canada|Canada]] (said by HameTarafNews config (obsidian outlets)) - Taken from the outlet list in config.yaml; verify against a primary source.
+
+## Observed
+
+1 labelled items on 1 topic(s) over 1 day(s). Framings seen: Urgent big-tech and government alarm (1)

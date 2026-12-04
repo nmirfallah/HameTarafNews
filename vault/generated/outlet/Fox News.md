@@ -26,4 +26,4 @@ tags:
 
 ## Observed
 
-2 labelled items on 2 topic(s) over 1 day(s). Framings seen: Social concerns and industry costs (1), none (1)
+5 labelled items on 5 topic(s) over 2 day(s). Framings seen: none (3), Social concerns and industry costs (1), Breaking death announcements (1)
