@@ -1,5 +1,6 @@
 """Report rendering: Markdown (for GitHub) and a self-contained HTML page (for your browser)."""
 import html as _html
+import os
 
 NOTE = ("Summaries and labels are written by an AI from headlines and short snippets. They describe "
         "what each group of sources says, not what is true, and they can be wrong. "
@@ -325,24 +326,33 @@ def render_html(day, results, also=(), focus=None):
 
 # --------------------------------------------------------------------- email body
 # Email clients drop <style> blocks, CSS variables and <details>, so this version uses inline styles only and
-# shows everything expanded. The full report is attached to the email.
+# shows everything expanded. The full report is attached to the email. Black background, red accents, white text.
 _FONT = "font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif"
-_MUTED = "color:#6b6b70"
+_BG = "#0a0a0a"
+_CARD = "#151515"
+_LINE = "#2c2c2c"
+_TEXT = "#f2f2f2"
+_RED = "#e11d2e"
+_RED_LIGHT = "#ff5560"            # red links and highlights that stay readable on black
+_MUTED = "color:#9a9a9a"
+_H3 = f"font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:{_RED_LIGHT};margin:14px 0 6px"
 
 
 def _a(label, url):
     u = _safe_url(url)
-    return f'<a href="{_e(u)}" style="color:#0b5fff">{_e(label)}</a>' if u else _e(label)
+    return (f'<a href="{_e(u)}" style="color:{_RED_LIGHT};text-decoration:underline">{_e(label)}</a>'
+            if u else _e(label))
 
 
 def _links_email(links):
-    return " &middot; ".join(_a(l["outlet"], l["url"]) for l in links)
+    return f' <span style="color:{_RED}">&middot;</span> '.join(_a(l["outlet"], l["url"]) for l in links)
 
 
 def _topic_email(res):
-    out = ['<div style="border:1px solid #d8d8dd;border-radius:10px;padding:14px 16px;margin:0 0 16px">',
-           f'<h2 style="font-size:18px;margin:0 0 2px"><span style="color:#0b5fff">#{_e(res.get("rank", "?"))}</span> '
-           f'{_e(res["topic"])}</h2>',
+    out = [f'<div style="background:{_CARD};border:1px solid {_LINE};border-top:3px solid {_RED};border-radius:8px;'
+           'padding:16px 18px;margin:0 0 18px">',
+           f'<h2 style="font-size:19px;line-height:1.3;margin:0 0 4px;color:#ffffff"><span style="color:{_RED}">'
+           f'#{_e(res.get("rank", "?"))}</span> {_e(res["topic"])}</h2>',
            f'<p style="{_MUTED};font-size:13px;margin:0 0 10px">{_e(_trend_line(res))}</p>']
     focus = res.get("focus")
     if focus:
@@ -351,7 +361,7 @@ def _topic_email(res):
                 f'<li style="margin:0 0 4px">{_a(r["english"] or r["original"], r.get("url"))}'
                 + (f' <span style="{_MUTED}">({_e(r["lang_name"])}; original: {_e(r["original"])})</span>'
                    if r["lang"] != "en" else "") + "</li>" for r in focus["items"])
-            out.append(f'<h3 style="font-size:15px;margin:10px 0 4px">What {_e(focus["source"])} reported</h3>'
+            out.append(f'<h3 style="{_H3}">What {_e(focus["source"])} reported</h3>'
                        f'<ul style="margin:0 0 8px;padding-left:20px">{lines}</ul>')
         else:
             out.append(f'<p style="{_MUTED}">Nothing from {_e(focus["source"])} on this topic.</p>')
@@ -359,14 +369,14 @@ def _topic_email(res):
     nar = res.get("narratives")
     if nar and (nar["groups"] or nar.get("common")):
         if nar.get("common"):
-            out.append('<h3 style="font-size:15px;margin:10px 0 4px">The main story</h3>'
-                       f'<p style="margin:0 0 6px;line-height:1.5">{_e(nar["common"])}</p>')
+            out.append(f'<h3 style="{_H3}">The main story</h3>'
+                       f'<p style="margin:0 0 6px;line-height:1.55">{_e(nar["common"])}</p>')
             if nar.get("common_links"):
                 out.append(f'<p style="font-size:13px;margin:0 0 8px">Sources: {_links_email(nar["common_links"])}</p>')
         distinct = [g for g in nar["groups"] if g.get("distinct")]
         similar = [g for g in nar["groups"] if not g.get("distinct")]
         if distinct:
-            out.append('<h3 style="font-size:15px;margin:10px 0 4px">How each side differs</h3>')
+            out.append(f'<h3 style="{_H3}">How each side differs</h3>')
         for g in distinct:
             extra = []
             if g.get("languages"):
@@ -375,10 +385,11 @@ def _topic_email(res):
                 extra.append("Outlet leanings: " + "; ".join(g["outlet_notes"]))
             if g["links"]:
                 extra.append("Sources: " + _links_email(g["links"]))
-            out.append('<div style="border-left:4px solid #0b5fff;padding:2px 0 2px 12px;margin:0 0 10px">'
-                       f'<div style="font-weight:600">{_e(g["group"])} <span style="{_MUTED};font-weight:400">'
-                       f'({_e(g["n_items"])} items)</span></div>'
-                       f'<p style="margin:2px 0;line-height:1.5">{_e(g["distinct"])}</p>'
+            out.append(f'<div style="border-left:4px solid {_RED};background:#101010;padding:8px 0 8px 12px;'
+                       'margin:0 0 10px">'
+                       f'<div style="font-weight:600;color:#ffffff">{_e(g["group"])} <span style="{_MUTED};'
+                       f'font-weight:400">({_e(g["n_items"])} items)</span></div>'
+                       f'<p style="margin:3px 0;line-height:1.55">{_e(g["distinct"])}</p>'
                        + "".join(f'<p style="{_MUTED};font-size:12px;margin:2px 0">{x}</p>'
                                  for x in ([_e(e) for e in extra if not e.startswith("Sources")]
                                            + [e for e in extra if e.startswith("Sources")])) + "</div>")
@@ -386,7 +397,7 @@ def _topic_email(res):
             out.append(f'<p style="{_MUTED};font-size:13px">Reported much the same as the main story: '
                        f'{_e(", ".join(g["group"] for g in similar))}</p>')
         if nar.get("conflicts"):
-            out.append('<h3 style="font-size:15px;margin:10px 0 4px">Points of disagreement</h3>'
+            out.append(f'<h3 style="{_H3}">Points of disagreement</h3>'
                        '<ul style="margin:0 0 8px;padding-left:20px">'
                        + "".join(f'<li style="margin:0 0 4px">{_e(c)}</li>' for c in nar["conflicts"]) + "</ul>")
     else:
@@ -394,37 +405,55 @@ def _topic_email(res):
                    f'({_e(res["n_items"])} items collected).</p>')
     d = res.get("divide")
     if d:
-        out.append(f'<p style="{_MUTED};font-size:12px;margin:6px 0 0">Divide verdict: {_e(d["verdict"])}. '
-                   'Full tables are in the attached report.</p>')
+        out.append(f'<p style="{_MUTED};font-size:12px;margin:8px 0 0;border-top:1px solid {_LINE};'
+                   f'padding-top:8px">Divide verdict: {_e(d["verdict"])}. Full tables are in the attached report.</p>')
     out.append("</div>")
     return "".join(out)
 
 
-def render_email_html(day, results, also=(), focus=None):
-    toc = "".join(f'<li value="{_e(rank)}" style="margin:0 0 3px">{_e(title)}'
+LOGO_CID = "hametaraf-logo"
+LOGO_FILE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "assets", "logo", "logo-email.png")
+
+
+def _masthead(day, logo):
+    """The header: the logo (it already contains the name) when there is one, else the name as text."""
+    title = (f'<img src="{_e(logo)}" alt="HameTarafNews" width="240" style="display:block;border:0;width:240px;'
+             'max-width:100%;height:auto;margin:0 0 10px">' if logo else
+             '<h1 style="font-size:26px;letter-spacing:.5px;margin:0 0 2px;color:#ffffff">HameTarafNews</h1>')
+    return (f'<div style="border-top:6px solid {_RED};padding:22px 0 14px;border-bottom:1px solid {_LINE};'
+            f'margin:0 0 18px">{title}'
+            f'<p style="margin:0;color:{_RED_LIGHT};font-size:13px;letter-spacing:1.5px;text-transform:uppercase">'
+            f'News from each side &middot; {_e(day)}</p></div>')
+
+
+def render_email_html(day, results, also=(), focus=None, logo=None):
+    toc = "".join(f'<li value="{_e(rank)}" style="margin:0 0 4px">{_e(title)}'
                   f'<span style="{_MUTED}">{_e(tag)}</span></li>' for rank, title, tag in _ranked_titles(results, also))
-    parts = [f'<div style="{_FONT};max-width:680px;margin:0 auto;padding:16px;color:#1c1c1e;font-size:15px">',
-             '<h1 style="font-size:22px;margin:0 0 2px">HameTarafNews</h1>',
-             f'<p style="{_MUTED};margin:0 0 10px">{_e(day)}</p>',
-             f'<p style="{_MUTED};font-size:12px;margin:0 0 14px">{_e(NOTE)}</p>',
-             '<h2 style="font-size:17px;margin:14px 0 6px">Trending now</h2>'
-             f'<ol style="margin:0 0 16px;padding-left:24px">{toc}</ol>']
+    parts = [f'<div style="{_FONT};max-width:680px;margin:0 auto;padding:0 16px 24px;color:{_TEXT};font-size:15px;'
+             f'background:{_BG}">',
+             _masthead(day, logo),
+             f'<p style="{_MUTED};font-size:12px;margin:0 0 16px">{_e(NOTE)}</p>',
+             f'<h2 style="{_H3};margin-top:0">Trending now</h2>'
+             f'<ol style="margin:0 0 20px;padding-left:26px;color:{_RED_LIGHT}">'
+             + toc.replace('style="margin:0 0 4px">', f'style="margin:0 0 4px;color:{_TEXT}">') + "</ol>"]
     if focus:
         langs = ", ".join(f"{k} {v}" for k, v in focus["languages"].items())
-        parts.append(f'<p style="margin:0 0 14px"><strong>Focus source: {_e(focus["name"])}.</strong> '
-                     f'{_e(focus["n_items"])} items fetched ({_e(langs)}); it appears in {_e(focus["topics_covered"])} '
-                     f'of {_e(focus["topics_total"])} analysed topics.</p>')
+        parts.append(f'<p style="margin:0 0 16px"><strong style="color:#ffffff">Focus source: {_e(focus["name"])}.'
+                     f'</strong> {_e(focus["n_items"])} items fetched ({_e(langs)}); it appears in '
+                     f'{_e(focus["topics_covered"])} of {_e(focus["topics_total"])} analysed topics.</p>')
     parts += [_topic_email(r) for r in results]
     if also:
-        parts.append('<h2 style="font-size:17px;margin:18px 0 6px">Also trending (headlines only)</h2>')
+        parts.append(f'<h2 style="{_H3};margin-top:22px">Also trending (headlines only)</h2>')
         for a in also:
             heads = "".join(f'<li style="margin:0 0 2px">{_a(s["name"], s.get("url"))}</li>'
                             for s in (a.get("signals") or [])[:3])
-            parts.append(f'<div style="margin:0 0 12px"><div style="font-weight:600"><span style="color:#0b5fff">'
+            parts.append(f'<div style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid {_LINE}">'
+                         f'<div style="font-weight:600;color:#ffffff"><span style="color:{_RED}">'
                          f'#{_e(a.get("rank", "?"))}</span> {_e(a["topic"])} <span style="{_MUTED};font-weight:400;'
                          f'font-size:13px">({_e(_counts(a.get("n_signals", 0), a.get("n_outlets")))})</span></div>'
-                         + (f'<ul style="margin:2px 0 0;padding-left:20px">{heads}</ul>' if heads else "") + "</div>")
-    parts.append(f'<p style="{_MUTED};font-size:12px;margin-top:18px">The full report with tables is attached.</p></div>')
+                         + (f'<ul style="margin:3px 0 0;padding-left:20px">{heads}</ul>' if heads else "") + "</div>")
+    parts.append(f'<p style="{_MUTED};font-size:12px;margin-top:20px;border-top:3px solid {_RED};padding-top:10px">'
+                 'The full report with tables is attached.</p></div>')
     return ('<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, '
-            f'initial-scale=1"><title>HameTarafNews {_e(day)}</title></head><body style="margin:0;background:#ffffff">'
-            + "".join(parts) + "</body></html>")
+            f'initial-scale=1"><meta name="color-scheme" content="dark"><title>HameTarafNews {_e(day)}</title></head>'
+            f'<body bgcolor="{_BG}" style="margin:0;background:{_BG}">' + "".join(parts) + "</body></html>")

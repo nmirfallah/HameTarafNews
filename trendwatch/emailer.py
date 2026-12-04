@@ -17,6 +17,7 @@ from email.utils import formataddr, formatdate, make_msgid
 
 import yaml
 
+from . import report as report_mod
 from .util import log
 
 ADDRESS = re.compile(r"^[^@\s,;<>()\[\]\"']+@[^@\s,;<>()\[\]\"']+\.[^@\s,;<>()\[\]\"']{2,}$")
@@ -112,7 +113,7 @@ def make_subject(prefix, day, results, how_many=3):
     return subject[:150]
 
 
-def build_message(sender, recipient, subject, text, html, attachments=()):
+def build_message(sender, recipient, subject, text, html, attachments=(), inline=()):
     msg = EmailMessage()
     msg["Subject"] = re.sub(r"[\r\n]+", " ", subject)
     msg["From"] = sender
@@ -121,6 +122,9 @@ def build_message(sender, recipient, subject, text, html, attachments=()):
     msg["Message-ID"] = make_msgid(domain=sender.split("@")[-1] if "@" in sender else None)
     msg.set_content(text)
     msg.add_alternative(html, subtype="html")
+    for cid, data, mime in inline:          # images the HTML refers to as src="cid:<cid>"
+        maintype, subtype = mime.split("/")
+        msg.get_payload()[-1].add_related(data, maintype=maintype, subtype=subtype, cid=f"<{cid}>")
     for filename, data, mime in attachments:
         maintype, subtype = mime.split("/")
         msg.add_attachment(data, maintype=maintype, subtype=subtype, filename=filename)
@@ -441,6 +445,9 @@ def send_report(data_dir, settings_path, environ=None, day=None, to=None, dry_ru
     if not os.path.exists(html_path):
         raise EmailError(f"The report files for {report['day']} are incomplete (no HTML found next to {report['json']}).")
     html = _read(html_path)
+    inline = []
+    if f"cid:{report_mod.LOGO_CID}" in html and os.path.exists(report_mod.LOGO_FILE):
+        inline.append((report_mod.LOGO_CID, _read(report_mod.LOGO_FILE, binary=True), "image/png"))
     subject = make_subject(settings["subject_prefix"], report["day"], results, settings["topics_in_subject"])
 
     attachments = []
@@ -452,7 +459,7 @@ def send_report(data_dir, settings_path, environ=None, day=None, to=None, dry_ru
 
     if dry_run:     # no credentials needed: build the message and save a preview you can open
         sender = (environ if environ is not None else os.environ).get("MAIL_FROM") or "HameTarafNews@example.invalid"
-        message = build_message(sender, recipients[0], subject, text, html, attachments)
+        message = build_message(sender, recipients[0], subject, text, html, attachments, inline)
         os.makedirs(data_dir, exist_ok=True)
         preview = os.path.join(data_dir, "email-preview.html")
         with open(preview, "w", encoding="utf-8") as f:
@@ -463,7 +470,7 @@ def send_report(data_dir, settings_path, environ=None, day=None, to=None, dry_ru
                 "attachments": [a[0] for a in attachments], "preview": preview, "report": report["stem"]}
 
     smtp = smtp_settings(environ)
-    messages = [build_message(smtp["sender"], r, subject, text, html, attachments) for r in recipients]
+    messages = [build_message(smtp["sender"], r, subject, text, html, attachments, inline) for r in recipients]
     port = deliver(messages, smtp, connect)
     log.info("emailed %d recipient(s) via port %s: %s", len(messages), port, subject)
     return {"sent": len(messages), "port": port, "subject": subject, "recipients": [r["address"] for r in recipients],

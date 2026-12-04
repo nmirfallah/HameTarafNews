@@ -1,3 +1,4 @@
+import os
 import unittest
 
 import helpers  # noqa: F401
@@ -257,7 +258,7 @@ class EmailHtmlTests(unittest.TestCase):
 
     def test_real_links_are_clickable_and_coloured_inline(self):
         html = self.render()
-        self.assertIn('<a href="http://t1/a" style="color:#0b5fff">T1</a>', html)
+        self.assertIn('<a href="http://t1/a" style="color:#ff5560;text-decoration:underline">T1</a>', html)
         self.assertIn('<a href="http://bbc/1"', html)
 
     def test_leanings_and_translations_are_shown_under_each_side(self):
@@ -288,6 +289,16 @@ class EmailHtmlTests(unittest.TestCase):
         self.assertNotIn("<table", self.render())
         self.assertIn("<table", report.render_html("d", [result()], ALSO))
 
+
+    def test_the_logo_replaces_the_text_title_when_one_is_given(self):
+        html = report.render_email_html("2026-11-10", [result()], ALSO, None, logo="cid:hametaraf-logo")
+        self.assertIn('<img src="cid:hametaraf-logo" alt="HameTarafNews"', html)
+        self.assertNotIn("<h1", html)
+        self.assertNotIn("<img", self.render())          # no logo, no image: the text title stays
+        self.assertIn("<h1", self.render())
+
+    def test_the_logo_files_exist(self):
+        self.assertTrue(os.path.exists(report.LOGO_FILE))
 
 class HtmlTests(unittest.TestCase):
     def test_page_structure(self):

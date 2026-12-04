@@ -1,4 +1,5 @@
 import json
+import os
 from datetime import date
 
 from . import groups, journal, languages, leanings, narratives, profiles, prompts, report
@@ -133,7 +134,8 @@ def run(llm, cfg, store, subject=None, focus=None, only=False):
     name = f"reports/{day}-{suffix}.md" if suffix else f"reports/{day}.md"
     store.write_text(name, report.render(day, results, also, info))
     store.write_text(name.replace(".md", ".html"), report.render_html(day, results, also, info))
-    store.write_text(name.replace(".md", ".email.html"), report.render_email_html(day, results, also, info))
+    logo = f"cid:{report.LOGO_CID}" if os.path.exists(report.LOGO_FILE) else None   # inline image in the email
+    store.write_text(name.replace(".md", ".email.html"), report.render_email_html(day, results, also, info, logo=logo))
     store.write(name.replace(".md", ".json"), results)
     if record:
         _write_discovery_log(store, day, cfg, record, deep, rest)
