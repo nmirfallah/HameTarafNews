@@ -4,6 +4,8 @@ type: outlet
 country: ""
 aliases:
   - "english.alarabiya.net"
+funded_by:
+  - "[[generated/state/Saudi Arabia|Saudi Arabia]]"
 tags:
   - outlet
   - country/saudi-arabia
@@ -12,6 +14,12 @@ tags:
 # Al Arabiya English
 
 > Generated from the knowledge base. Do not edit: changes are overwritten. Add claims in `inbox/claims.md` instead.
+
+## Claims about it
+
+### reported
+
+- funded_by [[generated/state/Saudi Arabia|Saudi Arabia]] (said by me; added by hand) - Added by the maintainer; source not recorded in this repo.
 
 ## Observed
 

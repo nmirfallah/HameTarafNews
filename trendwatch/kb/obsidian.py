@@ -185,7 +185,10 @@ def write_graph_colors(vault, countries):
             settings = json.load(f)
     except (FileNotFoundError, ValueError):
         settings = {}
-    settings["colorGroups"] = graph_color_groups(countries)
+    # Keep the color you already chose for a country (the group with the same query); only new countries get a
+    # palette color. Groups for countries no longer in focus are dropped.
+    kept = {g.get("query"): g for g in settings.get("colorGroups") or [] if isinstance(g, dict)}
+    settings["colorGroups"] = [kept.get(g["query"], g) for g in graph_color_groups(countries)]
     if not settings.get("search"):        # hide the navigation notes, which link to everything and make a star
         settings["search"] = "-file:_index -file:_import-report -file:claims"
     text = json.dumps(settings, indent=2, ensure_ascii=False) + "\n"
