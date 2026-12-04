@@ -1,8 +1,11 @@
-name: Daily trend report
+name: Morning News
 
 on:
   schedule:
-    - cron: "0 12 * * *"        # 12:00 UTC every day
+    # 10:00 in New York. Cron only knows UTC, and New York is UTC-5 in winter and UTC-4 in summer, so the job
+    # is started at both 14:00 and 15:00 UTC and the "gate" job below lets through only the one that is 10 am there.
+    - cron: "0 14 * * *"
+    - cron: "0 15 * * *"
   workflow_dispatch:
     inputs:
       subject:
@@ -21,11 +24,27 @@ permissions:
 
 # Never run two reports at once: they would both try to push to the same branch.
 concurrency:
-  group: daily-report
+  group: morning-news
   cancel-in-progress: false
 
 jobs:
+  # Scheduled runs go on only when it is 10 am in New York; manual runs always go on.
+  gate:
+    runs-on: ubuntu-latest
+    outputs:
+      go: ${{ steps.time.outputs.go }}
+    steps:
+      - id: time
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          hour=$(TZ=America/New_York date +%H)
+          echo "New York hour: $hour, event: $EVENT"
+          if [ "$EVENT" != "schedule" ] || [ "$hour" = "10" ]; then echo "go=true" >> "$GITHUB_OUTPUT"; else echo "go=false" >> "$GITHUB_OUTPUT"; fi
+
   report:
+    needs: gate
+    if: needs.gate.outputs.go == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 60          # a full run of 8 topics makes several hundred API requests
     steps:

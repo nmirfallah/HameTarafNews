@@ -13,7 +13,7 @@ permissions:
 
 # Shares the daily report's group so the two never push at the same time.
 concurrency:
-  group: daily-report
+  group: morning-news
   cancel-in-progress: false
 
 jobs:

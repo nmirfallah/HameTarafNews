@@ -150,11 +150,11 @@ feed or endpoint never stops a run. Remove or fix any source that keeps warning.
    - `ANTHROPIC_API_KEY` (required; the key must belong to an Anthropic account that has credit)
    - `BSKY_HANDLE` and `BSKY_APP_PASSWORD` (optional; Bluesky search needs an app password)
    - `SMTP_USERNAME` and `SMTP_PASSWORD` (to email the report; see "Email the report" below)
-3. `.github/workflows/daily.yml` runs every day at 12:00 UTC. Each run: installs the dependencies, checks the
+3. `.github/workflows/morning-news.yml` runs every day at 10:00 New York time. Each run: installs the dependencies, checks the
    secret exists (failing with a clear message if not), runs `python run.py`, shows the report in the job
    summary, keeps the HTML report as a downloadable artifact for 14 days, commits the new files in `data/`, and finally
    emails the report to everyone in `emails.yaml`.
-4. **Test it once by hand:** *Actions* tab, **Daily trend report**, **Run workflow**. You can enter a subject, or
+4. **Test it once by hand:** *Actions* tab, **Morning News**, **Run workflow**. You can enter a subject, or
    a number of topics to analyse in depth (for a cheaper first run, try 2). Open the run and check that
    "Run analysis" ends with `report written` and that "Commit results" made a commit.
 
@@ -209,7 +209,7 @@ stored in it. Set `enabled: false` to pause emails without touching the workflow
    - `SMTP_PASSWORD`: the app password
    - optional: `SMTP_HOST` (default `smtp.gmail.com`), `SMTP_PORT` (default `587`, STARTTLS; `465` uses SSL),
      `MAIL_FROM` (default: the username)
-3. Run the workflow by hand once (*Actions > Daily trend report > Run workflow*) and check "Email the report".
+3. Run the workflow by hand once (*Actions > Morning News > Run workflow*) and check "Email the report".
    Untick "Email the report" in that dialog to skip emailing on a manual run.
 
 **Test it from your PC first** (PowerShell, in the project folder, after at least one `python run.py`):
@@ -502,7 +502,7 @@ trendwatch/
   sources/                  one module per data source
 tests/                      unit tests per module plus end-to-end tests (fake AI, fake data)
 specs/                      planning documents, one file per subject
-.github/workflows/daily.yml scheduled job
+.github/workflows/morning-news.yml scheduled job
 ```
 
 ## Reading the labels responsibly
