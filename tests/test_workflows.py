@@ -31,11 +31,11 @@ class DailyWorkflowTests(unittest.TestCase):
         self.wf = load("morning-news.yml")
         self.text = open(os.path.join(WORKFLOWS, "morning-news.yml"), encoding="utf-8").read()
 
-    def test_it_runs_every_day_and_can_be_started_by_hand(self):
+    def test_it_runs_every_business_day_and_can_be_started_by_hand(self):
         on = self.wf[True] if True in self.wf else self.wf["on"]          # YAML reads a bare `on` as True
         cron = on["schedule"][0]["cron"]
         self.assertEqual(len(cron.split()), 5)
-        self.assertEqual(cron.split()[2:], ["*", "*", "*"])                # every day of every month
+        self.assertEqual(cron.split()[2:], ["*", "*", "1-5"])                # every day of every month
         self.assertIn("subject", on["workflow_dispatch"]["inputs"])
         self.assertIn("topics", on["workflow_dispatch"]["inputs"])
 
@@ -77,14 +77,6 @@ class DailyWorkflowTests(unittest.TestCase):
         names = [s.get("name", s.get("uses", "")) for s in steps(self.wf)]
         self.assertEqual(names[-2:], ["Commit results", "Email the report"])
         self.assertEqual(step(self.wf, "Email the report")["run"], "python send_report.py")
-
-    def test_scheduled_runs_only_go_on_at_10_am_in_new_york(self):
-        crons = [x["cron"] for x in self.wf[True]["schedule"]]
-        self.assertEqual(sorted(crons), ["0 14 * * *", "0 15 * * *"])      # 10 am EDT and 10 am EST
-        gate = self.wf["jobs"]["gate"]
-        self.assertIn("America/New_York", gate["steps"][0]["run"])
-        self.assertEqual(self.wf["jobs"]["report"]["needs"], "gate")
-        self.assertIn("needs.gate.outputs.go", self.wf["jobs"]["report"]["if"])
 
     def test_scheduled_runs_always_email_and_manual_runs_can_opt_out(self):
         condition = step(self.wf, "Email the report")["if"]

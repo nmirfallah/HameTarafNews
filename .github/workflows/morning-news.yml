@@ -4,8 +4,7 @@ on:
   schedule:
     # 10:00 in New York. Cron only knows UTC, and New York is UTC-5 in winter and UTC-4 in summer, so the job
     # is started at both 14:00 and 15:00 UTC and the "gate" job below lets through only the one that is 10 am there.
-    - cron: "0 14 * * *"
-    - cron: "0 15 * * *"
+    - cron: "30 14 * * 1-5"
   workflow_dispatch:
     inputs:
       subject:
