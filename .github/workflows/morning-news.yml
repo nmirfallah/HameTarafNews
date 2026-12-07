@@ -2,9 +2,11 @@ name: Morning News
 
 on:
   schedule:
-    # 10:00 in New York. Cron only knows UTC, and New York is UTC-5 in winter and UTC-4 in summer, so the job
-    # is started at both 14:00 and 15:00 UTC and the "gate" job below lets through only the one that is 10 am there.
+    # 10:30 in New York. Cron only knows UTC, and New York is UTC-5 in winter and UTC-4 in summer, so the job
+    # is started at both 14:30 and 15:30 UTC and the "gate" job below lets through only the one that falls in the
+    # 10 o'clock hour there (14:30 UTC in summer, 15:30 UTC in winter). Weekdays only.
     - cron: "30 14 * * 1-5"
+    - cron: "30 15 * * 1-5"
   workflow_dispatch:
     inputs:
       subject:

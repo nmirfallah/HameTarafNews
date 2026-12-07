@@ -33,9 +33,13 @@ class DailyWorkflowTests(unittest.TestCase):
 
     def test_it_runs_every_business_day_and_can_be_started_by_hand(self):
         on = self.wf[True] if True in self.wf else self.wf["on"]          # YAML reads a bare `on` as True
-        cron = on["schedule"][0]["cron"]
-        self.assertEqual(len(cron.split()), 5)
-        self.assertEqual(cron.split()[2:], ["*", "*", "1-5"])                # every day of every month
+        crons = [s["cron"].split() for s in on["schedule"]]
+        for cron in crons:
+            self.assertEqual(len(cron), 5)
+            self.assertEqual(cron[2:], ["*", "*", "1-5"])                    # every weekday of every month
+        # New York is UTC-4 in summer and UTC-5 in winter: one cron lands in the 10 o'clock hour in each season,
+        # which is what the gate job checks (a single cron at 14:30 UTC fell at 9:30 am all winter).
+        self.assertEqual(sorted((c[1], c[0]) for c in crons), [("14", "30"), ("15", "30")])
         self.assertIn("subject", on["workflow_dispatch"]["inputs"])
         self.assertIn("topics", on["workflow_dispatch"]["inputs"])
 
