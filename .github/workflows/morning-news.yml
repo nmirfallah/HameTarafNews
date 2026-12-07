@@ -63,6 +63,10 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
+      # The PDF is the attachment people can open on any device. If it cannot be made the email carries the HTML page.
+      - name: Make the PDF
+        run: python make_pdf.py || echo "::warning::The PDF could not be made; the email will attach the HTML report instead."
+
       - name: Send the newest report again
         env:
           SMTP_HOST: ${{ secrets.SMTP_HOST }}
@@ -139,6 +143,11 @@ jobs:
           git diff --staged --quiet || git commit -m "Daily report $(date -u +%F)"
           git pull --rebase
           git push
+
+      # The PDF is the attachment people can open on any device. If it cannot be made the email carries the HTML page.
+      - name: Make the PDF
+        if: ${{ success() && (github.event_name == 'schedule' || github.event.inputs.send_email != 'false') }}
+        run: python make_pdf.py || echo "::warning::The PDF could not be made; the email will attach the HTML report instead."
 
       # Last, so a mail problem can never prevent the results from being saved.
       - name: Email the report

@@ -77,7 +77,7 @@ class LoadSettingsTests(FilesCase):
         s = emailer.load_settings(os.path.join(helpers.ROOT, "emails.yaml"))
         self.assertEqual(s["recipients"], [])          # addresses come from the EMAIL_RECIPIENTS secret
         self.assertTrue(s["enabled"])
-        self.assertEqual(s["attach"], ["html"])
+        self.assertEqual(s["attach"], ["pdf"])
 
     def test_defaults_apply_to_a_minimal_file(self):
         s = emailer.load_settings(self.settings("recipients: [a@example.com]"))
@@ -121,7 +121,7 @@ class LoadSettingsTests(FilesCase):
 
     def test_unknown_attachment_kinds_are_rejected(self):
         with self.assertRaises(EmailError) as cm:
-            emailer.load_settings(self.settings("recipients: [a@example.com]\nattach: [pdf]"))
+            emailer.load_settings(self.settings("recipients: [a@example.com]\nattach: [docx]"))
         self.assertIn("pdf", str(cm.exception))
 
     def test_a_missing_or_broken_file_has_a_helpful_message(self):

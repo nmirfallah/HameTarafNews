@@ -72,7 +72,7 @@ class DailyWorkflowTests(unittest.TestCase):
 
     def test_every_environment_variable_the_analysis_needs_is_passed_to_that_step(self):
         needed = self.env_names_in("trendwatch/*.py", "trendwatch/llm/*.py", "trendwatch/sources/*.py") - {"OPENAI_API_KEY"}
-        needed -= self.env_names_in("trendwatch/emailer.py")
+        needed -= self.env_names_in("trendwatch/emailer.py", "trendwatch/pdf.py")     # their own steps
         env = step(self.wf, "Run analysis")["env"]
         self.assertTrue({"ANTHROPIC_API_KEY", "BSKY_HANDLE", "BSKY_APP_PASSWORD"} <= needed, needed)
         for name in needed:
@@ -93,8 +93,13 @@ class DailyWorkflowTests(unittest.TestCase):
 
     def test_the_email_goes_out_last_after_the_results_are_committed(self):
         names = [s.get("name", s.get("uses", "")) for s in steps(self.wf)]
-        self.assertEqual(names[-2:], ["Commit results", "Email the report"])
+        self.assertEqual(names[-3:], ["Commit results", "Make the PDF", "Email the report"])
         self.assertEqual(step(self.wf, "Email the report")["run"], "python send_report.py")
+        # a PDF that cannot be made must not fail the run: the email then carries the HTML page instead
+        self.assertIn("python make_pdf.py ||", step(self.wf, "Make the PDF")["run"])
+        resend = self.wf["jobs"]["resend"]["steps"]
+        pdf_at = next(i for i, s in enumerate(resend) if s.get("name") == "Make the PDF")
+        self.assertLess(pdf_at, next(i for i, s in enumerate(resend) if s.get("name") == "Send the newest report again"))
 
     def test_scheduled_runs_always_email_and_manual_runs_can_opt_out(self):
         condition = step(self.wf, "Email the report")["if"]

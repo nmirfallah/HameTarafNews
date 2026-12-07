@@ -22,7 +22,8 @@ from .util import log
 
 ADDRESS = re.compile(r"^[^@\s,;<>()\[\]\"']+@[^@\s,;<>()\[\]\"']+\.[^@\s,;<>()\[\]\"']{2,}$")
 DEFAULTS = {"enabled": True, "subject_prefix": "HameTarafNews", "topics_in_subject": 3, "attach": ["html"]}
-ATTACHMENTS = {"html": ("text/html", ".html"), "markdown": ("text/markdown", ".md")}
+ATTACHMENTS = {"html": ("text/html", ".html"), "markdown": ("text/markdown", ".md"),
+               "pdf": ("application/pdf", ".pdf")}
 
 
 class EmailError(Exception):
@@ -57,7 +58,7 @@ def load_settings(path):
     attach = settings["attach"] or []
     unknown = [a for a in attach if a not in ATTACHMENTS]
     if unknown:
-        raise EmailError(f"Unknown attach value(s) in {path}: {', '.join(map(str, unknown))} (use html and/or markdown)")
+        raise EmailError(f"Unknown attach value(s) in {path}: {', '.join(map(str, unknown))} (use html, markdown and/or pdf)")
     settings["attach"], settings["recipients"] = list(attach), recipients
     return settings
 
@@ -104,7 +105,7 @@ def find_report(data_dir, day=None):
     stem = files[-1][:-len(".json")]
     return {"stem": stem, "day": re.match(r"\d{4}-\d{2}-\d{2}", os.path.basename(stem)).group(0)
             if re.match(r"\d{4}-\d{2}-\d{2}", os.path.basename(stem)) else (day or ""),
-            "json": files[-1], "html": stem + ".html", "md": stem + ".md", "email_html": stem + ".email.html"}
+            "json": files[-1], "html": stem + ".html", "md": stem + ".md", "pdf": stem + ".pdf", "email_html": stem + ".email.html"}
 
 
 def make_subject(prefix, day, results, how_many=3):
@@ -453,7 +454,11 @@ def send_report(data_dir, settings_path, environ=None, day=None, to=None, dry_ru
     attachments = []
     for kind in settings["attach"]:
         mime, ext = ATTACHMENTS[kind]
-        source = report["html"] if kind == "html" else report["md"]
+        source = {"html": report["html"], "markdown": report["md"], "pdf": report["pdf"]}[kind]
+        if kind == "pdf" and not os.path.exists(source):     # no browser to make it: send the readable page instead
+            log.warning("no PDF found for %s; attaching the HTML report instead (python make_pdf.py makes it)", report["day"])
+            kind, source = "html", report["html"]
+            mime, ext = ATTACHMENTS[kind]
         if os.path.exists(source):
             attachments.append((f"HameTarafNews-{report['day']}{ext}", _read(source, binary=True), mime))
 

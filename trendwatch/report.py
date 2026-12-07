@@ -2,7 +2,7 @@
 import html as _html
 import os
 
-from .llm.usage import lines as usage_lines
+from .llm.usage import lines as usage_lines, money
 
 NOTE = ("Summaries and labels are written by an AI from headlines and short snippets. They describe "
         "what each group of sources says, not what is true, and they can be wrong. "
@@ -372,6 +372,9 @@ def _usage_html(usage):
 # --------------------------------------------------------------------- email body
 # Email clients drop <style> blocks, CSS variables and <details>, so this version uses inline styles only and
 # shows everything expanded. The full report is attached to the email. Black background, red accents, white text.
+# Gmail cuts a message off at about 102 KB. The limit counts the encoded message, which is bigger than the HTML, so
+# warn a little earlier.
+EMAIL_CLIP_BYTES = 90_000
 _FONT = "font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif"
 _BG = "#0a0a0a"
 _CARD = "#151515"
@@ -514,6 +517,27 @@ def render_email_html(day, results, also=(), focus=None, logo=None, usage=None, 
                      + "<br>".join(_e(x) for x in usage_lines(usage)) + "</div>")
     parts.append(f'<p style="{_MUTED};font-size:12px;margin-top:20px;border-top:3px solid {_RED};padding-top:10px">'
                  'The full report with tables is attached.</p></div>')
-    return ('<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, '
-            f'initial-scale=1"><meta name="color-scheme" content="dark"><title>HameTarafNews {_e(day)}</title></head>'
-            f'<body bgcolor="{_BG}" style="margin:0;background:{_BG}">' + "".join(parts) + "</body></html>")
+    glance = []                       # what matters most, near the top, where a clipped email still shows it
+    if usage and usage.get("models"):
+        t = usage["total"]
+        glance.append(f"AI cost of this run: {money(t['cost'])} ({t['calls']} calls)")
+    if review:
+        glance.append(f"{review['total']} proposed claim(s) waiting for your review")
+    if glance:
+        parts.insert(3, f'<p style="{_MUTED};font-size:13px;margin:0 0 14px">{_e(" · ".join(glance))}</p>')
+
+    def page(items):
+        return ('<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, '
+                f'initial-scale=1"><meta name="color-scheme" content="dark"><title>HameTarafNews {_e(day)}</title></head>'
+                f'<body bgcolor="{_BG}" style="margin:0;background:{_BG}">' + "".join(items) + "</body></html>")
+
+    html = page(parts)
+    if len(html.encode("utf-8")) > EMAIL_CLIP_BYTES:       # say so at the top, before the part that gets cut
+        kb = len(html.encode("utf-8")) // 1000
+        parts.insert(3, f'<div style="background:{_CARD};border:1px solid {_RED};border-radius:8px;padding:10px 14px;'
+                        f'margin:0 0 14px;font-size:13px;color:{_TEXT}"><strong style="color:#ffffff">This email is long '
+                        f'(about {kb} KB).</strong> Gmail cuts off messages over about 100 KB and hides the end behind '
+                        f'&ldquo;View entire message&rdquo;. The attached report has everything, including the AI cost and '
+                        f'the claims waiting for review.</div>')
+        html = page(parts)
+    return html

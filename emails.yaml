@@ -11,4 +11,4 @@ recipients: []                # addresses live in the EMAIL_RECIPIENTS GitHub se
 
 subject_prefix: HameTarafNews      # the subject is "<prefix> <date>: <top topics>"
 topics_in_subject: 3
-attach: [html]                # html = the full readable report; markdown = a plain-text copy; [] = none
+attach: [pdf]                 # pdf = the full report (opens on phones); html = the same page as a web file; markdown = plain text; [] = none
