@@ -93,6 +93,27 @@ def _also_entry(t):
                                   "trend_score", "signals")}
 
 
+def _usage_summary(llm, cfg, store, day, report_name):
+    """What this run asked of the model, with a dollar figure when llm.prices lists the models. Saved to
+    data/usage/<day>.json (a list: one entry per run that day) and shown at the end of the report and the email."""
+    meter = getattr(llm, "usage", None)
+    if meter is None or not meter.by_model:
+        return None
+    summary = meter.summary((cfg.get("llm") or {}).get("prices"))
+    path = store.path(f"usage/{day}.json")
+    try:
+        with open(path, encoding="utf-8") as f:
+            runs = json.load(f)
+    except (FileNotFoundError, ValueError):
+        runs = []
+    runs.append({"report": report_name, **summary})
+    try:
+        store.write(f"usage/{day}.json", runs)
+    except OSError as e:
+        log.warning("could not save the usage figures: %s", e)
+    return summary
+
+
 def run(llm, cfg, store, subject=None, focus=None, only=False):
     day = date.today().isoformat()
     record, rest = {}, []
@@ -132,10 +153,11 @@ def run(llm, cfg, store, subject=None, focus=None, only=False):
     info = journal.focus_info(focus, results) if focus else None
     suffix = "-".join(slugify(x) for x in (subject, focus["source"] if focus else "") if x)
     name = f"reports/{day}-{suffix}.md" if suffix else f"reports/{day}.md"
-    store.write_text(name, report.render(day, results, also, info))
-    store.write_text(name.replace(".md", ".html"), report.render_html(day, results, also, info))
+    usage = _usage_summary(llm, cfg, store, day, name)
+    store.write_text(name, report.render(day, results, also, info, usage=usage))
+    store.write_text(name.replace(".md", ".html"), report.render_html(day, results, also, info, usage=usage))
     logo = f"cid:{report.LOGO_CID}" if os.path.exists(report.LOGO_FILE) else None   # inline image in the email
-    store.write_text(name.replace(".md", ".email.html"), report.render_email_html(day, results, also, info, logo=logo))
+    store.write_text(name.replace(".md", ".email.html"), report.render_email_html(day, results, also, info, logo=logo, usage=usage))
     store.write(name.replace(".md", ".json"), results)
     if record:
         _write_discovery_log(store, day, cfg, record, deep, rest)

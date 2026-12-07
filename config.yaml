@@ -6,6 +6,12 @@ llm:
     fast: claude-haiku-5-5       # high-volume labelling (cheap)
     smart: claude-sonnet-5-5     # clustering, framings, report writing
   options: {}
+  # Dollars per million tokens, copied by hand from the provider's price page (checked 2026-11-03: check again
+  # before relying on them). Used only to show the cost of each run; a model with no entry shows no dollar figure.
+  # cache_read / cache_write are optional (default: 10% / 125% of the input price).
+  prices:
+    claude-haiku-5-5: {input: 0.10, output: 0.50}      # prompts up to 100K tokens (higher beyond that)
+    claude-sonnet-5-5: {input: 2.00, output: 10.00, cache_read: 0.10}
   # To use another model, e.g. a local one via Ollama:
   # provider: openai_compat
   # models: {fast: llama3.1, smart: llama3.1}

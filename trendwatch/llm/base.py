@@ -7,6 +7,8 @@ import json
 import re
 from abc import ABC, abstractmethod
 
+from .usage import UsageMeter
+
 
 class LLM(ABC):
     def __init__(self, models):
@@ -14,6 +16,7 @@ class LLM(ABC):
         #   "fast"  -> cheap model for high-volume labelling
         #   "smart" -> stronger model for clustering and report writing
         self.models = models
+        self.usage = UsageMeter()      # tokens and calls, filled in by each provider's complete()
 
     @abstractmethod
     def complete(self, system, prompt, tier="fast", max_tokens=2000):

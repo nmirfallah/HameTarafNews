@@ -24,4 +24,7 @@ class OpenAICompatLLM(LLM):
             # Older / third-party servers only understand max_tokens.
             r = self.client.chat.completions.create(
                 model=self.models[tier], messages=messages, max_tokens=max_tokens)
+        u = getattr(r, "usage", None)
+        if u is not None:
+            self.usage.add(self.models[tier], getattr(u, "prompt_tokens", 0), getattr(u, "completion_tokens", 0))
         return r.choices[0].message.content or ""

@@ -2,6 +2,8 @@
 import html as _html
 import os
 
+from .llm.usage import lines as usage_lines
+
 NOTE = ("Summaries and labels are written by an AI from headlines and short snippets. They describe "
         "what each group of sources says, not what is true, and they can be wrong. "
         "Left/right labels are your own ratings where you set them; otherwise they are an AI estimate of "
@@ -142,7 +144,7 @@ def _ranked_titles(results, also):
     return sorted(rows, key=lambda row: row[0])
 
 
-def render(day, results, also=(), focus=None):
+def render(day, results, also=(), focus=None, usage=None):
     head = [f"# HameTarafNews report {day}", "", f"_{NOTE}_", "", "## Trending now", ""]
     head += [f"{rank}. {title}{tag}" for rank, title, tag in _ranked_titles(results, also)] + [""]
     head += _focus_summary_md(focus)
@@ -151,6 +153,8 @@ def render(day, results, also=(), focus=None):
         out += ["## Also trending (headlines only)", "",
                 "_Not analysed in depth. Raise `discovery.topics_per_day` in config.yaml, or set it to 0, to "
                 "analyse more of them._", ""] + [_also_md(a) for a in also]
+    if usage and usage.get("models"):
+        out += ["", "## AI usage of this run", ""] + [f"- {x}" for x in usage_lines(usage)]
     return "\n".join(out)
 
 
@@ -308,7 +312,7 @@ def _focus_summary_html(info):
             "analysed topics.</p>")
 
 
-def render_html(day, results, also=(), focus=None):
+def render_html(day, results, also=(), focus=None, usage=None):
     toc = "".join(f"<li value='{_e(rank)}'>{_e(title)}<span class='muted'>{_e(tag)}</span></li>"
                   for rank, title, tag in _ranked_titles(results, also))
     more = ""
@@ -321,7 +325,15 @@ def render_html(day, results, also=(), focus=None):
             f"<title>HameTarafNews {_e(day)}</title><style>{CSS}</style></head><body><main>"
             f"<h1>HameTarafNews</h1><p class='muted'>{_e(day)}</p><p class='note'>{_e(NOTE)}</p>"
             f"<h3>Trending now</h3><ol class='toc'>{toc}</ol>"
-            + _focus_summary_html(focus) + "".join(_topic_html(r) for r in results) + more + "</main></body></html>")
+            + _focus_summary_html(focus) + "".join(_topic_html(r) for r in results) + more
+            + _usage_html(usage) + "</main></body></html>")
+
+
+def _usage_html(usage):
+    if not usage or not usage.get("models"):
+        return ""
+    return ("<h2>AI usage of this run</h2><ul class='muted'>"
+            + "".join(f"<li>{_e(x)}</li>" for x in usage_lines(usage)) + "</ul>")
 
 
 # --------------------------------------------------------------------- email body
@@ -426,7 +438,7 @@ def _masthead(day, logo):
             f'News from each side &middot; {_e(day)}</p></div>')
 
 
-def render_email_html(day, results, also=(), focus=None, logo=None):
+def render_email_html(day, results, also=(), focus=None, logo=None, usage=None):
     toc = "".join(f'<li value="{_e(rank)}" style="margin:0 0 4px">{_e(title)}'
                   f'<span style="{_MUTED}">{_e(tag)}</span></li>' for rank, title, tag in _ranked_titles(results, also))
     parts = [f'<div style="{_FONT};max-width:680px;margin:0 auto;padding:0 16px 24px;color:{_TEXT};font-size:15px;'
@@ -452,6 +464,11 @@ def render_email_html(day, results, also=(), focus=None, logo=None):
                          f'#{_e(a.get("rank", "?"))}</span> {_e(a["topic"])} <span style="{_MUTED};font-weight:400;'
                          f'font-size:13px">({_e(_counts(a.get("n_signals", 0), a.get("n_outlets")))})</span></div>'
                          + (f'<ul style="margin:3px 0 0;padding-left:20px">{heads}</ul>' if heads else "") + "</div>")
+    if usage and usage.get("models"):
+        parts.append(f'<h2 style="{_H3};margin-top:22px">AI usage of this run</h2>'
+                     f'<div style="background:{_CARD};border:1px solid {_LINE};border-radius:8px;padding:10px 14px;'
+                     f'font-size:13px;line-height:1.6;{_MUTED}">'
+                     + "<br>".join(_e(x) for x in usage_lines(usage)) + "</div>")
     parts.append(f'<p style="{_MUTED};font-size:12px;margin-top:20px;border-top:3px solid {_RED};padding-top:10px">'
                  'The full report with tables is attached.</p></div>')
     return ('<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, '

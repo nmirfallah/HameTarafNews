@@ -13,10 +13,15 @@ class AnthropicLLM(LLM):
         self.client = anthropic.Anthropic(api_key=key)
 
     def complete(self, system, prompt, tier="fast", max_tokens=2000):
+        model = self.models[tier]
         resp = self.client.messages.create(
-            model=self.models[tier],
+            model=model,
             max_tokens=max_tokens,
             system=system,
             messages=[{"role": "user", "content": prompt}],
         )
+        u = getattr(resp, "usage", None)
+        if u is not None:
+            self.usage.add(model, getattr(u, "input_tokens", 0), getattr(u, "output_tokens", 0),
+                           getattr(u, "cache_read_input_tokens", 0), getattr(u, "cache_creation_input_tokens", 0))
         return "".join(b.text for b in resp.content if getattr(b, "type", "") == "text")
