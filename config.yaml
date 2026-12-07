@@ -42,6 +42,14 @@ collection:
   # Some combinations may return nothing; remove any that do.
   google_news_editions: [US, CA, GB, IL]
 
+# The claim-extraction agent reads the collected articles and PROPOSES knowledge-base claims (who owns or funds
+# whom), each with the exact quote. Check them in vault/generated/_proposed-claims.md, then approve with
+# `python kb.py approve <id>`. Nothing is added to the knowledge base without your approval. Costs a few calls a topic.
+extraction:
+  enabled: true
+  max_items: 40                  # articles read per topic
+  max_pending: 100               # stop proposing while this many wait for review
+
 # Your own left/right ratings win over the AI's estimate. Scale: left, center-left, center,
 # center-right, right. Outlets you leave out get a labelled AI estimate (or none if unsure).
 # outlet_leanings:

@@ -82,6 +82,10 @@ DEFAULTS = {
         "google_news_editions": ["US", "GB", "IL", "IN", "AU"],
     },
     "kb": {"enabled": True},          # keep the knowledge base (data/kb/) up to date during runs
+    # The claim-extraction agent: proposes knowledge-base claims, with a quote, from the articles it collects.
+    # Proposals go to data/kb/proposals.jsonl and only become claims when you approve them.
+    "extraction": {"enabled": False, "max_items": 40, "batch_size": 6, "max_item_chars": 1200, "tier": "fast",
+                   "max_pending": 100},
     "narratives": {
         "enabled": True,
         "min_total_items": 3,

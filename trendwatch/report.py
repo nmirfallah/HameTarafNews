@@ -144,7 +144,7 @@ def _ranked_titles(results, also):
     return sorted(rows, key=lambda row: row[0])
 
 
-def render(day, results, also=(), focus=None, usage=None):
+def render(day, results, also=(), focus=None, usage=None, review=None):
     head = [f"# HameTarafNews report {day}", "", f"_{NOTE}_", "", "## Trending now", ""]
     head += [f"{rank}. {title}{tag}" for rank, title, tag in _ranked_titles(results, also)] + [""]
     head += _focus_summary_md(focus)
@@ -153,6 +153,10 @@ def render(day, results, also=(), focus=None, usage=None):
         out += ["## Also trending (headlines only)", "",
                 "_Not analysed in depth. Raise `discovery.topics_per_day` in config.yaml, or set it to 0, to "
                 "analyse more of them._", ""] + [_also_md(a) for a in also]
+    if review:
+        out += ["", "## Claims waiting for your review", "", _review_intro(review), ""]
+        for p in review["top"]:
+            out += [f"- **{_review_title(p)}**: \"{p['quote']}\" ({_review_src_md(p)}, id `{p['id']}`)"]
     if usage and usage.get("models"):
         out += ["", "## AI usage of this run", ""] + [f"- {x}" for x in usage_lines(usage)]
     return "\n".join(out)
@@ -312,7 +316,7 @@ def _focus_summary_html(info):
             "analysed topics.</p>")
 
 
-def render_html(day, results, also=(), focus=None, usage=None):
+def render_html(day, results, also=(), focus=None, usage=None, review=None):
     toc = "".join(f"<li value='{_e(rank)}'>{_e(title)}<span class='muted'>{_e(tag)}</span></li>"
                   for rank, title, tag in _ranked_titles(results, also))
     more = ""
@@ -326,7 +330,36 @@ def render_html(day, results, also=(), focus=None, usage=None):
             f"<h1>HameTarafNews</h1><p class='muted'>{_e(day)}</p><p class='note'>{_e(NOTE)}</p>"
             f"<h3>Trending now</h3><ol class='toc'>{toc}</ol>"
             + _focus_summary_html(focus) + "".join(_topic_html(r) for r in results) + more
-            + _usage_html(usage) + "</main></body></html>")
+            + _review_html(review) + _usage_html(usage) + "</main></body></html>")
+
+
+def _review_title(p):
+    return f"{p['subject']} {p['predicate']} {p['object']} ({p['status']})"
+
+
+def _review_intro(review):
+    more = review["total"] - len(review["top"])
+    return (f"{review['total']} claim(s) proposed by the AI from today's articles, none added yet. "
+            "Approve with `python kb.py approve <id>`; the full list is in vault/generated/_proposed-claims.md."
+            + (f" Showing {len(review['top'])}; {more} more are waiting." if more > 0 else ""))
+
+
+def _review_src_md(p):
+    return f"[{p['asserted_by']}]({p['source_url']})" if p.get("source_url") else p["asserted_by"]
+
+
+def _review_html(review):
+    if not review:
+        return ""
+    items = "".join(f"<li><strong>{_e(_review_title(p))}</strong>: &ldquo;{_e(p['quote'])}&rdquo; "
+                    f"<span class='muted'>({_a_plain(p)}, id <code>{_e(p['id'])}</code>)</span></li>"
+                    for p in review["top"])
+    return f"<h2>Claims waiting for your review</h2><p class='muted'>{_e(_review_intro(review))}</p><ul>{items}</ul>"
+
+
+def _a_plain(p):
+    return (f"<a href='{_e(p['source_url'])}'>{_e(p['asserted_by'])}</a>" if p.get("source_url")
+            else _e(p["asserted_by"]))
 
 
 def _usage_html(usage):
@@ -438,7 +471,7 @@ def _masthead(day, logo):
             f'News from each side &middot; {_e(day)}</p></div>')
 
 
-def render_email_html(day, results, also=(), focus=None, logo=None, usage=None):
+def render_email_html(day, results, also=(), focus=None, logo=None, usage=None, review=None):
     toc = "".join(f'<li value="{_e(rank)}" style="margin:0 0 4px">{_e(title)}'
                   f'<span style="{_MUTED}">{_e(tag)}</span></li>' for rank, title, tag in _ranked_titles(results, also))
     parts = [f'<div style="{_FONT};max-width:680px;margin:0 auto;padding:0 16px 24px;color:{_TEXT};font-size:15px;'
@@ -464,6 +497,16 @@ def render_email_html(day, results, also=(), focus=None, logo=None, usage=None):
                          f'#{_e(a.get("rank", "?"))}</span> {_e(a["topic"])} <span style="{_MUTED};font-weight:400;'
                          f'font-size:13px">({_e(_counts(a.get("n_signals", 0), a.get("n_outlets")))})</span></div>'
                          + (f'<ul style="margin:3px 0 0;padding-left:20px">{heads}</ul>' if heads else "") + "</div>")
+    if review:
+        parts.append(f'<h2 style="{_H3};margin-top:22px">Claims waiting for your review: {_e(review["total"])}</h2>'
+                     f'<p style="{_MUTED};font-size:13px;margin:0 0 8px">{_e(_review_intro(review))}</p>')
+        for p in review["top"]:
+            parts.append(f'<div style="background:{_CARD};border:1px solid {_LINE};border-left:3px solid {_RED};'
+                         f'border-radius:8px;padding:10px 14px;margin:0 0 8px;font-size:14px">'
+                         f'<div style="font-weight:600;color:#ffffff">{_e(_review_title(p))}</div>'
+                         f'<div style="margin:4px 0;color:{_TEXT}">&ldquo;{_e(p["quote"])}&rdquo;</div>'
+                         f'<div style="{_MUTED};font-size:12px">{_a(p["asserted_by"], p.get("source_url"))} '
+                         f'&middot; id {_e(p["id"])}</div></div>')
     if usage and usage.get("models"):
         parts.append(f'<h2 style="{_H3};margin-top:22px">AI usage of this run</h2>'
                      f'<div style="background:{_CARD};border:1px solid {_LINE};border-radius:8px;padding:10px 14px;'

@@ -4,7 +4,7 @@ import os
 import sys
 
 from ..config import build_config, load_config
-from . import obsidian
+from . import extract, obsidian
 from .index import KBIndex
 from .schema import DEFAULT_INCLUDE, ENTITY_TYPES, PREDICATES, STATUSES, KBError
 from .seed import seed_all
@@ -196,7 +196,7 @@ def _focus(kb, args):
 
 def cmd_export_obsidian(kb, ix, args):
     only, colors = _focus(kb, args)
-    n = obsidian.export_vault(kb, _vault(args), only=only, colors=colors)
+    n = obsidian.export_vault(kb, _vault(args), only=only, colors=colors, proposals=extract.load(args.data_dir))
     return f"Wrote {n} changed note(s) to {os.path.join(_vault(args), obsidian.GENERATED)}."
 
 
@@ -204,8 +204,35 @@ def cmd_sync_obsidian(kb, ix, args):
     """Import the inbox, then rebuild the generated notes (what the daily run does)."""
     summary = obsidian.import_inbox(kb, _vault(args))
     only, colors = _focus(kb, args)
-    n = obsidian.export_vault(kb, _vault(args), summary, only=only, colors=colors)
+    n = obsidian.export_vault(kb, _vault(args), summary, only=only, colors=colors,
+                              proposals=extract.load(args.data_dir))
     return f"{_import_text(summary)}\nWrote {n} changed note(s)."
+
+
+def cmd_proposals(kb, ix, args):
+    todo = extract.pending(kb, extract.load(args.data_dir))
+    if not todo:
+        return "No proposed claims are waiting."
+    out = [f"{len(todo)} proposed claim(s) waiting. Approve with: python kb.py approve <id>"]
+    for p in sorted(todo, key=lambda p: (p["day"], p["id"])):
+        out.append(f"\n{p['id']}  {p['subject']} {p['predicate']} {p['object']} ({p['status']})\n"
+                   f"  \"{p['quote']}\"\n  {p['asserted_by']}, {p['source_url'] or 'no link'}")
+    return f"\n".join(out)
+
+
+def cmd_approve(kb, ix, args):
+    rows = extract.load(args.data_dir)
+    ids = [p["id"] for p in extract.pending(kb, rows)] if args.all else args.ids
+    if not ids:
+        raise KBError("Give proposal ids (python kb.py proposals), or --all.")
+    done = extract.approve(kb, rows, ids)
+    kb.save()
+    return f"Approved {len(done)} claim(s)."
+
+
+def cmd_reject(kb, ix, args):
+    extract.reject(args.data_dir, extract.load(args.data_dir), args.ids)
+    return f"Rejected {len(args.ids)} proposal(s); they will not be proposed again."
 
 
 def build_parser():
@@ -258,6 +285,12 @@ def build_parser():
     p.add_argument("--valid-from", dest="valid_from")
     p.add_argument("--valid-to", dest="valid_to")
     p.add_argument("--note")
+    add("proposals", cmd_proposals, "claims the AI proposed from the day's articles, waiting for your approval")
+    p = add("approve", cmd_approve, "turn proposed claims into claims")
+    p.add_argument("ids", nargs="*")
+    p.add_argument("--all", action="store_true", help="approve every waiting proposal")
+    p = add("reject", cmd_reject, "discard proposed claims for good")
+    p.add_argument("ids", nargs="+")
     p = add("remove-claim", cmd_remove_claim, "remove a claim by id")
     p.add_argument("claim_id")
     return ap

@@ -4,6 +4,7 @@ from datetime import date
 
 from . import groups, journal, languages, leanings, narratives, profiles, prompts, report
 from .kb import KBStore
+from .kb import extract
 from .kb.record import record_observations
 from .kb.seed import seed_all
 from .collect import collect
@@ -45,6 +46,13 @@ def analyze_topic(llm, topic, cfg, store, focus=None):
         res["narratives"] = narratives.build(llm, topic["topic"], items, cfg)
     except Exception as e:
         log.warning("narratives step failed: %s", e)
+
+    if cfg.get("extraction", {}).get("enabled") and cfg.get("kb", {}).get("enabled", True):
+        try:
+            n = extract.run(llm, items, KBStore(store.root), store.root, cfg, date.today().isoformat())
+            log.info("claim extraction: %d new proposal(s) for %s", n, topic["topic"])
+        except Exception as e:           # proposing claims must never stop a report
+            log.warning("claim extraction failed: %s", e)
 
     if len(items) < a["min_items_to_analyze"]:
         res["divide"] = {"verdict": "insufficient data", "note": f"Only {len(items)} items found."}
@@ -154,10 +162,17 @@ def run(llm, cfg, store, subject=None, focus=None, only=False):
     suffix = "-".join(slugify(x) for x in (subject, focus["source"] if focus else "") if x)
     name = f"reports/{day}-{suffix}.md" if suffix else f"reports/{day}.md"
     usage = _usage_summary(llm, cfg, store, day, name)
-    store.write_text(name, report.render(day, results, also, info, usage=usage))
-    store.write_text(name.replace(".md", ".html"), report.render_html(day, results, also, info, usage=usage))
+    review = None
+    if cfg.get("extraction", {}).get("enabled") and cfg.get("kb", {}).get("enabled", True):
+        try:
+            kb_now = KBStore(store.root)
+            review = extract.review_summary(kb_now, extract.load(store.root))
+        except Exception as e:
+            log.warning("could not list the proposed claims: %s", e)
+    store.write_text(name, report.render(day, results, also, info, usage=usage, review=review))
+    store.write_text(name.replace(".md", ".html"), report.render_html(day, results, also, info, usage=usage, review=review))
     logo = f"cid:{report.LOGO_CID}" if os.path.exists(report.LOGO_FILE) else None   # inline image in the email
-    store.write_text(name.replace(".md", ".email.html"), report.render_email_html(day, results, also, info, logo=logo, usage=usage))
+    store.write_text(name.replace(".md", ".email.html"), report.render_email_html(day, results, also, info, logo=logo, usage=usage, review=review))
     store.write(name.replace(".md", ".json"), results)
     if record:
         _write_discovery_log(store, day, cfg, record, deep, rest)

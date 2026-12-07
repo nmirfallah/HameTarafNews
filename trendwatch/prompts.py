@@ -175,3 +175,27 @@ def verify_translations(items_block):
         "Return a JSON list with one object per item with keys: i (the item index), verdict, note.\n\n"
         f"{items_block}"
     )
+
+
+def extract_claims(items_block, predicates):
+    return (
+        "TASK:extract_claims\n"
+        "Find statements in these articles about who OWNS, FUNDS, EMPLOYS, REGULATES, SANCTIONS or is "
+        "AFFILIATED WITH / PART OF / STATE-LINKED TO whom, or where an outlet or person is BASED. Ignore "
+        "everything else (events, opinions, quotes about the news itself).\n"
+        f"Allowed predicates: {', '.join(predicates)}. subject is the dependent party and object the patron "
+        "(outlet owned_by company, outlet funded_by state, person employs: use 'employs' with the employer as "
+        "subject).\n"
+        "Rules:\n"
+        "- Only a relation the article itself states between two named parties. Never infer, never use your "
+        "own knowledge.\n"
+        "- quote: the exact words from the item that state it, copied character for character, at most 40 "
+        "words, both parties named in it. If you cannot quote it, leave the claim out.\n"
+        "- status: 'reported' if the article states it as fact, 'alleged' if it is only claimed by someone "
+        "or described as unconfirmed, 'denied' if the article reports that the relation is denied.\n"
+        "- subject_type / object_type: one of outlet, account, person, politician, company, state, "
+        "government_body, movement, party, institution, other.\n"
+        "Return a JSON list (empty if nothing qualifies). Each object has keys: i (the item index), subject, "
+        "subject_type, predicate, object, object_type, status, quote. Use normal JSON escaping inside quote.\n\n"
+        f"{items_block}"
+    )

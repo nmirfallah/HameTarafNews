@@ -51,6 +51,10 @@ class FakeLLM(LLM):
                                "groups": [{"group": g, "distinct": f"{g} stresses its own angle.",
                                            "item_ids": [int(first.group(1))]} for g in gs],
                                "conflicts": ["The groups disagree about the reception."]})
+        if task == "extract_claims":
+            return json.dumps([{"i": 0, "subject": "Outlet0", "subject_type": "outlet", "predicate": "owned_by",
+                                "object": "Acme Media", "object_type": "company", "status": "reported",
+                                "quote": "Outlet0 is owned by Acme Media, the filing says"}])
         if task == "write_narrative":
             return "Neutral briefing text."
         raise AssertionError(f"unexpected task {task}")
@@ -104,6 +108,18 @@ class EndToEndTests(unittest.TestCase):
         total = sum(sum(t["counts"].values()) for e in prof.values() for t in e["topics"].values())
         self.assertEqual(total, 24)
         self.assertEqual(llm.calls.count("propose_framings"), 1)  # framings are frozen
+
+    def test_the_extraction_agent_proposes_claims_and_never_adds_them(self):
+        from trendwatch.kb import KBStore, extract
+        text = "Outlet0 is owned by Acme Media, the filing says, and it covered the album launch widely."
+        sources.CONTENT_SOURCES["fake"] = lambda topic, c: [
+            helpers.item("x", outlet="Outlet0", text=text, url="https://example.com/x")] + helpers.mixed_items(24, 10)
+        self.cfg["extraction"]["enabled"] = True
+        run(FakeLLM(), self.cfg, self.store)
+        (p,) = extract.load(self.store.root)
+        self.assertEqual((p["subject"], p["predicate"], p["object"], p["status"]),
+                         ("Outlet0", "owned_by", "Acme Media", "reported"))
+        self.assertEqual(KBStore(self.store.root).claims.get(extract.claim_id(KBStore(self.store.root), p)), None)
 
     def test_report_names_each_side_and_is_written_as_markdown_html_and_json(self):
         llm = FakeLLM()

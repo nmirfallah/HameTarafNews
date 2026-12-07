@@ -1,0 +1,186 @@
+import os
+import tempfile
+import unittest
+
+import helpers
+from trendwatch.kb import KBStore, extract, obsidian
+from trendwatch.kb import cli as kb_cli
+from trendwatch.models import Item
+
+TEXT = "Iran International, a London-based channel, is funded by Saudi Arabia, according to a leaked memo."
+QUOTE = "Iran International, a London-based channel, is funded by Saudi Arabia"
+
+
+def good(**kw):
+    return {"i": 0, "subject": "Iran International", "subject_type": "outlet", "predicate": "funded_by",
+            "object": "Saudi Arabia", "object_type": "state", "status": "alleged", "quote": QUOTE, **kw}
+
+
+def article(text=TEXT, outlet="The Example", url="https://example.com/a"):
+    return Item(id=url, kind="article", platform="news", outlet=outlet, text=text, url=url, created_at="2026-12-07T08:00:00Z")
+
+
+class Case(unittest.TestCase):
+    def setUp(self):
+        self._tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self._tmp.cleanup)
+        self.data = os.path.join(self._tmp.name, "data")
+        self.kb = KBStore(self.data)
+        self.kb.upsert_entity("outlet", "Iran International", aliases=["IranIntl"])
+        self.kb.save()
+        self.cfg = {"extraction": {"enabled": True}}
+
+    def llm(self, reply):
+        return helpers.ScriptedLLM(handler=lambda prompt, tier: reply)
+
+
+class CheckTests(Case):
+    def test_a_quote_found_in_the_article_with_both_parties_named_is_kept(self):
+        p = extract.check(self.kb, article(), good())
+        self.assertEqual((p["asserted_by"], p["source_url"], p["published"], p["status"]),
+                         ("The Example", "https://example.com/a", "2026-12-07", "alleged"))
+
+    def test_a_quote_that_is_not_in_the_article_is_dropped(self):
+        self.assertIsNone(extract.check(self.kb, article(), good(quote="Iran International is owned by Saudi Arabia")))
+
+    def test_both_parties_must_be_named_in_the_quote(self):
+        text = "The channel is funded by a Gulf kingdom, a leaked memo says."
+        raw = good(quote="The channel is funded by a Gulf kingdom, a leaked memo says.")
+        self.assertIsNone(extract.check(self.kb, article(text), raw))
+
+    def test_an_alias_in_the_quote_counts_as_naming_the_entity(self):
+        text = "IranIntl is funded by Saudi Arabia, a memo claims."
+        self.assertIsNotNone(extract.check(self.kb, article(text), good(quote=text)))
+
+    def test_unknown_predicates_and_statuses_are_dropped_and_documented_is_never_allowed(self):
+        for bad in ({"predicate": "likes"}, {"status": "documented"}, {"predicate": "leaning"}):
+            self.assertIsNone(extract.check(self.kb, article(), good(**bad)))
+
+    def test_a_reply_that_is_not_an_object_is_ignored(self):
+        self.assertIsNone(extract.check(self.kb, article(), "oops"))
+
+
+class ProposeTests(Case):
+    def test_proposals_are_stored_once_and_the_pipeline_prompt_marks_the_text_as_data(self):
+        llm = self.llm([good()])
+        n = extract.run(llm, [article()], self.kb, self.data, self.cfg, "2026-12-07")
+        again = extract.run(llm, [article()], self.kb, self.data, self.cfg, "2026-12-07")
+        self.assertEqual((n, again), (1, 0))
+        self.assertEqual(len(extract.load(self.data)), 1)
+        self.assertEqual(llm.tasks()[0], "extract_claims")
+
+    def test_a_failing_model_call_proposes_nothing_and_does_not_raise(self):
+        llm = helpers.ScriptedLLM(handler=lambda p, t: RuntimeError("down"))
+        self.assertEqual(extract.run(llm, [article()], self.kb, self.data, self.cfg, "d"), 0)
+
+    def test_only_articles_are_read(self):
+        post = Item(id="x", kind="post", platform="bluesky", outlet="@a", text=TEXT)
+        llm = self.llm([good()])
+        self.assertEqual(extract.run(llm, [post], self.kb, self.data, self.cfg, "d"), 0)
+        self.assertEqual(llm.calls, [])
+
+    def test_the_review_queue_has_a_limit(self):
+        self.cfg["extraction"]["max_pending"] = 0
+        self.assertEqual(extract.run(self.llm([good()]), [article()], self.kb, self.data, self.cfg, "d"), 0)
+
+
+class ApprovalTests(Case):
+    def setUp(self):
+        super().setUp()
+        extract.run(self.llm([good()]), [article()], self.kb, self.data, self.cfg, "2026-12-07")
+        self.rows = extract.load(self.data)
+        self.pid = self.rows[0]["id"]
+
+    def test_approving_adds_the_claim_the_new_entity_and_the_quote(self):
+        extract.approve(self.kb, self.rows, [self.pid])
+        self.kb.save()
+        kb = KBStore(self.data)
+        (c,) = kb.claims.values()
+        self.assertEqual((c["subject"], c["object"], c["status"], c["added_by"]),
+                         ("outlet:iran-international", "state:saudi-arabia", "alleged", "extraction"))
+        self.assertIn(QUOTE, c["note"])
+        self.assertEqual(c["source_url"], "https://example.com/a")
+        self.assertEqual(extract.state(kb, self.rows[0]), "approved")
+        self.assertEqual(extract.pending(kb, self.rows), [])
+
+    def test_the_line_pasted_into_the_inbox_approves_the_same_proposal(self):
+        lines = extract.inbox_lines(self.kb, self.rows[0])
+        self.assertEqual(lines[0], "- entity | state | Saudi Arabia")
+        vault = os.path.join(self._tmp.name, "vault")
+        os.makedirs(os.path.join(vault, "inbox"))
+        with open(os.path.join(vault, "inbox", "claims.md"), "w", encoding="utf-8") as f:
+            f.write("\n".join(lines) + "\n")
+        summary = obsidian.import_inbox(self.kb, vault)
+        self.assertEqual(summary["errors"], [])
+        self.assertEqual(extract.state(KBStore(self.data), self.rows[0]), "approved")
+
+    def test_a_rejected_proposal_stays_rejected_and_is_not_proposed_again(self):
+        extract.reject(self.data, self.rows, [self.pid])
+        self.assertEqual(extract.state(self.kb, extract.load(self.data)[0]), "rejected")
+        self.assertEqual(extract.run(self.llm([good()]), [article()], self.kb, self.data, self.cfg, "d2"), 0)
+
+    def test_an_unknown_id_is_explained(self):
+        with self.assertRaises(extract.KBError):
+            extract.approve(self.kb, self.rows, ["p_nope"])
+
+    def test_the_note_lists_pending_proposals_with_their_quote_and_nothing_once_approved(self):
+        note = extract.render_note(self.kb, self.rows)
+        self.assertIn(f"> {QUOTE}", note)
+        self.assertIn(self.pid, note)
+        extract.approve(self.kb, self.rows, [self.pid])
+        self.assertIn("Nothing waiting.", extract.render_note(self.kb, self.rows))
+
+
+class ReviewCardTests(Case):
+    def setUp(self):
+        super().setUp()
+        extract.run(self.llm([good()]), [article()], self.kb, self.data, self.cfg, "2026-12-07")
+        self.rows = extract.load(self.data)
+
+    def test_the_summary_counts_pending_proposals_and_is_none_when_nothing_waits(self):
+        r = extract.review_summary(self.kb, self.rows)
+        self.assertEqual((r["total"], len(r["top"])), (1, 1))
+        extract.reject(self.data, self.rows, [self.rows[0]["id"]])
+        self.assertIsNone(extract.review_summary(self.kb, extract.load(self.data)))
+
+    def test_the_card_shows_in_the_markdown_the_html_and_the_email_only_when_something_waits(self):
+        from trendwatch import report
+        r = extract.review_summary(self.kb, self.rows)
+        for out in (report.render("d", [], (), None, review=r), report.render_html("d", [], (), None, review=r),
+                    report.render_email_html("d", [], (), None, review=r)):
+            self.assertIn("Claims waiting for your review", out)
+            self.assertIn("funded_by Saudi Arabia (alleged)", out)
+            self.assertIn(self.rows[0]["id"], out)
+        for out in (report.render("d", [], (), None), report.render_html("d", [], (), None),
+                    report.render_email_html("d", [], (), None)):
+            self.assertNotIn("waiting for your review", out)
+
+    def test_the_email_card_escapes_the_quote(self):
+        from trendwatch import report
+        r = {"total": 1, "top": [dict(self.rows[0], quote="<script>x</script> funded by")]}
+        self.assertNotIn("<script>", report.render_email_html("d", [], (), None, review=r))
+
+
+class CliTests(Case):
+    def test_proposals_approve_and_the_vault_note(self):
+        extract.run(self.llm([good()]), [article()], self.kb, self.data, self.cfg, "2026-12-07")
+        pid = extract.load(self.data)[0]["id"]
+        self.assertIn(pid, kb_cli.execute(["--data-dir", self.data, "proposals"]))
+        vault = os.path.join(self._tmp.name, "vault")
+        os.makedirs(os.path.join(vault, "inbox"))
+        kb_cli.execute(["--data-dir", self.data, "--vault", vault, "sync-obsidian"])
+        with open(os.path.join(vault, "generated", "_proposed-claims.md"), encoding="utf-8") as f:
+            self.assertIn(pid, f.read())
+        self.assertIn("Approved 1", kb_cli.execute(["--data-dir", self.data, "approve", pid]))
+        self.assertIn("No proposed", kb_cli.execute(["--data-dir", self.data, "proposals"]))
+
+    def test_approve_all_and_reject(self):
+        extract.run(self.llm([good()]), [article()], self.kb, self.data, self.cfg, "d")
+        pid = extract.load(self.data)[0]["id"]
+        self.assertIn("Rejected 1", kb_cli.execute(["--data-dir", self.data, "reject", pid]))
+        with self.assertRaises(extract.KBError):
+            kb_cli.execute(["--data-dir", self.data, "approve"])
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -461,6 +461,25 @@ Run `git pull --rebase` before you push, because the pipeline commits to the sam
 You can run the same step on your machine with `python kb.py sync-obsidian`; `import-obsidian` and
 `export-obsidian` do each half alone. The JSONL files remain the source of truth, and the notes are a view of them.
 
+### Claims proposed by the AI (you approve them)
+
+With `extraction: enabled: true` in `config.yaml`, the daily run reads the collected articles and **proposes** claims
+such as "X is owned by Y". Each proposal carries the exact words of the article that state it. Code checks that those
+words really occur in the article and that both parties are named in them; anything else is dropped. A proposal is
+never `documented`: it is `reported`, `alleged` or `denied`, with the article's outlet as "asserted by".
+
+Proposals wait in `data/kb/proposals.jsonl` and are listed, with their quotes, in `vault/generated/_proposed-claims.md`.
+**Nothing enters the knowledge base until you approve it:**
+
+```
+python kb.py proposals                 # list what is waiting
+python kb.py approve <id> [<id> ...]   # or --all; adds the claim, with the quote in its note
+python kb.py reject <id>               # never proposed again
+```
+
+You can also paste the lines shown under a proposal into `vault/inbox/claims.md`; the proposal then counts as approved.
+The model can still misread a sentence, so read the quote before approving.
+
 ## What you get
 
 ```

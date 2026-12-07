@@ -10,6 +10,7 @@ Keeping the writers apart is what avoids git conflicts: CI never touches inbox/,
 import os
 import re
 
+from . import extract
 from .index import KBIndex
 from .schema import ENTITY_TYPES, PREDICATES, STATUSES, KBError, norm
 
@@ -347,9 +348,10 @@ def _write_if_changed(path, text):
     return True
 
 
-def export_vault(kb, vault, summary=None, only=None, colors=()):
+def export_vault(kb, vault, summary=None, only=None, colors=(), proposals=None):
     """Rewrite vault/generated/ from the store: changed notes are rewritten, stale ones deleted. Never touches
-    vault/inbox/. `only` (from focus_entities) limits the notes and tags them by country; `colors` lists the countries to give graph colors. Returns the number written."""
+    vault/inbox/. `only` (from focus_entities) limits the notes and tags them by country; `colors` lists the countries to give graph colors.
+    `proposals` (rows from kb/extract.py) fills the "Proposed claims" note; None leaves an existing note alone. Returns the number written."""
     ix = KBIndex(kb)
     if colors:
         write_graph_colors(vault, colors)
@@ -364,6 +366,11 @@ def export_vault(kb, vault, summary=None, only=None, colors=()):
         wanted[report] = render_report(summary or {"added": 0, "existing": 0, "errors": []})
     else:
         wanted[report] = None
+    note = os.path.normpath(os.path.join(vault, GENERATED, "_proposed-claims.md"))
+    if proposals is not None:
+        wanted[note] = extract.render_note(kb, proposals)
+    else:
+        wanted[note] = None if os.path.exists(note) else extract.render_note(kb, [])
     written = sum(_write_if_changed(path, text) for path, text in wanted.items() if text is not None)
     root = os.path.join(vault, GENERATED)
     for folder, _dirs, files in os.walk(root, topdown=False):
