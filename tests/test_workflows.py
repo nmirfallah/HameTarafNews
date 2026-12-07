@@ -43,6 +43,20 @@ class DailyWorkflowTests(unittest.TestCase):
         self.assertIn("subject", on["workflow_dispatch"]["inputs"])
         self.assertIn("topics", on["workflow_dispatch"]["inputs"])
 
+    def test_a_manual_run_can_only_resend_the_last_report_without_running_the_analysis(self):
+        on = self.wf[True] if True in self.wf else self.wf["on"]
+        self.assertFalse(on["workflow_dispatch"]["inputs"]["email_only"]["default"])
+        jobs = self.wf["jobs"]
+        self.assertIn("github.event.inputs.email_only == 'true'", jobs["resend"]["if"])
+        self.assertIn("workflow_dispatch", jobs["resend"]["if"])               # never on the schedule
+        self.assertIn("email_only != 'true'", jobs["report"]["if"])            # the analysis is skipped then
+        text = " ".join(str(s.get("run", "")) for s in jobs["resend"]["steps"])
+        self.assertIn("send_report.py", text)
+        self.assertNotIn("run.py", text)
+        env = next(s for s in jobs["resend"]["steps"] if s.get("name") == "Send the newest report again")["env"]
+        for name in ("SMTP_USERNAME", "SMTP_PASSWORD", "EMAIL_RECIPIENTS"):
+            self.assertEqual(env[name], "${{ secrets.%s }}" % name)
+
     def test_the_api_key_secret_has_the_exact_name_the_code_reads(self):
         env = step(self.wf, "Run analysis")["env"]
         self.assertEqual(env["ANTHROPIC_API_KEY"], "${{ secrets.ANTHROPIC_API_KEY }}")
