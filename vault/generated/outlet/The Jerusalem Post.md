@@ -26,4 +26,4 @@ tags:
 
 ## Observed
 
-4 labelled items on 3 topic(s) over 3 day(s). Framings seen: Live military operations and blockade (2), Market-moves tape reporting (1), Humanitarian need and contested narratives (1)
+8 labelled items on 6 topic(s) over 4 day(s). Framings seen: Live military operations and blockade (2), Market-moves tape reporting (1), Humanitarian need and contested narratives (1), Explainer: what happens next (1), none (1), Straight appointment announcement (1), Valuation deadlock as deal-breaker (1)

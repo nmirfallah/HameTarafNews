@@ -1,0 +1,41 @@
+{
+  "topic": "Fort Hood shooter Nidal Hasan executed",
+  "has_distinct_framings": true,
+  "framings": [
+    {
+      "id": "f1",
+      "label": "Straight news event reporting",
+      "description": "Reports the execution factually as a news event, giving the method, location, 13 killed and 32 wounded, the date and the first military execution since 1961, without commentary."
+    },
+    {
+      "id": "f2",
+      "label": "Legal process and court challenges",
+      "description": "Focuses on the procedural path to the execution, including the Supreme Court's denial of stays, the rescheduling and the final appeals."
+    },
+    {
+      "id": "f3",
+      "label": "Victims and survivors' reactions",
+      "description": "Centers the emotions, voices and closure or lack of it among survivors and families of those killed, including local angles."
+    },
+    {
+      "id": "f4",
+      "label": "Moral opposition to the death penalty",
+      "description": "Argues from human rights, civil rights and religious grounds that the execution is wrong, saying no crime makes someone disposable and describing a continuing cycle of violence."
+    },
+    {
+      "id": "f5",
+      "label": "Political critique of administration spectacle",
+      "description": "Presents the firing squad as a politicized or brutal display staged by the Trump administration and Defense Secretary Hegseth, using terms like atrocity and barbaric."
+    }
+  ],
+  "created": "2026-12-07",
+  "history": [
+    {
+      "date": "2026-12-07",
+      "verdict": "one-sided",
+      "kappa": 0.55,
+      "n_items": 160,
+      "n_framed": 75
+    }
+  ]
+}

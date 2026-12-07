@@ -1,0 +1,41 @@
+{
+  "topic": "Golden Globes nominations",
+  "has_distinct_framings": true,
+  "framings": [
+    {
+      "id": "f1",
+      "label": "Leaderboard: who leads the nominations",
+      "description": "Headlines report the nomination tallies, centering The Odyssey's nine nods and Beef's lead in TV as the main news."
+    },
+    {
+      "id": "f2",
+      "label": "Utility: full lists of nominees",
+      "description": "Posts present the complete or categorized roster of nominees as a reference resource for readers."
+    },
+    {
+      "id": "f3",
+      "label": "Analysis: takeaways, snubs and surprises",
+      "description": "Posts interpret the results by pointing out who was overlooked, who rebounded, and what trends the nominations reveal."
+    },
+    {
+      "id": "f4",
+      "label": "Individual nominee and awards-campaign stories",
+      "description": "Coverage focuses on specific people or campaigns, such as a first-time nominee's reaction, an actor's awards push, or celebrity and music nominees."
+    },
+    {
+      "id": "f5",
+      "label": "Honorary award and legacy tribute",
+      "description": "Posts frame the ceremony through the Cecil B. DeMille Award for Sylvester Stallone, including career and style retrospectives."
+    }
+  ],
+  "created": "2026-12-07",
+  "history": [
+    {
+      "date": "2026-12-07",
+      "verdict": "strong",
+      "kappa": 0.77,
+      "n_items": 160,
+      "n_framed": 91
+    }
+  ]
+}

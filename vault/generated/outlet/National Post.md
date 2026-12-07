@@ -19,3 +19,7 @@ tags:
 
 - based_in [[generated/state/Canada|Canada]] (said by HameTarafNews config (obsidian outlets)) - Taken from the outlet list in config.yaml; verify against a primary source.
 - leaning **center-right** (said by user (config.yaml))
+
+## Observed
+
+1 labelled items on 1 topic(s) over 1 day(s). Framings seen: Explainer: what happens next (1)

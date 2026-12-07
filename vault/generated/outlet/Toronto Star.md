@@ -22,4 +22,4 @@ tags:
 
 ## Observed
 
-4 labelled items on 4 topic(s) over 2 day(s). Framings seen: none (3), Power grab and gerrymandering warning (1)
+7 labelled items on 6 topic(s) over 3 day(s). Framings seen: none (5), Power grab and gerrymandering warning (1), Unusual career move or comeback (1)

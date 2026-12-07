@@ -37,6 +37,7 @@
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:hackernews-janilowski", "name": "hackernews:janilowski", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:hackernews-jebarker", "name": "hackernews:jebarker", "notes": "", "type": "account"}
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:hackernews-jodrellblank", "name": "hackernews:jodrellblank", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:hackernews-juliusceasar", "name": "hackernews:juliusceasar", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:hackernews-jumpcrisscross", "name": "hackernews:JumpCrisscross", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:hackernews-jweb_guru", "name": "hackernews:Jweb_Guru", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:hackernews-kristintynski", "name": "hackernews:kristintynski", "notes": "", "type": "account"}
@@ -56,6 +57,9 @@
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:hackernews-mrluckysmith", "name": "hackernews:mrluckysmith", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:hackernews-nathannaveen", "name": "hackernews:nathannaveen", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:hackernews-ndsipa_pomu", "name": "hackernews:ndsipa_pomu", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:hackernews-neogodless", "name": "hackernews:neogodless", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:hackernews-nomendos", "name": "hackernews:nomendos", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:hackernews-oblio", "name": "hackernews:oblio", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:hackernews-odipar", "name": "hackernews:odipar", "notes": "", "type": "account"}
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:hackernews-oger", "name": "hackernews:oger", "notes": "", "type": "account"}
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:hackernews-ordu", "name": "hackernews:ordu", "notes": "", "type": "account"}
@@ -78,6 +82,7 @@
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:hackernews-stickfigure", "name": "hackernews:stickfigure", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:hackernews-stratos123", "name": "hackernews:stratos123", "notes": "", "type": "account"}
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:hackernews-svachalek", "name": "hackernews:svachalek", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:hackernews-the_real_cher", "name": "hackernews:the_real_cher", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:hackernews-thereisnospork", "name": "hackernews:thereisnospork", "notes": "", "type": "account"}
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:hackernews-therockspush", "name": "hackernews:therockspush", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:hackernews-theshrike79", "name": "hackernews:theshrike79", "notes": "", "type": "account"}
@@ -86,27 +91,34 @@
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:hackernews-tiahura", "name": "hackernews:tiahura", "notes": "", "type": "account"}
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:hackernews-tuwtuwtuwtuw", "name": "hackernews:tuwtuwtuwtuw", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:hackernews-u1hcw9nx", "name": "hackernews:u1hcw9nx", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:hackernews-underlipton", "name": "hackernews:underlipton", "notes": "", "type": "account"}
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:hackernews-whyenot", "name": "hackernews:whyenot", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-24horas-mastodon-cl", "name": "mastodon:24horas@mastodon.cl", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-2legged-mastodon-ie", "name": "mastodon:2legged@mastodon.ie", "notes": "", "type": "account"}
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:mastodon-3sat-zdf-social", "name": "mastodon:3sat@zdf.social", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-aakl-infosec-exchange", "name": "mastodon:AAKL@infosec.exchange", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-abcnews-www-urbanmind-net", "name": "mastodon:abcnews@www.urbanmind.net", "notes": "", "type": "account"}
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:mastodon-achim-social-anoxinon-de", "name": "mastodon:Achim@social.anoxinon.de", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-activitypub-edafe-de", "name": "mastodon:activitypub@edafe.de", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-actualtplus", "name": "mastodon:actualtplus", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-adnradio-mastodon-cl", "name": "mastodon:adnradio@mastodon.cl", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-africa-journa-host", "name": "mastodon:africa@journa.host", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-agilefactor", "name": "mastodon:agilefactor", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-agitatra-berlin-social", "name": "mastodon:agitatra@berlin.social", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-agt-mastodon-scot", "name": "mastodon:AGT@mastodon.scot", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-aidoo", "name": "mastodon:aidoo", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-aidoo-masto-es", "name": "mastodon:aidoo@masto.es", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-akerix", "name": "mastodon:akerix", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-albertborneo-framapiaf-org", "name": "mastodon:AlbertBorneo@framapiaf.org", "notes": "", "type": "account"}
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:mastodon-alisonlittleartist", "name": "mastodon:alisonlittleartist", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-allkinds", "name": "mastodon:Allkinds", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-almezancenter-mastox-eu", "name": "mastodon:AlMezanCenter@mastox.eu", "notes": "", "type": "account"}
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:mastodon-alt50501-hear-me-social", "name": "mastodon:alt50501@hear-me.social", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-alttabdaily", "name": "mastodon:AltTabDaily", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-amnestyddorf-nrw-social", "name": "mastodon:AmnestyDdorf@nrw.social", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-analytics-social-vir-group", "name": "mastodon:analytics@social.vir.group", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-angrybeast-bsky-social-bsky-brid-gy", "name": "mastodon:angrybeast.bsky.social@bsky.brid.gy", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-animationmagazine", "name": "mastodon:animationmagazine", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-arint-arint-info", "name": "mastodon:Arint@arint.info", "notes": "", "type": "account"}
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:mastodon-artematiko-mastodon-uno", "name": "mastodon:artematiko@mastodon.uno", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-astigdotph", "name": "mastodon:astigdotph", "notes": "", "type": "account"}
@@ -117,14 +129,19 @@
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:mastodon-bongolian-mstdn-social", "name": "mastodon:Bongolian@mstdn.social", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-bradleybravard", "name": "mastodon:bradleybravard", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-brasildefato-com-br-web-brid-gy", "name": "mastodon:brasildefato.com.br@web.brid.gy", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-breedlov-mastodon-sdf-org", "name": "mastodon:Breedlov@mastodon.sdf.org", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-brentd-techhub-social", "name": "mastodon:BrentD@techhub.social", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-brian_greenberg-infosec-exchange", "name": "mastodon:brian_greenberg@infosec.exchange", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-brucemirken-mas-to", "name": "mastodon:BruceMirken@mas.to", "notes": "", "type": "account"}
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:mastodon-canal_televen-mastox-eu", "name": "mastodon:canal_televen@mastox.eu", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-carolpeters-kolektiva-social", "name": "mastodon:carolpeters@kolektiva.social", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-casey-mastodon-green", "name": "mastodon:Casey@mastodon.green", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-cbarbermd", "name": "mastodon:cbarbermd", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-cgudrian-social-tchncs-de", "name": "mastodon:cgudrian@social.tchncs.de", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-charliearchy-mstdn-social", "name": "mastodon:charliearchy@mstdn.social", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-cincodias-elpais-com-web-brid-gy", "name": "mastodon:cincodias.elpais.com@web.brid.gy", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-clarinette-mastodon-online", "name": "mastodon:clarinette@mastodon.online", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-classwario", "name": "mastodon:classwario", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-claudiom-bsd-network", "name": "mastodon:claudiom@bsd.network", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-cloud-infosec-exchange", "name": "mastodon:cloud@infosec.exchange", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-codorco", "name": "mastodon:codorco", "notes": "", "type": "account"}
@@ -136,12 +153,16 @@
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:mastodon-courtneybrown-mastodon-world", "name": "mastodon:courtneybrown@mastodon.world", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-cpb-pub-communistparty-org-uk", "name": "mastodon:cpb@pub.communistparty.org.uk", "notes": "", "type": "account"}
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:mastodon-crecente-games-ngo", "name": "mastodon:crecente@games.ngo", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-cubitoom-social-linux-pizza", "name": "mastodon:CubitOom@social.linux.pizza", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-cweigelmeier", "name": "mastodon:cweigelmeier", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-dailycybersecurity-infosec-exchange", "name": "mastodon:DailyCyberSecurity@infosec.exchange", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-dailynewstodaylive", "name": "mastodon:Dailynewstodaylive", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-dailytimes-com-pk-web-brid-gy", "name": "mastodon:dailytimes.com.pk@web.brid.gy", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-daniel-colquitt-xyz", "name": "mastodon:daniel@colquitt.xyz", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-daoweg-wordpress-com-daoweg-wordpress-com", "name": "mastodon:daoweg.wordpress.com@daoweg.wordpress.com", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-data_threads-piaille-fr", "name": "mastodon:Data_Threads@piaille.fr", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-davidaugust-bsky-social-bsky-brid-gy", "name": "mastodon:davidaugust.bsky.social@bsky.brid.gy", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-davidaugust-mastodon-online", "name": "mastodon:davidaugust@mastodon.online", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-dawnoftimebc", "name": "mastodon:dawnoftimebc", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-dbattistella-mstdn-ca", "name": "mastodon:dbattistella@mstdn.ca", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-dbdhaber", "name": "mastodon:dbdhaber", "notes": "", "type": "account"}
@@ -154,11 +175,15 @@
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-diefischerinw-ruhr-social", "name": "mastodon:DieFischerinW@ruhr.social", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-digitalnaiv", "name": "mastodon:DigitalNaiv", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-digyoursoul-universeodon-com", "name": "mastodon:digyoursoul@universeodon.com", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-donhawkins", "name": "mastodon:donhawkins", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-draljones", "name": "mastodon:DrALJONES", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-drmike", "name": "mastodon:drmike", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-dromografos-social-dromografos-report", "name": "mastodon:dromografos@social.dromografos.report", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-e-cars-hu-web-brid-gy", "name": "mastodon:e-cars.hu@web.brid.gy", "notes": "", "type": "account"}
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:mastodon-earthdailyrecordnews", "name": "mastodon:earthdailyrecordnews", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-econopass-flipboard-com", "name": "mastodon:Econopass@flipboard.com", "notes": "", "type": "account"}
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:mastodon-edodusi-hachyderm-io", "name": "mastodon:edodusi@hachyderm.io", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-egghat-bsky-social-bsky-brid-gy", "name": "mastodon:egghat.bsky.social@bsky.brid.gy", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-el_ciudadano-mastox-eu", "name": "mastodon:El_Ciudadano@mastox.eu", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-elfolio", "name": "mastodon:elfolio", "notes": "", "type": "account"}
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:mastodon-elgringomexicano", "name": "mastodon:elgringomexicano", "notes": "", "type": "account"}
@@ -167,13 +192,19 @@
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:mastodon-elmundo-es-web-brid-gy", "name": "mastodon:elmundo.es@web.brid.gy", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-elnacional-com-web-brid-gy", "name": "mastodon:elnacional.com@web.brid.gy", "notes": "", "type": "account"}
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:mastodon-enterco", "name": "mastodon:ENTERCO", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-ethiqly", "name": "mastodon:ethiqly", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-extremeleft", "name": "mastodon:extremeleft", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-faab64-todon-eu", "name": "mastodon:faab64@todon.eu", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-facesfeed", "name": "mastodon:facesfeed", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-fasheng", "name": "mastodon:fasheng", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-fatimakamal", "name": "mastodon:fatimakamal", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-fediboard_mix-flipboard-social", "name": "mastodon:fediboard_mix@flipboard.social", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-fembot-mstdn-social", "name": "mastodon:fembot@mstdn.social", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-ferdiox-com-ferdiox-com", "name": "mastodon:ferdiox.com@ferdiox.com", "notes": "", "type": "account"}
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:mastodon-fili-mastodon-moscow", "name": "mastodon:fili@mastodon.moscow", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-filmstories-co-uk-web-brid-gy", "name": "mastodon:filmstories.co.uk@web.brid.gy", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-filmtopp-friendica-helvetet-eu", "name": "mastodon:filmtopp@friendica.helvetet.eu", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-filmupdates", "name": "mastodon:filmupdates", "notes": "", "type": "account"}
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:mastodon-finanu-de-finanu-de", "name": "mastodon:finanu.de@finanu.de", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-fk-c-im", "name": "mastodon:fk@c.im", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-frumble-chaos-social", "name": "mastodon:frumble@chaos.social", "notes": "", "type": "account"}
@@ -186,14 +217,18 @@
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-gastautor-in-extradienst-net", "name": "mastodon:gastautor.in@extradienst.net", "notes": "", "type": "account"}
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:mastodon-geowire", "name": "mastodon:GeoWire", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-geri-veganism-social", "name": "mastodon:Geri@veganism.social", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-getmisch-masto-nyc", "name": "mastodon:GetMisch@masto.nyc", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-gilduran-journa-host", "name": "mastodon:gilduran@journa.host", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-gkmizuno-mas-to", "name": "mastodon:gkmizuno@mas.to", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-globalnews-ca-web-brid-gy", "name": "mastodon:globalnews.ca@web.brid.gy", "notes": "", "type": "account"}
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:mastodon-glynmoody", "name": "mastodon:glynmoody", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-goldfishbrain-sueden-social", "name": "mastodon:Goldfishbrain@sueden.social", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-gracion-social-linux-pizza", "name": "mastodon:gracion@social.linux.pizza", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-guardianfeeds-rssfeed-media", "name": "mastodon:guardianfeeds@rssfeed.media", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-guiadoinvestidor", "name": "mastodon:guiadoinvestidor", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-gwaldby", "name": "mastodon:gwaldby", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-gymbrowan-bsky-social-bsky-brid-gy", "name": "mastodon:gymbrowan.bsky.social@bsky.brid.gy", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-h4ckernews", "name": "mastodon:h4ckernews", "notes": "", "type": "account"}
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:mastodon-hadon", "name": "mastodon:hadon", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-hollywoodreporter", "name": "mastodon:hollywoodreporter", "notes": "", "type": "account"}
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:mastodon-howtophil", "name": "mastodon:howtophil", "notes": "", "type": "account"}
@@ -201,6 +236,8 @@
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-iivoltagewolf-bark-lgbt", "name": "mastodon:iivoltagewolf@bark.lgbt", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-iliuszeusson", "name": "mastodon:IliusZeusson", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-in-mashable-com-web-brid-gy", "name": "mastodon:in.mashable.com@web.brid.gy", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-indiewire", "name": "mastodon:indiewire", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-indiewire-com-web-brid-gy", "name": "mastodon:indiewire.com@web.brid.gy", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-ingridhbn-mastodon-online", "name": "mastodon:IngridHbn@mastodon.online", "notes": "", "type": "account"}
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:mastodon-inmarvinwetrust-poliversity-it", "name": "mastodon:inmarvinwetrust@poliversity.it", "notes": "", "type": "account"}
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:mastodon-ippocrate_linuxaro", "name": "mastodon:ippocrate_linuxaro", "notes": "", "type": "account"}
@@ -210,6 +247,7 @@
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-italiannews-mastodon-ozioso-online", "name": "mastodon:ItalianNews@mastodon.ozioso.online", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-jacqui76-mastodon-ie", "name": "mastodon:jacqui76@mastodon.ie", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-japi-infosec-exchange", "name": "mastodon:japi@infosec.exchange", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-jbz-indieweb-social", "name": "mastodon:jbz@indieweb.social", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-jcrabapple-dmv-community", "name": "mastodon:jcrabapple@dmv.community", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-johnlogic-sfba-social", "name": "mastodon:johnlogic@sfba.social", "notes": "", "type": "account"}
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:mastodon-jointherich", "name": "mastodon:Jointherich", "notes": "", "type": "account"}
@@ -218,19 +256,28 @@
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-kathimmel-mstdn-social", "name": "mastodon:kathimmel@mstdn.social", "notes": "", "type": "account"}
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:mastodon-kevbob-xoxo-zone", "name": "mastodon:kevbob@xoxo.zone", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-khurtwilliams-islandinthenet-com", "name": "mastodon:khurtwilliams@islandinthenet.com", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-killbait_es", "name": "mastodon:killbait_es", "notes": "", "type": "account"}
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:mastodon-killer_rabbit90", "name": "mastodon:killer_rabbit90", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-kimperales-toad-social", "name": "mastodon:KimPerales@toad.social", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-kjcole-well-com", "name": "mastodon:kjcole@well.com", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-koshivoicenews", "name": "mastodon:koshivoicenews", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-kralcttam", "name": "mastodon:kralcttam", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-kxan-vivaldi-net", "name": "mastodon:KXAN@vivaldi.net", "notes": "", "type": "account"}
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:mastodon-lapatilla-com-web-brid-gy", "name": "mastodon:lapatilla.com@web.brid.gy", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-larampa", "name": "mastodon:larampa", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-lassegismo-lassegismo-social-dnsuser-info", "name": "mastodon:lassegismo@lassegismo-social.dnsuser.info", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-latercera-mastodon-cl", "name": "mastodon:latercera@mastodon.cl", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-lazarou", "name": "mastodon:Lazarou", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-lincolnchronicle-org-web-brid-gy", "name": "mastodon:lincolnchronicle.org@web.brid.gy", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-linda-chan-juick-com", "name": "mastodon:Linda-chan@juick.com", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-lindipendente-online-web-brid-gy", "name": "mastodon:lindipendente.online@web.brid.gy", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-lon-tardigram-com", "name": "mastodon:Lon@tardigram.com", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-luminous_j-beige-party", "name": "mastodon:Luminous_J@beige.party", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-mac4ever", "name": "mastodon:mac4ever", "notes": "", "type": "account"}
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:mastodon-mago-climatejustice-social", "name": "mastodon:mago@climatejustice.social", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-majorlinux-toot-majorshouse-com", "name": "mastodon:majorlinux@toot.majorshouse.com", "notes": "", "type": "account"}
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:mastodon-manig_dev", "name": "mastodon:ManiG_Dev", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-marieclaudes-mastodon-top", "name": "mastodon:MarieClaudeS@mastodon.top", "notes": "", "type": "account"}
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:mastodon-maryaustinbooks-mstdn-social", "name": "mastodon:MaryAustinBooks@mstdn.social", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-mateloos-be-bsky-brid-gy", "name": "mastodon:mateloos.be@bsky.brid.gy", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-mathrubhumi_english", "name": "mastodon:Mathrubhumi_English", "notes": "", "type": "account"}
@@ -244,21 +291,28 @@
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:mastodon-moira-mastodon-murkworks-net", "name": "mastodon:moira@mastodon.murkworks.net", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-motherjones-com-web-brid-gy", "name": "mastodon:motherjones.com@web.brid.gy", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-movizark-mastodon-world", "name": "mastodon:movizark@mastodon.world", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-musiquenow-masto-ai", "name": "mastodon:MusiqueNow@masto.ai", "notes": "", "type": "account"}
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:mastodon-mwcartoons", "name": "mastodon:mwcartoons", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-myfilm", "name": "mastodon:myfilm", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-myrtlewyckoff", "name": "mastodon:myrtlewyckoff", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-n0fr1ll5-mastox-eu", "name": "mastodon:n0fr1ll5@mastox.eu", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-nelbytes", "name": "mastodon:nelbytes", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-nemo-manganiello-tech", "name": "mastodon:nemo@manganiello.tech", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-newisty", "name": "mastodon:newisty", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-news-bibleforlife-uk", "name": "mastodon:news@bibleforlife.uk", "notes": "", "type": "account"}
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:mastodon-news-wakoka-com", "name": "mastodon:news@wakoka.com", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-newsdesk-flipboard-social", "name": "mastodon:NewsDesk@flipboard.social", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-newsevoce", "name": "mastodon:newsevoce", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-newstrough", "name": "mastodon:newstrough", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-newyorker-com-web-brid-gy", "name": "mastodon:newyorker.com@web.brid.gy", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-nickaesp", "name": "mastodon:NickAEsp", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-nieuwsjunkies", "name": "mastodon:NieuwsJunkies", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-nomi78", "name": "mastodon:nomi78", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-nonilex-masto-ai", "name": "mastodon:Nonilex@masto.ai", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-notanewsfeed", "name": "mastodon:notanewsfeed", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-notexx", "name": "mastodon:notexx", "notes": "", "type": "account"}
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:mastodon-noticiasindcl-mstdn-social", "name": "mastodon:NoticiasIndCL@mstdn.social", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-noticiaslainsuperable-com-ar-noticiaslainsuperable-", "name": "mastodon:noticiaslainsuperable.com.ar@noticiaslainsuperable.com.ar", "notes": "", "type": "account"}
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:mastodon-novinysk-zpravobot-news", "name": "mastodon:novinysk@zpravobot.news", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-nytimes-com-web-brid-gy", "name": "mastodon:nytimes.com@web.brid.gy", "notes": "", "type": "account"}
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:mastodon-obtener-mastodon-world", "name": "mastodon:obtener@mastodon.world", "notes": "", "type": "account"}
@@ -274,10 +328,16 @@
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-paryemate", "name": "mastodon:paryemate", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-pasquines-us-bsky-brid-gy", "name": "mastodon:pasquines.us@bsky.brid.gy", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-people_news_ch", "name": "mastodon:people_news_ch", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-persona-todon-nl", "name": "mastodon:Persona@todon.nl", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-phantastiknews", "name": "mastodon:phantastiknews", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-pieria24", "name": "mastodon:pieria24", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-plnnablog-wordpress-com-plnnablog-wordpress-com", "name": "mastodon:plnnablog.wordpress.com@plnnablog.wordpress.com", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-podviinyi_click", "name": "mastodon:podviinyi_click", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-potimaripoti-neopaquita-es", "name": "mastodon:potimaripoti@neopaquita.es", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-ppb1701-ppb-social", "name": "mastodon:ppb1701@ppb.social", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-ppcland", "name": "mastodon:ppcland", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-precinctroom-infosec-exchange", "name": "mastodon:precinctroom@infosec.exchange", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-pressenza-com-web-brid-gy", "name": "mastodon:pressenza.com@web.brid.gy", "notes": "", "type": "account"}
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:mastodon-prominews", "name": "mastodon:prominews", "notes": "", "type": "account"}
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:mastodon-prospect-org-web-brid-gy", "name": "mastodon:prospect.org@web.brid.gy", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-pruebapublica", "name": "mastodon:PruebaPublica", "notes": "", "type": "account"}
@@ -295,10 +355,12 @@
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-rollingstone-com-br-web-brid-gy", "name": "mastodon:rollingstone.com.br@web.brid.gy", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-rollingstonees", "name": "mastodon:RollingStoneES", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-ronsupportsyou", "name": "mastodon:RonSupportsYou", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-rtlnieuws", "name": "mastodon:rtlnieuws", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-rychaz-mastodon-nz", "name": "mastodon:RyChaz@mastodon.nz", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-scheichsbeutel-troet-cafe", "name": "mastodon:scheichsbeutel@troet.cafe", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-scottlucas-journa-host", "name": "mastodon:ScottLucas@journa.host", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-seaice_usa-partyon-xyz", "name": "mastodon:seaice_usa@partyon.xyz", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-seolnotes", "name": "mastodon:seolnotes", "notes": "", "type": "account"}
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:mastodon-sethmlarson", "name": "mastodon:sethmlarson", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-shipbot-bsky-social-bsky-brid-gy", "name": "mastodon:shipbot.bsky.social@bsky.brid.gy", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-simsus-social-tchncs-de", "name": "mastodon:simsus@social.tchncs.de", "notes": "", "type": "account"}
@@ -310,6 +372,7 @@
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:mastodon-startupmac", "name": "mastodon:startupmac", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-stefanorussovb", "name": "mastodon:stefanorussovb", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-stonebear2-hachyderm-io", "name": "mastodon:stonebear2@hachyderm.io", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-striketracker", "name": "mastodon:striketracker", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-tageschau-friendicadev-sekretaerbaer-de", "name": "mastodon:tageschau@friendicadev.sekretaerbaer.de", "notes": "", "type": "account"}
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:mastodon-tagesschau-ard-social", "name": "mastodon:tagesschau@ard.social", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-tbbusiness", "name": "mastodon:tbbusiness", "notes": "", "type": "account"}
@@ -317,10 +380,13 @@
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-techkrams", "name": "mastodon:techkrams", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-techlensmedia", "name": "mastodon:techlensmedia", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-technews-eicker-news", "name": "mastodon:technews@eicker.news", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-techtainmentora", "name": "mastodon:TechTainmentOra", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-telescoper-blog-telescoper-blog", "name": "mastodon:telescoper.blog@telescoper.blog", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-telesurtv-net-web-brid-gy", "name": "mastodon:telesurtv.net@web.brid.gy", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-terviral", "name": "mastodon:terviral", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-tesseks", "name": "mastodon:Tesseks", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-texasobserver-texasobserver-social", "name": "mastodon:TexasObserver@texasobserver.social", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-the_news_lens-social-mikala-one", "name": "mastodon:the_news_lens@social.mikala.one", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-theguardian_us_culture-halo-nu", "name": "mastodon:theguardian_us_culture@halo.nu", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-theguardian_us_environment-halo-nu", "name": "mastodon:theguardian_us_environment@halo.nu", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-theguardian_us_news-halo-nu", "name": "mastodon:theguardian_us_news@halo.nu", "notes": "", "type": "account"}
@@ -328,20 +394,28 @@
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:mastodon-theguardian_world_news-halo-nu", "name": "mastodon:theguardian_world_news@halo.nu", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-thejapantimes", "name": "mastodon:thejapantimes", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-themoviejunkie", "name": "mastodon:themoviejunkie", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-theomenmedia", "name": "mastodon:theomenmedia", "notes": "", "type": "account"}
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:mastodon-theorvenus", "name": "mastodon:theorvenus", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-thesis9-com-thesis9-com", "name": "mastodon:thesis9.com@thesis9.com", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-tomhicks713-universeodon-com", "name": "mastodon:TomHicks713@universeodon.com", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-tomkalei-mathe-social", "name": "mastodon:tomkalei@mathe.social", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-top_news", "name": "mastodon:top_news", "notes": "", "type": "account"}
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:mastodon-touaregtweet", "name": "mastodon:touaregtweet", "notes": "", "type": "account"}
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:mastodon-trade-epsilon-social", "name": "mastodon:Trade@epsilon.social", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-trendpulseusa", "name": "mastodon:trendpulseusa", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-tugatech-masto-pt", "name": "mastodon:tugatech@masto.pt", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-tussi13-troet-cafe", "name": "mastodon:Tussi13@troet.cafe", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-unofficialnewsasfacts-mastodon-world", "name": "mastodon:unofficialnewsasfacts@mastodon.world", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-up8", "name": "mastodon:UP8", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-user47-m-ai6yr-org", "name": "mastodon:user47@m.ai6yr.org", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-variety_feed", "name": "mastodon:variety_feed", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-verge-www-urbanmind-net", "name": "mastodon:verge@www.urbanmind.net", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-verilumia", "name": "mastodon:verilumia", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-vggonz-mastodon-denibol-com", "name": "mastodon:vggonz@mastodon.denibol.com", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-viajeinteligencia", "name": "mastodon:viajeinteligencia", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-vibewire-mastodon-au", "name": "mastodon:vibewire@mastodon.au", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-vilaweb_bot-social-espeweb-net", "name": "mastodon:vilaweb_bot@social.espeweb.net", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-villanyautosok-hu-web-brid-gy", "name": "mastodon:villanyautosok.hu@web.brid.gy", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-villebooks", "name": "mastodon:villebooks", "notes": "", "type": "account"}
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:mastodon-viralnewsusa", "name": "mastodon:viralnewsusa", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-vnzn-mas-to", "name": "mastodon:vnzn@mas.to", "notes": "", "type": "account"}
@@ -353,13 +427,17 @@
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-wired-com-web-brid-gy", "name": "mastodon:wired.com@web.brid.gy", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-wiru-ruhr-social", "name": "mastodon:WiRu@ruhr.social", "notes": "", "type": "account"}
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "account:mastodon-yesterdayswiki", "name": "mastodon:YesterdaysWiki", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-yle_fi_bot-ahlroos-me", "name": "mastodon:yle_fi_bot@ahlroos.me", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-yonomeaburro-mastodon-world", "name": "mastodon:Yonomeaburro@mastodon.world", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-yourautisticlife-mast-yourautisticlife-com", "name": "mastodon:yourautisticlife@mast.yourautisticlife.com", "notes": "", "type": "account"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-zhizhu-newsie-social", "name": "mastodon:ZhiZhu@newsie.social", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-zorzstudios", "name": "mastodon:ZorzStudios", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-zubiqo", "name": "mastodon:zubiqo", "notes": "", "type": "account"}
 {"added": "2026-12-04", "aliases": ["1075theriver.iheart.com"], "country": "", "id": "outlet:1075-the-river-nashville", "name": "1075 The River - Nashville", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:1news", "name": "1News", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:25yearslatersite-com", "name": "25YearsLaterSite.com", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:270towin-com", "name": "270toWin.com", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "outlet:3news", "name": "3News", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["kstp.com"], "country": "", "id": "outlet:5-eyewitness-news", "name": "5 EYEWITNESS NEWS", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:6abc-philadelphia", "name": "6abc Philadelphia", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["80.lv"], "country": "", "id": "outlet:80-level", "name": "80 Level", "notes": "", "type": "outlet"}
@@ -386,6 +464,7 @@
 {"added": "2026-12-03", "aliases": ["english.alarabiya.net"], "country": "", "id": "outlet:al-arabiya-english", "name": "Al Arabiya English", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "outlet:al-com", "name": "AL.com", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["Al Jazeera Arabic", "Al Jazeera English", "Al Jazeera Media Network", "aljazeera.com", "aljazeera.net", "الجزيرة", "الجزيرة نت"], "country": "Qatar", "id": "outlet:al-jazeera", "name": "Al Jazeera", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["en.majalla.com"], "country": "", "id": "outlet:al-majalla", "name": "Al Majalla", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:al-monitor", "name": "Al-Monitor", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["albaniandailynews.com"], "country": "", "id": "outlet:albania-daily-news", "name": "albania daily news", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "outlet:aleteia-en", "name": "Aleteia EN", "notes": "", "type": "outlet"}
@@ -417,16 +496,20 @@
 {"added": "2026-11-20", "aliases": ["artsprofessional.co.uk"], "country": "", "id": "outlet:arts-professional", "name": "Arts Professional", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["english.aawsat.com"], "country": "", "id": "outlet:asharq-al-awsat-english", "name": "ASHARQ AL-AWSAT English", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["asiatimes.com"], "country": "", "id": "outlet:asia-times", "name": "Asia Times", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "outlet:asktraders-com", "name": "AskTraders.com", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["AP", "AP News", "apnews.com", "The Associated Press"], "country": "United States", "id": "outlet:associated-press", "name": "Associated Press", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["app.com.pk"], "country": "Pakistan", "id": "outlet:associated-press-of-pakistan", "name": "Associated Press of Pakistan", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["aswathdamodaran.substack.com"], "country": "", "id": "outlet:aswath-damodaran-substack", "name": "Aswath Damodaran | Substack", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["atalayar.com"], "country": "", "id": "outlet:atalayar", "name": "Atalayar", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["AMNA", "amna.gr"], "country": "Greece", "id": "outlet:athens-macedonian-news-agency", "name": "Athens-Macedonian News Agency", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["atlpresscollective.com"], "country": "", "id": "outlet:atlanta-community-press-collective", "name": "Atlanta Community Press Collective", "notes": "", "type": "outlet"}
 {"added": "2026-12-04", "aliases": ["atlanticcouncil.org"], "country": "", "id": "outlet:atlantic-council", "name": "Atlantic Council", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["audacy.com"], "country": "", "id": "outlet:audacy", "name": "Audacy", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:austin-american-statesman", "name": "Austin American-Statesman", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["AAP", "aap.com.au"], "country": "Australia", "id": "outlet:australian-associated-press", "name": "Australian Associated Press", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["APA", "apa.at"], "country": "Austria", "id": "outlet:austria-presse-agentur", "name": "Austria Presse Agentur", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["autoexpress.co.uk"], "country": "", "id": "outlet:auto-express", "name": "Auto Express", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["awardswatch.com"], "country": "", "id": "outlet:awards-watch", "name": "Awards Watch", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:axios", "name": "Axios", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["Azerbaijan State News Agency", "azertag.az"], "country": "Azerbaijan", "id": "outlet:azertac", "name": "AZERTAC", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["bna.bh"], "country": "Bahrain", "id": "outlet:bahrain-news-agency", "name": "Bahrain News Agency", "notes": "", "type": "outlet"}
@@ -438,6 +521,7 @@
 {"added": "2026-12-03", "aliases": ["beaumontenterprise.com"], "country": "", "id": "outlet:beaumont-enterprise", "name": "Beaumont Enterprise", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:belfast-telegraph", "name": "Belfast Telegraph", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["Belga", "belganewsagency.eu"], "country": "Belgium", "id": "outlet:belga-news-agency", "name": "Belga News Agency", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["benzinga.com"], "country": "", "id": "outlet:benzinga", "name": "Benzinga", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["berkeleycountysc.gov"], "country": "", "id": "outlet:berkeley-county-government-gov", "name": "Berkeley County Government (.gov)", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["bernama.com"], "country": "Malaysia", "id": "outlet:bernama", "name": "Bernama", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["beta.rs"], "country": "Serbia", "id": "outlet:beta-news-agency", "name": "Beta News Agency", "notes": "", "type": "outlet"}
@@ -458,6 +542,7 @@
 {"added": "2026-12-03", "aliases": ["breakingdefense.com"], "country": "", "id": "outlet:breaking-defense", "name": "Breaking Defense", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "outlet:breakingviews", "name": "Breakingviews", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:brennan-center-for-justice", "name": "Brennan Center for Justice", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["britannica.com"], "country": "", "id": "outlet:britannica", "name": "Britannica", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["broadwayworld.com"], "country": "", "id": "outlet:broadwayworld", "name": "BroadwayWorld", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:brookings", "name": "Brookings", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:brut", "name": "Brut", "notes": "", "type": "outlet"}
@@ -477,6 +562,7 @@
 {"added": "2026-11-20", "aliases": ["carbonherald.com"], "country": "", "id": "outlet:carbon-herald", "name": "Carbon Herald", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["mrcarlwoodward.com"], "country": "", "id": "outlet:carl-woodward", "name": "Carl Woodward", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["carolinajournal.com"], "country": "", "id": "outlet:carolina-journal", "name": "Carolina Journal", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["cascadiadaily.com"], "country": "", "id": "outlet:cascadia-daily-news", "name": "Cascadia Daily News", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["castanet.net"], "country": "", "id": "outlet:castanet", "name": "Castanet", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:cbc", "name": "CBC", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "outlet:cbc-news", "name": "CBC News", "notes": "", "type": "outlet"}
@@ -540,6 +626,7 @@
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:daily-pioneer", "name": "Daily Pioneer", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "outlet:dallas-news", "name": "Dallas News", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["davekeating.substack.com"], "country": "", "id": "outlet:dave-keating-substack", "name": "Dave Keating | Substack", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["davisvanguard.org"], "country": "", "id": "outlet:davis-vanguard", "name": "Davis Vanguard", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:dawn", "name": "Dawn", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:dayton-daily-news", "name": "Dayton Daily News", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["dmu.ac.uk"], "country": "", "id": "outlet:de-montfort-university", "name": "De Montfort University", "notes": "", "type": "outlet"}
@@ -552,6 +639,7 @@
 {"added": "2026-11-20", "aliases": ["dentons.com"], "country": "", "id": "outlet:dentons", "name": "Dentons", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:denver7", "name": "Denver7", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["daera-ni.gov.uk"], "country": "", "id": "outlet:department-of-agriculture-environment-and-rural-affairs", "name": "Department of Agriculture, Environment and Rural Affairs", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["detroitcatholic.com"], "country": "", "id": "outlet:detroit-catholic", "name": "Detroit Catholic", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["dpa", "dpa-international.com", "dpa.com"], "country": "Germany", "id": "outlet:deutsche-presse-agentur", "name": "Deutsche Presse-Agentur", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["digg.com"], "country": "", "id": "outlet:digg", "name": "Digg", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["digitalspy.com"], "country": "", "id": "outlet:digital-spy", "name": "Digital Spy", "notes": "", "type": "outlet"}
@@ -561,6 +649,7 @@
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:drop-site-news", "name": "Drop Site News", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["drugtargetreview.com"], "country": "", "id": "outlet:drug-target-review", "name": "Drug Target Review", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:dw-com", "name": "DW.com", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["eonline.com"], "country": "", "id": "outlet:e-news", "name": "E! News", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["eaworldview.com"], "country": "", "id": "outlet:ea-worldview", "name": "EA WorldView", "notes": "", "type": "outlet"}
 {"added": "2026-12-04", "aliases": ["eagletribune.com"], "country": "", "id": "outlet:eagle-tribune", "name": "Eagle-Tribune", "notes": "", "type": "outlet"}
 {"added": "2026-12-04", "aliases": ["edp24.co.uk"], "country": "", "id": "outlet:edp24", "name": "EDP24", "notes": "", "type": "outlet"}
@@ -594,6 +683,8 @@
 {"added": "2026-11-20", "aliases": ["Fars News", "farsnews.ir"], "country": "Iran", "id": "outlet:fars-news-agency", "name": "Fars News Agency", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:fast-company", "name": "Fast Company", "notes": "", "type": "outlet"}
 {"added": "2026-12-04", "aliases": ["federalnewsnetwork.com"], "country": "", "id": "outlet:federal-news-network", "name": "Federal News Network", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["fedscoop.com"], "country": "", "id": "outlet:fedscoop", "name": "FedScoop", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "outlet:film-news-co-uk", "name": "Film-News.co.uk", "notes": "", "type": "outlet"}
 {"added": "2026-12-04", "aliases": ["filmhounds.co.uk"], "country": "", "id": "outlet:filmhounds-magazine", "name": "FILMHOUNDS Magazine", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["financialpost.com"], "country": "", "id": "outlet:financial-post", "name": "Financial Post", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:financial-times", "name": "Financial Times", "notes": "", "type": "outlet"}
@@ -601,8 +692,10 @@
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:forbes", "name": "Forbes", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:foreign-affairs", "name": "Foreign Affairs", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "outlet:foreign-policy", "name": "Foreign Policy", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["forklog.com"], "country": "", "id": "outlet:forklog", "name": "ForkLog", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:forth-news", "name": "Forth.News", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:fortune", "name": "Fortune", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["foxla.com"], "country": "", "id": "outlet:fox-11-los-angeles", "name": "FOX 11 Los Angeles", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:fox-5-dc", "name": "FOX 5 DC", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:fox-5-new-york", "name": "FOX 5 New York", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:fox-business", "name": "Fox Business", "notes": "", "type": "outlet"}
@@ -633,6 +726,7 @@
 {"added": "2026-11-20", "aliases": ["en.globes.co.il"], "country": "", "id": "outlet:globes-israel-business-news", "name": "Globes - Israel Business News", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["globsec.org"], "country": "", "id": "outlet:globsec", "name": "GLOBSEC", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:godisageek-com", "name": "GodisaGeek.com", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["goldderby.com"], "country": "", "id": "outlet:gold-derby", "name": "Gold Derby", "notes": "", "type": "outlet"}
 {"added": "2026-12-04", "aliases": ["golfchannel.com"], "country": "", "id": "outlet:golf-channel", "name": "Golf Channel", "notes": "", "type": "outlet"}
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "outlet:golf-com", "name": "GOLF.com", "notes": "", "type": "outlet"}
 {"added": "2026-12-04", "aliases": ["cloud.google.com"], "country": "", "id": "outlet:google-cloud", "name": "Google Cloud", "notes": "", "type": "outlet"}
@@ -660,13 +754,17 @@
 {"added": "2026-12-03", "aliases": ["heart.co.uk"], "country": "", "id": "outlet:heart-radio", "name": "Heart Radio", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["hellomagazine.com"], "country": "", "id": "outlet:hello", "name": "HELLO!", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:herald-sun", "name": "Herald Sun", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["heyuguys.com"], "country": "", "id": "outlet:heyuguys", "name": "HeyUGuys", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["highlandpost.com"], "country": "", "id": "outlet:highland-post", "name": "Highland Post", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:hindustan-times", "name": "Hindustan Times", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:history-com", "name": "History.com", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["hstoday.us"], "country": "", "id": "outlet:homeland-security-today", "name": "Homeland Security Today", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["jayapal.house.gov"], "country": "", "id": "outlet:house-gov", "name": "House.gov", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["democrats-homeland.house.gov"], "country": "", "id": "outlet:house-homeland-democrats-gov", "name": "House Homeland Democrats (.gov)", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:houston-chronicle", "name": "Houston Chronicle", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["houstonpublicmedia.org"], "country": "", "id": "outlet:houston-public-media", "name": "Houston Public Media", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["t.co"], "country": "", "id": "outlet:howl-link", "name": "Howl.Link", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["internationalfinance.com"], "country": "", "id": "outlet:https-internationalfinance-com", "name": "https://internationalfinance.com/", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["knlvradio.com"], "country": "", "id": "outlet:https-www-knlvradio-com", "name": "https://www.knlvradio.com/", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["hudson.org"], "country": "", "id": "outlet:hudson-institute", "name": "Hudson Institute", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:huffpost", "name": "HuffPost", "notes": "", "type": "outlet"}
@@ -684,12 +782,14 @@
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:independent-australia", "name": "Independent Australia", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["indiatoday.in"], "country": "", "id": "outlet:india-today", "name": "India Today", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:indiana-capital-chronicle", "name": "Indiana Capital Chronicle", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["indiewire.com"], "country": "", "id": "outlet:indiewire", "name": "IndieWire", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["indulgexpress.com"], "country": "", "id": "outlet:indulgexpress", "name": "IndulgExpress", "notes": "", "type": "outlet"}
 {"added": "2026-12-04", "aliases": ["industrialcyber.co"], "country": "", "id": "outlet:industrial-cyber", "name": "Industrial Cyber", "notes": "", "type": "outlet"}
 {"added": "2026-12-04", "aliases": ["industrialinfo.com"], "country": "", "id": "outlet:industrial-info-resources", "name": "Industrial Info Resources", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "outlet:inquirer-com", "name": "Inquirer.com", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:inquirer-net", "name": "Inquirer.net", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:inside-climate-news", "name": "Inside Climate News", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["insidehighered.com"], "country": "", "id": "outlet:inside-higher-ed", "name": "Inside Higher Ed", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["insidehook.com"], "country": "", "id": "outlet:insidehook", "name": "InsideHook", "notes": "", "type": "outlet"}
 {"added": "2026-12-04", "aliases": ["insidernj.com"], "country": "", "id": "outlet:insider-nj", "name": "Insider NJ", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["instituteforgovernment.org.uk"], "country": "", "id": "outlet:institute-for-government", "name": "Institute for Government", "notes": "", "type": "outlet"}
@@ -703,9 +803,11 @@
 {"added": "2026-12-03", "aliases": ["ibtimes.com"], "country": "", "id": "outlet:international-business-times", "name": "International Business Times", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["ipinst.org"], "country": "", "id": "outlet:international-peace-institute", "name": "International Peace Institute", "notes": "", "type": "outlet"}
 {"added": "2026-12-04", "aliases": ["internazionale.it"], "country": "", "id": "outlet:internazionale", "name": "Internazionale", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "outlet:investing-com", "name": "Investing.com", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["ca.investing.com"], "country": "", "id": "outlet:investing-com-canada", "name": "Investing.com Canada", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["investinglive.com"], "country": "", "id": "outlet:investinglive", "name": "investingLive", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:investor-s-business-daily", "name": "Investor's Business Daily", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["invezz.com"], "country": "", "id": "outlet:invezz", "name": "Invezz", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["theglobalobservatory.org"], "country": "", "id": "outlet:ipi-global-observatory", "name": "IPI Global Observatory", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["iranintl.com"], "country": "", "id": "outlet:iran-international", "name": "Iran International", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "outlet:iranwire", "name": "IranWire", "notes": "", "type": "outlet"}
@@ -716,6 +818,8 @@
 {"added": "2026-11-20", "aliases": ["itv.com"], "country": "", "id": "outlet:itvx", "name": "ITVX", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:jacobin", "name": "Jacobin", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["japantoday.com"], "country": "", "id": "outlet:japan-today", "name": "Japan Today", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["jcpost.com"], "country": "", "id": "outlet:jc-post", "name": "JC Post", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["jdn.co.il"], "country": "", "id": "outlet:jdn", "name": "JDN", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:jewish-insider", "name": "Jewish Insider", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:jewish-telegraphic-agency", "name": "Jewish Telegraphic Agency", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["jns.org"], "country": "", "id": "outlet:jns", "name": "JNS", "notes": "", "type": "outlet"}
@@ -724,6 +828,7 @@
 {"added": "2026-11-20", "aliases": ["justjared.com"], "country": "", "id": "outlet:just-jared", "name": "Just Jared", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "outlet:kalkine-ca", "name": "kalkine.ca", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:kansas-city-star", "name": "Kansas City Star", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["kaohooninternational.com"], "country": "", "id": "outlet:kaohoon-international", "name": "kaohoon international", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["katu.com"], "country": "", "id": "outlet:katu", "name": "KATU", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["katv.com"], "country": "", "id": "outlet:katv", "name": "KATV", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["inform.kz", "Kazinform International News Agency"], "country": "Kazakhstan", "id": "outlet:kazinform", "name": "Kazinform", "notes": "", "type": "outlet"}
@@ -735,6 +840,7 @@
 {"added": "2026-11-20", "aliases": ["keystone-sda.ch"], "country": "Switzerland", "id": "outlet:keystone-sda", "name": "Keystone-SDA", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["kfvs12.com"], "country": "", "id": "outlet:kfvs12", "name": "KFVS12", "notes": "", "type": "outlet"}
 {"added": "2026-12-04", "aliases": ["khaleejtimes.com"], "country": "", "id": "outlet:khaleej-times", "name": "Khaleej Times", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["khqa.com"], "country": "", "id": "outlet:khqa", "name": "KHQA", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:kiro-7-news-seattle", "name": "KIRO 7 News Seattle", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:kmov", "name": "KMOV", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["3newsnow.com"], "country": "", "id": "outlet:kmtv-3-news-now-omaha", "name": "KMTV 3 News Now Omaha", "notes": "", "type": "outlet"}
@@ -753,20 +859,25 @@
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:kten", "name": "KTEN", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["ktla.com"], "country": "", "id": "outlet:ktla", "name": "KTLA", "notes": "", "type": "outlet"}
 {"added": "2026-12-04", "aliases": ["ktvu.com"], "country": "", "id": "outlet:ktvu", "name": "KTVU", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["kurdistantv.net"], "country": "", "id": "outlet:kurdistan-tv", "name": "Kurdistan TV", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["kurdistan24.net"], "country": "", "id": "outlet:kurdistan24", "name": "Kurdistan24", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["KUNA", "kuna.net.kw"], "country": "Kuwait", "id": "outlet:kuwait-news-agency", "name": "Kuwait News Agency", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:kyiv-post", "name": "Kyiv Post", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["Kyodo", "kyodonews.net"], "country": "Japan", "id": "outlet:kyodo-news", "name": "Kyodo News", "notes": "", "type": "outlet"}
 {"added": "2026-12-04", "aliases": ["today.lorientlejour.com"], "country": "", "id": "outlet:l-orient-today", "name": "L'Orient Today", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["lavocedinewyork.com"], "country": "", "id": "outlet:la-voce-di-new-york", "name": "La Voce di New York", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["labourlist.org"], "country": "", "id": "outlet:labourlist", "name": "LabourList", "notes": "", "type": "outlet"}
 {"added": "2026-12-04", "aliases": ["laist.com"], "country": "", "id": "outlet:laist", "name": "LAist", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["latintimes.com"], "country": "", "id": "outlet:latin-times", "name": "Latin Times", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["law360.com"], "country": "", "id": "outlet:law360", "name": "Law360", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["lawstreet.co"], "country": "", "id": "outlet:lawstreet-journal", "name": "LawStreet Journal", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:lbc", "name": "LBC", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "outlet:lbc-co-uk", "name": "lbc.co.uk", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["lbcgroup.tv"], "country": "", "id": "outlet:lbci-lebanon", "name": "LBCI Lebanon", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:le-monde-fr", "name": "Le Monde.fr", "notes": "", "type": "outlet"}
 {"added": "2026-12-04", "aliases": ["legal500.com"], "country": "", "id": "outlet:legal-500", "name": "Legal 500", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["naacpldf.org"], "country": "", "id": "outlet:legal-defense-fund", "name": "Legal Defense Fund", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["legis1.com"], "country": "", "id": "outlet:legis1", "name": "Legis1", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["lex18.com"], "country": "", "id": "outlet:lex-18-news", "name": "LEX 18 News", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["linkedin.com"], "country": "", "id": "outlet:linkedin", "name": "LinkedIn", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["livescience.com"], "country": "", "id": "outlet:live-science", "name": "Live Science", "notes": "", "type": "outlet"}
@@ -808,6 +919,7 @@
 {"added": "2026-12-03", "aliases": ["militarytimes.com"], "country": "", "id": "outlet:military-times", "name": "Military Times", "notes": "", "type": "outlet"}
 {"added": "2026-12-04", "aliases": ["jsonline.com"], "country": "", "id": "outlet:milwaukee-journal-sentinel", "name": "Milwaukee Journal Sentinel", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["miningmagazine.com"], "country": "", "id": "outlet:mining-magazine", "name": "Mining Magazine", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["minnesotareformer.com"], "country": "", "id": "outlet:minnesota-reformer", "name": "Minnesota Reformer", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["minnpost.com"], "country": "", "id": "outlet:minnpost", "name": "MinnPost", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:mississippi-today", "name": "Mississippi Today", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["missoulacurrent.com"], "country": "", "id": "outlet:missoula-current", "name": "Missoula Current", "notes": "", "type": "outlet"}
@@ -821,12 +933,15 @@
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:moneycontrol-com", "name": "Moneycontrol.com", "notes": "", "type": "outlet"}
 {"added": "2026-12-04", "aliases": ["moneymagpie.com"], "country": "", "id": "outlet:moneymagpie", "name": "MoneyMagpie", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["morningbrew.com"], "country": "", "id": "outlet:morning-brew", "name": "Morning Brew", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["global.morningstar.com"], "country": "", "id": "outlet:morningstar", "name": "Morningstar", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:mother-jones", "name": "Mother Jones", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["mountainstatespotlight.org"], "country": "", "id": "outlet:mountain-state-spotlight", "name": "Mountain State Spotlight", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["movieweb.com"], "country": "", "id": "outlet:movieweb", "name": "MovieWeb", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:mpr-news", "name": "MPR News", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:ms-now", "name": "MS NOW", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "outlet:msnbc", "name": "MSNBC", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["multistate.us"], "country": "", "id": "outlet:multistate", "name": "MultiState", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "outlet:mynewsla-com", "name": "MyNewsLA.com", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["nacionale.com"], "country": "", "id": "outlet:nacionale", "name": "Nacionale", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["nasdaq.com"], "country": "", "id": "outlet:nasdaq", "name": "Nasdaq", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["naco.org"], "country": "", "id": "outlet:national-association-of-counties", "name": "National Association of Counties", "notes": "", "type": "outlet"}
@@ -849,8 +964,11 @@
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:ndtv-profit", "name": "NDTV Profit", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["nebraskaexaminer.com"], "country": "", "id": "outlet:nebraska-examiner", "name": "Nebraska Examiner", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "outlet:nebraska-public-media", "name": "Nebraska Public Media", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["neoteo.com"], "country": "", "id": "outlet:neoteo", "name": "NeoTeo", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["netflix.com"], "country": "", "id": "outlet:netflix", "name": "Netflix", "notes": "", "type": "outlet"}
 {"added": "2026-12-04", "aliases": ["newelectronics.co.uk"], "country": "", "id": "outlet:new-electronics", "name": "New Electronics", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["nhpr.org"], "country": "", "id": "outlet:new-hampshire-public-radio", "name": "New Hampshire Public Radio", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["unionleader.com"], "country": "", "id": "outlet:new-hampshire-union-leader", "name": "New Hampshire Union Leader", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "outlet:new-scientist", "name": "New Scientist", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:new-york-magazine", "name": "New York Magazine", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:new-york-post", "name": "New York Post", "notes": "", "type": "outlet"}
@@ -891,6 +1009,7 @@
 {"added": "2026-12-03", "aliases": ["oncodaily.com"], "country": "", "id": "outlet:oncodaily", "name": "Oncodaily", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:opb", "name": "OPB", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["openthemagazine.com"], "country": "", "id": "outlet:open-magazine", "name": "Open Magazine", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "outlet:opendemocracy", "name": "openDemocracy", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["orcarouter.ai"], "country": "", "id": "outlet:orcarouter", "name": "OrcaRouter", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "outlet:oregon-capital-chronicle", "name": "Oregon Capital Chronicle", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["opb.org"], "country": "", "id": "outlet:oregon-public-broadcasting-opb", "name": "Oregon Public Broadcasting - OPB", "notes": "", "type": "outlet"}
@@ -917,6 +1036,7 @@
 {"added": "2026-11-20", "aliases": ["pitchfork.com"], "country": "", "id": "outlet:pitchfork", "name": "Pitchfork", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:pix11", "name": "PIX11", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["plataformamedia.com"], "country": "", "id": "outlet:plataforma-media", "name": "Plataforma Media", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["police1.com"], "country": "", "id": "outlet:police1", "name": "Police1", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["PAP", "pap.pl"], "country": "Poland", "id": "outlet:polish-press-agency", "name": "Polish Press Agency", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:politico", "name": "Politico", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:politico-eu", "name": "POLITICO.eu", "notes": "", "type": "outlet"}
@@ -926,14 +1046,19 @@
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "outlet:press-tv", "name": "Press TV", "notes": "", "type": "outlet"}
 {"added": "2026-12-04", "aliases": ["blog.prif.org"], "country": "", "id": "outlet:prif-blog", "name": "PRIF Blog", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["proactiveinvestors.com"], "country": "", "id": "outlet:proactive-financial-news", "name": "Proactive financial news", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "outlet:progressive-policy-institute", "name": "Progressive Policy Institute", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["progressiverailroading.com"], "country": "", "id": "outlet:progressive-railroading", "name": "Progressive Railroading", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["projectsaltbox.com"], "country": "", "id": "outlet:project-salt-box", "name": "Project Salt Box", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:protothema-english", "name": "ProtoThema English", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:public-citizen", "name": "Public Citizen", "notes": "", "type": "outlet"}
 {"added": "2026-12-04", "aliases": ["pukmedia.com"], "country": "", "id": "outlet:pukmedia", "name": "PUKmedia", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["punchdrunkcritics.com"], "country": "", "id": "outlet:punch-drunk-critics", "name": "Punch Drunk Critics", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:punchbowl-news", "name": "Punchbowl News", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["purexbox.com"], "country": "", "id": "outlet:pure-xbox", "name": "Pure Xbox", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["pushsquare.com"], "country": "", "id": "outlet:push-square", "name": "Push Square", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "outlet:pymnts-com", "name": "PYMNTS.com", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["QNA", "qna.org.qa"], "country": "Qatar", "id": "outlet:qatar-news-agency", "name": "Qatar News Agency", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["qazinform.com"], "country": "", "id": "outlet:qazinform", "name": "Qazinform", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:quartz", "name": "Quartz", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:quincy-institute-for-responsible-statecraft", "name": "Quincy Institute for Responsible Statecraft", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:qz-com", "name": "qz.com", "notes": "", "type": "outlet"}
@@ -948,6 +1073,7 @@
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "outlet:realtor-com", "name": "Realtor.com", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["reason.com"], "country": "", "id": "outlet:reason-magazine", "name": "Reason Magazine", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["redbull.com"], "country": "", "id": "outlet:red-bull", "name": "Red Bull", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["redlakenationnews.com"], "country": "", "id": "outlet:red-lake-nation-news", "name": "Red Lake Nation News", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "outlet:rediff-com", "name": "Rediff.com", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["reformparty.uk"], "country": "", "id": "outlet:reform-uk", "name": "Reform UK", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["reliefweb.int"], "country": "", "id": "outlet:reliefweb", "name": "ReliefWeb", "notes": "", "type": "outlet"}
@@ -955,12 +1081,15 @@
 {"added": "2026-12-03", "aliases": ["responsiblestatecraft.org"], "country": "", "id": "outlet:responsible-statecraft", "name": "Responsible Statecraft", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["reuters.com"], "country": "United Kingdom", "id": "outlet:reuters", "name": "Reuters", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:reutersinstitute-politics-ox-ac-uk", "name": "reutersinstitute.politics.ox.ac.uk", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "outlet:revolutionary-communist-group", "name": "Revolutionary Communist Group", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:rfi", "name": "RFI", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["rigzone.com"], "country": "", "id": "outlet:rigzone", "name": "Rigzone", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["Ritzau Bureau", "ritzau.dk"], "country": "Denmark", "id": "outlet:ritzau", "name": "Ritzau", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:riverbender-com", "name": "RiverBender.com", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["rivieramm.com"], "country": "", "id": "outlet:riviera-maritime-media", "name": "Riviera Maritime Media", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["rivieraradio.mc"], "country": "", "id": "outlet:riviera-radio", "name": "Riviera Radio", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "outlet:roanoke-times", "name": "Roanoke Times", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "outlet:robert-reich-substack", "name": "Robert Reich | Substack", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["rockstargames.com"], "country": "", "id": "outlet:rockstar-games", "name": "Rockstar Games", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:roll-call", "name": "Roll Call", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:rolling-stone", "name": "Rolling Stone", "notes": "", "type": "outlet"}
@@ -988,14 +1117,17 @@
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:sfgate", "name": "SFGATE", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:shattered-io", "name": "shattered.io", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["news.sky.com"], "country": "", "id": "outlet:sky-news", "name": "Sky News", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["slantmagazine.com"], "country": "", "id": "outlet:slant-magazine", "name": "Slant Magazine", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "outlet:slate", "name": "Slate", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:smh-com-au", "name": "SMH.com.au", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:snopes", "name": "Snopes", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["yoursourceone.com"], "country": "", "id": "outlet:source-one-news", "name": "Source ONE News", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["southasianherald.com"], "country": "", "id": "outlet:south-asian-herald", "name": "South Asian Herald", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["scmp.com"], "country": "", "id": "outlet:south-china-morning-post", "name": "South China Morning Post", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:spectrum-news-ny1", "name": "Spectrum News NY1", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:st-cloud-times", "name": "St. Cloud Times", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:star-tribune", "name": "Star Tribune", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["stripes.com"], "country": "", "id": "outlet:stars-and-stripes", "name": "Stars and Stripes", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["startupfortune.com"], "country": "", "id": "outlet:startup-fortune", "name": "Startup Fortune", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:stateline", "name": "Stateline", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["Finnish News Agency STT", "stt.fi"], "country": "Finland", "id": "outlet:stt", "name": "STT", "notes": "", "type": "outlet"}
@@ -1016,6 +1148,8 @@
 {"added": "2026-12-04", "aliases": ["techradar.com"], "country": "", "id": "outlet:techradar", "name": "TechRadar", "notes": "", "type": "outlet"}
 {"added": "2026-12-04", "aliases": ["techtarget.com"], "country": "", "id": "outlet:techtarget", "name": "TechTarget", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "Argentina", "id": "outlet:telam", "name": "Télam", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["tennesseelookout.com"], "country": "", "id": "outlet:tennessee-lookout", "name": "Tennessee Lookout", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["tpr.org"], "country": "", "id": "outlet:texas-public-radio-tpr", "name": "Texas Public Radio | TPR", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:the-19th-news", "name": "The 19th News", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:the-age", "name": "The Age", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:the-american-action-forum", "name": "The American Action Forum", "notes": "", "type": "outlet"}
@@ -1038,6 +1172,7 @@
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:the-colorado-sun", "name": "The Colorado Sun", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:the-columbus-dispatch", "name": "The Columbus Dispatch", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:the-conversation", "name": "The Conversation", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["cphpost.dk"], "country": "", "id": "outlet:the-copenhagen-post", "name": "The Copenhagen Post", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["thecorsaironline.com"], "country": "", "id": "outlet:the-corsair", "name": "The Corsair", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["couriermail.com.au"], "country": "", "id": "outlet:the-courier-mail", "name": "The Courier Mail", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["criterion.com"], "country": "", "id": "outlet:the-criterion-collection", "name": "The Criterion Collection", "notes": "", "type": "outlet"}
@@ -1063,6 +1198,7 @@
 {"added": "2026-12-04", "aliases": ["haitiantimes.com"], "country": "", "id": "outlet:the-haitian-times", "name": "The Haitian Times", "notes": "", "type": "outlet"}
 {"added": "2026-12-04", "aliases": ["hjnews.com"], "country": "", "id": "outlet:the-herald-journal", "name": "The Herald Journal", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:the-hill", "name": "The Hill", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["hilltimes.com"], "country": "", "id": "outlet:the-hill-times", "name": "The Hill Times", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["thehindu.com"], "country": "", "id": "outlet:the-hindu", "name": "The Hindu", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["hollywoodreporter.com"], "country": "", "id": "outlet:the-hollywood-reporter", "name": "The Hollywood Reporter", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:the-i-paper", "name": "The i Paper", "notes": "", "type": "outlet"}
@@ -1082,12 +1218,16 @@
 {"added": "2026-12-04", "aliases": ["longwarjournal.org"], "country": "", "id": "outlet:the-long-war-journal", "name": "The Long War Journal", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["lufkindailynews.com"], "country": "", "id": "outlet:the-lufkin-daily-news", "name": "The Lufkin Daily News", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["maritime-executive.com"], "country": "", "id": "outlet:the-maritime-executive", "name": "The Maritime Executive", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["themarshallproject.org"], "country": "", "id": "outlet:the-marshall-project", "name": "The Marshall Project", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["themedialine.org"], "country": "", "id": "outlet:the-media-line", "name": "The Media Line", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:the-mercury-news", "name": "The Mercury News", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["miamitimesonline.com"], "country": "", "id": "outlet:the-miami-times", "name": "The Miami Times", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:the-mirror-us", "name": "The Mirror US", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "outlet:the-missoulian", "name": "The Missoulian", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:the-moscow-times", "name": "The Moscow Times", "notes": "", "type": "outlet"}
 {"added": "2026-12-04", "aliases": ["fool.com"], "country": "", "id": "outlet:the-motley-fool", "name": "The Motley Fool", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["nwestiowa.com"], "country": "", "id": "outlet:the-n-west-iowa-review", "name": "The N'West Iowa REVIEW", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "outlet:the-nation", "name": "The Nation", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["thenationalnews.com"], "country": "", "id": "outlet:the-national", "name": "The National", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["nationalinterest.org"], "country": "", "id": "outlet:the-national-interest", "name": "The National Interest", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["newarab.com"], "country": "", "id": "outlet:the-new-arab", "name": "The New Arab", "notes": "", "type": "outlet"}
@@ -1097,12 +1237,16 @@
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:the-new-york-times", "name": "The New York Times", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:the-new-yorker", "name": "The New Yorker", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["thenews.com.pk"], "country": "", "id": "outlet:the-news-international", "name": "The News International", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["thenextweb.com"], "country": "", "id": "outlet:the-next-web", "name": "The Next Web", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:the-oklahoman", "name": "The Oklahoman", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["thepeoplesmovies.com"], "country": "", "id": "outlet:the-people-s-movies", "name": "The People's Movies", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["readtheprofile.com"], "country": "", "id": "outlet:the-profile-polina-pompliano", "name": "The Profile | Polina Pompliano", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["news.thepublishpress.com"], "country": "", "id": "outlet:the-publish-press", "name": "The Publish Press", "notes": "", "type": "outlet"}
 {"added": "2026-12-04", "aliases": ["thequantuminsider.com"], "country": "", "id": "outlet:the-quantum-insider", "name": "The Quantum Insider", "notes": "", "type": "outlet"}
 {"added": "2026-12-04", "aliases": ["theregister.com"], "country": "", "id": "outlet:the-register", "name": "The Register", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["theringer.com"], "country": "", "id": "outlet:the-ringer", "name": "The Ringer", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["ritzherald.com"], "country": "", "id": "outlet:the-ritz-herald", "name": "The Ritz Herald", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["sltrib.com"], "country": "", "id": "outlet:the-salt-lake-tribune", "name": "The Salt Lake Tribune", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:the-saturday-paper", "name": "The Saturday Paper", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:the-seattle-times", "name": "The Seattle Times", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["sofiaglobe.com"], "country": "", "id": "outlet:the-sofia-globe", "name": "The Sofia Globe", "notes": "", "type": "outlet"}
@@ -1116,11 +1260,13 @@
 {"added": "2026-12-04", "aliases": ["aspistrategist.org.au"], "country": "", "id": "outlet:the-strategist-aspi-s-analysis-and-commentary-site", "name": "The Strategist | ASPI's analysis and commentary site", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:the-sun", "name": "The Sun", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:the-telegraph", "name": "The Telegraph", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["tennessean.com"], "country": "", "id": "outlet:the-tennessean", "name": "The Tennessean", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "outlet:the-texas-observer", "name": "The Texas Observer", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:the-texas-tribune", "name": "The Texas Tribune", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:the-times", "name": "The Times", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["timesofindia.indiatimes.com"], "country": "", "id": "outlet:the-times-of-india", "name": "The Times of India", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:the-times-of-israel", "name": "The Times of Israel", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["tribuneindia.com"], "country": "", "id": "outlet:the-tribune", "name": "The Tribune", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["tribdem.com"], "country": "", "id": "outlet:the-tribune-democrat", "name": "The Tribune-Democrat", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "outlet:the-tyee", "name": "The Tyee", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:the-verge", "name": "The Verge", "notes": "", "type": "outlet"}
@@ -1138,12 +1284,14 @@
 {"added": "2026-11-20", "aliases": ["theprint.in"], "country": "", "id": "outlet:theprint", "name": "ThePrint", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:thewire-in", "name": "TheWire.in", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:thewrap", "name": "TheWrap", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["thisismoney.co.uk"], "country": "", "id": "outlet:this-is-money", "name": "This is Money", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["TT News Agency", "tt.se"], "country": "Sweden", "id": "outlet:tidningarnas-telegrambyra", "name": "Tidningarnas Telegrambyrå", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:time-magazine", "name": "Time Magazine", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["timeshighereducation.com"], "country": "", "id": "outlet:times-higher-education", "name": "Times Higher Education", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["tmj4.com"], "country": "", "id": "outlet:tmj4-news", "name": "TMJ4 News", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["tmz.com"], "country": "", "id": "outlet:tmz", "name": "TMZ", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "outlet:today-com", "name": "TODAY.com", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "outlet:todaypress-tv", "name": "TodayPress.tv", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:toledo-blade", "name": "Toledo Blade", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["tomsguide.com"], "country": "", "id": "outlet:tom-s-guide", "name": "Tom's Guide", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["tomshardware.com"], "country": "", "id": "outlet:tom-s-hardware", "name": "Tom's Hardware", "notes": "", "type": "outlet"}
@@ -1153,6 +1301,7 @@
 {"added": "2026-12-03", "aliases": ["tradewindsnews.com"], "country": "", "id": "outlet:tradewinds-news", "name": "TradeWinds News", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["tradingview.com"], "country": "", "id": "outlet:tradingview", "name": "TradingView", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "outlet:triblive-com", "name": "TribLIVE.com", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["tritaparsi.substack.com"], "country": "", "id": "outlet:trita-parsi-substack", "name": "Trita Parsi | Substack", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["trtworld.com"], "country": "", "id": "outlet:trt-world", "name": "TRT World", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["trucknews.com"], "country": "", "id": "outlet:truck-news", "name": "Truck News", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:truthout", "name": "Truthout", "notes": "", "type": "outlet"}
@@ -1166,6 +1315,7 @@
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:ukrmedia-news", "name": "UkrMedia News", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["news.un.org"], "country": "", "id": "outlet:un-news", "name": "UN News", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "outlet:unchainedcrypto-com", "name": "unchainedcrypto.com", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["union-bulletin.com"], "country": "", "id": "outlet:union-bulletin", "name": "Union-Bulletin", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:united-states-studies-centre", "name": "United States Studies Centre", "notes": "", "type": "outlet"}
 {"added": "2026-12-04", "aliases": ["united24media.com"], "country": "", "id": "outlet:united24-media", "name": "UNITED24 Media", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["universities-scotland.ac.uk"], "country": "", "id": "outlet:universities-scotland", "name": "Universities Scotland", "notes": "", "type": "outlet"}
@@ -1179,15 +1329,19 @@
 {"added": "2026-11-20", "aliases": ["vice.com"], "country": "", "id": "outlet:vice", "name": "VICE", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["VNA", "vnanet.vn"], "country": "Vietnam", "id": "outlet:vietnam-news-agency", "name": "Vietnam News Agency", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "outlet:vietnam-vn", "name": "Vietnam.vn", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["vocm.com"], "country": "", "id": "outlet:vocm", "name": "VOCM", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["vogueadria.com"], "country": "", "id": "outlet:vogue-adria", "name": "Vogue Adria", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["votebeat.org"], "country": "", "id": "outlet:votebeat", "name": "Votebeat", "notes": "", "type": "outlet"}
 {"added": "2026-12-04", "aliases": ["vovworld.vn"], "country": "", "id": "outlet:vov-world", "name": "VOV World", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:vox", "name": "Vox", "notes": "", "type": "outlet"}
 {"added": "2026-12-04", "aliases": [], "country": "", "id": "outlet:voz-us", "name": "voz.us", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["wamu.org"], "country": "", "id": "outlet:wamu", "name": "WAMU", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["wanaen.com"], "country": "", "id": "outlet:wana-news-agency", "name": "WANA News Agency", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["warontherocks.com"], "country": "", "id": "outlet:war-on-the-rocks", "name": "War on the Rocks", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["washingtonexaminer.com"], "country": "", "id": "outlet:washington-examiner", "name": "Washington Examiner", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:washington-times", "name": "Washington Times", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["watchonista.com"], "country": "", "id": "outlet:watchonista", "name": "Watchonista", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["watermarkoutnews.com"], "country": "", "id": "outlet:watermark-out-news", "name": "Watermark Out News", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:wbal-news-radio", "name": "WBAL News Radio", "notes": "", "type": "outlet"}
 {"added": "2026-12-04", "aliases": ["wbay.com"], "country": "", "id": "outlet:wbay", "name": "WBAY", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:wbff", "name": "WBFF", "notes": "", "type": "outlet"}
@@ -1202,14 +1356,19 @@
 {"added": "2026-11-20", "aliases": ["windowscentral.com"], "country": "", "id": "outlet:windows-central", "name": "Windows Central", "notes": "", "type": "outlet"}
 {"added": "2026-12-04", "aliases": ["winnipegsun.com"], "country": "", "id": "outlet:winnipeg-sun", "name": "Winnipeg Sun", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:wired", "name": "WIRED", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["wistv.com"], "country": "", "id": "outlet:wis-news-10", "name": "WIS News 10", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": [], "country": "", "id": "outlet:wisconsin-examiner", "name": "Wisconsin Examiner", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["wisevoter.com"], "country": "", "id": "outlet:wisevoter", "name": "Wisevoter", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:wjla", "name": "WJLA", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["abc12.com"], "country": "", "id": "outlet:wjrt-abc12", "name": "WJRT ABC12", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:wjtv", "name": "WJTV", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:wkmg", "name": "WKMG", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["wkyc.com"], "country": "", "id": "outlet:wkyc", "name": "WKYC", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["wkyt.com"], "country": "", "id": "outlet:wkyt", "name": "WKYT", "notes": "", "type": "outlet"}
 {"added": "2026-12-04", "aliases": ["fox11online.com"], "country": "", "id": "outlet:wluk", "name": "WLUK", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["wmar2news.com"], "country": "", "id": "outlet:wmar-2-news-baltimore", "name": "WMAR 2 News Baltimore", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["wmtv15news.com"], "country": "", "id": "outlet:wmtv-15-news", "name": "WMTV 15 NEWS", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["newsdaytonabeach.com"], "country": "", "id": "outlet:wndb-news-daytona-beach", "name": "WNDB - News Daytona Beach", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:world-news-group", "name": "WORLD News Group", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:world-socialist-web-site", "name": "World Socialist Web Site", "notes": "", "type": "outlet"}
 {"added": "2026-12-04", "aliases": ["wowt.com"], "country": "", "id": "outlet:wowt", "name": "WOWT", "notes": "", "type": "outlet"}
@@ -1225,6 +1384,8 @@
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:wtae", "name": "WTAE", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:wtop-news", "name": "WTOP News", "notes": "", "type": "outlet"}
 {"added": "2026-12-04", "aliases": ["wunc.org"], "country": "", "id": "outlet:wunc-news", "name": "WUNC News", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["wusa9.com"], "country": "", "id": "outlet:wusa9", "name": "WUSA9", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["wwd.com"], "country": "", "id": "outlet:wwd", "name": "WWD", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "outlet:wwltv-com", "name": "wwltv.com", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:www-israelhayom-com", "name": "www.israelhayom.com", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["mining-journal.com"], "country": "", "id": "outlet:www-mining-journal-com", "name": "www.mining-journal.com", "notes": "", "type": "outlet"}
@@ -1243,6 +1404,7 @@
 {"added": "2026-11-20", "aliases": ["uk.finance.yahoo.com"], "country": "", "id": "outlet:yahoo-finance-uk", "name": "Yahoo Finance UK", "notes": "", "type": "outlet"}
 {"added": "2026-12-04", "aliases": ["ca.style.yahoo.com"], "country": "", "id": "outlet:yahoo-lifestyle-canada", "name": "Yahoo Lifestyle Canada", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["ca.news.yahoo.com"], "country": "", "id": "outlet:yahoo-news-canada", "name": "Yahoo News Canada", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["nz.news.yahoo.com"], "country": "", "id": "outlet:yahoo-news-new-zealand", "name": "Yahoo News New Zealand", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["sg.news.yahoo.com"], "country": "", "id": "outlet:yahoo-news-singapore", "name": "Yahoo News Singapore", "notes": "", "type": "outlet"}
 {"added": "2026-12-04", "aliases": ["uk.news.yahoo.com"], "country": "", "id": "outlet:yahoo-news-uk", "name": "Yahoo News UK", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["tech.yahoo.com"], "country": "", "id": "outlet:yahoo-tech", "name": "Yahoo Tech", "notes": "", "type": "outlet"}
@@ -1258,6 +1420,7 @@
 {"added": "2026-11-20", "aliases": ["novayagazeta.eu"], "country": "", "id": "outlet:новая-газета-европа", "name": "Новая газета Европа", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["en.kremlin.ru"], "country": "", "id": "outlet:президент-россии", "name": "Президент России", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["snob.ru"], "country": "", "id": "outlet:сноб", "name": "Сноб", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["unn.ua"], "country": "", "id": "outlet:украінські-національні-новини-унн", "name": "Українські Національні Новини (УНН)", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["emess.co.il"], "country": "", "id": "outlet:אמס", "name": "אמס", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["bizportal.co.il"], "country": "", "id": "outlet:ביזפורטל", "name": "ביזפורטל", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "outlet:גלובס", "name": "גלובס", "notes": "", "type": "outlet"}
@@ -1265,9 +1428,12 @@
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "outlet:היום", "name": "היום", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["walla.co.il"], "country": "", "id": "outlet:וואלה", "name": "וואלה", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": ["zman.co.il"], "country": "", "id": "outlet:זמן-ישראל", "name": "זמן ישראל", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["kan.org.il"], "country": "", "id": "outlet:כאן-11", "name": "כאן 11", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["kikar.co.il"], "country": "", "id": "outlet:כיכר-השבת", "name": "כיכר השבת", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "outlet:כלכליסט", "name": "כלכליסט", "notes": "", "type": "outlet"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "outlet:מעריב", "name": "מעריב", "notes": "", "type": "outlet"}
 {"added": "2026-12-04", "aliases": ["makorrishon.co.il"], "country": "", "id": "outlet:מקור-ראשון", "name": "מקור ראשון", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["13tv.co.il"], "country": "", "id": "outlet:רשת-13", "name": "רשת 13", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["a5r5br.net"], "country": "", "id": "outlet:اخر-خبر", "name": "آخر خبر", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:الشرق-الاوسط", "name": "الشرق الأوسط", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["asharq.com"], "country": "", "id": "outlet:الشرق-للاخبار", "name": "الشرق للأخبار", "notes": "", "type": "outlet"}
@@ -1279,7 +1445,11 @@
 {"added": "2026-12-03", "aliases": ["alquds.com"], "country": "", "id": "outlet:جريدة-القدس", "name": "جريدة القدس", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["sana.sy"], "country": "", "id": "outlet:سانا", "name": "سانا", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["twaslnews1.twaslnews.com"], "country": "", "id": "outlet:شبكة-تواصل-الاخبارية", "name": "شبكة تواصل الإخبارية", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["yaffaps.com"], "country": "", "id": "outlet:شبكة-يافا-الاخبارية", "name": "شبكة يافا الإخبارية", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": ["maaal.com"], "country": "", "id": "outlet:صحيفة-مال", "name": "صحيفة مال", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["nournews.ir"], "country": "", "id": "outlet:نورنیوز", "name": "نورنیوز", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["chosun.com"], "country": "", "id": "outlet:조선일보", "name": "조선일보", "notes": "", "type": "outlet"}
+{"added": "2026-12-07", "aliases": ["arabnews.jp"], "country": "", "id": "outlet:アラフニュース", "name": "アラブニュース", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:毎日新聞", "name": "毎日新聞", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "Algeria", "id": "state:algeria", "name": "Algeria", "notes": "", "type": "state"}
 {"added": "2026-11-20", "aliases": [], "country": "Argentina", "id": "state:argentina", "name": "Argentina", "notes": "", "type": "state"}

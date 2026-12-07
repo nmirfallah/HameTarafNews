@@ -1,0 +1,41 @@
+{
+  "topic": "Eisenkot forms Israeli government",
+  "has_distinct_framings": true,
+  "framings": [
+    {
+      "id": "f1",
+      "label": "Neutral breaking-news announcement",
+      "description": "Reports the plain fact that Eisenkot says he has formed a government for Knesset approval to replace Netanyahu, with little interpretation."
+    },
+    {
+      "id": "f2",
+      "label": "Fragility and risky gamble",
+      "description": "Presents the new government as a precarious, high-stakes bet that may be the most fragile in Israel's history and depends on a shaky coalition."
+    },
+    {
+      "id": "f3",
+      "label": "Explainer: what happens next",
+      "description": "Guides readers through procedure, timelines, confidence-vote mechanics and the profile of the aspiring prime minister with 'what to know' pieces."
+    },
+    {
+      "id": "f4",
+      "label": "Coalition bargaining and obstacles",
+      "description": "Focuses on who is in or out, disputes such as religious schools, delays, and efforts to widen support before the vote."
+    },
+    {
+      "id": "f5",
+      "label": "End of the Netanyahu era",
+      "description": "Frames the story around Netanyahu being ousted or fighting back, including his criticism of the move and the caretaker-government fallback."
+    }
+  ],
+  "created": "2026-12-07",
+  "history": [
+    {
+      "date": "2026-12-07",
+      "verdict": "strong",
+      "kappa": 0.57,
+      "n_items": 145,
+      "n_framed": 62
+    }
+  ]
+}

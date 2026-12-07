@@ -30,7 +30,7 @@
       },
       "iran-war": {
         "counts": {
-          "f1": 33,
+          "f1": 44,
           "none": 2,
           "f2": 2
         },
@@ -71,7 +71,18 @@
           "49bcecd812e7",
           "136fb9661858",
           "62367f981c5d",
-          "36480a8763a4"
+          "36480a8763a4",
+          "d47ae2402915",
+          "802264c7b57f",
+          "78dd20961302",
+          "2f83638784e8",
+          "5be498e8c66b",
+          "d2e4e9159c82",
+          "c2138ffe6ca3",
+          "81fb64146a8d",
+          "67265f8d0d7e",
+          "a470185625d2",
+          "e9dbb91f8516"
         ],
         "evidence": [
           {
@@ -173,8 +184,8 @@
       },
       "iran-war": {
         "counts": {
-          "f1": 14,
-          "f2": 1,
+          "f1": 20,
+          "f2": 3,
           "none": 6,
           "f3": 2
         },
@@ -201,7 +212,15 @@
           "43a78922393a",
           "77435af0ccfc",
           "2577b9e9cc29",
-          "c8821bc16a81"
+          "c8821bc16a81",
+          "07fb308d9ff1",
+          "5857c8823b58",
+          "2effaeaa79fb",
+          "6fc0c83203e8",
+          "e0cb7b960a35",
+          "cf4dcc785a00",
+          "32059532a97b",
+          "9d07e56be188"
         ],
         "evidence": [
           {
@@ -356,6 +375,42 @@
             "url": "https://mastodon.social/@elfolio/117715544325479796"
           }
         ]
+      },
+      "fort-hood-shooter-nidal-hasan-executed": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "cb4a076f2906"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "first U.S. military execution in 65 years",
+            "url": "https://mastodon.social/@elfolio/117736040783488317"
+          }
+        ]
+      },
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "f4": 2
+        },
+        "seen": [
+          "dfe0002bd59a",
+          "6be6087b6bc3"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "necesita apoyos decisivos para llegar al poder",
+            "url": "https://mastodon.social/@elfolio/117745123621719506"
+          },
+          {
+            "framing": "f4",
+            "quote": "La investidura de Eisenkot se retrasa en Israel",
+            "url": "https://mastodon.social/@elfolio/117744482945353492"
+          }
+        ]
       }
     }
   },
@@ -410,6 +465,15 @@
         },
         "seen": [
           "c145cedbe161"
+        ],
+        "evidence": []
+      },
+      "iran-war": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "1a4c57cb8d11"
         ],
         "evidence": []
       }
@@ -580,6 +644,42 @@
             "url": "https://mastodon.social/@Mathrubhumi_English/117721224761238334"
           }
         ]
+      },
+      "fort-hood-shooter-nidal-hasan-executed": {
+        "counts": {
+          "f1": 2
+        },
+        "seen": [
+          "01cbefe1d3af",
+          "11d75cf44d63"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Witness reporters recount silent Fort Hood firing squad execution of Nidal Hasan",
+            "url": "https://mastodon.social/@Mathrubhumi_English/117737745017370633"
+          },
+          {
+            "framing": "f1",
+            "quote": "executed by a firing squad at Fort Hood for the 2009 mass shooting that killed 13 people",
+            "url": "https://mastodon.social/@Mathrubhumi_English/117736609118074915"
+          }
+        ]
+      },
+      "tesla-and-spacex-end-merger-talks": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "7770066eeed9"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "failing to agree on deal terms and valuation",
+            "url": "https://mastodon.social/@Mathrubhumi_English/117745211281878271"
+          }
+        ]
       }
     }
   },
@@ -697,6 +797,36 @@
             "url": "https://mastodon.social/@desnips/117727951895811524"
           }
         ]
+      },
+      "fort-hood-shooter-nidal-hasan-executed": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "5b95b5f46edf"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "U.S. Army executes Fort Hood shooter Nidal Hasan by firing squad",
+            "url": "https://mastodon.social/@desnips/117736033275765630"
+          }
+        ]
+      },
+      "mike-waltz-named-press-secretary": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "e127cbda226c"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Trump names UN ambassador Mike Waltz White House press secretary",
+            "url": "https://mastodon.social/@desnips/117732434449006949"
+          }
+        ]
       }
     }
   },
@@ -759,6 +889,21 @@
             "framing": "f3",
             "quote": "Van Hollen and Khanna are pushing their party to act boldly",
             "url": "https://mas.to/@BruceMirken/117605897252242769"
+          }
+        ]
+      },
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "0c7a10ccc8ef"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "Nvidia stock hasn't recovered from Jensen Huang's stellar testimony to Congress",
+            "url": "https://mas.to/@BruceMirken/117746160591431770"
           }
         ]
       }
@@ -1138,6 +1283,23 @@
             "url": "https://masto.ai/@MusiqueNow/117598646967025343"
           }
         ]
+      },
+      "ice-enforcement-controversies": {
+        "counts": {
+          "f2": 1,
+          "none": 1
+        },
+        "seen": [
+          "6738783be27b",
+          "7f8e5da924b1"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "ICE sending CHILDREN to maximum security adult prison in Florida",
+            "url": "https://masto.ai/@MusiqueNow/117742271810285832"
+          }
+        ]
       }
     }
   },
@@ -1364,6 +1526,27 @@
             "url": "https://rssfeed.media/@guardianfeeds/117726393436727455"
           }
         ]
+      },
+      "golden-globes-nominations": {
+        "counts": {
+          "f1": 2
+        },
+        "seen": [
+          "b534c44e12d6",
+          "0c9bed624a25"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Nine nominations put the epic in pole position",
+            "url": "https://rssfeed.media/@guardianfeeds/117746250960730760"
+          },
+          {
+            "framing": "f1",
+            "quote": "The Odyssey leads the pack with nine as You Can See Everything scores just one",
+            "url": "https://rssfeed.media/@guardianfeeds/117745542920366706"
+          }
+        ]
       }
     }
   },
@@ -1427,6 +1610,21 @@
             "url": "https://masto.ai/@Nonilex/117571063951512823"
           }
         ]
+      },
+      "mike-waltz-named-press-secretary": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "f896cb5d017c"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "What a joke",
+            "url": "https://masto.ai/@Nonilex/117731881721726573"
+          }
+        ]
       }
     }
   },
@@ -1449,13 +1647,29 @@
       },
       "ice-enforcement-controversies": {
         "counts": {
-          "f2": 4
+          "f2": 15,
+          "f1": 2,
+          "f3": 1
         },
         "seen": [
           "19a39a79a304",
           "4a6186856e96",
           "2dcac24fdb74",
-          "769805c5d332"
+          "769805c5d332",
+          "e68166561312",
+          "0e7722f98968",
+          "ac091128c550",
+          "845bf6f86543",
+          "d22b69d284f9",
+          "0c39d7b2b611",
+          "15988f02185a",
+          "1adf38692666",
+          "1eac221f8702",
+          "9f84f600ab46",
+          "b7c1ef09abb1",
+          "52d823c6806a",
+          "ac3e52fc85e7",
+          "5533aafe260c"
         ],
         "evidence": [
           {
@@ -1477,6 +1691,11 @@
             "framing": "f2",
             "quote": "ICE is a for-profit scheme, bilking taxpayers to monetize racist propaganda",
             "url": "https://toad.social/@KimPerales/117728589492925970"
+          },
+          {
+            "framing": "f2",
+            "quote": "beaten, mocked, denied food & water",
+            "url": "https://toad.social/@KimPerales/117711353724963880"
           }
         ]
       },
@@ -1497,14 +1716,15 @@
       },
       "iran-war": {
         "counts": {
-          "f3": 1,
+          "f3": 2,
           "f5": 3
         },
         "seen": [
           "af1e4b98a3d5",
           "fc0968f56e2e",
           "aac007be2f6d",
-          "049105a0812e"
+          "049105a0812e",
+          "4bcd810126d9"
         ],
         "evidence": [
           {
@@ -1526,6 +1746,11 @@
             "framing": "f5",
             "quote": "any stmt made by Trump & other Am ofcls right now are nothing but smoke & mirrors",
             "url": "https://toad.social/@KimPerales/117649541003850985"
+          },
+          {
+            "framing": "f3",
+            "quote": "The proposal has gained traction among Rs looking to avoid a shutdown",
+            "url": "https://toad.social/@KimPerales/117740332884676310"
           }
         ]
       },
@@ -1692,6 +1917,57 @@
             "framing": "f2",
             "quote": "Vin Diesel Pays Tribute To Michael Caine, The Man Who Called Me Son",
             "url": "https://mastodon.social/@deadline/117723504191002245"
+          }
+        ]
+      },
+      "mike-waltz-named-press-secretary": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "df07a2956b18"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Donald Trump Names Mike Waltz As Next White House Press Secretary",
+            "url": "https://mastodon.social/@deadline/117732016515832728"
+          }
+        ]
+      },
+      "golden-globes-nominations": {
+        "counts": {
+          "f4": 2,
+          "f3": 2,
+          "none": 1
+        },
+        "seen": [
+          "0f7ac62e8971",
+          "9f276ec496cd",
+          "ccd6549bf477",
+          "5c883ad5473e",
+          "00cc7a956d24"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "Its Creator Debora Cahn Is Now Thinking About Disinformation",
+            "url": "https://mastodon.social/@deadline/117746310356018069"
+          },
+          {
+            "framing": "f3",
+            "quote": "Big International Showing Proves Reinvented Show Has Truly Gone Global",
+            "url": "https://mastodon.social/@deadline/117746290367198603"
+          },
+          {
+            "framing": "f4",
+            "quote": "Tom Cruise Earns First Golden Globe Nomination Since Returning His Three Awards",
+            "url": "https://mastodon.social/@deadline/117745936507848388"
+          },
+          {
+            "framing": "f3",
+            "quote": "Golden Globes Snubs & Surprises: Dune: Part Three, Mahershala Ali & Selena Gomez Left Out",
+            "url": "https://mastodon.social/@deadline/117745483971642967"
           }
         ]
       }
@@ -2087,8 +2363,8 @@
       "iran-war": {
         "counts": {
           "none": 1,
-          "f3": 18,
-          "f5": 1
+          "f3": 19,
+          "f5": 3
         },
         "seen": [
           "6254abeeaa7e",
@@ -2110,7 +2386,10 @@
           "62bed66915ea",
           "9181de3f92c8",
           "5f1023e8965b",
-          "96b966d7ba0c"
+          "96b966d7ba0c",
+          "6f7a10bf437e",
+          "c225b7ec713f",
+          "3da940d5d0d8"
         ],
         "evidence": [
           {
@@ -2424,6 +2703,137 @@
             "framing": "f5",
             "quote": "Emergency situation at the Sarov nuclear center",
             "url": "https://mastodon.ozioso.online/@ItalianNews/117727388321291522"
+          }
+        ]
+      },
+      "fort-hood-shooter-nidal-hasan-executed": {
+        "counts": {
+          "f4": 1,
+          "f1": 3
+        },
+        "seen": [
+          "66c0a15d083a",
+          "7b7365bd9ae4",
+          "1e34080840f5",
+          "acb6f7784988"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "the barbarity of state vengeance",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117739881748137734"
+          },
+          {
+            "framing": "f1",
+            "quote": "a platoon of 14 volunteer soldiers shot him",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117739688629607434"
+          },
+          {
+            "framing": "f1",
+            "quote": "the firing squad returns: the author of the massacre",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117735556628500997"
+          },
+          {
+            "framing": "f1",
+            "quote": "It is the first execution-style killing since 1945",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117735440603223125"
+          }
+        ]
+      },
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "f4": 3,
+          "f1": 1
+        },
+        "seen": [
+          "29d80fcb4f5a",
+          "f811b245d618",
+          "ba1dd5cd91fd",
+          "7a5afcbce85b"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "negotiations still ongoing with the ultra-Orthodox party",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117745274589391036"
+          },
+          {
+            "framing": "f4",
+            "quote": "La trattativa decisiva in vista della fiducia alla Knesset",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117744525427637301"
+          },
+          {
+            "framing": "f4",
+            "quote": "Le ultime trattative per il nuovo esecutivo sarebbero ancora in corso",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117744245844448053"
+          },
+          {
+            "framing": "f1",
+            "quote": "Eisenkot forms the new government in Israel, Netanyahu out",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117743861941917214"
+          }
+        ]
+      },
+      "tesla-and-spacex-end-merger-talks": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "1864f2b3eb87"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "The parties were unable to reach an agreement on the price and other terms",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117746134249139684"
+          }
+        ]
+      },
+      "mike-waltz-named-press-secretary": {
+        "counts": {
+          "f1": 4
+        },
+        "seen": [
+          "fab48d761d55",
+          "ba63e15a618e",
+          "9ee1e50c9c0a",
+          "606f61e4f6fe"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Trump has appointed the current U.S. Ambassador to the United Nations",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117733314490816727"
+          },
+          {
+            "framing": "f1",
+            "quote": "Trump appoints Mike Waltz as new White House spokesperson",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117732567569002973"
+          },
+          {
+            "framing": "f1",
+            "quote": "The appointment takes effect from January 1st",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117732449366229050"
+          },
+          {
+            "framing": "f1",
+            "quote": "He distinguished himself at all levels and I have no doubt",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117732174271407677"
+          }
+        ]
+      },
+      "golden-globes-nominations": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "578041130051"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Odissea e Fjord fanno incetta di candidature",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117746017057281696"
           }
         ]
       }
@@ -2792,6 +3202,36 @@
           "301bf6dc102c"
         ],
         "evidence": []
+      },
+      "fort-hood-shooter-nidal-hasan-executed": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "5ac91895c8da"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "families and survivors meet Nidal Hasan's execution with anguish",
+            "url": "https://mastodon.social/@top_news/117737286027111371"
+          }
+        ]
+      },
+      "tesla-and-spacex-end-merger-talks": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "aab052fcb5b5"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "can't agree on how much Tesla is worth",
+            "url": "https://mastodon.social/@top_news/117745874766849215"
+          }
+        ]
       }
     }
   },
@@ -2846,6 +3286,21 @@
             "framing": "f3",
             "quote": "# fascism # racism # hate",
             "url": "https://mastodon.social/@drmike/117572031197259351"
+          }
+        ]
+      },
+      "mike-waltz-named-press-secretary": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "1635c260d749"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "PressSecretary who lasted less than a week",
+            "url": "https://mastodon.social/@drmike/117452744093567805"
           }
         ]
       }
@@ -3063,13 +3518,14 @@
       },
       "iran-war": {
         "counts": {
-          "f1": 2,
+          "f1": 3,
           "none": 1
         },
         "seen": [
           "185924ceb97f",
           "d87d21a46aab",
-          "1da46e541109"
+          "1da46e541109",
+          "9df47b722a97"
         ],
         "evidence": [
           {
@@ -3081,6 +3537,11 @@
             "framing": "f1",
             "quote": "US jets hit an IRGC missile site on Qeshm",
             "url": "https://mastodon.social/@astigdotph/117634073642099507"
+          },
+          {
+            "framing": "f1",
+            "quote": "five tankers were struck and burned in the Strait of Hormuz",
+            "url": "https://mastodon.social/@astigdotph/117738822993979573"
           }
         ]
       }
@@ -3118,6 +3579,15 @@
         },
         "seen": [
           "6fae68ae8b5d"
+        ],
+        "evidence": []
+      },
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "106a6a7aa1a0"
         ],
         "evidence": []
       }
@@ -3616,6 +4086,21 @@
             "url": "https://flipboard.com/@econopass/flipboard-exchange-feed-%F0%9F%97%9E%EF%B8%8F-a2ri49sqz/-/a-5eWIUrCwQOWtrAoofaOnLg%3Aa%3A4091604380-%2F0"
           }
         ]
+      },
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "fe3bfc11ed66"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "the former military chief is seeking power with a minority coalition",
+            "url": "https://flipboard.com/@econopass/flipboard-exchange-feed-%F0%9F%97%9E%EF%B8%8F-a2ri49sqz/-/a-K1uYia0dRQu5oIOW_-0-Zw%3Aa%3A4091604380-%2F0"
+          }
+        ]
       }
     }
   },
@@ -3633,6 +4118,21 @@
             "framing": "f2",
             "quote": "Trump doubles down on everything that lost him the midterms",
             "url": "https://flipboard.social/@fediboard_mix/117573929093580491"
+          }
+        ]
+      },
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "ad33e660f552"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Eisenkot says he has formed a government to oust Netanyahu",
+            "url": "https://flipboard.social/@fediboard_mix/117744287280764363"
           }
         ]
       }
@@ -3701,12 +4201,20 @@
       },
       "nvidia-investigates-jensen-huang": {
         "counts": {
-          "none": 1
+          "none": 1,
+          "f3": 1
         },
         "seen": [
-          "645d08474344"
+          "645d08474344",
+          "4934cee85581"
         ],
-        "evidence": []
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "legisladores afinando sus preguntas para el director de Nvidia",
+            "url": "https://mastodon.social/@akerix/117743398920603581"
+          }
+        ]
       },
       "warren-buffett-dies": {
         "counts": {
@@ -3775,7 +4283,7 @@
           "f3": 1,
           "f2": 1,
           "f1": 1,
-          "none": 1,
+          "none": 2,
           "f5": 1
         },
         "seen": [
@@ -3783,7 +4291,8 @@
           "22eb23be9199",
           "fbcddb5101d5",
           "8d5010b49730",
-          "ed8a76c54af4"
+          "ed8a76c54af4",
+          "4bf7efebc2b0"
         ],
         "evidence": [
           {
@@ -3932,6 +4441,30 @@
             "framing": "f2",
             "quote": "Vin Diesel Pens Heartfelt Tribute to Michael Caine",
             "url": "https://mastodon.social/@variety_feed/117721989430437239"
+          }
+        ]
+      },
+      "golden-globes-nominations": {
+        "counts": {
+          "f3": 1,
+          "f4": 1,
+          "none": 1
+        },
+        "seen": [
+          "5dbb416abb29",
+          "1a1415bd1664",
+          "1bdf2204c931"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Non-English Language Films Set Records as The Odyssey Stands Alone",
+            "url": "https://mastodon.social/@variety_feed/117746309963289563"
+          },
+          {
+            "framing": "f4",
+            "quote": "John Leguizamo Emotional After First Nod in Three Decades",
+            "url": "https://mastodon.social/@variety_feed/117746250903740021"
           }
         ]
       }
@@ -4645,6 +5178,27 @@
             "url": "https://mastodon.social/@touaregtweet/117727340314786102"
           }
         ]
+      },
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "f3": 2
+        },
+        "seen": [
+          "f9a8c8779386",
+          "4228e83507c7"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "JD Vance is cooked. treason",
+            "url": "https://mastodon.social/@touaregtweet/117743112467115910"
+          },
+          {
+            "framing": "f3",
+            "quote": "Corruption is not always illegal",
+            "url": "https://mastodon.social/@touaregtweet/117741669691989566"
+          }
+        ]
       }
     }
   },
@@ -4766,6 +5320,36 @@
             "url": "https://journa.host/@africa/117727625955484201"
           }
         ]
+      },
+      "iran-war": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "72da3dcca118"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "U.S. F-16 fighter jet goes down over the Strait of Hormuz",
+            "url": "https://journa.host/@africa/117734916301910920"
+          }
+        ]
+      },
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "5160df5f2282"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "ready to present minority government, seek to broaden it",
+            "url": "https://journa.host/@africa/117744639289001322"
+          }
+        ]
       }
     }
   },
@@ -4801,16 +5385,22 @@
     "topics": {
       "ice-enforcement-controversies": {
         "counts": {
-          "f2": 1
+          "f2": 2
         },
         "seen": [
-          "95bbfc5b49f7"
+          "95bbfc5b49f7",
+          "2a0fe75f4e52"
         ],
         "evidence": [
           {
             "framing": "f2",
             "quote": "ICE fascists pushed a woman to the ground during a protest",
             "url": "https://social.linux.pizza/@CubitOom/117576517019065571"
+          },
+          {
+            "framing": "f2",
+            "quote": "NoConcentrationCamps racialprofiling defendimmigrants humanrights dueprocess",
+            "url": "https://social.linux.pizza/@CubitOom/117745575388642462"
           }
         ]
       }
@@ -5015,6 +5605,21 @@
           "362819761b71"
         ],
         "evidence": []
+      },
+      "mike-waltz-named-press-secretary": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "da7b5eb15102"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Mike Waltz enfrentó al chavismo y al régimen cubano",
+            "url": "https://lapatilla.com/2026/12/05/mike-waltz-enfrento-al-chavismo-y-al-regimen-cubano-antes-de-ser-la-nueva-voz-de-donald-trump/"
+          }
+        ]
       }
     }
   },
@@ -5154,8 +5759,8 @@
     "topics": {
       "iran-war": {
         "counts": {
-          "f3": 6,
-          "f5": 2,
+          "f3": 7,
+          "f5": 3,
           "f2": 1
         },
         "seen": [
@@ -5167,7 +5772,9 @@
           "0f3fd3a24cf7",
           "f75e476e95f8",
           "f73b122aaa9b",
-          "1b934148a0e9"
+          "1b934148a0e9",
+          "91730eb133be",
+          "b48959ee4002"
         ],
         "evidence": [
           {
@@ -5227,12 +5834,13 @@
     "topics": {
       "iran-war": {
         "counts": {
-          "f1": 3
+          "f1": 4
         },
         "seen": [
           "735cc5bd7e1c",
           "526434a96217",
-          "fd5bcf092caa"
+          "fd5bcf092caa",
+          "8d6e93d5af27"
         ],
         "evidence": [
           {
@@ -5249,6 +5857,11 @@
             "framing": "f1",
             "quote": "LNG Tanker MT Glasgow With 2 Indian Seafarers Struck By Projectile",
             "url": "https://bsky.brid.gy/r/https://bsky.app/profile/did:plc:xyb7mhgqqxwsz6if4jmtfext/post/3n3rhbop4zr26"
+          },
+          {
+            "framing": "f1",
+            "quote": "Iran announces tanker blown up under US military escort",
+            "url": "https://bsky.brid.gy/r/https://bsky.app/profile/did:plc:xyb7mhgqqxwsz6if4jmtfext/post/3n43hdo2snj2l"
           }
         ]
       }
@@ -5414,14 +6027,15 @@
         "counts": {
           "f1": 3,
           "f2": 1,
-          "none": 1
+          "none": 2
         },
         "seen": [
           "99ee9e474fb2",
           "b842d442d8df",
           "14729488ac60",
           "cf60673ba029",
-          "d869f9fcc479"
+          "d869f9fcc479",
+          "34579e98c897"
         ],
         "evidence": [
           {
@@ -5496,16 +6110,23 @@
     "topics": {
       "iran-war": {
         "counts": {
-          "f1": 1
+          "f1": 1,
+          "f3": 1
         },
         "seen": [
-          "b594ae3940b6"
+          "b594ae3940b6",
+          "6dca672f1a74"
         ],
         "evidence": [
           {
             "framing": "f1",
             "quote": "US carries out another round of minor strikes on Iran",
             "url": "https://halo.nu/@theguardian_world_news/117572990165083896"
+          },
+          {
+            "framing": "f3",
+            "quote": "Gulf mediators urge US Democrats not to let Iran think pressure is lifting",
+            "url": "https://halo.nu/@theguardian_world_news/117740189091217492"
           }
         ]
       },
@@ -6885,6 +7506,15 @@
             "url": "https://indieweb.social/@jbz/117617570819155805"
           }
         ]
+      },
+      "tesla-and-spacex-end-merger-talks": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "b3419c191edb"
+        ],
+        "evidence": []
       }
     }
   },
@@ -7218,6 +7848,42 @@
             "framing": "f2",
             "quote": "In January they will have the power to start dismantling",
             "url": "https://mastodon.ie/@2legged/117616356101776413"
+          }
+        ]
+      },
+      "fort-hood-shooter-nidal-hasan-executed": {
+        "counts": {
+          "f4": 2
+        },
+        "seen": [
+          "b0542951eb95",
+          "ecd0f4a70619"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "cold-blooded revenge by a nation which fetishises killing",
+            "url": "https://mastodon.ie/@2legged/117739483313173786"
+          },
+          {
+            "framing": "f4",
+            "quote": "fourteen people volunteered to commit first-degree murder",
+            "url": "https://mastodon.ie/@2legged/117744458585979458"
+          }
+        ]
+      },
+      "iran-war": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "fdb70063f226"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "More of this American self-destruction please",
+            "url": "https://mastodon.ie/@2legged/117734313102898081"
           }
         ]
       }
@@ -7658,6 +8324,21 @@
             "url": "https://mastodon.social/@Lazarou/117609588072262812"
           }
         ]
+      },
+      "ice-enforcement-controversies": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "e48b3bae2860"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "ICEMUSTBEDESTROYED",
+            "url": "https://mastodon.social/@Lazarou/117746239527959259"
+          }
+        ]
       }
     }
   },
@@ -7802,6 +8483,23 @@
           "0f85eb278422"
         ],
         "evidence": []
+      },
+      "fort-hood-shooter-nidal-hasan-executed": {
+        "counts": {
+          "none": 1,
+          "f1": 1
+        },
+        "seen": [
+          "f5b6464cf612",
+          "b8cbab0f05ea"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "USA executes Nidal Hasan, perpetrator of the Fort Hood massacre: first military execution in 65 years",
+            "url": "https://mastodon.cl/@biobiochile/117736187721307516"
+          }
+        ]
       }
     }
   },
@@ -7932,6 +8630,36 @@
             "framing": "f1",
             "quote": "Spectacular footage: spacecraft caught by launch tower",
             "url": "https://mastodon.social/@NieuwsJunkies/117617276215621126"
+          }
+        ]
+      },
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "fe37e9c11939"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Eisenkot has put together a government",
+            "url": "https://mastodon.social/@NieuwsJunkies/117744231684590027"
+          }
+        ]
+      },
+      "golden-globes-nominations": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "dd7b417723ac"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "The Odyssey met negen nominaties grote favoriet bij Golden Globes",
+            "url": "https://mastodon.social/@NieuwsJunkies/117745452151969500"
           }
         ]
       }
@@ -8141,6 +8869,62 @@
             "url": "https://mastodon.social/@hollywoodreporter/117724919384699904"
           }
         ]
+      },
+      "mike-waltz-named-press-secretary": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "0b2428b98a11"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Trump Names Mike Waltz New White House Press Secretary",
+            "url": "https://mastodon.social/@hollywoodreporter/117732272432548473"
+          }
+        ]
+      },
+      "golden-globes-nominations": {
+        "counts": {
+          "f4": 3,
+          "f3": 3
+        },
+        "seen": [
+          "b0360bdf5c95",
+          "54844f791ed9",
+          "ee3b7090c132",
+          "2ca28524b7bd",
+          "3359c6ec7467",
+          "b863d00c6232"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "Jeon Do-yeon Reacts to Historic Golden Globe Nom",
+            "url": "https://mastodon.social/@hollywoodreporter/117745720255801956"
+          },
+          {
+            "framing": "f3",
+            "quote": "Dune 3 Almost Entirely Snubbed by the Golden Globe Nominations",
+            "url": "https://mastodon.social/@hollywoodreporter/117745917214431615"
+          },
+          {
+            "framing": "f4",
+            "quote": "Inde Navarrette Jokes Her Neighbors Might Call the Police",
+            "url": "https://mastodon.social/@hollywoodreporter/117745881268901808"
+          },
+          {
+            "framing": "f3",
+            "quote": "Golden Globe Nominations Surprises and Snubs Polarizing Digger Scores Two Nods",
+            "url": "https://mastodon.social/@hollywoodreporter/117745779093754174"
+          },
+          {
+            "framing": "f3",
+            "quote": "2027 Golden Globe Nominations Analysis: 8 Key Takeaways",
+            "url": "https://mastodon.social/@hollywoodreporter/117745661045959489"
+          }
+        ]
       }
     }
   },
@@ -8297,6 +9081,21 @@
           "6b6e782b0483"
         ],
         "evidence": []
+      },
+      "iran-war": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "caa7fb27f1dc"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "USAF Admits Friendly Fire Downed F-16 Amid Terminology Change",
+            "url": "https://mastodon.au/@vibewire/117745271586370527"
+          }
+        ]
       }
     }
   },
@@ -8323,6 +9122,21 @@
           "d60a39e2a72d"
         ],
         "evidence": []
+      },
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "aec46a67e80f"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Gadi Eisenkot announces formation of government and confidence vote in Israel",
+            "url": "https://mastodon.social/@killbait_es/117743536074026215"
+          }
+        ]
       }
     }
   },
@@ -8359,6 +9173,36 @@
             "framing": "f1",
             "quote": "for the first time, fully controlled the return of the Starship rocket",
             "url": "https://mastodon.social/@rtlnieuws/117617255228157017"
+          }
+        ]
+      },
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "fecb91c6e140"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Gadi Eisenkot een regering gevormd",
+            "url": "https://mastodon.social/@rtlnieuws/117744284278631734"
+          }
+        ]
+      },
+      "golden-globes-nominations": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "ddd628805672"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "The Odyssey met negen nominaties de grootste kanshebber bij de 84e editie",
+            "url": "https://mastodon.social/@rtlnieuws/117745444618653207"
           }
         ]
       }
@@ -8675,6 +9519,39 @@
             "url": "https://friendicadev.sekretaerbaer.de/display/faccf368-e714daee-462e6df022819298"
           }
         ]
+      },
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "none": 1,
+          "f2": 1,
+          "f1": 1
+        },
+        "seen": [
+          "54d8f3b336d3",
+          "b45a4b8dc338",
+          "5cb3a5651cb9"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Eisenkots wackeliges Regierungskonstrukt",
+            "url": "https://friendicadev.sekretaerbaer.de/display/faccf368-45b848e7-0de52e4781ef42d6"
+          },
+          {
+            "framing": "f1",
+            "quote": "Eisenkot will Minderheitsregierung bilden",
+            "url": "https://friendicadev.sekretaerbaer.de/display/faccf368-5947bd00-492c7e0ed88af31d"
+          }
+        ]
+      },
+      "tesla-and-spacex-end-merger-talks": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "cdd463407080"
+        ],
+        "evidence": []
       }
     }
   },
@@ -8711,6 +9588,27 @@
           "cc125174e9b1"
         ],
         "evidence": []
+      },
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "f5": 2
+        },
+        "seen": [
+          "b664f4a2b3de",
+          "3abbb98eef3e"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "busca poner fin a la era de Netanyahu",
+            "url": "https://mastodon.cl/@df/117745162936319850"
+          },
+          {
+            "framing": "f5",
+            "quote": "da el primer paso para poner fin a la etapa de Netanyahu",
+            "url": "https://mastodon.cl/@df/117745162725938680"
+          }
+        ]
       }
     }
   },
@@ -9123,11 +10021,12 @@
       },
       "nvidia-investigates-jensen-huang": {
         "counts": {
-          "none": 2
+          "none": 3
         },
         "seen": [
           "019fcc2fac8a",
-          "c116214b3e60"
+          "c116214b3e60",
+          "950e11b8e917"
         ],
         "evidence": []
       },
@@ -9143,6 +10042,21 @@
             "framing": "f5",
             "quote": "StarkWare plans a January testnet for a new base chain",
             "url": "https://mastodon.social/@newisty/117728527619610239"
+          }
+        ]
+      },
+      "tesla-and-spacex-end-merger-talks": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "e4487e340d89"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "failing to agree on terms including valuation",
+            "url": "https://mastodon.social/@newisty/117745507499746507"
           }
         ]
       }
@@ -9796,6 +10710,36 @@
             "url": "https://mastodon.social/@notexx/117642927150007668"
           }
         ]
+      },
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "e0bbd318f3b0"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Eisenkot hat erklärt, bereit zu sein, die nächste Regierung zu bilden",
+            "url": "https://mastodon.social/@notexx/117744864489707419"
+          }
+        ]
+      },
+      "tesla-and-spacex-end-merger-talks": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "989e074780cb"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "could not agree on the terms. The main point of contention was the valuation",
+            "url": "https://mastodon.social/@notexx/117745863439250286"
+          }
+        ]
       }
     }
   },
@@ -10066,6 +11010,21 @@
             "url": "https://infosec.exchange/@AAKL/117724225340106659"
           }
         ]
+      },
+      "tesla-and-spacex-end-merger-talks": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "21745a791838"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Tesla (TSLA) stock crashes 10% as SpaceX merger talks collapse",
+            "url": "https://infosec.exchange/@AAKL/117746232382735119"
+          }
+        ]
       }
     }
   },
@@ -10079,6 +11038,21 @@
           "0c44485ee8c0"
         ],
         "evidence": []
+      },
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "1cca66395d24"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Can a government built to remove Netanyahu last?",
+            "url": "https://mastodon.social/@notanewsfeed/117744952154696682"
+          }
+        ]
       }
     }
   },
@@ -10086,12 +11060,20 @@
     "topics": {
       "nvidia-investigates-jensen-huang": {
         "counts": {
-          "none": 1
+          "none": 1,
+          "f3": 1
         },
         "seen": [
-          "7c914a6fe2d0"
+          "7c914a6fe2d0",
+          "c51d54b00f02"
         ],
-        "evidence": []
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "The coincidence of the current U.S. government and tech developments is a dangerous dynamite",
+            "url": "https://mastodon.online/@clarinette/117745383078473669"
+          }
+        ]
       }
     }
   },
@@ -10768,6 +11750,21 @@
             "url": "https://halo.nu/@theguardian_us_culture/117723362136864924"
           }
         ]
+      },
+      "golden-globes-nominations": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "44449512f1b4"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "The Odyssey leads the pack with nine as You Can See Everything scores just one",
+            "url": "https://halo.nu/@theguardian_us_culture/117745535380915497"
+          }
+        ]
       }
     }
   },
@@ -11015,6 +12012,21 @@
           "1c70606ca6ae"
         ],
         "evidence": []
+      },
+      "fort-hood-shooter-nidal-hasan-executed": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "07da751ea97e"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "arrived in the deepest Middle Ages",
+            "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:2lrdv6x4jejmm4sisg4zti4a/post/3n3x546slo22l"
+          }
+        ]
       }
     }
   },
@@ -11035,11 +12047,12 @@
     "topics": {
       "iran-war": {
         "counts": {
-          "f1": 2
+          "f1": 3
         },
         "seen": [
           "67d1a2997cf0",
-          "08328ded48e1"
+          "08328ded48e1",
+          "fedb0ac0b18e"
         ],
         "evidence": [
           {
@@ -11051,6 +12064,26 @@
             "framing": "f1",
             "quote": "US military has carried out new airstrikes on Iran",
             "url": "https://mastodon.social/@nomi78/117634026243530428"
+          },
+          {
+            "framing": "f1",
+            "quote": "Revolutionary Guard claims it captured a US unmanned vessel",
+            "url": "https://mastodon.social/@nomi78/117735476525007431"
+          }
+        ]
+      },
+      "fort-hood-shooter-nidal-hasan-executed": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "a1b82083bc90"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "the first US military execution in 65 years",
+            "url": "https://mastodon.social/@nomi78/117737832941968887"
           }
         ]
       }
@@ -11146,6 +12179,21 @@
             "framing": "f3",
             "quote": "Both parties. Same doubts.",
             "url": "https://mastodon.social/@cbarbermd/117724364210627573"
+          }
+        ]
+      },
+      "mike-waltz-named-press-secretary": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "835a9d6f42dc"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "He has NO formal journalism or communications experience",
+            "url": "https://mastodon.social/@cbarbermd/117734430563825162"
           }
         ]
       }
@@ -11597,6 +12645,51 @@
             "url": "https://globalnews.ca/news/12177000/bitcoin-encryption-cybersecurity-fears/"
           }
         ]
+      },
+      "fort-hood-shooter-nidal-hasan-executed": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "851fdaf6443d"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Fort Hood shooter executed in same place he killed 13 people",
+            "url": "https://globalnews.ca/news/12180700/fort-hood-execution/"
+          }
+        ]
+      },
+      "tesla-and-spacex-end-merger-talks": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "4525ffbcb2f5"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "merger talks fall apart as sides disagree over valuations",
+            "url": "https://globalnews.ca/news/12181919/tesla-spacex-merger/"
+          }
+        ]
+      },
+      "golden-globes-nominations": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "437c01b203a5"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "'The Odyssey' dominates with 9 nods",
+            "url": "https://globalnews.ca/news/12181712/2027-golden-globes-nominations-list/"
+          }
+        ]
       }
     }
   },
@@ -11641,6 +12734,15 @@
         "seen": [
           "81a9c130b823",
           "3c32cd62ad20"
+        ],
+        "evidence": []
+      },
+      "mike-waltz-named-press-secretary": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "c95035b90455"
         ],
         "evidence": []
       }
@@ -12489,6 +13591,15 @@
             "url": "https://mastodon.cl/@latercera/117724646749233585"
           }
         ]
+      },
+      "tesla-and-spacex-end-merger-talks": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "3785321f8672"
+        ],
+        "evidence": []
       }
     }
   },
@@ -12699,6 +13810,21 @@
           "1999d1a552a3"
         ],
         "evidence": []
+      },
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "a3af3b44866c"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Eisenkot's shaky government structure. He still has no majority",
+            "url": "https://ard.social/@tagesschau/117745436743383708"
+          }
+        ]
       }
     }
   },
@@ -12831,6 +13957,21 @@
             "framing": "f1",
             "quote": "one of the most consequential chapters in the history of modern capitalism",
             "url": "https://epsilon.social/@Trade/117723192420128540"
+          }
+        ]
+      },
+      "mike-waltz-named-press-secretary": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "2a9992a0b3fc"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "After months of turnover at one of Washington's most visible communication posts",
+            "url": "https://epsilon.social/@Trade/117739770536262103"
           }
         ]
       }
@@ -13574,6 +14715,21 @@
             "url": "https://mastodon.social/@viralnewsusa/117728858796956038"
           }
         ]
+      },
+      "mike-waltz-named-press-secretary": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "02a246367b6e"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "From the Signal scandal to the podium",
+            "url": "https://mastodon.social/@viralnewsusa/117740105736882693"
+          }
+        ]
       }
     }
   },
@@ -13914,6 +15070,98 @@
           "b649a003fc7f"
         ],
         "evidence": []
+      },
+      "fort-hood-shooter-nidal-hasan-executed": {
+        "counts": {
+          "f1": 2
+        },
+        "seen": [
+          "998e066bb97f",
+          "4ca60f8a0b53"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "The military carried out its first execution by firing squad since 1945",
+            "url": "https://mastodon.social/@earthdailyrecordnews/117739455941819162"
+          },
+          {
+            "framing": "f1",
+            "quote": "faced a firing squad more than 17 years after shooting dead 13",
+            "url": "https://mastodon.social/@earthdailyrecordnews/117737128929419558"
+          }
+        ]
+      },
+      "iran-war": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "7794b8a650ea"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "US Fighter Jet Crashes Near Strait of Hormuz After Friendly Fire",
+            "url": "https://mastodon.social/@earthdailyrecordnews/117741454341343047"
+          }
+        ]
+      },
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "none": 3
+        },
+        "seen": [
+          "ea2fcaee03fc",
+          "4b560e057fa8",
+          "314b8eb508cd"
+        ],
+        "evidence": []
+      },
+      "tesla-and-spacex-end-merger-talks": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "073c5c3916bf"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Scrap $3.4 Trillion Merger Deal collapsed over valuation disputes",
+            "url": "https://mastodon.social/@earthdailyrecordnews/117745847140096838"
+          }
+        ]
+      },
+      "mike-waltz-named-press-secretary": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "e2ce7ea9b926"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Donald Trump Names Mike Waltz as New White House Press Secretary",
+            "url": "https://mastodon.social/@earthdailyrecordnews/117732442751303943"
+          }
+        ]
+      },
+      "golden-globes-nominations": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "c9e7179a1ecc"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Golden Globes Highlight Female Directors' Limited Opportunities",
+            "url": "https://mastodon.social/@earthdailyrecordnews/117745849574241950"
+          }
+        ]
       }
     }
   },
@@ -14092,6 +15340,1206 @@
             "framing": "f2",
             "quote": "if we want to restore democracy in Venezuela, González would be a natural place to start",
             "url": "https://news.ycombinator.com/item?id=46485875"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:Lon@tardigram.com": {
+    "topics": {
+      "fort-hood-shooter-nidal-hasan-executed": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "a511fc5d16b5"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:NewsDesk@flipboard.social": {
+    "topics": {
+      "fort-hood-shooter-nidal-hasan-executed": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "f6b87885a0b9"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "executed by firing squad at Fort Hood, Texas",
+            "url": "https://flipboard.social/@NewsDesk/117735395866082861"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:TomHicks713@universeodon.com": {
+    "topics": {
+      "fort-hood-shooter-nidal-hasan-executed": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "da2071e420a9"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "compromising our own humanity",
+            "url": "https://universeodon.com/@TomHicks713/117744829729780948"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:pressenza.com@web.brid.gy": {
+    "topics": {
+      "fort-hood-shooter-nidal-hasan-executed": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "bf833e5bcf28"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "How We Learn to Accept Violence We Never See",
+            "url": "https://www.pressenza.com/2026/12/how-we-learn-to-accept-violence-we-never-see/"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:larampa": {
+    "topics": {
+      "fort-hood-shooter-nidal-hasan-executed": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "014ba43dcf08"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:trendpulseusa": {
+    "topics": {
+      "fort-hood-shooter-nidal-hasan-executed": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "8b4f9c77aea3"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "pronounced dead at 1:17 p.m. CT. The first US military execution in 65 years",
+            "url": "https://mastodon.social/@trendpulseusa/117737933389855567"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:Dailynewstodaylive": {
+    "topics": {
+      "fort-hood-shooter-nidal-hasan-executed": {
+        "counts": {
+          "f1": 1,
+          "f2": 1
+        },
+        "seen": [
+          "92868102b4fc",
+          "9ffb6bed482a"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "the first US military execution since 1961",
+            "url": "https://mastodon.social/@Dailynewstodaylive/117736991257589835"
+          },
+          {
+            "framing": "f2",
+            "quote": "The Supreme Court and a federal judge declined to halt Nidal Hasan's firing squad execution",
+            "url": "https://mastodon.social/@Dailynewstodaylive/117736850589393162"
+          }
+        ]
+      },
+      "golden-globes-nominations": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "28168646cb21"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "The Odyssey leads the 2027 Golden Globe nominations with 9 nods",
+            "url": "https://mastodon.social/@Dailynewstodaylive/117746215683665364"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:classwario": {
+    "topics": {
+      "fort-hood-shooter-nidal-hasan-executed": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "b51eae1d89a6"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "They believe might makes right, and we have to fight.",
+            "url": "https://mastodon.social/@classwario/117735582949525322"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:underlipton": {
+    "topics": {
+      "fort-hood-shooter-nidal-hasan-executed": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "3a02122a07a3"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:Goldfishbrain@sueden.social": {
+    "topics": {
+      "iran-war": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "9f07e851fcc2"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Can't lose a fighter jet when the Iranian air defence has been totally obliterated",
+            "url": "https://sueden.social/@Goldfishbrain/117739342072685528"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:GetMisch@masto.nyc": {
+    "topics": {
+      "iran-war": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "6341a8f31e26"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "War increases cost of oil and therefore plastic toys.",
+            "url": "https://masto.nyc/@GetMisch/117734619172140030"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:striketracker": {
+    "topics": {
+      "iran-war": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "811f7a29e667"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "investigating whether friendly fire or a missile downed a US F-16",
+            "url": "https://mastodon.social/@striketracker/117737603110653116"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:pieria24": {
+    "topics": {
+      "iran-war": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "4053ddd113e9"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Iran Foreign Ministry spokesperson mocks the US over the downing",
+            "url": "https://mastodon.social/@pieria24/117745119252980267"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:the_news_lens@social.mikala.one": {
+    "topics": {
+      "iran-war": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "53099463a3df"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Fifth fighter jet lost in two years",
+            "url": "https://social.mikala.one/notes/augtzwmc6y5z064z"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:plnnablog.wordpress.com@plnnablog.wordpress.com": {
+    "topics": {
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "fa6e0bdc64fc"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "NVIDIA's political and commercial relationship with President Donald Trump",
+            "url": "https://plnnablog.wordpress.com/2026/12/07/semiconductor-company/"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:nomendos": {
+    "topics": {
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "f2": 2
+        },
+        "seen": [
+          "37540775669e",
+          "b8af455a8138"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "companies from China can use those",
+            "url": "https://news.ycombinator.com/item?id=50623310"
+          },
+          {
+            "framing": "f2",
+            "quote": "companies from China can use those",
+            "url": "https://news.ycombinator.com/item?id=50623240"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:extremeleft": {
+    "topics": {
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "5bc3719f8244"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Who is Gadi Eisenkot, the little-known Israeli politician who could end the Netanyahu era",
+            "url": "https://mastodon.social/@extremeleft/117744473409321241"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:lindipendente.online@web.brid.gy": {
+    "topics": {
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "ddab46a9ee09"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Gadi Eisenkot ha annunciato l'accordo per il nuovo governo",
+            "url": "https://www.lindipendente.online/2026/12/07/israele-il-leader-dellopposizione-gadi-eisenkot-ha-annunciato-laccordo-per-il-nuovo-governo/?utm_source=rss&utm_medium=rss&utm_campaign=israele-il-leader-dellopposizione-gadi-eisenkot-ha-annunciato-laccordo-per-il-nuovo-governo"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:n0fr1ll5@mastox.eu": {
+    "topics": {
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "67838225cf2e"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "change of leadership will bring about a political and legal reckoning for Netanyahu",
+            "url": "https://mastox.eu/@n0fr1ll5/117742821910622176"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:verge@www.urbanmind.net": {
+    "topics": {
+      "tesla-and-spacex-end-merger-talks": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "1785b0bb0037"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "special committees failed to agree on terms and have formally ended their talks",
+            "url": "https://www.urbanmind.net/display/f7dd981d-3d43333a-7cb4df61d9683519"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:guiadoinvestidor": {
+    "topics": {
+      "tesla-and-spacex-end-merger-talks": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "92de019543a9"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Tesla (TSLA) plunges more than 8% after failed merger negotiations",
+            "url": "https://mastodon.social/@guiadoinvestidor/117746103671348315"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:vilaweb_bot@social.espeweb.net": {
+    "topics": {
+      "tesla-and-spacex-end-merger-talks": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "61b26d91b86b"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "falls through due to lack of agreement on the value of the companies",
+            "url": "https://social.espeweb.net/objects/f8be9b12-a626-4f18-a501-d7434cbdde33"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:yle_fi_bot@ahlroos.me": {
+    "topics": {
+      "tesla-and-spacex-end-merger-talks": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "88d8d2a872ef"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Tesla's shares went into a steep decline",
+            "url": "https://social.ahlroos.me/@yle_fi_bot/117745898301325045"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:noticiaslainsuperable.com.ar@noticiaslainsuperable.com.ar": {
+    "topics": {
+      "tesla-and-spacex-end-merger-talks": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "05eb6226bad4"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Tesla told the US Securities and Exchange Commission that talks had ended",
+            "url": "https://noticiaslainsuperable.com.ar/2026/12/07/tesla-spacex-rompieron-negociaciones/"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:facesfeed": {
+    "topics": {
+      "tesla-and-spacex-end-merger-talks": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "ebe06dcb37c5"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:villanyautosok.hu@web.brid.gy": {
+    "topics": {
+      "tesla-and-spacex-end-merger-talks": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "e587e6c171f0"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:Casey@mastodon.green": {
+    "topics": {
+      "tesla-and-spacex-end-merger-talks": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "2ffe5f23fd55"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "sec-filing-final-maybe",
+            "url": "https://mastodon.green/@Casey/117745620856801990"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:ethiqly": {
+    "topics": {
+      "tesla-and-spacex-end-merger-talks": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "84be5e063dc8"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Tesla Inc (TSLA) is down 11.6% today",
+            "url": "https://mastodon.social/@ethiqly/117745566051631873"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:fasheng": {
+    "topics": {
+      "tesla-and-spacex-end-merger-talks": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "549796e72033"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "end merger talks over valuation disagreement",
+            "url": "https://mastodon.social/@fasheng/117745588017770732"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:egghat.bsky.social@bsky.brid.gy": {
+    "topics": {
+      "tesla-and-spacex-end-merger-talks": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "1404f4900eca"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "off the table for now",
+            "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:3xf77sx7wx54b4c5lbfithtz/post/3n43it7qcf6rw"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:mac4ever": {
+    "topics": {
+      "tesla-and-spacex-end-merger-talks": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "095f9b2d3706"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "for the moment",
+            "url": "https://mastodon.social/@mac4ever/117745393929421564"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:h4ckernews": {
+    "topics": {
+      "tesla-and-spacex-end-merger-talks": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "ad18a9b93fc6"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "hackernews:neogodless": {
+    "topics": {
+      "tesla-and-spacex-end-merger-talks": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "ef4e90eaf8b7"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "hackernews:oblio": {
+    "topics": {
+      "tesla-and-spacex-end-merger-talks": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "7507e622bb3b"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "hackernews:the_real_cher": {
+    "topics": {
+      "tesla-and-spacex-end-merger-talks": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "12d2d54baa1b"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "propping up failing Tesla with SpaceX for Elon's inverstors",
+            "url": "https://news.ycombinator.com/item?id=50797545"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:ZhiZhu@newsie.social": {
+    "topics": {
+      "mike-waltz-named-press-secretary": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "b696f4d2e0d8"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "will go down in history as the press secretary with the shortest tenure",
+            "url": "https://newsie.social/@ZhiZhu/117453091958590983"
+          }
+        ]
+      },
+      "ice-enforcement-controversies": {
+        "counts": {
+          "f2": 2
+        },
+        "seen": [
+          "b40573596f92",
+          "bac89601a057"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "psychopaths hunting other humans",
+            "url": "https://newsie.social/@ZhiZhu/117745669252924701"
+          },
+          {
+            "framing": "f2",
+            "quote": "Marcos fell to the ground, and the officer kneeled on him",
+            "url": "https://newsie.social/@ZhiZhu/117745589817035699"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:MarieClaudeS@mastodon.top": {
+    "topics": {
+      "mike-waltz-named-press-secretary": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "0637f8c3a373"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Donald Trump names Mike Waltz new White House spokesperson",
+            "url": "https://mastodon.top/@MarieClaudeS/117737618239616972"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:Breedlov@mastodon.sdf.org": {
+    "topics": {
+      "mike-waltz-named-press-secretary": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "0ec48b4c26e0"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "replaced an incompetent woman with a lesscompetent man",
+            "url": "https://mastodon.sdf.org/@Breedlov/117733997676082259"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:agitatra@berlin.social": {
+    "topics": {
+      "mike-waltz-named-press-secretary": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "27b9e420bf2a"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Someone has actually broken Anthony Scaramucci's record",
+            "url": "https://berlin.social/@agitatra/117452921963732078"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:juliusceasar": {
+    "topics": {
+      "mike-waltz-named-press-secretary": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "47831b1c4265"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Mike Waltz shared state secrets with journalists via Signal",
+            "url": "https://news.ycombinator.com/item?id=50772117"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:theomenmedia": {
+    "topics": {
+      "golden-globes-nominations": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "b5943bb3c269"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Full list inside! Read the full article right here",
+            "url": "https://mastodon.social/@theomenmedia/113721450306069543"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:potimaripoti@neopaquita.es": {
+    "topics": {
+      "golden-globes-nominations": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "2aa124c2fe1e"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "Es que se están marcando una carrera de Oscar",
+            "url": "https://neopaquita.es/@potimaripoti/117745802529074924"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:TechTainmentOra": {
+    "topics": {
+      "golden-globes-nominations": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "ba9ed6094a1e"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "Ariana Grande celebrates her Golden Globe nomination for her performance as Glinda",
+            "url": "https://mastodon.social/@TechTainmentOra/113626514781251114"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:filmupdates": {
+    "topics": {
+      "golden-globes-nominations": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "bbbe3a5b62a4"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Best Actress in a TV Series, Musical or Comedy",
+            "url": "https://mastodon.social/@filmupdates/113623229194058969"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:indiewire.com@web.brid.gy": {
+    "topics": {
+      "golden-globes-nominations": {
+        "counts": {
+          "f1": 1,
+          "f4": 1
+        },
+        "seen": [
+          "2105e97af7b5",
+          "e80390ef2810"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "The Odyssey Dominates with Nine, Dune: Part Three Scores One",
+            "url": "https://www.indiewire.com/awards/consider-this/golden-globes-nominations-impact-oscars-1235233623/"
+          },
+          {
+            "framing": "f4",
+            "quote": "The Golden Globes Thinks the Behemoth! Collective Is Worthy of a Best Score Nomination",
+            "url": "https://www.indiewire.com/awards/results/behemoth-collective-golden-globes-nomination-best-score-1235233660/"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:animationmagazine": {
+    "topics": {
+      "golden-globes-nominations": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "3f7d8eaf1131"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "the six nominees for the Best Animated Feature Golden Globes were announced",
+            "url": "https://mastodon.social/@animationmagazine/117745984344104235"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:phantastiknews": {
+    "topics": {
+      "golden-globes-nominations": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "ea739007c342"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:indiewire": {
+    "topics": {
+      "golden-globes-nominations": {
+        "counts": {
+          "f3": 1,
+          "f1": 1
+        },
+        "seen": [
+          "10f15f9088ee",
+          "d77c31b408f4"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Does Horror Need Its Own Category?",
+            "url": "https://mastodon.social/@indiewire/117745916651332991"
+          },
+          {
+            "framing": "f1",
+            "quote": "The Odyssey Dominates with Nine, Dune: Part Three Scores One",
+            "url": "https://mastodon.social/@indiewire/117745837912462456"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:seolnotes": {
+    "topics": {
+      "golden-globes-nominations": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "b4ba4f78c99e"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "Korean outlets report she is the first Korean actor nominated",
+            "url": "https://mastodon.social/@seolnotes/117745667425331801"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:Yonomeaburro@mastodon.world": {
+    "topics": {
+      "golden-globes-nominations": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "c6483700e4d5"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Christopher Nolan se queda fuera en esta categoría",
+            "url": "https://mastodon.world/@Yonomeaburro/117745601525953135"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:adnradio@mastodon.cl": {
+    "topics": {
+      "golden-globes-nominations": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "deb6a0345302"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "La Odisea lidera la carrera con nueve candidaturas",
+            "url": "https://mastodon.cl/@adnradio/117745504966605604"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:Persona@todon.nl": {
+    "topics": {
+      "ice-enforcement-controversies": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "e5539c7be810"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "every bit as cruel and inhumane",
+            "url": "https://todon.nl/@Persona/117743784499800740"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:TexasObserver@texasobserver.social": {
+    "topics": {
+      "ice-enforcement-controversies": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "878aa6883df0"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "it's going to take years for families to recover",
+            "url": "https://texasobserver.social/@TexasObserver/117745639193321497"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:davidaugust@mastodon.online": {
+    "topics": {
+      "ice-enforcement-controversies": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "a93935b0bf52"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Ice operates outside the law",
+            "url": "https://mastodon.online/@davidaugust/117742153715739867"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:davidaugust.bsky.social@bsky.brid.gy": {
+    "topics": {
+      "ice-enforcement-controversies": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "fac179609a1a"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Ice operates outside the law.",
+            "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:jpvse5d5p5hdcu3rouohlbpx/post/3n422str5k22j"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:UP8": {
+    "topics": {
+      "ice-enforcement-controversies": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "87fccbec534f"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:Allkinds": {
+    "topics": {
+      "ice-enforcement-controversies": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "88205b3c2e90"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "ICE accused of retaliating against hunger-striking detainees with pepper spray",
+            "url": "https://mastodon.social/@Allkinds/117743130666481693"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:kjcole@well.com": {
+    "topics": {
+      "ice-enforcement-controversies": {
+        "counts": {
+          "f1": 2
+        },
+        "seen": [
+          "d20b99eb23af",
+          "738c4fd1a9c9"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "# overreach # fascism # authoritarianism # detention",
+            "url": "https://mastodon.well.com/@kjcole/117654785614998854"
+          },
+          {
+            "framing": "f1",
+            "quote": "A judge ordered the release of Eva Yi Xie",
+            "url": "https://mastodon.well.com/@kjcole/117728310416805418"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:donhawkins": {
+    "topics": {
+      "ice-enforcement-controversies": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "b01cdbb1b392"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "# ConcentrationCamps # Slavery # Accountability",
+            "url": "https://mastodon.social/@donhawkins/117744976639238655"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:KXAN@vivaldi.net": {
+    "topics": {
+      "ice-enforcement-controversies": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "9461fc998d53"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:NickAEsp": {
+    "topics": {
+      "ice-enforcement-controversies": {
+        "counts": {
+          "f1": 2
+        },
+        "seen": [
+          "daadc982ca03",
+          "9210d8399c2b"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Your Car Registration Is Now an ICE Arrest Tool",
+            "url": "https://mastodon.social/@NickAEsp/117746243869669522"
+          },
+          {
+            "framing": "f1",
+            "quote": "Your Car Registration Is Now an ICE Arrest Tool",
+            "url": "https://mastodon.social/@NickAEsp/117746243623164411"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:AmnestyDdorf@nrw.social": {
+    "topics": {
+      "ice-enforcement-controversies": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "99bc3b5d325b"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:charliearchy@mstdn.social": {
+    "topics": {
+      "ice-enforcement-controversies": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "65aa64580b55"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "reflection on Nazis, ICE and the timeless appeal of depravity",
+            "url": "https://mstdn.social/@charliearchy/117744834686008080"
           }
         ]
       }

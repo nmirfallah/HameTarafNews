@@ -1,0 +1,41 @@
+{
+  "topic": "Tesla and SpaceX end merger talks",
+  "has_distinct_framings": true,
+  "framings": [
+    {
+      "id": "f1",
+      "label": "Valuation deadlock as deal-breaker",
+      "description": "Straight news reports that present the talks as ending because the two companies could not agree on valuation or terms, often citing the SEC filing and stressing the deal's record size."
+    },
+    {
+      "id": "f2",
+      "label": "Market reaction and stock losses",
+      "description": "Posts that focus on Tesla's share drop, Nasdaq declines, and market-wide moves, placing the collapse within a day of trading and investor sentiment."
+    },
+    {
+      "id": "f3",
+      "label": "Setback for Musk personally",
+      "description": "Coverage that centers on Elon Musk, describing the collapse as a setback or a loss of billions in personal wealth."
+    },
+    {
+      "id": "f4",
+      "label": "Deeper context and hidden stakes",
+      "description": "Analysis pieces that look beyond the headline to Musk's pay-deal clause, the history of dealings between his companies, or a possible silver lining for Tesla."
+    },
+    {
+      "id": "f5",
+      "label": "Not final: deal may return",
+      "description": "Framing that treats the end of talks as possibly temporary, using phrasing such as 'at least for now' and 'fails to take off'."
+    }
+  ],
+  "created": "2026-12-07",
+  "history": [
+    {
+      "date": "2026-12-07",
+      "verdict": "strong",
+      "kappa": 0.74,
+      "n_items": 160,
+      "n_framed": 62
+    }
+  ]
+}
