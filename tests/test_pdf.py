@@ -74,6 +74,67 @@ class MakePdfTests(unittest.TestCase):
         self.assertEqual(pdf.find_browser({"CHROME_BIN": "/opt/chrome"}), "/opt/chrome")
 
 
+class EnsurePdfTests(unittest.TestCase):
+    """The mailer makes the PDF itself, so run.py --email, send_report.py and the Action all behave the same."""
+
+    def setUp(self):
+        self._tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self._tmp.cleanup)
+        self.report = {"html": os.path.join(self._tmp.name, "r.html"), "pdf": os.path.join(self._tmp.name, "r.pdf"),
+                       "day": "2026-12-07"}
+        with open(self.report["html"], "w", encoding="utf-8") as f:
+            f.write("<html></html>")
+        self.made = []
+
+    def fake_make(self, ok=True):
+        def make(page, out, **kw):
+            self.made.append(out)
+            if not ok:
+                raise pdf.PdfError("no browser")
+            with open(out, "wb") as f:
+                f.write(b"%PDF")
+            return out
+        return make
+
+    def ensure(self, ok=True):
+        from unittest import mock
+        with mock.patch.object(pdf, "make_pdf", self.fake_make(ok)):
+            return emailer.ensure_pdf(self.report)
+
+    def age(self, path, seconds):
+        t = os.path.getmtime(self.report["html"]) + seconds
+        os.utime(path, (t, t))
+
+    def test_a_missing_pdf_is_made(self):
+        self.assertTrue(self.ensure())
+        self.assertEqual(self.made, [self.report["pdf"]])
+
+    def test_an_up_to_date_pdf_is_reused(self):
+        with open(self.report["pdf"], "wb") as f:
+            f.write(b"%PDF")
+        self.age(self.report["pdf"], 10)
+        self.assertTrue(self.ensure())
+        self.assertEqual(self.made, [])
+
+    def test_a_pdf_older_than_the_report_is_made_again(self):
+        with open(self.report["pdf"], "wb") as f:
+            f.write(b"%PDF old")
+        self.age(self.report["pdf"], -10)
+        self.assertTrue(self.ensure())
+        self.assertEqual(self.made, [self.report["pdf"]])
+
+    def test_when_it_cannot_be_made_an_old_pdf_is_removed_so_it_is_never_sent(self):
+        with open(self.report["pdf"], "wb") as f:
+            f.write(b"%PDF old")
+        self.age(self.report["pdf"], -10)
+        self.assertFalse(self.ensure(ok=False))
+        self.assertFalse(os.path.exists(self.report["pdf"]))
+
+    def test_no_report_page_means_no_pdf(self):
+        os.remove(self.report["html"])
+        self.assertFalse(self.ensure())
+
+
 class EmailAttachmentTests(unittest.TestCase):
     def test_the_pdf_is_a_known_attachment_kind_with_the_right_type(self):
         self.assertEqual(emailer.ATTACHMENTS["pdf"], ("application/pdf", ".pdf"))
@@ -82,26 +143,48 @@ class EmailAttachmentTests(unittest.TestCase):
         self.assertEqual(emailer.load_settings(os.path.join(helpers.ROOT, "emails.yaml"))["attach"], ["pdf"])
 
 
-class ClippingNoticeTests(unittest.TestCase):
-    def test_a_short_email_has_no_notice_but_a_long_one_says_it_may_be_cut_off_at_the_top(self):
-        short = report.render_email_html("d", [], (), None)
-        self.assertNotIn("This email is long", short)
-        also = [{"rank": i, "topic": "T" * 60, "summary": "", "platforms": [], "n_signals": 3, "n_outlets": 2,
-                 "signals": [{"name": "H" * 80, "url": "https://example.com/" + "x" * 60}] * 3} for i in range(400)]
-        long = report.render_email_html("d", [], also, None)
-        self.assertGreater(len(long.encode("utf-8")), report.EMAIL_CLIP_BYTES)
-        self.assertIn("This email is long", long)
-        self.assertIn("View entire message", long)
-        self.assertLess(long.index("This email is long"), long.index("Trending now"))
+class TrimmingTests(unittest.TestCase):
+    """Gmail cuts a long email off, so the email stops adding topics in time and ends by pointing to the PDF."""
 
-    def test_the_cost_is_shown_near_the_top(self):
+    def results(self, n):
+        return [{"topic": f"Topic {i}", "rank": i + 1} for i in range(n)]
+
+    def render(self, n, size=30000, **kw):
+        from unittest import mock
+        with mock.patch.object(report, "_topic_email", lambda r: f"<p>BODY {r['topic']}</p>" + "x" * size):
+            return report.render_email_html("d", self.results(n), (), None, **kw)
+
+    def test_a_short_email_is_unchanged_and_says_the_full_report_is_attached(self):
+        html = self.render(2, size=100)
+        self.assertNotIn("For full news", html)
+        self.assertIn("The full report with tables is attached.", html)
+        self.assertNotIn("This email is long", html)
+
+    def test_a_long_email_keeps_the_first_topics_stays_under_the_limit_and_ends_with_the_pdf_pointer(self):
+        html = self.render(8)
+        self.assertLessEqual(len(html.encode("utf-8")), report.EMAIL_CLIP_BYTES)
+        self.assertIn("BODY Topic 0", html)
+        self.assertNotIn("BODY Topic 7", html)
+        self.assertIn("For full news, click on the PDF attached", html)
+        self.assertRegex(html, r"\d+ more analysed topics")
+        self.assertNotIn("This email is long", html)                 # nothing is added at the top
+        self.assertGreater(html.index("For full news"), html.index("BODY Topic 0"))
+
+    def test_the_cost_card_and_review_card_still_fit_before_the_closing_section(self):
         from trendwatch.llm.usage import UsageMeter
         m = UsageMeter()
         m.add("cheap", 2000, 500)
-        s = m.summary({"cheap": {"input": 0.10, "output": 0.50}})
-        html = report.render_email_html("d", [], (), None, usage=s)
-        self.assertIn("AI cost of this run: $0.000", html.replace("$0.00045", "$0.000"))
-        self.assertLess(html.index("AI cost of this run"), html.index("Trending now"))
+        usage = m.summary({"cheap": {"input": 0.10, "output": 0.50}})
+        html = self.render(8, usage=usage)
+        self.assertIn("AI usage of this run", html)
+        self.assertLess(html.index("AI usage of this run"), html.index("For full news"))
+        self.assertLessEqual(len(html.encode("utf-8")), report.EMAIL_CLIP_BYTES)
+
+    def test_the_first_topic_is_always_shown_even_when_it_alone_is_too_big(self):
+        html = self.render(3, size=120000)
+        self.assertIn("BODY Topic 0", html)
+        self.assertNotIn("BODY Topic 1", html)
+        self.assertIn("2 more analysed topics", html)
 
 
 if __name__ == "__main__":

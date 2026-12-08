@@ -2,7 +2,7 @@
 import html as _html
 import os
 
-from .llm.usage import lines as usage_lines, money
+from .llm.usage import lines as usage_lines
 
 NOTE = ("Summaries and labels are written by an AI from headlines and short snippets. They describe "
         "what each group of sources says, not what is true, and they can be wrong. "
@@ -373,7 +373,7 @@ def _usage_html(usage):
 # Email clients drop <style> blocks, CSS variables and <details>, so this version uses inline styles only and
 # shows everything expanded. The full report is attached to the email. Black background, red accents, white text.
 # Gmail cuts a message off at about 102 KB. The limit counts the encoded message, which is bigger than the HTML, so
-# warn a little earlier.
+# the email is kept a little under it.
 EMAIL_CLIP_BYTES = 90_000
 _FONT = "font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif"
 _BG = "#0a0a0a"
@@ -489,55 +489,57 @@ def render_email_html(day, results, also=(), focus=None, logo=None, usage=None, 
         parts.append(f'<p style="margin:0 0 16px"><strong style="color:#ffffff">Focus source: {_e(focus["name"])}.'
                      f'</strong> {_e(focus["n_items"])} items fetched ({_e(langs)}); it appears in '
                      f'{_e(focus["topics_covered"])} of {_e(focus["topics_total"])} analysed topics.</p>')
-    parts += [_topic_email(r) for r in results]
+    topics = [_topic_email(r) for r in results]
+    tail = []
     if also:
-        parts.append(f'<h2 style="{_H3};margin-top:22px">Also trending (headlines only)</h2>')
+        tail.append(f'<h2 style="{_H3};margin-top:22px">Also trending (headlines only)</h2>')
         for a in also:
             heads = "".join(f'<li style="margin:0 0 2px">{_a(s["name"], s.get("url"))}</li>'
                             for s in (a.get("signals") or [])[:3])
-            parts.append(f'<div style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid {_LINE}">'
-                         f'<div style="font-weight:600;color:#ffffff"><span style="color:{_RED}">'
-                         f'#{_e(a.get("rank", "?"))}</span> {_e(a["topic"])} <span style="{_MUTED};font-weight:400;'
-                         f'font-size:13px">({_e(_counts(a.get("n_signals", 0), a.get("n_outlets")))})</span></div>'
-                         + (f'<ul style="margin:3px 0 0;padding-left:20px">{heads}</ul>' if heads else "") + "</div>")
+            tail.append(f'<div style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid {_LINE}">'
+                        f'<div style="font-weight:600;color:#ffffff"><span style="color:{_RED}">'
+                        f'#{_e(a.get("rank", "?"))}</span> {_e(a["topic"])} <span style="{_MUTED};font-weight:400;'
+                        f'font-size:13px">({_e(_counts(a.get("n_signals", 0), a.get("n_outlets")))})</span></div>'
+                        + (f'<ul style="margin:3px 0 0;padding-left:20px">{heads}</ul>' if heads else "") + "</div>")
     if review:
-        parts.append(f'<h2 style="{_H3};margin-top:22px">Claims waiting for your review: {_e(review["total"])}</h2>'
-                     f'<p style="{_MUTED};font-size:13px;margin:0 0 8px">{_e(_review_intro(review))}</p>')
+        tail.append(f'<h2 style="{_H3};margin-top:22px">Claims waiting for your review: {_e(review["total"])}</h2>'
+                    f'<p style="{_MUTED};font-size:13px;margin:0 0 8px">{_e(_review_intro(review))}</p>')
         for p in review["top"]:
-            parts.append(f'<div style="background:{_CARD};border:1px solid {_LINE};border-left:3px solid {_RED};'
-                         f'border-radius:8px;padding:10px 14px;margin:0 0 8px;font-size:14px">'
-                         f'<div style="font-weight:600;color:#ffffff">{_e(_review_title(p))}</div>'
-                         f'<div style="margin:4px 0;color:{_TEXT}">&ldquo;{_e(p["quote"])}&rdquo;</div>'
-                         f'<div style="{_MUTED};font-size:12px">{_a(p["asserted_by"], p.get("source_url"))} '
-                         f'&middot; id {_e(p["id"])}</div></div>')
+            tail.append(f'<div style="background:{_CARD};border:1px solid {_LINE};border-left:3px solid {_RED};'
+                        f'border-radius:8px;padding:10px 14px;margin:0 0 8px;font-size:14px">'
+                        f'<div style="font-weight:600;color:#ffffff">{_e(_review_title(p))}</div>'
+                        f'<div style="margin:4px 0;color:{_TEXT}">&ldquo;{_e(p["quote"])}&rdquo;</div>'
+                        f'<div style="{_MUTED};font-size:12px">{_a(p["asserted_by"], p.get("source_url"))} '
+                        f'&middot; id {_e(p["id"])}</div></div>')
     if usage and usage.get("models"):
-        parts.append(f'<h2 style="{_H3};margin-top:22px">AI usage of this run</h2>'
-                     f'<div style="background:{_CARD};border:1px solid {_LINE};border-radius:8px;padding:10px 14px;'
-                     f'font-size:13px;line-height:1.6;{_MUTED}">'
-                     + "<br>".join(_e(x) for x in usage_lines(usage)) + "</div>")
-    parts.append(f'<p style="{_MUTED};font-size:12px;margin-top:20px;border-top:3px solid {_RED};padding-top:10px">'
-                 'The full report with tables is attached.</p></div>')
-    glance = []                       # what matters most, near the top, where a clipped email still shows it
-    if usage and usage.get("models"):
-        t = usage["total"]
-        glance.append(f"AI cost of this run: {money(t['cost'])} ({t['calls']} calls)")
-    if review:
-        glance.append(f"{review['total']} proposed claim(s) waiting for your review")
-    if glance:
-        parts.insert(3, f'<p style="{_MUTED};font-size:13px;margin:0 0 14px">{_e(" · ".join(glance))}</p>')
+        tail.append(f'<h2 style="{_H3};margin-top:22px">AI usage of this run</h2>'
+                    f'<div style="background:{_CARD};border:1px solid {_LINE};border-radius:8px;padding:10px 14px;'
+                    f'font-size:13px;line-height:1.6;{_MUTED}">'
+                    + "<br>".join(_e(x) for x in usage_lines(usage)) + "</div>")
+
+    def closing(hidden):
+        if not hidden:
+            return (f'<p style="{_MUTED};font-size:12px;margin-top:20px;border-top:3px solid {_RED};padding-top:10px">'
+                    'The full report with tables is attached.</p></div>')
+        more = f"{hidden} more analysed topic{'s' if hidden != 1 else ''}, plus the full tables and sources"
+        return (f'<div style="margin-top:22px;border-top:3px solid {_RED};padding:14px 16px;background:{_CARD};'
+                f'border-radius:0 0 8px 8px"><div style="font-size:17px;font-weight:700;color:#ffffff">For full news, '
+                f'click on the PDF attached</div><div style="{_MUTED};font-size:13px;margin-top:4px">'
+                f'{more}, are in the attached report. They are left out here so this email is not cut off.</div></div></div>')
 
     def page(items):
         return ('<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, '
                 f'initial-scale=1"><meta name="color-scheme" content="dark"><title>HameTarafNews {_e(day)}</title></head>'
                 f'<body bgcolor="{_BG}" style="margin:0;background:{_BG}">' + "".join(items) + "</body></html>")
 
-    html = page(parts)
-    if len(html.encode("utf-8")) > EMAIL_CLIP_BYTES:       # say so at the top, before the part that gets cut
-        kb = len(html.encode("utf-8")) // 1000
-        parts.insert(3, f'<div style="background:{_CARD};border:1px solid {_RED};border-radius:8px;padding:10px 14px;'
-                        f'margin:0 0 14px;font-size:13px;color:{_TEXT}"><strong style="color:#ffffff">This email is long '
-                        f'(about {kb} KB).</strong> Gmail cuts off messages over about 100 KB and hides the end behind '
-                        f'&ldquo;View entire message&rdquo;. The attached report has everything, including the AI cost and '
-                        f'the claims waiting for review.</div>')
-        html = page(parts)
-    return html
+    # Gmail cuts a long email off, so topics are added in rank order only while the whole email stays under the
+    # limit; the rest are left to the attached report, which the closing section points to.
+    room = EMAIL_CLIP_BYTES - len(page(parts + tail + [closing(len(topics))]).encode("utf-8"))
+    shown, used = [], 0
+    for t in topics:
+        size = len(t.encode("utf-8"))
+        if shown and used + size > room:
+            break
+        shown.append(t)
+        used += size
+    return page(parts + shown + tail + [closing(len(topics) - len(shown))])

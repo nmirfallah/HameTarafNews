@@ -17,6 +17,7 @@ from email.utils import formataddr, formatdate, make_msgid
 
 import yaml
 
+from . import pdf as pdf_mod
 from . import report as report_mod
 from .util import log
 
@@ -106,6 +107,24 @@ def find_report(data_dir, day=None):
     return {"stem": stem, "day": re.match(r"\d{4}-\d{2}-\d{2}", os.path.basename(stem)).group(0)
             if re.match(r"\d{4}-\d{2}-\d{2}", os.path.basename(stem)) else (day or ""),
             "json": files[-1], "html": stem + ".html", "md": stem + ".md", "pdf": stem + ".pdf", "email_html": stem + ".email.html"}
+
+
+def ensure_pdf(report):
+    """True when report['pdf'] is a PDF of the current report: it is made, or made again when the HTML page is newer
+    (so a PDF left over from an earlier run the same day is never sent). False when it cannot be made."""
+    pdf_path, page = report["pdf"], report["html"]
+    if not os.path.exists(page):
+        return False
+    if os.path.exists(pdf_path) and os.path.getmtime(pdf_path) >= os.path.getmtime(page):
+        return True
+    try:
+        pdf_mod.make_pdf(page, pdf_path)
+        return True
+    except pdf_mod.PdfError as e:
+        log.warning("could not make the PDF: %s", e)
+        if os.path.exists(pdf_path):
+            os.remove(pdf_path)                  # an out-of-date PDF must not be sent
+        return False
 
 
 def make_subject(prefix, day, results, how_many=3):
@@ -455,8 +474,8 @@ def send_report(data_dir, settings_path, environ=None, day=None, to=None, dry_ru
     for kind in settings["attach"]:
         mime, ext = ATTACHMENTS[kind]
         source = {"html": report["html"], "markdown": report["md"], "pdf": report["pdf"]}[kind]
-        if kind == "pdf" and not os.path.exists(source):     # no browser to make it: send the readable page instead
-            log.warning("no PDF found for %s; attaching the HTML report instead (python make_pdf.py makes it)", report["day"])
+        if kind == "pdf" and not ensure_pdf(report):          # no browser to make it: send the readable page instead
+            log.warning("no PDF for %s; attaching the HTML report instead", report["day"])
             kind, source = "html", report["html"]
             mime, ext = ATTACHMENTS[kind]
         if os.path.exists(source):
