@@ -74,6 +74,38 @@ class MakePdfTests(unittest.TestCase):
         self.assertEqual(pdf.find_browser({"CHROME_BIN": "/opt/chrome"}), "/opt/chrome")
 
 
+class FitSavedEmailTests(unittest.TestCase):
+    """The resend job emails a body saved by an earlier run, so the trimming is applied again when it is sent."""
+
+    def saved(self, n=8, size=30000):
+        topics = "".join(f"<!--topic--><p>BODY T{i}</p>{'x' * size}<!--/topic-->" for i in range(n))
+        return ("<html><body><div>head" + topics + "<p>tail cards</p><!--closing-->" + report._closing(0)
+                + "<!--/closing--></body></html>")
+
+    def test_a_saved_long_body_is_trimmed_and_points_to_the_pdf(self):
+        out = report.fit_email_html(self.saved())
+        self.assertLessEqual(len(out.encode("utf-8")), report.EMAIL_CLIP_BYTES)
+        self.assertIn("BODY T0", out)
+        self.assertNotIn("BODY T7", out)
+        self.assertIn("For full news, click on the PDF attached", out)
+        self.assertIn("tail cards", out)                       # what comes after the topics is kept
+
+    def test_trimming_twice_changes_nothing_more(self):
+        once = report.fit_email_html(self.saved())
+        self.assertEqual(report.fit_email_html(once), once)
+
+    def test_a_body_that_fits_or_has_no_markers_is_left_alone(self):
+        small = self.saved(n=2, size=100)
+        self.assertEqual(report.fit_email_html(small), small)
+        old = "<html>" + "x" * 200000 + "</html>"                # an email saved before the markers existed
+        self.assertEqual(report.fit_email_html(old), old)
+
+    def test_the_first_topic_is_kept_even_when_it_alone_is_too_big(self):
+        out = report.fit_email_html(self.saved(n=3, size=120000))
+        self.assertIn("BODY T0", out)
+        self.assertIn("2 more analysed topics", out)
+
+
 class EnsurePdfTests(unittest.TestCase):
     """The mailer makes the PDF itself, so run.py --email, send_report.py and the Action all behave the same."""
 

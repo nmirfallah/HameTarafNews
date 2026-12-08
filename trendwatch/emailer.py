@@ -109,6 +109,19 @@ def find_report(data_dir, day=None):
             "json": files[-1], "html": stem + ".html", "md": stem + ".md", "pdf": stem + ".pdf", "email_html": stem + ".email.html"}
 
 
+PLAIN_LIMIT = 12000
+
+
+def plain_summary(markdown, limit=PLAIN_LIMIT):
+    """The plain-text part of the email: the start of the Markdown report, cut at a line break, then a pointer to the
+    attachment. (The whole report is 150 KB or more, which is too much for the text version of an email.)"""
+    if len(markdown) <= limit:
+        return markdown
+    cut = markdown[:limit]
+    cut = cut[:cut.rfind("\n")] if "\n" in cut else cut
+    return cut.rstrip() + "\n\n...\nFor full news, open the attached PDF."
+
+
 def ensure_pdf(report):
     """True when report['pdf'] is a PDF of the current report: it is made, or made again when the HTML page is newer
     (so a PDF left over from an earlier run the same day is never sent). False when it cannot be made."""
@@ -460,11 +473,11 @@ def send_report(data_dir, settings_path, environ=None, day=None, to=None, dry_ru
 
     report = find_report(data_dir, day)
     results = json.loads(_read(report["json"])) if os.path.exists(report["json"]) else []
-    text = _read(report["md"]) if os.path.exists(report["md"]) else "Open the attached report."
+    text = plain_summary(_read(report["md"])) if os.path.exists(report["md"]) else "Open the attached report."
     html_path = report["email_html"] if os.path.exists(report["email_html"]) else report["html"]
     if not os.path.exists(html_path):
         raise EmailError(f"The report files for {report['day']} are incomplete (no HTML found next to {report['json']}).")
-    html = _read(html_path)
+    html = report_mod.fit_email_html(_read(html_path))      # a saved body is trimmed again with the current limit
     inline = []
     if f"cid:{report_mod.LOGO_CID}" in html and os.path.exists(report_mod.LOGO_FILE):
         inline.append((report_mod.LOGO_CID, _read(report_mod.LOGO_FILE, binary=True), "image/png"))

@@ -843,3 +843,17 @@ class DryRunTests(FilesCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class PlainSummaryTests(unittest.TestCase):
+    def test_a_short_report_is_sent_whole(self):
+        self.assertEqual(emailer.plain_summary("# Title\n\nshort"), "# Title\n\nshort")
+
+    def test_a_long_report_is_cut_at_a_line_break_and_points_to_the_attachment(self):
+        text = "\n".join(f"line {i} " + "x" * 50 for i in range(2000))
+        out = emailer.plain_summary(text)
+        self.assertLessEqual(len(out), emailer.PLAIN_LIMIT + 100)
+        self.assertTrue(out.startswith("line 0 "))
+        self.assertIn("For full news, open the attached PDF.", out)
+        self.assertNotIn("line 1999", out)
+        self.assertTrue(out.split("\n\n...")[0].split("\n")[-1].endswith("x" * 50))     # no half-cut line

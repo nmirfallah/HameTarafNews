@@ -1,6 +1,7 @@
 """Report rendering: Markdown (for GitHub) and a self-contained HTML page (for your browser)."""
 import html as _html
 import os
+import re
 
 from .llm.usage import lines as usage_lines
 
@@ -517,29 +518,44 @@ def render_email_html(day, results, also=(), focus=None, logo=None, usage=None, 
                     f'font-size:13px;line-height:1.6;{_MUTED}">'
                     + "<br>".join(_e(x) for x in usage_lines(usage)) + "</div>")
 
-    def closing(hidden):
-        if not hidden:
-            return (f'<p style="{_MUTED};font-size:12px;margin-top:20px;border-top:3px solid {_RED};padding-top:10px">'
-                    'The full report with tables is attached.</p></div>')
-        more = f"{hidden} more analysed topic{'s' if hidden != 1 else ''}, plus the full tables and sources"
-        return (f'<div style="margin-top:22px;border-top:3px solid {_RED};padding:14px 16px;background:{_CARD};'
-                f'border-radius:0 0 8px 8px"><div style="font-size:17px;font-weight:700;color:#ffffff">For full news, '
-                f'click on the PDF attached</div><div style="{_MUTED};font-size:13px;margin-top:4px">'
-                f'{more}, are in the attached report. They are left out here so this email is not cut off.</div></div></div>')
-
     def page(items):
         return ('<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, '
                 f'initial-scale=1"><meta name="color-scheme" content="dark"><title>HameTarafNews {_e(day)}</title></head>'
                 f'<body bgcolor="{_BG}" style="margin:0;background:{_BG}">' + "".join(items) + "</body></html>")
 
-    # Gmail cuts a long email off, so topics are added in rank order only while the whole email stays under the
-    # limit; the rest are left to the attached report, which the closing section points to.
-    room = EMAIL_CLIP_BYTES - len(page(parts + tail + [closing(len(topics))]).encode("utf-8"))
-    shown, used = [], 0
-    for t in topics:
-        size = len(t.encode("utf-8"))
-        if shown and used + size > room:
-            break
-        shown.append(t)
-        used += size
-    return page(parts + shown + tail + [closing(len(topics) - len(shown))])
+    marked = [f"<!--topic-->{t}<!--/topic-->" for t in topics]
+    return fit_email_html(page(parts + marked + tail + [f"<!--closing-->{_closing(0)}<!--/closing-->"]))
+
+
+def _closing(hidden):
+    """The last section of the email: a plain line, or, when topics were left out, the pointer to the attachment."""
+    if not hidden:
+        return (f'<p style="{_MUTED};font-size:12px;margin-top:20px;border-top:3px solid {_RED};padding-top:10px">'
+                'The full report with tables is attached.</p></div>')
+    more = f"{hidden} more analysed topic{'s' if hidden != 1 else ''}, plus the full tables and sources"
+    return (f'<div style="margin-top:22px;border-top:3px solid {_RED};padding:14px 16px;background:{_CARD};'
+            f'border-radius:0 0 8px 8px"><div style="font-size:17px;font-weight:700;color:#ffffff">For full news, '
+            f'click on the PDF attached</div><div style="{_MUTED};font-size:13px;margin-top:4px">'
+            f'{more}, are in the attached report. They are left out here so this email is not cut off.</div></div></div>')
+
+
+_TOPIC = re.compile(r"<!--topic-->.*?<!--/topic-->", re.S)
+_CLOSING = re.compile(r"<!--closing-->.*?<!--/closing-->", re.S)
+
+
+def fit_email_html(html, limit=None):
+    """Keep an email body under Gmail's cut-off. Topics (marked in the HTML) are dropped from the end, never the first,
+    until it fits, and the closing section then points to the attached report. Safe to run again on a saved body, so a
+    resend picks up the current limit; a body that already fits, or has no markers, is returned unchanged."""
+    limit = EMAIL_CLIP_BYTES if limit is None else limit
+    size = lambda h: len(h.encode("utf-8"))
+    blocks = list(_TOPIC.finditer(html))
+    if size(html) <= limit or len(blocks) < 2 or not _CLOSING.search(html):
+        return html
+    for hidden in range(1, len(blocks)):
+        keep = blocks[:len(blocks) - hidden]
+        cut = html[:blocks[len(keep)].start()] + html[blocks[-1].end():]       # the dropped topics sit side by side
+        cut = _CLOSING.sub(lambda m: f"<!--closing-->{_closing(hidden)}<!--/closing-->", cut, count=1)
+        if size(cut) <= limit or hidden == len(blocks) - 1:
+            return cut
+    return html
