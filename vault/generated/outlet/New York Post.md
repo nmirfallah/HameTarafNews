@@ -26,4 +26,4 @@ tags:
 
 ## Observed
 
-7 labelled items on 5 topic(s) over 4 day(s). Framings seen: none (3), Personal remembrance and local roots (1), Political and congressional fallout (1), Vague or softened official terminology (1), Live military operations and blockade (1)
+8 labelled items on 6 topic(s) over 4 day(s). Framings seen: none (3), Personal remembrance and local roots (1), Political and congressional fallout (1), Vague or softened official terminology (1), Fragility and risky gamble (1), Live military operations and blockade (1)

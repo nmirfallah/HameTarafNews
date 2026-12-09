@@ -31,4 +31,4 @@ tags:
 
 ## Observed
 
-3 labelled items on 1 topic(s) over 3 day(s). Framings seen: none (2), Live military operations and blockade (1)
+5 labelled items on 2 topic(s) over 4 day(s). Framings seen: none (3), Live military operations and blockade (2)

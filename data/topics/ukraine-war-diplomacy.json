@@ -1,0 +1,41 @@
+{
+  "topic": "Ukraine war diplomacy",
+  "has_distinct_framings": true,
+  "framings": [
+    {
+      "id": "f1",
+      "label": "US-brokered talks and mediation",
+      "description": "Presents diplomacy as an active process of US-led negotiations, such as the Abu Dhabi meetings, Trump statements on Putin's willingness, and official visits, focusing on whether talks are moving forward."
+    },
+    {
+      "id": "f2",
+      "label": "Diplomacy as limited or failing",
+      "description": "Frames diplomatic efforts as stalled, symbolic or ineffective, describing them as talks without peace, repetitive, or unable to curb Russian attacks."
+    },
+    {
+      "id": "f3",
+      "label": "Intelligence forecasts and battlefield leverage",
+      "description": "Ties the prospects of negotiation to military developments and assessments, such as the CIA view that Putin may turn to diplomacy if the winter offensive fails."
+    },
+    {
+      "id": "f4",
+      "label": "Pressure, coercion and security guarantees",
+      "description": "Argues or reports that peace depends on military support, pressure on Russia and future defense guarantees, with Zelensky's appeals and warnings about Russian threats and wavering US backing."
+    },
+    {
+      "id": "f5",
+      "label": "Wider international and European roles",
+      "description": "Looks at diplomacy beyond Washington and Moscow, covering the roles of Europe, India, China, Indonesia, and royal or soft-power channels, and the possible regional spillover."
+    }
+  ],
+  "created": "2026-12-09",
+  "history": [
+    {
+      "date": "2026-12-09",
+      "verdict": "unreliable",
+      "kappa": 0.4,
+      "n_items": 160,
+      "n_framed": 28
+    }
+  ]
+}

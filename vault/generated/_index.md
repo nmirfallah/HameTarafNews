@@ -1,10 +1,10 @@
 # Knowledge base
 
-56 of 1663 entities shown (995 claims in all). Generated; add claims in [[inbox/claims]].
+63 of 1801 entities shown (1025 claims in all). Generated; add claims in [[inbox/claims]].
 
 See also [[generated/_import-report|the last import report]].
 
-## outlet (48)
+## outlet (49)
 
 - [[generated/outlet/Al Arabiya English|Al Arabiya English]]
 - [[generated/outlet/Al Jazeera|Al Jazeera]]
@@ -33,6 +33,7 @@ See also [[generated/_import-report|the last import report]].
 - [[generated/outlet/Press TV|Press TV]]
 - [[generated/outlet/Qatar News Agency|Qatar News Agency]]
 - [[generated/outlet/Radio Farda|Radio Farda]]
+- [[generated/outlet/Radio Free Europe Radio Liberty|Radio Free Europe/Radio Liberty]]
 - [[generated/outlet/Radio Zamaneh|Radio Zamaneh]]
 - [[generated/outlet/RT|RT]]
 - [[generated/outlet/Saudi Gazette|Saudi Gazette]]
@@ -65,3 +66,18 @@ See also [[generated/_import-report|the last import report]].
 - [[generated/state/Russia|Russia]]
 - [[generated/state/Saudi Arabia|Saudi Arabia]]
 - [[generated/state/United States|United States]]
+
+## government_body (2)
+
+- [[generated/government_body/Dutch Ministry of Foreign Affairs|Dutch Ministry of Foreign Affairs]]
+- [[generated/government_body/U.S. government|U.S. government]]
+
+## movement (1)
+
+- [[generated/movement/Houthis|Houthis]]
+
+## institution (3)
+
+- [[generated/institution/European Union|European Union]]
+- [[generated/institution/Islamic Republic of Iran Broadcasting (IRIB)|Islamic Republic of Iran Broadcasting (IRIB)]]
+- [[generated/institution/The Center for Investigative Reporting|The Center for Investigative Reporting]]

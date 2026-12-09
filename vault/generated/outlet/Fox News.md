@@ -26,4 +26,4 @@ tags:
 
 ## Observed
 
-7 labelled items on 6 topic(s) over 3 day(s). Framings seen: none (3), Social concerns and industry costs (1), Breaking death announcements (1), Live military operations and blockade (1), Partisan and political blame contest (1)
+9 labelled items on 8 topic(s) over 3 day(s). Framings seen: none (3), Social concerns and industry costs (1), Breaking death announcements (1), Straight news: Senate bid replaces Schumer (1), Allied reassurance and downplaying (1), Domestic politics and midterm fallout (1), Partisan and political blame contest (1)

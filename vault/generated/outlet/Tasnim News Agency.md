@@ -29,4 +29,4 @@ tags:
 
 ## Observed
 
-4 labelled items on 1 topic(s) over 4 day(s). Framings seen: none (2), Live military operations and blockade (2)
+5 labelled items on 2 topic(s) over 4 day(s). Framings seen: none (2), Live military operations and blockade (2), End of the Netanyahu era (1)

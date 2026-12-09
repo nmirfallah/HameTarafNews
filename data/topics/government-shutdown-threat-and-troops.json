@@ -1,0 +1,41 @@
+{
+  "topic": "Government shutdown threat and troops",
+  "has_distinct_framings": true,
+  "framings": [
+    {
+      "id": "f1",
+      "label": "Leaked Pentagon order as news",
+      "description": "Reports the drafted Hegseth/Pentagon order and Trump's threat as a straightforward factual development, listing what would be halted (Ukraine aid, intelligence support) and which troops would move."
+    },
+    {
+      "id": "f2",
+      "label": "Feasibility and legal hurdles",
+      "description": "Treats the threat as a practical question, citing experts and Pentagon guidance on whether troops can actually be withdrawn or redeployed during a shutdown and what obstacles exist."
+    },
+    {
+      "id": "f3",
+      "label": "Alarm and backlash over alliances",
+      "description": "Emphasizes concern and criticism from lawmakers, Ukraine's leader and allies in Europe and Asia, describing the threat as damaging to security commitments and as benefiting Russia."
+    },
+    {
+      "id": "f4",
+      "label": "Allied reassurance and downplaying",
+      "description": "Highlights NATO leadership's calm response and stated trust in Trump, presenting the threat as less alarming than headlines suggest."
+    },
+    {
+      "id": "f5",
+      "label": "Shutdown as budget-politics process",
+      "description": "Covers the shutdown mainly as a funding fight, focusing on House and Senate bills, vote timing, odds and impacts on federal workers and services, with troops and Ukraine aid secondary."
+    }
+  ],
+  "created": "2026-12-09",
+  "history": [
+    {
+      "date": "2026-12-09",
+      "verdict": "strong",
+      "kappa": 0.71,
+      "n_items": 160,
+      "n_framed": 56
+    }
+  ]
+}

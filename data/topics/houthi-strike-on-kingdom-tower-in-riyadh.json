@@ -1,0 +1,41 @@
+{
+  "topic": "Houthi strike on Kingdom Tower in Riyadh",
+  "has_distinct_framings": true,
+  "framings": [
+    {
+      "id": "f1",
+      "label": "Straight incident report",
+      "description": "Reports the strike as a discrete event, focusing on the 13 injuries, the damage to the tower, and what Saudi officials said, with some mention of a prior warning or evacuation."
+    },
+    {
+      "id": "f2",
+      "label": "Attack on a national symbol",
+      "description": "Presents the tower as an iconic landmark and emblem of Saudi power, using its height and fame to give the strike symbolic weight."
+    },
+    {
+      "id": "f3",
+      "label": "Escalation in Iran-linked regional conflict",
+      "description": "Places the strike in a sequence of attacks (a second skyscraper hit within a week) and ties the Houthis to Iran and the wider Iran war."
+    },
+    {
+      "id": "f4",
+      "label": "Houthi claims and wider campaign",
+      "description": "Foregrounds the Houthis' own claims of multiple attacks, including a gas facility and Jeddah port, so the tower strike reads as one part of a broader offensive."
+    },
+    {
+      "id": "f5",
+      "label": "Economic vulnerability and terrorism condemnation",
+      "description": "Treats the strike either as a threat to Saudi Arabia's economic heart or as a terrorist act to be condemned, as in the OIC statement."
+    }
+  ],
+  "created": "2026-12-09",
+  "history": [
+    {
+      "date": "2026-12-09",
+      "verdict": "unreliable",
+      "kappa": 0.39,
+      "n_items": 154,
+      "n_framed": 41
+    }
+  ]
+}

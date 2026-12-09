@@ -116,6 +116,30 @@
             "url": "https://social.vir.group/@analytics/117637233968258095"
           }
         ]
+      },
+      "houthi-strike-on-kingdom-tower-in-riyadh": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "2bf74714d81a"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "13 injured reported, including Saudi citizens and foreign nationals",
+            "url": "https://social.vir.group/@analytics/117753793521224541"
+          }
+        ]
+      },
+      "government-shutdown-threat-and-troops": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "5b931dd3f6fe"
+        ],
+        "evidence": []
       }
     }
   },
@@ -189,10 +213,10 @@
       },
       "iran-war": {
         "counts": {
-          "f1": 21,
-          "f2": 3,
-          "none": 6,
-          "f3": 2
+          "f1": 23,
+          "f2": 4,
+          "none": 8,
+          "f3": 3
         },
         "seen": [
           "ef3213cc3097",
@@ -226,7 +250,13 @@
           "cf4dcc785a00",
           "32059532a97b",
           "9d07e56be188",
-          "0b187ca6bcde"
+          "0b187ca6bcde",
+          "5daff3d6cc1b",
+          "0e8888f7cba4",
+          "bae40767267f",
+          "af2b52ed95ea",
+          "117a0dcb81dd",
+          "b17431b48a78"
         ],
         "evidence": [
           {
@@ -286,6 +316,21 @@
           "9b0f1d08ef81"
         ],
         "evidence": []
+      },
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "18b072ffb8fb"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Eisenkot Government, Ousting Netanyahu, Reshape Israel and Region",
+            "url": "https://journa.host/@ScottLucas/117750628197294861"
+          }
+        ]
       }
     }
   },
@@ -471,6 +516,25 @@
             "url": "https://mastodon.social/@elfolio/117751705983989548"
           }
         ]
+      },
+      "ukraine-war-diplomacy": {
+        "counts": {
+          "none": 3,
+          "f4": 1
+        },
+        "seen": [
+          "a60f758647a5",
+          "6fbfaff6fd96",
+          "b86a5db6b5d7",
+          "398e615134b4"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "warns of the consequences of the delay in military aid",
+            "url": "https://mastodon.social/@elfolio/117755229798496050"
+          }
+        ]
       }
     }
   },
@@ -530,10 +594,11 @@
       },
       "iran-war": {
         "counts": {
-          "none": 1
+          "none": 2
         },
         "seen": [
-          "1a4c57cb8d11"
+          "1a4c57cb8d11",
+          "5ef66744558b"
         ],
         "evidence": []
       }
@@ -1556,13 +1621,14 @@
       },
       "nvidia-investigates-jensen-huang": {
         "counts": {
-          "none": 2,
+          "none": 3,
           "f3": 1
         },
         "seen": [
           "de20661453fa",
           "86c49abb190e",
-          "a7e414678012"
+          "a7e414678012",
+          "f7d1cf74778c"
         ],
         "evidence": [
           {
@@ -1674,6 +1740,21 @@
           "2bb3c5d8ea03"
         ],
         "evidence": []
+      },
+      "iran-war": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "902219d81dae"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "F-16 fighter jet went down after incorrect targeting by US aircraft",
+            "url": "https://halo.nu/@theguardian_us_news/117741925028491777"
+          }
+        ]
       }
     }
   },
@@ -1814,8 +1895,9 @@
       },
       "iran-war": {
         "counts": {
-          "f3": 4,
-          "f5": 3
+          "f3": 5,
+          "f5": 3,
+          "f1": 1
         },
         "seen": [
           "af1e4b98a3d5",
@@ -1824,7 +1906,9 @@
           "049105a0812e",
           "4bcd810126d9",
           "27620e598961",
-          "b5476c2d6bdf"
+          "b5476c2d6bdf",
+          "2d57d90bc5c6",
+          "3c0ab5e92d9c"
         ],
         "evidence": [
           {
@@ -1866,6 +1950,21 @@
             "framing": "f1",
             "quote": "It's now on us to meet this moment",
             "url": "https://toad.social/@KimPerales/117610067318951503"
+          }
+        ]
+      },
+      "government-shutdown-threat-and-troops": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "27620e598961"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "averts a govt shutdown on Dec 11th",
+            "url": "https://toad.social/@KimPerales/117752248315964013"
           }
         ]
       }
@@ -2177,6 +2276,21 @@
           "e1f6d57a47e5"
         ],
         "evidence": []
+      },
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "a4f1a771701d"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Congress embarrasses Nvidia CEO Jensen Huang",
+            "url": "https://mas.to/@vnzn/117752114513115991"
+          }
+        ]
       }
     }
   },
@@ -2462,10 +2576,10 @@
       },
       "iran-war": {
         "counts": {
-          "none": 1,
+          "none": 3,
           "f3": 19,
           "f5": 6,
-          "f2": 1
+          "f2": 2
         },
         "seen": [
           "6254abeeaa7e",
@@ -2494,7 +2608,10 @@
           "f7a9b3244a18",
           "0e731ac9914d",
           "7078e9ec159f",
-          "3301ff4070dd"
+          "3301ff4070dd",
+          "0a943b3dcdb5",
+          "3f28c4ecaff8",
+          "806bb83d5103"
         ],
         "evidence": [
           {
@@ -2864,7 +2981,8 @@
         "counts": {
           "f4": 11,
           "f1": 1,
-          "f5": 1
+          "f5": 1,
+          "none": 1
         },
         "seen": [
           "29d80fcb4f5a",
@@ -2879,7 +2997,8 @@
           "9ddd1ece8951",
           "fc45b09a072b",
           "51c9879e729b",
-          "9b616a2d3528"
+          "9b616a2d3528",
+          "9bffd02e4388"
         ],
         "evidence": [
           {
@@ -2986,6 +3105,45 @@
             "url": "https://mastodon.ozioso.online/@ItalianNews/117752112667359452"
           }
         ]
+      },
+      "ukraine-war-diplomacy": {
+        "counts": {
+          "none": 2,
+          "f4": 1
+        },
+        "seen": [
+          "bd22bcac6c6d",
+          "e2964aaaed71",
+          "79d2babb34ea"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "Trump should also do something for Russia",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117753289687895821"
+          }
+        ]
+      },
+      "houthi-strike-on-kingdom-tower-in-riyadh": {
+        "counts": {
+          "f1": 2
+        },
+        "seen": [
+          "4f9c28f1b4a9",
+          "195d92154869"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Building hit by debris from a Houthi missile in Riyadh, four injured",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117721172326275884"
+          },
+          {
+            "framing": "f1",
+            "quote": "Attacco Houthi a Riad, colpita la Kingdom Tower: 13 i feriti",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117755216581436245"
+          }
+        ]
       }
     }
   },
@@ -3041,6 +3199,28 @@
             "framing": "f5",
             "quote": "Why Young Men Punished Trump",
             "url": "https://mastodon.social/@SteveThompson/117572859252363034"
+          }
+        ]
+      },
+      "government-shutdown-threat-and-troops": {
+        "counts": {
+          "f3": 1,
+          "f1": 1
+        },
+        "seen": [
+          "b7c31da11bde",
+          "bc95ba7277c0"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "foolish move jeopardizing national security",
+            "url": "https://mastodon.social/@SteveThompson/117752010800233510"
+          },
+          {
+            "framing": "f1",
+            "quote": "Republican Hegseth readies memo to suspend all Ukraine support if government shuts down",
+            "url": "https://mastodon.social/@SteveThompson/117748334184481019"
           }
         ]
       }
@@ -3426,9 +3606,9 @@
       },
       "aoc-announces-2028-senate-run": {
         "counts": {
-          "f2": 2,
+          "f2": 4,
           "f3": 1,
-          "none": 2,
+          "none": 7,
           "f1": 1
         },
         "seen": [
@@ -3437,7 +3617,14 @@
           "b11d9b4ac65c",
           "395978088bc2",
           "9861e50105b8",
-          "98e0cb28dd5d"
+          "98e0cb28dd5d",
+          "150d240bf554",
+          "f1fe9fc5c17b",
+          "a0a0eca380e0",
+          "b4521d6680ac",
+          "8c2f3667b398",
+          "a9d4aec04ac2",
+          "ef5d5804756d"
         ],
         "evidence": [
           {
@@ -3459,6 +3646,11 @@
             "framing": "f1",
             "quote": "announces run for US Senate in 2028",
             "url": "https://mastodon.social/@top_news/117751008955179829"
+          },
+          {
+            "framing": "f2",
+            "quote": "maybe for herself in 2028",
+            "url": "https://mastodon.social/@top_news/117350867578816257"
           }
         ]
       },
@@ -3491,6 +3683,49 @@
             "framing": "f4",
             "quote": "It was time for him to retire",
             "url": "https://mastodon.social/@top_news/117751828496260376"
+          }
+        ]
+      },
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "f5": 2,
+          "f4": 1
+        },
+        "seen": [
+          "a385003230e5",
+          "caa203fa21a4",
+          "b78073ca0da8"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Israel's longest-lasting prime minister is about to lose power",
+            "url": "https://mastodon.social/@top_news/117747969357411169"
+          },
+          {
+            "framing": "f5",
+            "quote": "How the end of the Netanyahu era could impact Gaza",
+            "url": "https://mastodon.social/@top_news/117756965183137935"
+          },
+          {
+            "framing": "f4",
+            "quote": "Eisenkot drafts deal with ultra-orthodox party in bid for Jewish majority",
+            "url": "https://mastodon.social/@top_news/117752013997772334"
+          }
+        ]
+      },
+      "jacky-liang-subway-killing": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "54d076d43607"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "NYPD deploying 100 more officers into subway",
+            "url": "https://mastodon.social/@top_news/117752102092334782"
           }
         ]
       }
@@ -3670,6 +3905,15 @@
             "url": "https://mstdn.social/@billykaren/117572092239565402"
           }
         ]
+      },
+      "government-shutdown-threat-and-troops": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "79035ef68c0f"
+        ],
+        "evidence": []
       }
     }
   },
@@ -3702,6 +3946,36 @@
             "framing": "f4",
             "quote": "vote now waits until after Election Day",
             "url": "https://thedemocracyadvocate.com/elections/hegseth-impeachment-vote/"
+          }
+        ]
+      },
+      "ukraine-war-diplomacy": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "29a28918b73a"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Putin Xi Meeting highlights Russia's growing dependence on China",
+            "url": "https://thedemocracyadvocate.com/news-to-know/international-politics-and-relations/putin-xi-meeting/"
+          }
+        ]
+      },
+      "government-shutdown-threat-and-troops": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "5ae49a8fbd5a"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Shutdown extortion is what 47 is running",
+            "url": "https://thedemocracyadvocate.com/trump-watch/shutdown-extortion/"
           }
         ]
       }
@@ -3851,6 +4125,15 @@
           "106a6a7aa1a0"
         ],
         "evidence": []
+      },
+      "government-shutdown-threat-and-troops": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "7c8cbc402e8a"
+        ],
+        "evidence": []
       }
     }
   },
@@ -3887,6 +4170,21 @@
             "framing": "f1",
             "quote": "Jon Ossoff wins the Georgia Senate race",
             "url": "https://mastodon.social/@AfroIsReborn/117555501999389992"
+          }
+        ]
+      },
+      "jacky-liang-subway-killing": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "ebee9916a4d5"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "I just call for mourning and for understanding how this can happen",
+            "url": "https://mastodon.social/@AfroIsReborn/117746968692664753"
           }
         ]
       }
@@ -4127,6 +4425,21 @@
           "70cd8087a692"
         ],
         "evidence": []
+      },
+      "government-shutdown-threat-and-troops": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "050d49b82001"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Senate Republicans are weighing Democratic limits on offensive Iran war funding",
+            "url": "https://mastodon.social/@Beezloopnews/117723790508285594"
+          }
+        ]
       }
     }
   },
@@ -4847,6 +5160,21 @@
           "fc3e5cfe24c0"
         ],
         "evidence": []
+      },
+      "houthi-strike-on-kingdom-tower-in-riyadh": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "51594702cd01"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "That could explain why the Iranians launched a cyber attack against France",
+            "url": "https://news.ycombinator.com/item?id=50431317"
+          }
+        ]
       }
     }
   },
@@ -5549,6 +5877,21 @@
             "url": "https://masto.ai/@Miro_Collas/117724240758099625"
           }
         ]
+      },
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "39342a8a21f2"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Netanyahu's neo-Nazi turn: Why Eisenkot had to announce his government now",
+            "url": "https://masto.ai/@Miro_Collas/117747472024599221"
+          }
+        ]
       }
     }
   },
@@ -5628,6 +5971,15 @@
             "url": "https://journa.host/@africa/117744639289001322"
           }
         ]
+      },
+      "government-shutdown-threat-and-troops": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "865771094fd8"
+        ],
+        "evidence": []
       }
     }
   },
@@ -6033,16 +6385,23 @@
       },
       "eisenkot-forms-israeli-government": {
         "counts": {
-          "f5": 1
+          "f5": 1,
+          "f4": 1
         },
         "seen": [
-          "e186c7622727"
+          "e186c7622727",
+          "e5b5d902b0a7"
         ],
         "evidence": [
           {
             "framing": "f5",
             "quote": "I am not giving up, I will fight until the end",
             "url": "https://todon.eu/@faab64/117752714773561186"
+          },
+          {
+            "framing": "f4",
+            "quote": "several members of Eisenkot's party resigned tonight and left his coalition",
+            "url": "https://todon.eu/@faab64/117752511849782831"
           }
         ]
       }
@@ -6176,6 +6535,16 @@
             "url": "https://mastodon.social/@LThinkTank/117571843034545637"
           }
         ]
+      },
+      "ukraine-war-diplomacy": {
+        "counts": {
+          "none": 2
+        },
+        "seen": [
+          "fcdb2d73a55c",
+          "d959676d7aef"
+        ],
+        "evidence": []
       }
     }
   },
@@ -6299,11 +6668,13 @@
       },
       "nvidia-investigates-jensen-huang": {
         "counts": {
-          "f2": 2
+          "f2": 2,
+          "none": 1
         },
         "seen": [
           "859f787de659",
-          "bf5f33e641fa"
+          "bf5f33e641fa",
+          "cb251bca8f4b"
         ],
         "evidence": [
           {
@@ -6407,6 +6778,24 @@
           "bbbd215f9a54"
         ],
         "evidence": []
+      },
+      "ukraine-war-diplomacy": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "44777cc9c6d8"
+        ],
+        "evidence": []
+      },
+      "government-shutdown-threat-and-troops": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "87bdbd92485b"
+        ],
+        "evidence": []
       }
     }
   },
@@ -6459,6 +6848,15 @@
         },
         "seen": [
           "abbcbf04a064"
+        ],
+        "evidence": []
+      },
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "7feac3f54cd4"
         ],
         "evidence": []
       }
@@ -6532,6 +6930,15 @@
             "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:k245sxjrjanxprhcm6mu36oj/post/3mq7l4nmff22i"
           }
         ]
+      },
+      "ukraine-war-diplomacy": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "07abe0cd7204"
+        ],
+        "evidence": []
       }
     }
   },
@@ -7036,6 +7443,15 @@
             "url": "https://mastodon.world/@bobthetraveler/117599124909867307"
           }
         ]
+      },
+      "ai-cryptanalysis-restrictions-and-nsa": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "7ee80a334140"
+        ],
+        "evidence": []
       }
     }
   },
@@ -8262,6 +8678,21 @@
             "url": "https://mastodon.ie/@2legged/117734313102898081"
           }
         ]
+      },
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "b321ddc1c6c2"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Netanyahu will be replaced as Prime Minister of Israel",
+            "url": "https://mastodon.ie/@2legged/117756192758786346"
+          }
+        ]
       }
     }
   },
@@ -8921,6 +9352,15 @@
             "url": "https://mastodon.cl/@biobiochile/117753764309914082"
           }
         ]
+      },
+      "ukraine-war-diplomacy": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "1bf2d93e4c5b"
+        ],
+        "evidence": []
       }
     }
   },
@@ -10034,11 +10474,13 @@
       },
       "eisenkot-forms-israeli-government": {
         "counts": {
-          "f5": 2
+          "f5": 2,
+          "f4": 1
         },
         "seen": [
           "b664f4a2b3de",
-          "3abbb98eef3e"
+          "3abbb98eef3e",
+          "04bff7597c78"
         ],
         "evidence": [
           {
@@ -10050,6 +10492,11 @@
             "framing": "f5",
             "quote": "da el primer paso para poner fin a la etapa de Netanyahu",
             "url": "https://mastodon.cl/@df/117745162725938680"
+          },
+          {
+            "framing": "f4",
+            "quote": "Eisenkot sella un acuerdo con los ultraortodoxos",
+            "url": "https://mastodon.cl/@df/117756959080917533"
           }
         ]
       }
@@ -10225,6 +10672,21 @@
           "70ee5518fc4e"
         ],
         "evidence": []
+      },
+      "aoc-announces-2028-senate-run": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "ab089f09cb5c"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "announces she will run for the Senate in 2028",
+            "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:epi5fsta2mfja2jqbua4dl2f/post/3n45ybvu5m22g"
+          }
+        ]
       }
     }
   },
@@ -10385,6 +10847,21 @@
             "framing": "f2",
             "quote": "Analysts slam the upcoming $2 trillion Anthropic IPO valuation as ridiculous",
             "url": "https://infosec.exchange/@DailyCyberSecurity/117407613820102184"
+          }
+        ]
+      },
+      "ai-cryptanalysis-restrictions-and-nsa": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "ee55801f3aa2"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Anthropic updates its Claude cryptanalysis policy to block attacks on cryptographic algorithms",
+            "url": "https://infosec.exchange/@DailyCyberSecurity/117755556297201822"
           }
         ]
       }
@@ -11053,6 +11530,15 @@
             "url": "https://eicker.news/@technews/117644541496033667"
           }
         ]
+      },
+      "ai-cryptanalysis-restrictions-and-nsa": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "14d32a88717d"
+        ],
+        "evidence": []
       }
     }
   },
@@ -11242,6 +11728,21 @@
             "framing": "f1",
             "quote": "could not agree on the terms. The main point of contention was the valuation",
             "url": "https://mastodon.social/@notexx/117745863439250286"
+          }
+        ]
+      },
+      "government-shutdown-threat-and-troops": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "0da5dfd78746"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Trump droht mit Truppenabzug aus Europa",
+            "url": "https://mastodon.social/@notexx/117749540053267717"
           }
         ]
       }
@@ -12625,6 +13126,28 @@
             "framing": "f1",
             "quote": "says he will not seek re-election in 2028, ending a nearly 50-year career",
             "url": "https://mastodon.social/@nomi78/117742083047308370"
+          }
+        ]
+      },
+      "government-shutdown-threat-and-troops": {
+        "counts": {
+          "f5": 1,
+          "f1": 1
+        },
+        "seen": [
+          "d7fe649b8318",
+          "0eef9aa5da9d"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "US Senate releases text of a temporary spending bill",
+            "url": "https://mastodon.social/@nomi78/117756235764075589"
+          },
+          {
+            "framing": "f1",
+            "quote": "Trump threatens to pull US troops from Asia, Europe and Africa and halt all foreign aid",
+            "url": "https://mastodon.social/@nomi78/117748213375699834"
           }
         ]
       }
@@ -14156,6 +14679,23 @@
           "3785321f8672"
         ],
         "evidence": []
+      },
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "f5": 1,
+          "none": 1
+        },
+        "seen": [
+          "b5c9811f0593",
+          "3714b7575d00"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Netanyahu calls for a demonstration in front of the Israeli Parliament to stop Eisenkot",
+            "url": "https://mastodon.cl/@latercera/117752875267092839"
+          }
+        ]
       }
     }
   },
@@ -15078,6 +15618,21 @@
             "url": "https://news.ycombinator.com/item?id=50757179"
           }
         ]
+      },
+      "ai-cryptanalysis-restrictions-and-nsa": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "6016326a770f"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "There are a lot of people, myself included, who will fight restrictions on research",
+            "url": "https://news.ycombinator.com/item?id=50788115"
+          }
+        ]
       }
     }
   },
@@ -15764,6 +16319,21 @@
             "url": "https://mastodon.social/@earthdailyrecordnews/117752035222634676"
           }
         ]
+      },
+      "houthi-strike-on-kingdom-tower-in-riyadh": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "6a321017989c"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Thirteen people sustained injuries after a projectile struck the top",
+            "url": "https://mastodon.social/@earthdailyrecordnews/117755505597983011"
+          }
+        ]
       }
     }
   },
@@ -16136,6 +16706,15 @@
             "url": "https://mastodon.social/@classwario/117744653373328099"
           }
         ]
+      },
+      "government-shutdown-threat-and-troops": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "2232787505f6"
+        ],
+        "evidence": []
       }
     }
   },
@@ -16223,6 +16802,21 @@
             "framing": "f1",
             "quote": "Iran Foreign Ministry spokesperson mocks the US over the downing",
             "url": "https://mastodon.social/@pieria24/117745119252980267"
+          }
+        ]
+      },
+      "government-shutdown-threat-and-troops": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "307cd944491c"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "ΗΠΑ: Σχέδια για αναστολή βοήθειας στην Ουκρανία και απόσυρση στρατευμάτων",
+            "url": "https://mastodon.social/@pieria24/117748869741389178"
           }
         ]
       }
@@ -16453,6 +17047,21 @@
           "ebe06dcb37c5"
         ],
         "evidence": []
+      },
+      "houthi-strike-on-kingdom-tower-in-riyadh": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "875246f56721"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Riyadh tower injures 13 people",
+            "url": "https://mastodon.social/@facesfeed/117755511690980595"
+          }
+        ]
       }
     }
   },
@@ -16572,6 +17181,16 @@
         },
         "seen": [
           "ad18a9b93fc6"
+        ],
+        "evidence": []
+      },
+      "ai-cryptanalysis-restrictions-and-nsa": {
+        "counts": {
+          "none": 2
+        },
+        "seen": [
+          "c0e6ad55fb9b",
+          "9a2b43133258"
         ],
         "evidence": []
       }
@@ -17502,10 +18121,13 @@
     "topics": {
       "nvidia-investigates-jensen-huang": {
         "counts": {
-          "f4": 1
+          "f4": 1,
+          "none": 2
         },
         "seen": [
-          "16b40c53b4d9"
+          "16b40c53b4d9",
+          "77a2ab3082b1",
+          "a4b78d3527e3"
         ],
         "evidence": [
           {
@@ -18238,6 +18860,731 @@
             "framing": "f5",
             "quote": "massacre of children during attack on Iranian school",
             "url": "https://mastodon.social/@antisananews/117753679848958223"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:fpl@infosec.exchange": {
+    "topics": {
+      "ai-cryptanalysis-restrictions-and-nsa": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "6f24e6fe7da2"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:8@star.octade.net": {
+    "topics": {
+      "ai-cryptanalysis-restrictions-and-nsa": {
+        "counts": {
+          "none": 2
+        },
+        "seen": [
+          "c18cd8b3d6be",
+          "014884c8f580"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:infosec@defcon.social": {
+    "topics": {
+      "ai-cryptanalysis-restrictions-and-nsa": {
+        "counts": {
+          "none": 2
+        },
+        "seen": [
+          "a45debaf5284",
+          "104231473efb"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:Schneier_rss@burn.capital": {
+    "topics": {
+      "ai-cryptanalysis-restrictions-and-nsa": {
+        "counts": {
+          "none": 3
+        },
+        "seen": [
+          "b0b2b7d5fcbe",
+          "ac06d0559b12",
+          "e193d12765c7"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:thenewoil@mastodon.thenewoil.org": {
+    "topics": {
+      "ai-cryptanalysis-restrictions-and-nsa": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "a61a38515e2f"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:cryptomancer@fediverse.cryptomancer.de": {
+    "topics": {
+      "ai-cryptanalysis-restrictions-and-nsa": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "55ff0d5ffcc6"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:everanium@infosec.exchange": {
+    "topics": {
+      "ai-cryptanalysis-restrictions-and-nsa": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "085c8c41d7f3"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:bobcromwell@dobbs.town": {
+    "topics": {
+      "ai-cryptanalysis-restrictions-and-nsa": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "9fc701ef13bd"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:gslin@abpe.org": {
+    "topics": {
+      "ai-cryptanalysis-restrictions-and-nsa": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "1d1d405e7616"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:schneier.com@web.brid.gy": {
+    "topics": {
+      "ai-cryptanalysis-restrictions-and-nsa": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "276e0af8b05f"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:nic221.bsky.social@bsky.brid.gy": {
+    "topics": {
+      "ai-cryptanalysis-restrictions-and-nsa": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "672aab12dc27"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:nic221@techhub.social": {
+    "topics": {
+      "ai-cryptanalysis-restrictions-and-nsa": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "8b16f6c0ee23"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:chris_spackman@twit.social": {
+    "topics": {
+      "ai-cryptanalysis-restrictions-and-nsa": {
+        "counts": {
+          "none": 3
+        },
+        "seen": [
+          "5a07eb260053",
+          "b70f021000d4",
+          "338df04b5f92"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:rvandegrift@fosstodon.org": {
+    "topics": {
+      "ai-cryptanalysis-restrictions-and-nsa": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "aa240844d767"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "hackernews:dhx": {
+    "topics": {
+      "ai-cryptanalysis-restrictions-and-nsa": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "78f926a5de74"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "proposed restrictions will affect only cryptanalysis of deployed schemes",
+            "url": "https://news.ycombinator.com/item?id=50820107"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:betterunix2": {
+    "topics": {
+      "ai-cryptanalysis-restrictions-and-nsa": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "747ab3893228"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "hackernews:StingSS": {
+    "topics": {
+      "ai-cryptanalysis-restrictions-and-nsa": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "6a299878bb3e"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "hackernews:michaelscott": {
+    "topics": {
+      "ai-cryptanalysis-restrictions-and-nsa": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "09edd9bc5f9c"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "NSA or US government mandate research on new cryptographic protocols",
+            "url": "https://news.ycombinator.com/item?id=50795811"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:amzok": {
+    "topics": {
+      "ai-cryptanalysis-restrictions-and-nsa": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "068311f8342d"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "hackernews:brendoelfrendo": {
+    "topics": {
+      "ai-cryptanalysis-restrictions-and-nsa": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "52a81895c4c9"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "hackernews:cryptonector": {
+    "topics": {
+      "ai-cryptanalysis-restrictions-and-nsa": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "884952c685e5"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Requiring clearance to work on cryptanalysis at the AI labs seems logical",
+            "url": "https://news.ycombinator.com/item?id=50791364"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:tg180": {
+    "topics": {
+      "ai-cryptanalysis-restrictions-and-nsa": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "fc0d6843ec3b"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "this then sounds like self-destructive turf wars",
+            "url": "https://news.ycombinator.com/item?id=50790014"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:jmspring": {
+    "topics": {
+      "ai-cryptanalysis-restrictions-and-nsa": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "756594ce501c"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:joepbertrams@mastodon.nl": {
+    "topics": {
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "bc47f4cf8525"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Gezichtsverlies Netanyahu Eisenkot regeringsleider",
+            "url": "https://mastodon.nl/@joepbertrams/117755704253535850"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:relasolmi": {
+    "topics": {
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "133d22ba2715"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Ugh, can Netanyahu just go away?",
+            "url": "https://mastodon.social/@relasolmi/117747559135468186"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:thelevantfiles": {
+    "topics": {
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "b0e85ec18b85"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "Eisenkot Seals Coalition Deal With Ultra-Orthodox Party",
+            "url": "https://mastodon.social/@thelevantfiles/117756382997874857"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:vosje62@mastodon.nl": {
+    "topics": {
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "436f9765f032"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "So will the Netanyahu era finally come to an end?",
+            "url": "https://mastodon.nl/@vosje62/117750817024049885"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:entwininglife@mstdn.social": {
+    "topics": {
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "900bf373a70d"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:dougiec3@libretooth.gr": {
+    "topics": {
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "cf716d360c26"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Jensen Huang's security clearance was through Los Alamos National Laboratory",
+            "url": "https://libretooth.gr/@dougiec3/117752135191355950"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:absolutegamer": {
+    "topics": {
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "eb09a9f0b99a"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "a shareholder has sued the company, the board of directors and CEO Jensen Huang",
+            "url": "https://mastodon.social/@absolutegamer/117756379792469338"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:RunRichRun": {
+    "topics": {
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "1e21d6301e16"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "hackernews:dofm": {
+    "topics": {
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "d57cbbc6c61d"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Singapore-washing is a thing",
+            "url": "https://news.ycombinator.com/item?id=50593082"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:mse_eu": {
+    "topics": {
+      "ukraine-war-diplomacy": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "6989bbbaccfd"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "the American administration thinks that this is escalation",
+            "url": "https://mastodon.social/@mse_eu/117756046577454344"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:ukraine@masto.ai": {
+    "topics": {
+      "ukraine-war-diplomacy": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "852f78036d40"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:meduza_bot": {
+    "topics": {
+      "ukraine-war-diplomacy": {
+        "counts": {
+          "f4": 1,
+          "none": 1
+        },
+        "seen": [
+          "cf340371ac25",
+          "bb5a98c9c262"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "doesn't want Ukraine to win the war because it fears",
+            "url": "https://mastodon.social/@meduza_bot/117756592261331345"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:digi59404": {
+    "topics": {
+      "ukraine-war-diplomacy": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "0d17d6fb19fd"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "You can't have diplomacy with a group who systematically rapes and murders",
+            "url": "https://news.ycombinator.com/item?id=50216339"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:djmimimi@musicworld.social": {
+    "topics": {
+      "jacky-liang-subway-killing": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "1e4fb62728c7"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "the judge says it was not racially motivated",
+            "url": "https://musicworld.social/@djmimimi/117742922751049960"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:BombshellDAILY": {
+    "topics": {
+      "government-shutdown-threat-and-troops": {
+        "counts": {
+          "f5": 2
+        },
+        "seen": [
+          "40b27f9213aa",
+          "0d584992a5cd"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "This shutdown threat is entirely theirs",
+            "url": "https://mastodon.social/@BombshellDAILY/117755009834246247"
+          },
+          {
+            "framing": "f5",
+            "quote": "Republicans control Washington but can't agree on keeping it open",
+            "url": "https://mastodon.social/@BombshellDAILY/117754946338652150"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:rogerc2738@vivaldi.net": {
+    "topics": {
+      "government-shutdown-threat-and-troops": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "baf115e828d5"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Trump threatens to withdraw Ukraine aid and US troops if Congress doesn't avert shutdown",
+            "url": "https://social.vivaldi.net/@rogerc2738/117752634769261001"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:tylerjordan052298": {
+    "topics": {
+      "government-shutdown-threat-and-troops": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "aacfe930136b"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "brinkmanship, a short stopgap, repeat",
+            "url": "https://mastodon.social/@tylerjordan052298/117745789313498963"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:europeanconservative.com@web.brid.gy": {
+    "topics": {
+      "government-shutdown-threat-and-troops": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "5d90391b525b"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:yapuka_english": {
+    "topics": {
+      "government-shutdown-threat-and-troops": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "93c6f358ed33"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Betting sites like Polymarket put the risk at about 31%",
+            "url": "https://mastodon.social/@yapuka_english/117752004824708896"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:liberoreporter": {
+    "topics": {
+      "government-shutdown-threat-and-troops": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "73eb50a1ae82"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:minimarket@mastodon.world": {
+    "topics": {
+      "iran-war": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "e7149fa8b7f3"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "incorrect targeting by another American aircraft brought down a US Air Force F-16",
+            "url": "https://mastodon.world/@minimarket/117743758393977206"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:onenessofhumanity.wordpress.com@onenessofhumanity.wordpress.com": {
+    "topics": {
+      "iran-war": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "075be5ecfc5c"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "allows the high ranking Iranian diplomat Mr. Araghchi the opportunity to clar",
+            "url": "https://onenessofhumanity.wordpress.com/2026/12/07/iran-foreign-minister-abbas-araghchi-talks-to-tucker-carlson-setting-the-record-straight/"
           }
         ]
       }
