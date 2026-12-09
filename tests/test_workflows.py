@@ -31,15 +31,12 @@ class DailyWorkflowTests(unittest.TestCase):
         self.wf = load("morning-news.yml")
         self.text = open(os.path.join(WORKFLOWS, "morning-news.yml"), encoding="utf-8").read()
 
-    def test_it_runs_every_business_day_and_can_be_started_by_hand(self):
-        on = self.wf[True] if True in self.wf else self.wf["on"]          # YAML reads a bare `on` as True
-        crons = [s["cron"].split() for s in on["schedule"]]
-        for cron in crons:
-            self.assertEqual(len(cron), 5)
-            self.assertEqual(cron[2:], ["*", "*", "1-5"])                    # every weekday of every month
-        # New York is UTC-4 in summer and UTC-5 in winter: one cron lands in the 10 o'clock hour in each season,
-        # which is what the gate job checks (a single cron at 14:30 UTC fell at 9:30 am all winter).
-        self.assertEqual(sorted((c[1], c[0]) for c in crons), [("14", "30"), ("15", "30")])
+    def test_it_is_started_only_by_an_outside_scheduler_through_the_dispatch_api(self):
+        on = self.wf[True] if True in self.wf else self.wf["on"]
+        # cron-job.org calls the workflow_dispatch API at 10:30 New York time; GitHub's own cron was unreliable.
+        self.assertNotIn("schedule", on)
+        self.assertNotIn("gate", self.wf["jobs"])
+        self.assertNotIn("needs", self.wf["jobs"]["report"])
         self.assertIn("subject", on["workflow_dispatch"]["inputs"])
         self.assertIn("topics", on["workflow_dispatch"]["inputs"])
 
@@ -48,7 +45,6 @@ class DailyWorkflowTests(unittest.TestCase):
         self.assertFalse(on["workflow_dispatch"]["inputs"]["email_only"]["default"])
         jobs = self.wf["jobs"]
         self.assertIn("github.event.inputs.email_only == 'true'", jobs["resend"]["if"])
-        self.assertIn("workflow_dispatch", jobs["resend"]["if"])               # never on the schedule
         self.assertIn("email_only != 'true'", jobs["report"]["if"])            # the analysis is skipped then
         text = " ".join(str(s.get("run", "")) for s in jobs["resend"]["steps"])
         self.assertIn("send_report.py", text)
@@ -96,10 +92,9 @@ class DailyWorkflowTests(unittest.TestCase):
         self.assertEqual(names[-2:], ["Commit results", "Email the report"])
         self.assertEqual(step(self.wf, "Email the report")["run"], "python send_report.py")
 
-    def test_scheduled_runs_always_email_and_manual_runs_can_opt_out(self):
+    def test_a_dispatch_without_inputs_emails_and_a_manual_run_can_opt_out(self):
         condition = step(self.wf, "Email the report")["if"]
-        self.assertIn("github.event_name == 'schedule'", condition)
-        self.assertIn("github.event.inputs.send_email != 'false'", condition)
+        self.assertIn("github.event.inputs.send_email != 'false'", condition)     # empty inputs (API call) still email
         self.assertIn("success()", condition)
         on = self.wf[True] if True in self.wf else self.wf["on"]
         self.assertTrue(on["workflow_dispatch"]["inputs"]["send_email"]["default"])
