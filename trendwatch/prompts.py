@@ -159,6 +159,24 @@ def classify_leanings(names):
     )
 
 
+def verify_citations(sentences_block, items_block):
+    return (
+        "TASK:verify_citations\n"
+        "Below are numbered sentences from a news briefing, then the articles the briefing was written from. "
+        "For EACH sentence decide whether the articles back it up.\n"
+        "- supported: at least one article states it (a faithful paraphrase counts; translated items count).\n"
+        "- partial: the articles back only part of it, or only a detail, or the sentence says more than they do.\n"
+        "- unsupported: no article states it, or an article says something different.\n"
+        "Judge only against the articles below, never against what you know. A sentence about what a group "
+        "stresses or leaves out is supported only if the articles show it.\n"
+        "Return a JSON list with one object per sentence with keys: s (the sentence number), verdict "
+        "(supported, partial or unsupported), item_ids (indices of the articles that back it up; empty if "
+        "unsupported), evidence (for supported or partial: a short phrase of at most 15 words copied EXACTLY "
+        "from one of those articles, with any double quotes removed; empty if unsupported).\n\n"
+        f"{sentences_block}\n\n{items_block}"
+    )
+
+
 def translate_items(items_block):
     return (
         "TASK:translate_items\n"

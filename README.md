@@ -362,6 +362,18 @@ the AI against labels you write yourself, so a change of model or prompt can be 
 A run costs a few cents and is never part of the daily job. To compare a new prompt wording, add it as `v2` next to `v1` in
 `TASKS` in `trendwatch/evaluation.py` and run with `--prompt v2`.
 
+## Citation check on the narratives
+
+Every sentence of "The main story", "How each side differs" and "Points of disagreement" is checked against the
+articles the writer model saw. A second, cheaper model (Haiku) says which article states each sentence and quotes the
+words that show it; the code then confirms that quote is really in that article, so the checker cannot simply assert
+support. In the report each sentence is followed by its source link(s); a sentence no article backs up is marked
+"not supported" and one backed only in part is marked "only partly supported". Each topic ends with a line like
+"Citation check: 11 of 14 sentences are backed by the articles cited; 3 flagged".
+
+It costs one extra Haiku call per topic. Switch it off with `narratives: {check_citations: false}` in `config.yaml`.
+If the check itself fails, sentences show no marks and the line says how many "could not be checked".
+
 ## Other languages
 
 HameTarafNews reads sources in any language the AI model understands.

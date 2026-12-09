@@ -92,6 +92,8 @@ DEFAULTS = {
         "min_group_items": 2,
         "max_items_per_group": 8,
         "max_groups": 8,
+        "check_citations": True,       # a cheaper model checks every sentence against the articles it came from
+        "citation_tier": "fast",
     },
     "analysis": {
         "min_items_to_analyze": 8,

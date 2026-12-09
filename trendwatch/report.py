@@ -3,6 +3,7 @@ import html as _html
 import os
 import re
 
+from . import citations as _citations
 from .llm.usage import lines as usage_lines
 
 NOTE = ("Summaries and labels are written by an AI from headlines and short snippets. They describe "
@@ -60,6 +61,39 @@ def _focus_summary_md(info):
             f"it appears in {info['topics_covered']} of {info['topics_total']} analysed topics.", ""]
 
 
+FLAG = "⚠"
+
+
+def _flagged(verdict):
+    return verdict in ("partial", "unsupported")
+
+
+def _cited(sentences, fallback, fmt_link, flag_fmt=lambda t: t):
+    """The text of a narrative section with each sentence followed by the article(s) behind it, and a warning mark on
+    sentences the check could not back up. Without a check (sentences empty) the plain text is used."""
+    if not sentences:
+        return None
+    parts = []
+    for s in sentences:
+        text = s["text"]
+        tags = [fmt_link(l["outlet"], l["url"]) for l in s.get("links", [])[:2]]
+        if tags:
+            text += " [" + ", ".join(tags) + "]"
+        if _flagged(s["verdict"]):
+            text += " " + flag_fmt(FLAG + (" only partly supported" if s["verdict"] == "partial" else " not supported"))
+        parts.append(text)
+    return " ".join(parts)
+
+
+def _conflict_note(nar, i):
+    checks = nar.get("conflict_checks") or []
+    return checks[i]["verdict"] if i < len(checks) else ""
+
+
+def _citation_note(nar):
+    return _citations.summary_line(nar.get("citations"))
+
+
 def render_topic(res):
     lines = [f"## #{res.get('rank', '?')} {res['topic']}", "", f"_{_trend_line(res)}_", ""]
     nar = res.get("narratives")
@@ -69,8 +103,9 @@ def render_topic(res):
 
     if nar and (nar["groups"] or nar.get("common")):
         if nar.get("common"):
-            lines += ["### The main story", "", nar["common"]]
-            if nar.get("common_links"):
+            cited = _cited(nar.get("common_sentences"), nar["common"], lambda o, u: f"[{o}]({u})" if u else o)
+            lines += ["### The main story", "", cited or nar["common"]]
+            if nar.get("common_links") and not cited:
                 lines.append("Sources: " + ", ".join(f"[{l['outlet']}]({l['url']})" for l in nar["common_links"]))
             lines.append("")
         distinct = [g for g in nar["groups"] if g.get("distinct")]
@@ -79,18 +114,23 @@ def render_topic(res):
             lines += ["### How each side differs", ""]
             for g in distinct:
                 lines.append(f"**{g['group']}** ({g['n_items']} items; {', '.join(g['outlets'])})  ")
-                lines.append(g["distinct"])
+                cited = _cited(g.get("sentences"), g["distinct"], lambda o, u: f"[{o}]({u})" if u else o)
+                lines.append(cited or g["distinct"])
                 if g.get("languages"):
                     lines.append("Translated from: " + ", ".join(g["languages"]))
                 if g.get("outlet_notes"):
                     lines.append("Outlet leanings: " + "; ".join(g["outlet_notes"]))
-                if g["links"]:
+                if g["links"] and not cited:
                     lines.append("Sources: " + ", ".join(f"[{l['outlet']}]({l['url']})" for l in g["links"]))
                 lines.append("")
         if similar:
             lines += ["Reported much the same as the main story: " + ", ".join(g["group"] for g in similar), ""]
         if nar.get("conflicts"):
-            lines += ["### Points of disagreement", ""] + [f"- {c}" for c in nar["conflicts"]] + [""]
+            lines += ["### Points of disagreement", ""] + [
+                f"- {c}" + (f" {FLAG} not supported by the articles" if _flagged(_conflict_note(nar, i)) else "")
+                for i, c in enumerate(nar["conflicts"])] + [""]
+        if _citation_note(nar):
+            lines += [f"_{_citation_note(nar)}_", ""]
         if nar.get("unclassified"):
             lines += [f"_{nar['unclassified']} items came from outlets whose origin is unknown "
                       "and are not attributed to any side._", ""]
@@ -203,6 +243,31 @@ def _focus_html(focus):
             f"<th>English</th><th>Checks</th></tr>{''.join(rows)}</table></div>")
 
 
+def _flag_html(verdict, text="", style="color:#ff8a8a"):
+    if not _flagged(verdict):
+        return ""
+    label = text or (FLAG + (" only partly supported" if verdict == "partial" else " not supported"))
+    if text:
+        label = FLAG + " " + text
+    return f" <span style=\"{style}\">{_e(label)}</span>"
+
+
+def _cited_html(sentences, link_fn, flag_style="color:#ff8a8a"):
+    """HTML version of _cited: escaped sentences, each followed by its source link(s) and, if the check could not back it
+    up, a warning. None when there was no check."""
+    if not sentences:
+        return None
+    parts = []
+    for s in sentences:
+        text = _e(s["text"])
+        tags = [link_fn(l["outlet"], l["url"]) for l in s.get("links", [])[:2]]
+        if tags:
+            text += " [" + ", ".join(tags) + "]"
+        text += _flag_html(s["verdict"], style=flag_style)
+        parts.append(text)
+    return " ".join(parts)
+
+
 def _topic_html(res):
     h = [f"<section class='topic'><h2><span class='rank'>#{_e(res.get('rank', '?'))}</span> "
          f"{_e(res['topic'])}</h2><p class='muted'>{_e(_trend_line(res))}</p>"]
@@ -214,30 +279,35 @@ def _topic_html(res):
     if nar and (nar["groups"] or nar.get("common")):
         if nar.get("common"):
             links = " · ".join(_link(l["outlet"], l["url"]) for l in nar.get("common_links", []))
+            cited = _cited_html(nar.get("common_sentences"), _link)
             h.append("<h3>The main story</h3><div class='story'>"
-                     f"<p>{_e(nar['common'])}</p>"
-                     + (f"<p class='src'>Sources: {links}</p>" if links else "") + "</div>")
+                     f"<p>{cited or _e(nar['common'])}</p>"
+                     + (f"<p class='src'>Sources: {links}</p>" if links and not cited else "") + "</div>")
         distinct = [g for g in nar["groups"] if g.get("distinct")]
         similar = [g for g in nar["groups"] if not g.get("distinct")]
         if distinct:
             h.append("<h3>How each side differs</h3>")
         for g in distinct:
             links = " · ".join(_link(l["outlet"], l["url"]) for l in g["links"])
+            cited = _cited_html(g.get("sentences"), _link)
             h.append(
                 f"<div class='side'><div class='side-name'>{_e(g['group'])} "
                 f"<span class='muted'>({_e(g['n_items'])} items: {_e(', '.join(g['outlets']))})</span></div>"
-                f"<p>{_e(g['distinct'])}</p>"
+                f"<p>{cited or _e(g['distinct'])}</p>"
                 + (f"<p class='src'>Translated from: {_e(', '.join(g['languages']))}</p>"
                    if g.get("languages") else "")
                 + (f"<p class='src'>Outlet leanings: {_e('; '.join(g['outlet_notes']))}</p>"
                    if g.get("outlet_notes") else "")
-                + (f"<p class='src'>Sources: {links}</p>" if links else "") + "</div>")
+                + (f"<p class='src'>Sources: {links}</p>" if links and not cited else "") + "</div>")
         if similar:
             h.append("<p class='muted'>Reported much the same as the main story: "
                      f"{_e(', '.join(g['group'] for g in similar))}</p>")
         if nar.get("conflicts"):
             h.append("<h3>Points of disagreement</h3><ul class='diff'>"
-                     + "".join(f"<li>{_e(c)}</li>" for c in nar["conflicts"]) + "</ul>")
+                     + "".join(f"<li>{_e(c)}{_flag_html(_conflict_note(nar, i), 'not supported by the articles')}</li>"
+                               for i, c in enumerate(nar["conflicts"])) + "</ul>")
+        if _citation_note(nar):
+            h.append(f"<p class='muted'>{_e(_citation_note(nar))}</p>")
         if nar.get("unclassified"):
             h.append(f"<p class='muted'>{_e(nar['unclassified'])} items came from outlets whose origin "
                      "is unknown and are not attributed to any side.</p>")
@@ -418,9 +488,10 @@ def _topic_email(res):
     nar = res.get("narratives")
     if nar and (nar["groups"] or nar.get("common")):
         if nar.get("common"):
+            cited = _cited_html(nar.get("common_sentences"), _a, "color:#ff8a8a")
             out.append(f'<h3 style="{_H3}">The main story</h3>'
-                       f'<p style="margin:0 0 6px;line-height:1.55">{_e(nar["common"])}</p>')
-            if nar.get("common_links"):
+                       f'<p style="margin:0 0 6px;line-height:1.55">{cited or _e(nar["common"])}</p>')
+            if nar.get("common_links") and not cited:
                 out.append(f'<p style="font-size:13px;margin:0 0 8px">Sources: {_links_email(nar["common_links"])}</p>')
         distinct = [g for g in nar["groups"] if g.get("distinct")]
         similar = [g for g in nar["groups"] if not g.get("distinct")]
@@ -432,13 +503,14 @@ def _topic_email(res):
                 extra.append("Translated from: " + ", ".join(g["languages"]))
             if g.get("outlet_notes"):
                 extra.append("Outlet leanings: " + "; ".join(g["outlet_notes"]))
-            if g["links"]:
+            cited = _cited_html(g.get("sentences"), _a, "color:#ff8a8a")
+            if g["links"] and not cited:
                 extra.append("Sources: " + _links_email(g["links"]))
             out.append(f'<div style="border-left:4px solid {_RED};background:#101010;padding:8px 0 8px 12px;'
                        'margin:0 0 10px">'
                        f'<div style="font-weight:600;color:#ffffff">{_e(g["group"])} <span style="{_MUTED};'
                        f'font-weight:400">({_e(g["n_items"])} items)</span></div>'
-                       f'<p style="margin:3px 0;line-height:1.55">{_e(g["distinct"])}</p>'
+                       f'<p style="margin:3px 0;line-height:1.55">{cited or _e(g["distinct"])}</p>'
                        + "".join(f'<p style="{_MUTED};font-size:12px;margin:2px 0">{x}</p>'
                                  for x in ([_e(e) for e in extra if not e.startswith("Sources")]
                                            + [e for e in extra if e.startswith("Sources")])) + "</div>")
@@ -448,7 +520,10 @@ def _topic_email(res):
         if nar.get("conflicts"):
             out.append(f'<h3 style="{_H3}">Points of disagreement</h3>'
                        '<ul style="margin:0 0 8px;padding-left:20px">'
-                       + "".join(f'<li style="margin:0 0 4px">{_e(c)}</li>' for c in nar["conflicts"]) + "</ul>")
+                       + "".join(f'<li style="margin:0 0 4px">{_e(c)}{_flag_html(_conflict_note(nar, i), "not supported by the articles")}</li>'
+                                 for i, c in enumerate(nar["conflicts"])) + "</ul>")
+        if _citation_note(nar):
+            out.append(f'<p style="{_MUTED};font-size:12px;margin:0 0 8px">{_e(_citation_note(nar))}</p>')
     else:
         out.append(f'<p style="{_MUTED}">Not enough attributable coverage to summarise by source group '
                    f'({_e(res["n_items"])} items collected).</p>')

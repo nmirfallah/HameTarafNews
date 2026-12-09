@@ -1,7 +1,7 @@
 """The main story, then only what each source group adds or does differently, plus real conflicts."""
 from collections import OrderedDict, defaultdict
 
-from . import languages, prompts
+from . import citations, languages, prompts
 from .leanings import BUCKET
 from .util import clip, log
 
@@ -106,6 +106,9 @@ def build(llm, topic_name, items, cfg):
     raw = d.get("conflicts", d.get("differences", []))
     raw = [raw] if isinstance(raw, str) else raw if isinstance(raw, list) else []
     conflicts = [str(c).strip() for c in raw if str(c).strip()][:5]
-    return {"common": str(d.get("common", "") or "").strip(),
-            "common_links": links_for(d.get("common_item_ids"), 4),
-            "groups": out, "conflicts": conflicts, "unclassified": unclassified}
+    result = {"common": str(d.get("common", "") or "").strip(),
+              "common_links": links_for(d.get("common_item_ids"), 4),
+              "groups": out, "conflicts": conflicts, "unclassified": unclassified}
+    if n.get("check_citations", True):       # a second model checks every sentence against the articles
+        citations.annotate(llm, result, refs, chr(10).join(blocks), tier=n.get("citation_tier", "fast"))
+    return result
