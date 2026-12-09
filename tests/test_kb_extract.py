@@ -158,6 +158,25 @@ class BrokenQuoteTests(Case):
         self.assertEqual([r["object"] for r in rows], ["Saudi Arabia"])
 
 
+class PublishedDateTests(Case):
+    def test_rss_and_iso_dates_become_plain_dates_and_junk_becomes_empty(self):
+        self.assertEqual(extract.to_date("Sun, 06 Dec 2026 08:15:00 GMT"), "2026-12-06")
+        self.assertEqual(extract.to_date("2026-12-07T08:00:00Z"), "2026-12-07")
+        self.assertEqual(extract.to_date("2026-12-07"), "2026-12-07")
+        for junk in ("", None, "yesterday", "Sun, 06 De"):
+            self.assertEqual(extract.to_date(junk), "")
+
+    def test_an_article_with_an_rss_date_can_be_proposed_and_approved(self):
+        item = article()
+        item.created_at = "Sun, 06 Dec 2026 08:15:00 GMT"
+        p = extract.check(self.kb, item, good())
+        self.assertEqual(p["published"], "2026-12-06")
+        rows = [dict(p, published="Sun, 06 De")]                 # a proposal saved by the earlier, broken version
+        claim_ids = extract.approve(self.kb, rows, [p["id"]])
+        self.assertEqual(self.kb.claims[claim_ids[0]]["published"], "")
+        self.assertTrue(all("published=Sun" not in line for line in extract.inbox_lines(self.kb, rows[0])))
+
+
 class StatsTests(Case):
     def test_it_counts_what_the_model_proposed_and_what_passed_the_checks(self):
         replies = [good(), good(quote="Iran International is owned by Saudi Arabia, said the memo."),

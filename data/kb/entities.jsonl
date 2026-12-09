@@ -496,6 +496,13 @@
 {"added": "2026-12-07", "aliases": [], "country": "", "id": "account:mastodon-zhizhu-newsie-social", "name": "mastodon:ZhiZhu@newsie.social", "notes": "", "type": "account"}
 {"added": "2026-12-03", "aliases": [], "country": "", "id": "account:mastodon-zorzstudios", "name": "mastodon:ZorzStudios", "notes": "", "type": "account"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "account:mastodon-zubiqo", "name": "mastodon:zubiqo", "notes": "", "type": "account"}
+{"added": "2026-12-09", "aliases": [], "country": "", "id": "company:thomson-reuters", "name": "Thomson Reuters", "notes": "", "type": "company"}
+{"added": "2026-12-09", "aliases": [], "country": "", "id": "government_body:dutch-ministry-of-foreign-affairs", "name": "Dutch Ministry of Foreign Affairs", "notes": "", "type": "government_body"}
+{"added": "2026-12-09", "aliases": [], "country": "", "id": "government_body:u-s-government", "name": "U.S. government", "notes": "", "type": "government_body"}
+{"added": "2026-12-09", "aliases": [], "country": "", "id": "institution:european-union", "name": "European Union", "notes": "", "type": "institution"}
+{"added": "2026-12-09", "aliases": [], "country": "", "id": "institution:islamic-republic-of-iran-broadcasting-irib", "name": "Islamic Republic of Iran Broadcasting (IRIB)", "notes": "", "type": "institution"}
+{"added": "2026-12-09", "aliases": [], "country": "", "id": "institution:the-center-for-investigative-reporting", "name": "The Center for Investigative Reporting", "notes": "", "type": "institution"}
+{"added": "2026-12-09", "aliases": [], "country": "", "id": "movement:houthis", "name": "Houthis", "notes": "", "type": "movement"}
 {"added": "2026-12-04", "aliases": ["1075theriver.iheart.com"], "country": "", "id": "outlet:1075-the-river-nashville", "name": "1075 The River - Nashville", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:1news", "name": "1News", "notes": "", "type": "outlet"}
 {"added": "2026-11-20", "aliases": [], "country": "", "id": "outlet:25yearslatersite-com", "name": "25YearsLaterSite.com", "notes": "", "type": "outlet"}

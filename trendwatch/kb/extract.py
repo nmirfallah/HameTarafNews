@@ -8,6 +8,7 @@ vault/inbox/). Proposals live in data/kb/proposals.jsonl; a proposal counts as a
 import json
 import os
 import re
+from email.utils import parsedate_to_datetime
 
 from .. import prompts
 from ..llm.base import parse_json_reply
@@ -52,6 +53,18 @@ def save(root, rows):
 
 
 # ----------------------------------------------------------------- identities
+def to_date(text):
+    """A YYYY-MM-DD date from what an article carries: an ISO date or time ('2026-12-07T08:00:00Z') or an RSS date
+    ('Sun, 06 Dec 2026 08:00:00 GMT'). '' when it cannot be read, so an odd date never blocks a proposal."""
+    text = str(text or "").strip()
+    if re.match(r"\d{4}-\d{2}-\d{2}", text):
+        return text[:10]
+    try:
+        return parsedate_to_datetime(text).date().isoformat()
+    except (TypeError, ValueError, IndexError, OverflowError):
+        return ""
+
+
 def _entity_id(kb, name, type_):
     found = kb.find_exact(name, type_) or kb.find_exact(name)
     return found[0]["id"] if len(found) == 1 else entity_id(type_, name)
@@ -129,7 +142,7 @@ def check(kb, item, raw, allowed=None):
             and _named(q, _names(kb, p["object"], p["object_type"]), p["object_type"])):
         return None                                                      # both parties must be named in it
     p.update(asserted_by=item.outlet, source_url=item.url if item.url.startswith(("http://", "https://")) else "",
-             published=(item.created_at or "")[:10], quote=quote)
+             published=to_date(item.created_at), quote=quote)
     p["id"] = "p_" + _hash(claim_id(kb, p), norm(quote))
     return p
 
@@ -293,7 +306,7 @@ def approve(kb, rows, ids):
         subject, _ = kb.upsert_entity(p["subject_type"], p["subject"], id_=_entity_id(kb, p["subject"], p["subject_type"]))
         object_, _ = kb.upsert_entity(p["object_type"], p["object"], id_=_entity_id(kb, p["object"], p["object_type"]))
         claim, _ = kb.add_claim(subject["id"], p["predicate"], object_["id"], status=p["status"],
-                                asserted_by=p["asserted_by"], source_url=p["source_url"], published=p["published"],
+                                asserted_by=p["asserted_by"], source_url=p["source_url"], published=to_date(p.get("published")),
                                 note=f'Quote: "{p["quote"]}"', added_by="extraction")
         out.append(claim["id"])
     return out
@@ -316,8 +329,8 @@ def inbox_lines(kb, p):
     fields = [clean(p["subject"]), p["predicate"], clean(p["object"]), p["status"], clean(p["asserted_by"])]
     if p["source_url"]:
         fields.append(f"source={p['source_url']}")
-    if p["published"]:
-        fields.append(f"published={p['published']}")
+    if to_date(p.get("published")):
+        fields.append(f"published={to_date(p['published'])}")
     fields.append(f'note=Quote: "{clean(p["quote"])}"')
     lines.append("- " + " | ".join(fields))
     return lines
@@ -338,7 +351,7 @@ def render_note(kb, rows, limit=100):
         link = f"[{p['asserted_by']}]({p['source_url']})" if p["source_url"] else p["asserted_by"]
         also = p.get("also_by") or []
         lines += [f"## {p['subject']} {p['predicate']} {p['object']} ({p['status']})", "",
-                  f"> {p['quote']}", "", f"{link}, {p['published'] or p['day']} · id `{p['id']}`"
+                  f"> {p['quote']}", "", f"{link}, {to_date(p.get('published')) or p['day']} · id `{p['id']}`"
                   + (f" · also stated by {', '.join(also)}" if also else ""), "",
                   "```", *inbox_lines(kb, p), "```", ""]
     return "\n".join(lines).rstrip() + "\n"
