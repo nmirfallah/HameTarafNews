@@ -4,7 +4,138 @@ Found in the day's articles by the AI, each with the exact words that state it (
 
 Approve with `python kb.py approve <id>` (or `--all`), reject with `python kb.py reject <id>`, or paste the lines below into `inbox/claims.md`. Generated; do not edit.
 
-24 waiting
+35 waiting
+
+## Tropper affiliated_with Yashar (reported)
+
+> Yashar MK Tropper quits Knesset
+
+[The Times of Israel](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ3pDclhPcDN6RlNvQ1JydmVwUzJBRnptb1hMX3htRDVGUmdETnNaOHBLT3FHVHRsVzVnaGR3ZGRkOFMya3RsamlFWXFJYlE4YkM1amlHcV9rbVlJUGtuN3FjMk45VEVxTnBPY2ZRQmtxRDJQUWtnMHdFdFJiTFpmSlNMR0pMcFF3QWlfSEtHVlRaVnNQYVlZT0pCX3JwMzNhVzJBSjZPQWFqeFhMSHdTQ2FfVVQ4akVjcHVZ0gHAAUFVX3lxTE1RamdYWURYZXFUTDNIVUJlb0M0ZkJSY2s0dG5DQ1B6NkJNaklzRmh2WUR3YWpRZ3F0V3ZubkJYamltLXY2eVhLa3Bmc3ZYUEduMmJ6VkxVOHVQOW90TTRXMFhwV0tHdkFlLXZGZTk0UHkwdGE3NEJVY0dBa2prNEtScmtETEJmRUVuMjlpcTN6aUFVRHVZOGgtdjRlbGhNa0xPMlFwc2ZrT1U5ZC01Y1JvdVlYS0RRM1k4a2l2M2dONw?oc=5), Wed, 09 De · id `p_fc6ac1776792`
+
+```
+- entity | politician | Tropper
+- entity | party | Yashar
+- Tropper | affiliated_with | Yashar | reported | The Times of Israel | source=https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ3pDclhPcDN6RlNvQ1JydmVwUzJBRnptb1hMX3htRDVGUmdETnNaOHBLT3FHVHRsVzVnaGR3ZGRkOFMya3RsamlFWXFJYlE4YkM1amlHcV9rbVlJUGtuN3FjMk45VEVxTnBPY2ZRQmtxRDJQUWtnMHdFdFJiTFpmSlNMR0pMcFF3QWlfSEtHVlRaVnNQYVlZT0pCX3JwMzNhVzJBSjZPQWFqeFhMSHdTQ2FfVVQ4akVjcHVZ0gHAAUFVX3lxTE1RamdYWURYZXFUTDNIVUJlb0M0ZkJSY2s0dG5DQ1B6NkJNaklzRmh2WUR3YWpRZ3F0V3ZubkJYamltLXY2eVhLa3Bmc3ZYUEduMmJ6VkxVOHVQOW90TTRXMFhwV0tHdkFlLXZGZTk0UHkwdGE3NEJVY0dBa2prNEtScmtETEJmRUVuMjlpcTN6aUFVRHVZOGgtdjRlbGhNa0xPMlFwc2ZrT1U5ZC01Y1JvdVlYS0RRM1k4a2l2M2dONw?oc=5 | published=Wed, 09 De | note=Quote: "Yashar MK Tropper quits Knesset"
+```
+
+## Nvidia employs Jensen Huang (reported)
+
+> Nvidia CEO Jensen Huang will appear (again) before Congress.
+
+[Yahoo Tech](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOVF8zRGt2WHI4SmgtSHp5NnZsRVEwYXR1TkJXalNGU0FqQ0Y0MHN0SEFVOTFzU2dOM3RhRW1pb2huREd5LUFQZGp3dEhONkpacjhpVXJ3SEs3MEFYT2RyQVRIQ2pHWFR6WGxKWkx3OVdpVUR5X0Q4c0xJZ3FlNm9xZ2RtVkY4aXdzX19fSFZzNmpzLTdpaElsR21vWWpQck8yeVBsWWstM29peW1HdEc2eXFGSXFjNFBNUVQ0WUtacEc3MmRlSGlmSlMtQTZvSjU3WXg4QndNeWpWQUhsMWxtR3VwdWJJUzRNc2lGNk1KOU1xMzBibzRGUlFNLXVpWXM?oc=5), Tue, 08 De · id `p_f429f12a0e48`
+
+```
+- entity | company | Nvidia
+- entity | person | Jensen Huang
+- Nvidia | employs | Jensen Huang | reported | Yahoo Tech | source=https://news.google.com/rss/articles/CBMi_wFBVV95cUxOVF8zRGt2WHI4SmgtSHp5NnZsRVEwYXR1TkJXalNGU0FqQ0Y0MHN0SEFVOTFzU2dOM3RhRW1pb2huREd5LUFQZGp3dEhONkpacjhpVXJ3SEs3MEFYT2RyQVRIQ2pHWFR6WGxKWkx3OVdpVUR5X0Q4c0xJZ3FlNm9xZ2RtVkY4aXdzX19fSFZzNmpzLTdpaElsR21vWWpQck8yeVBsWWstM29peW1HdEc2eXFGSXFjNFBNUVQ0WUtacEc3MmRlSGlmSlMtQTZvSjU3WXg4QndNeWpWQUhsMWxtR3VwdWJJUzRNc2lGNk1KOU1xMzBibzRGUlFNLXVpWXM?oc=5 | published=Tue, 08 De | note=Quote: "Nvidia CEO Jensen Huang will appear (again) before Congress."
+```
+
+## Jensen Huang affiliated_with Nvidia (reported)
+
+> Nvidia's Jensen Huang
+
+[U.S. News & World Report](https://news.google.com/rss/articles/CBMixAFBVV95cUxPLWthUVlnSUV3LUFwa3lMS3R0R1ZtWDg1TWJCWW5FM1gySjRXcGVfVXhXaVk5SmNnV2pGWDFZQngtWl9qd0I1QzNiVEQ3c1JrU1luSnlkT05Qa0JfLVpmRDRUSDJ5OTdsRmtmMGNoMHo2OTZYSzJCWllaTjJBVHNNd1hJMmcxWVFXZUVTWFE4RnpnT1BySllxWlZhekJZY3JjM0Z5bUxJQ2tFdzZRMk5ubEFTeHZ5czdLc0pmODdXSzg0c1NZ?oc=5), Mon, 07 De · id `p_e86fb9235ddc`
+
+```
+- entity | person | Jensen Huang
+- entity | company | Nvidia
+- Jensen Huang | affiliated_with | Nvidia | reported | U.S. News & World Report | source=https://news.google.com/rss/articles/CBMixAFBVV95cUxPLWthUVlnSUV3LUFwa3lMS3R0R1ZtWDg1TWJCWW5FM1gySjRXcGVfVXhXaVk5SmNnV2pGWDFZQngtWl9qd0I1QzNiVEQ3c1JrU1luSnlkT05Qa0JfLVpmRDRUSDJ5OTdsRmtmMGNoMHo2OTZYSzJCWllaTjJBVHNNd1hJMmcxWVFXZUVTWFE4RnpnT1BySllxWlZhekJZY3JjM0Z5bUxJQ2tFdzZRMk5ubEFTeHZ5czdLc0pmODdXSzg0c1NZ?oc=5 | published=Mon, 07 De | note=Quote: "Nvidia's Jensen Huang"
+```
+
+## CNBC employs Jim Cramer (reported)
+
+> CNBC host Jim Cramer, who named dog after Nvidia, has on-air meltdown over Jensen Huang testimony
+
+[New York Post](https://news.google.com/rss/articles/CBMiowFBVV95cUxOQXFHUms1NWhwUU5DMGp0STdTdldkcVNXcjVhdWZhWUVzN0l0MEVNX0V1ZXJaeU55X2VsUmtGNkI4cTA0VWpzazhiUkxjVWNSb2xUVmM1ck1fZ25pVXowbU5SSmZiT0hvUjdxZTBjYmVxSDctREhsS0ZRZjZaeWhXMGJmX05FUHBjT01yaGpwRnRjVjFkbUdXREFxU2hZRXVQci1v?oc=5), Tue, 08 De · id `p_d9f66b29ecca`
+
+```
+- entity | person | Jim Cramer
+- CNBC | employs | Jim Cramer | reported | New York Post | source=https://news.google.com/rss/articles/CBMiowFBVV95cUxOQXFHUms1NWhwUU5DMGp0STdTdldkcVNXcjVhdWZhWUVzN0l0MEVNX0V1ZXJaeU55X2VsUmtGNkI4cTA0VWpzazhiUkxjVWNSb2xUVmM1ck1fZ25pVXowbU5SSmZiT0hvUjdxZTBjYmVxSDctREhsS0ZRZjZaeWhXMGJmX05FUHBjT01yaGpwRnRjVjFkbUdXREFxU2hZRXVQci1v?oc=5 | published=Tue, 08 De | note=Quote: "CNBC host Jim Cramer, who named dog after Nvidia, has on-air meltdown over Jensen Huang testimony"
+```
+
+## Nvidia employs Jensen Huang (reported)
+
+> Nvidia CEO Jensen Huang
+
+[Yahoo](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQT3NCVzlFUUR2d21WMV9WTmk2OUxNVUcwb2RhdzVlZmN6emNEQzIwT2RIYnhkYVZsRDRiUW94QU1YOG55MzdZWFpiZ2pVd1l1U0xjSGFidlBpRXdZaEp4WlZMOG53d2NGQUJTdXdDalJ1REpUX1ZZOE9VQ3lUdC1yX0lpOHhQTFpsNWpwZXJULXMzaVFEbHhrU1ItanB4c1k4eE1URVQtZ2NSWjlXRC00RWVzYWZBckdwNndTdThoS3J3SkpHSVJRWWt0YkRZX1pVRDY1S0RrY3lOaDJpb2RMWTZ3?oc=5), Mon, 07 De · id `p_c6b1a16f862a`
+
+```
+- entity | company | Nvidia
+- entity | person | Jensen Huang
+- Nvidia | employs | Jensen Huang | reported | Yahoo | source=https://news.google.com/rss/articles/CBMi4gFBVV95cUxQT3NCVzlFUUR2d21WMV9WTmk2OUxNVUcwb2RhdzVlZmN6emNEQzIwT2RIYnhkYVZsRDRiUW94QU1YOG55MzdZWFpiZ2pVd1l1U0xjSGFidlBpRXdZaEp4WlZMOG53d2NGQUJTdXdDalJ1REpUX1ZZOE9VQ3lUdC1yX0lpOHhQTFpsNWpwZXJULXMzaVFEbHhrU1ItanB4c1k4eE1URVQtZ2NSWjlXRC00RWVzYWZBckdwNndTdThoS3J3SkpHSVJRWWt0YkRZX1pVRDY1S0RrY3lOaDJpb2RMWTZ3?oc=5 | published=Mon, 07 De | note=Quote: "Nvidia CEO Jensen Huang"
+```
+
+## Ulrich Siegmund affiliated_with AfD (reported)
+
+> Ulrich Siegmund, far-right AfD figure, elected head of Saxony-Anhalt
+
+[Le Monde.fr](https://news.google.com/rss/articles/CBMigwJBVV95cUxQdUxjc0FWLTRVbnNnRTZuRnBHQjdoeWtRRVYycl8zSGVwZzdEcGJkN1NYalI0OWpicl9lcWdKUmU2RElIVURqUEpLYkJXNzNBSFZjbEZjSURDbk9fMEhnbjhGSHBUM1NMNTRfRjBDaG12YlRzSnBaQnJ2V2o3WDdqUVVpRVkyZDItUWwxN0VhdV9MTmRGRTJfZDM3TERXWjQ2djNISTRUZ2ExVFFxdlNYaGk2dk1kNmtFWWRCQkd1NTA1NjZuTjVWcVRUWWZzSlIxMWR2a01pMkFRNzBqRm9oUUdCclpZamd4WXBTZG1qMXdwekw3aTd3alVQRnFiZDVadmFZ?oc=5), Tue, 08 De · id `p_b7831d1abbe8`
+
+```
+- entity | person | Ulrich Siegmund
+- entity | party | AfD
+- Ulrich Siegmund | affiliated_with | AfD | reported | Le Monde.fr | source=https://news.google.com/rss/articles/CBMigwJBVV95cUxQdUxjc0FWLTRVbnNnRTZuRnBHQjdoeWtRRVYycl8zSGVwZzdEcGJkN1NYalI0OWpicl9lcWdKUmU2RElIVURqUEpLYkJXNzNBSFZjbEZjSURDbk9fMEhnbjhGSHBUM1NMNTRfRjBDaG12YlRzSnBaQnJ2V2o3WDdqUVVpRVkyZDItUWwxN0VhdV9MTmRGRTJfZDM3TERXWjQ2djNISTRUZ2ExVFFxdlNYaGk2dk1kNmtFWWRCQkd1NTA1NjZuTjVWcVRUWWZzSlIxMWR2a01pMkFRNzBqRm9oUUdCclpZamd4WXBTZG1qMXdwekw3aTd3alVQRnFiZDVadmFZ?oc=5 | published=Tue, 08 De | note=Quote: "Ulrich Siegmund, far-right AfD figure, elected head of Saxony-Anhalt"
+```
+
+## Nvidia employs Jensen Huang (reported)
+
+> Jensen Huang Is Back at Nvidia.
+
+[Nasdaq](https://news.google.com/rss/articles/CBMimwFBVV95cUxONTExNHdoMEJfVmpBWW1jWDdoNGZBZWc0MDRyVDVTVk9LWENRQV9OamxaTjlEdlNoMjl2QWVobGt4MXdCcXFhS0NJb1BiZVNMeW1zQmhGcFNKay1heXdaRXNFdkp3ekw5OThzZVdQRDFjSTZjNnNkcEF3VzBadjB2M0NRVFB1OFRDZ3d3ZWQ4VGpjMEpqUlR0TGZ3NA?oc=5), Wed, 09 De · id `p_b5ee3e143f8f`
+
+```
+- entity | company | Nvidia
+- entity | person | Jensen Huang
+- Nvidia | employs | Jensen Huang | reported | Nasdaq | source=https://news.google.com/rss/articles/CBMimwFBVV95cUxONTExNHdoMEJfVmpBWW1jWDdoNGZBZWc0MDRyVDVTVk9LWENRQV9OamxaTjlEdlNoMjl2QWVobGt4MXdCcXFhS0NJb1BiZVNMeW1zQmhGcFNKay1heXdaRXNFdkp3ekw5OThzZVdQRDFjSTZjNnNkcEF3VzBadjB2M0NRVFB1OFRDZ3d3ZWQ4VGpjMEpqUlR0TGZ3NA?oc=5 | published=Wed, 09 De | note=Quote: "Jensen Huang Is Back at Nvidia."
+```
+
+## DFL Senators affiliated_with Blue Dog Coalition (reported)
+
+> DFL Senators Announce Blue Dog Coalition Membership
+
+[Minnesota Senate DFL](https://news.google.com/rss/articles/CBMifkFVX3lxTE9idFRHZGR2anUtNU9icDdhdmpEQ0I3STZFdFlOSUNpYkd4NHBlRTVQZDhnTTVYanFyWVNRazJpNEplNDVLX1lnYnNHYzZzcVMzdGIzQnp4cVNBcG1CMUZRaF9TMnh6eHdzOGs1eFBRNVJYa0tLcnVQSEJ1Nm9JQQ?oc=5), Mon, 07 De · id `p_939b32969a68`
+
+```
+- entity | politician | DFL Senators
+- entity | institution | Blue Dog Coalition
+- DFL Senators | affiliated_with | Blue Dog Coalition | reported | Minnesota Senate DFL | source=https://news.google.com/rss/articles/CBMifkFVX3lxTE9idFRHZGR2anUtNU9icDdhdmpEQ0I3STZFdFlOSUNpYkd4NHBlRTVQZDhnTTVYanFyWVNRazJpNEplNDVLX1lnYnNHYzZzcVMzdGIzQnp4cVNBcG1CMUZRaF9TMnh6eHdzOGs1eFBRNVJYa0tLcnVQSEJ1Nm9JQQ?oc=5 | published=Mon, 07 De | note=Quote: "DFL Senators Announce Blue Dog Coalition Membership"
+```
+
+## Jensen Huang affiliated_with Nvidia (reported)
+
+> Nvidia’s Jensen Huang
+
+[The New York Times](https://news.google.com/rss/articles/CBMigwFBVV95cUxQMVB0VExkcU93d2M1M1ctaE91LUxfZUNvbndVWTRDNDJ4WXdQZmk1ejdQRDQweHBOVUJSQWFCQjF1M3Y1aXhQLUNzRVlXQ0ZscVd1N25mSjJselBSTjhnTjluUk12N1lLS3YzRFJRQzZHdmt0RFJXaWRWMG56QVNrVmQ2MA?oc=5), Thu, 03 De · id `p_9237f7ca33e5`
+
+```
+- entity | person | Jensen Huang
+- entity | company | Nvidia
+- Jensen Huang | affiliated_with | Nvidia | reported | The New York Times | source=https://news.google.com/rss/articles/CBMigwFBVV95cUxQMVB0VExkcU93d2M1M1ctaE91LUxfZUNvbndVWTRDNDJ4WXdQZmk1ejdQRDQweHBOVUJSQWFCQjF1M3Y1aXhQLUNzRVlXQ0ZscVd1N25mSjJselBSTjhnTjluUk12N1lLS3YzRFJRQzZHdmt0RFJXaWRWMG56QVNrVmQ2MA?oc=5 | published=Thu, 03 De | note=Quote: "Nvidia’s Jensen Huang"
+```
+
+## Nvidia employs Jensen Huang (reported)
+
+> Investigating Nvidia CEO Jensen Huang
+
+[Consequence of Sound](https://news.google.com/rss/articles/CBMigAFBVV95cUxPaENYdU00QlB5amU1Qy0yTWF5V2JwZ0wtNVhPZ3JubE5Ia2VMam5ibTdKQTN1YXNDcFM3X01nTTdMME1Nb0dnWTJ0ZWRDcUFDajFCYTNpMUp2VDgzX0J4Z3ZCbnFQSGlEYUlNckxldF82LW5jV1VpUnI0WjZlWWJvTg?oc=5), Mon, 07 De · id `p_6196f7d76a12`
+
+```
+- entity | company | Nvidia
+- entity | person | Jensen Huang
+- Nvidia | employs | Jensen Huang | reported | Consequence of Sound | source=https://news.google.com/rss/articles/CBMigAFBVV95cUxPaENYdU00QlB5amU1Qy0yTWF5V2JwZ0wtNVhPZ3JubE5Ia2VMam5ibTdKQTN1YXNDcFM3X01nTTdMME1Nb0dnWTJ0ZWRDcUFDajFCYTNpMUp2VDgzX0J4Z3ZCbnFQSGlEYUlNckxldF82LW5jV1VpUnI0WjZlWWJvTg?oc=5 | published=Mon, 07 De | note=Quote: "Investigating Nvidia CEO Jensen Huang"
+```
+
+## illicit shipping facilitators sanctioned_by Bessent (reported)
+
+> Bessent and Clayton announce new sanctions against 'illicit shipping facilitators' helping Iran
+
+[PBS](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWEJkemQ4MllvUERRU0hjWVJxUkp5ckxCWmVvdWlxUzNCdi1PVGVRNGYyVXNqbjBIb0poZExSd3dOaXVwbVZoRGZtT0p3M0o3dUxmSzIyS29XT1cweDdobTBhTk1pc3JQb2Z5Z1NVQTlTaW9MYUVaeWhfRU1xQVBjbTJmVWxsRU52dWpsTjRHaHJ4WWJNWEg3eGR5dS16MG9hNDhqckRUM1FzQnE5R0poQTRTYUNZLV92TWpLLWhmMXlnYVJ3RE92S01BSkRhd0pWTFHSAdcBQVVfeXFMTk11aWtsMEpGV1V5RE12OHNKdlQzcG9jWEdGbzFKcFp3ODJ6b2k2V29ERl9GUWVwZUlGUndnZlROTERGdEhoQ0pOWVpxV0ZwNVdEa2RTc3B1SjlfbFQtcG45bTRsWldQLXgwb0tiUTBMUWlpN0ZNcjRJeHY3RHRSWDJkVE5BUjRhWndUNVlRcG9jRUdaTzNZbFB2LXBCOXZaVmp2dTJKQjlRdl9lX0M5bGxtTEVqN2RINDV5Qm11WDJIXzctTWw0VU9SbTRZMnZvNjYwUFFlQms?oc=5), Tue, 08 De · id `p_2a7bfff2e571`
+
+```
+- entity | other | illicit shipping facilitators
+- entity | person | Bessent
+- illicit shipping facilitators | sanctioned_by | Bessent | reported | PBS | source=https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWEJkemQ4MllvUERRU0hjWVJxUkp5ckxCWmVvdWlxUzNCdi1PVGVRNGYyVXNqbjBIb0poZExSd3dOaXVwbVZoRGZtT0p3M0o3dUxmSzIyS29XT1cweDdobTBhTk1pc3JQb2Z5Z1NVQTlTaW9MYUVaeWhfRU1xQVBjbTJmVWxsRU52dWpsTjRHaHJ4WWJNWEg3eGR5dS16MG9hNDhqckRUM1FzQnE5R0poQTRTYUNZLV92TWpLLWhmMXlnYVJ3RE92S01BSkRhd0pWTFHSAdcBQVVfeXFMTk11aWtsMEpGV1V5RE12OHNKdlQzcG9jWEdGbzFKcFp3ODJ6b2k2V29ERl9GUWVwZUlGUndnZlROTERGdEhoQ0pOWVpxV0ZwNVdEa2RTc3B1SjlfbFQtcG45bTRsWldQLXgwb0tiUTBMUWlpN0ZNcjRJeHY3RHRSWDJkVE5BUjRhWndUNVlRcG9jRUdaTzNZbFB2LXBCOXZaVmp2dTJKQjlRdl9lX0M5bGxtTEVqN2RINDV5Qm11WDJIXzctTWw0VU9SbTRZMnZvNjYwUFFlQms?oc=5 | published=Tue, 08 De | note=Quote: "Bessent and Clayton announce new sanctions against 'illicit shipping facilitators' helping Iran"
+```
 
 ## Nvidia employs Jensen Huang (reported)
 

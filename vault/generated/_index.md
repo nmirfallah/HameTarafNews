@@ -1,6 +1,6 @@
 # Knowledge base
 
-56 of 1513 entities shown (967 claims in all). Generated; add claims in [[inbox/claims]].
+56 of 1663 entities shown (995 claims in all). Generated; add claims in [[inbox/claims]].
 
 See also [[generated/_import-report|the last import report]].
 

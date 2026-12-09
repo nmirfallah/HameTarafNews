@@ -26,4 +26,4 @@ tags:
 
 ## Observed
 
-19 labelled items on 14 topic(s) over 4 day(s). Framings seen: none (5), Accountability and legal limits (2), Breaking death announcements (2), Voter blocs and long-term political shifts (1), Company rivalry and backstory (1), Straight casting announcement news (1), Unmet demands on political prisoners (1), Explainer: what happens next (1)
+24 labelled items on 17 topic(s) over 5 day(s). Framings seen: none (6), Accountability and legal limits (2), Breaking death announcements (2), Voter blocs and long-term political shifts (1), Company rivalry and backstory (1), Straight casting announcement news (1), Unmet demands on political prisoners (1), Explainer: what happens next (1)

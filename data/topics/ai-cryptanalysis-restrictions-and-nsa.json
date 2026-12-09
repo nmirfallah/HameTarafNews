@@ -1,0 +1,41 @@
+{
+  "topic": "AI cryptanalysis restrictions and NSA",
+  "has_distinct_framings": true,
+  "framings": [
+    {
+      "id": "f1",
+      "label": "Government regulation of AI research",
+      "description": "Reports present the NSA as weighing clearances, prior notice and other restrictions on AI cryptography work, often citing Reuters and a possible tightening on a par with the 1990s."
+    },
+    {
+      "id": "f2",
+      "label": "AI labs pausing or banning work",
+      "description": "Posts focus on companies such as Google, OpenAI and Anthropic halting or prohibiting AI-assisted cryptanalysis, treating it as an industry response to the prospect of rules."
+    },
+    {
+      "id": "f3",
+      "label": "Market and financial fallout",
+      "description": "Coverage frames the news through its effect on Bitcoin and crypto prices, linking fears of AI-driven encryption breaking and NSA warnings to a market decline."
+    },
+    {
+      "id": "f4",
+      "label": "Collaborative security and NSA pushback",
+      "description": "Items describe the NSA as partnering with AI labs against foreign threats and disputing reports that it is slowing AI development, presenting the effort as cooperative defense."
+    },
+    {
+      "id": "f5",
+      "label": "Post-quantum migration urgency",
+      "description": "Articles treat AI and quantum capabilities as a technical threat to current encryption, stressing NSA guidance and steps for moving to post-quantum cryptography."
+    }
+  ],
+  "created": "2026-12-09",
+  "history": [
+    {
+      "date": "2026-12-09",
+      "verdict": "strong",
+      "kappa": 0.53,
+      "n_items": 150,
+      "n_framed": 46
+    }
+  ]
+}

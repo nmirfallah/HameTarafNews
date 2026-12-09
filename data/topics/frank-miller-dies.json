@@ -1,0 +1,41 @@
+{
+  "topic": "Frank Miller dies",
+  "has_distinct_framings": true,
+  "framings": [
+    {
+      "id": "f1",
+      "label": "Straight news obituary",
+      "description": "Reports the death at 69 in a brief, factual headline listing his best-known works such as Batman, Daredevil, Sin City and 300, usually with the 'legend' or 'icon' label."
+    },
+    {
+      "id": "f2",
+      "label": "Influence on Batman and comics",
+      "description": "Presents him as someone who changed or reinvented Batman and Daredevil, emphasizing the gritty, landmark nature of his stories."
+    },
+    {
+      "id": "f3",
+      "label": "Celebrity and peer tributes",
+      "description": "Focuses on reactions from film and entertainment figures paying tribute after the death."
+    },
+    {
+      "id": "f4",
+      "label": "Controversies in his career",
+      "description": "Looks back at the disputes and polarizing moments that shaped his public reputation alongside his work."
+    },
+    {
+      "id": "f5",
+      "label": "Best-works rankings and retrospectives",
+      "description": "Turns the news into list-style or reflective pieces ranking his top stories and runs, or marking his life span."
+    }
+  ],
+  "created": "2026-12-09",
+  "history": [
+    {
+      "date": "2026-12-09",
+      "verdict": "unreliable",
+      "kappa": 0.47,
+      "n_items": 160,
+      "n_framed": 59
+    }
+  ]
+}

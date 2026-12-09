@@ -1,0 +1,41 @@
+{
+  "topic": "Jacky Liang subway killing",
+  "has_distinct_framings": true,
+  "framings": [
+    {
+      "id": "f1",
+      "label": "Subway safety and policing response",
+      "description": "Coverage centers on practical security measures such as added NYPD officers, National Guard patrols, and steps officials and commentators propose to stop subway violence."
+    },
+    {
+      "id": "f2",
+      "label": "Juvenile justice and legal process",
+      "description": "Posts focus on the teen suspects, upgraded murder charges, grand jury action, court jurisdiction, and the gap between juvenile and adult sentencing."
+    },
+    {
+      "id": "f3",
+      "label": "Asian American community fear and mobilization",
+      "description": "Articles frame the killing as reviving anti-Asian violence fears, describing community anger, vigils, demands for justice, and reckonings in Asian communities across cities."
+    },
+    {
+      "id": "f4",
+      "label": "Partisan and political blame contest",
+      "description": "Posts treat the case as a political flashpoint, citing Trump's calls for retribution, criticism of Mamdani's silence, demands to hold parents accountable, and rival disputes over race and white supremacy claims."
+    },
+    {
+      "id": "f5",
+      "label": "Hate crime question versus random violence",
+      "description": "Some items address whether the attack was bias-motivated, citing the family attorney's statement of no evidence of a hate crime and accounts of the attackers acting for fun."
+    }
+  ],
+  "created": "2026-12-09",
+  "history": [
+    {
+      "date": "2026-12-09",
+      "verdict": "strong",
+      "kappa": 0.72,
+      "n_items": 120,
+      "n_framed": 34
+    }
+  ]
+}

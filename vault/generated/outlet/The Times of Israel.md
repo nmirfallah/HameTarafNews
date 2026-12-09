@@ -26,4 +26,4 @@ tags:
 
 ## Observed
 
-7 labelled items on 5 topic(s) over 4 day(s). Framings seen: none (2), Operational rollout and troop logistics (1), Live military operations and blockade (1), Diplomacy and de-escalation tracks (1), Explainer: what happens next (1), Straight appointment announcement (1)
+12 labelled items on 8 topic(s) over 5 day(s). Framings seen: none (2), Live military operations and blockade (2), Operational rollout and troop logistics (1), Diplomacy and de-escalation tracks (1), Explainer: what happens next (1), Straight appointment announcement (1), Historic first since Nazi era (1), Straight news: Senate bid replaces Schumer (1)

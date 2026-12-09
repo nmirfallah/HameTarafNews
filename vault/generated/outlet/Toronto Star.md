@@ -22,4 +22,4 @@ tags:
 
 ## Observed
 
-7 labelled items on 6 topic(s) over 3 day(s). Framings seen: none (5), Power grab and gerrymandering warning (1), Unusual career move or comeback (1)
+8 labelled items on 7 topic(s) over 4 day(s). Framings seen: none (5), Power grab and gerrymandering warning (1), Unusual career move or comeback (1), Asian American community fear and mobilization (1)

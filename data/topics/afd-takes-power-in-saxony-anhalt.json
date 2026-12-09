@@ -1,0 +1,41 @@
+{
+  "topic": "AfD takes power in Saxony-Anhalt",
+  "has_distinct_framings": true,
+  "framings": [
+    {
+      "id": "f1",
+      "label": "Historic first since Nazi era",
+      "description": "Headlines mainly report the event as a milestone, the first far-right-led German state government since 1945 or WWII, in a straightforward news register."
+    },
+    {
+      "id": "f2",
+      "label": "Breaking the political firewall",
+      "description": "Pieces frame the result as the collapse or breach of the mainstream firewall against the far right, explaining how the AfD got here and what it means for German politics and the national political fabric."
+    },
+    {
+      "id": "f3",
+      "label": "Policy and governance consequences",
+      "description": "Coverage looks ahead to what the AfD will do in office, such as ending church asylum, its plans for the state, and its effects on broadcasters, Jews and other groups."
+    },
+    {
+      "id": "f4",
+      "label": "Resistance, protest and reactions",
+      "description": "Items focus on responses to the takeover, including street protests, Merz's 'profound turning point' remark, international reaction, and invitations for readers to share views."
+    },
+    {
+      "id": "f5",
+      "label": "European and geopolitical implications",
+      "description": "Analysis places the event in a wider frame, covering Europe's 'German question', the AfD's relationship with the US and what the shift means for Germany's role abroad."
+    }
+  ],
+  "created": "2026-12-09",
+  "history": [
+    {
+      "date": "2026-12-09",
+      "verdict": "strong",
+      "kappa": 0.51,
+      "n_items": 160,
+      "n_framed": 60
+    }
+  ]
+}

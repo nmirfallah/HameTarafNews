@@ -26,4 +26,4 @@ tags:
 
 ## Observed
 
-21 labelled items on 15 topic(s) over 4 day(s). Framings seen: none (6), Market-moves tape reporting (1), Xi and Putin gain; new world order (1), Brexit reversal by stealth (1), Humanitarian need and contested narratives (1), Explainer and insider perspective (1), Breaking death announcements (1), Investing legend and capitalism icon (1)
+26 labelled items on 18 topic(s) over 5 day(s). Framings seen: none (8), End of the Netanyahu era (2), Market-moves tape reporting (1), Xi and Putin gain; new world order (1), Brexit reversal by stealth (1), Humanitarian need and contested narratives (1), Explainer and insider perspective (1), Breaking death announcements (1)

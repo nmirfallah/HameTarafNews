@@ -1,0 +1,41 @@
+{
+  "topic": "Schumer exit and Democratic leadership",
+  "has_distinct_framings": true,
+  "framings": [
+    {
+      "id": "f1",
+      "label": "Straight news: retirement announcement explainer",
+      "description": "Reports the 2028 retirement as a factual event, summarizing what is known about the end of his long Senate career and what happens next."
+    },
+    {
+      "id": "f2",
+      "label": "Succession battle for leadership and seat",
+      "description": "Treats the exit as opening a contest over who will become Senate Democratic leader and who will win the New York seat, listing contenders and jockeying."
+    },
+    {
+      "id": "f3",
+      "label": "AOC rise and progressive generational shift",
+      "description": "Frames the departure and Ocasio-Cortez's Senate bid as a turning point in which the party moves toward progressive leadership and she trades a presidential run for a Senate path."
+    },
+    {
+      "id": "f4",
+      "label": "Pressure and weakness: forced exit narrative",
+      "description": "Presents the exit as a response to criticism and party discontent, with opinion pieces saying he saw the writing on the wall or should step aside, and others questioning his judgment on other Democratic matters."
+    },
+    {
+      "id": "f5",
+      "label": "Legacy and party repositioning before midterms",
+      "description": "Casts the move as a managed, graceful departure and as part of wider party remaking, looking at his final years, his mark, and Democratic prospects in upcoming elections."
+    }
+  ],
+  "created": "2026-12-09",
+  "history": [
+    {
+      "date": "2026-12-09",
+      "verdict": "strong",
+      "kappa": 0.61,
+      "n_items": 160,
+      "n_framed": 50
+    }
+  ]
+}

@@ -26,4 +26,4 @@ tags:
 
 ## Observed
 
-4 labelled items on 4 topic(s) over 4 day(s). Framings seen: Skeptical assessments of war outcomes (1), International legitimacy and diplomacy (1), Career retrospectives and best-of rankings (1), Straight appointment announcement (1)
+6 labelled items on 6 topic(s) over 5 day(s). Framings seen: Skeptical assessments of war outcomes (1), International legitimacy and diplomacy (1), Career retrospectives and best-of rankings (1), Straight appointment announcement (1), Resistance, protest and reactions (1), Coalition bargaining and obstacles (1)

@@ -30,7 +30,7 @@
       },
       "iran-war": {
         "counts": {
-          "f1": 44,
+          "f1": 49,
           "none": 2,
           "f2": 2
         },
@@ -82,7 +82,12 @@
           "81fb64146a8d",
           "67265f8d0d7e",
           "a470185625d2",
-          "e9dbb91f8516"
+          "e9dbb91f8516",
+          "0f269707c1ac",
+          "1c7820e9274c",
+          "51f03db1acfe",
+          "be5f483b98d6",
+          "26e80eb09ebe"
         ],
         "evidence": [
           {
@@ -184,7 +189,7 @@
       },
       "iran-war": {
         "counts": {
-          "f1": 20,
+          "f1": 21,
           "f2": 3,
           "none": 6,
           "f3": 2
@@ -220,7 +225,8 @@
           "e0cb7b960a35",
           "cf4dcc785a00",
           "32059532a97b",
-          "9d07e56be188"
+          "9d07e56be188",
+          "0b187ca6bcde"
         ],
         "evidence": [
           {
@@ -393,11 +399,13 @@
       },
       "eisenkot-forms-israeli-government": {
         "counts": {
-          "f4": 2
+          "f4": 2,
+          "f1": 1
         },
         "seen": [
           "dfe0002bd59a",
-          "6be6087b6bc3"
+          "6be6087b6bc3",
+          "2808e2666ebd"
         ],
         "evidence": [
           {
@@ -409,6 +417,58 @@
             "framing": "f4",
             "quote": "La investidura de Eisenkot se retrasa en Israel",
             "url": "https://mastodon.social/@elfolio/117744482945353492"
+          },
+          {
+            "framing": "f1",
+            "quote": "Gadi Eisenkot will face a decisive investiture this Thursday",
+            "url": "https://mastodon.social/@elfolio/117755215192996231"
+          }
+        ]
+      },
+      "ai-cryptanalysis-restrictions-and-nsa": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "296529917c9c"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "The NSA is studying limiting AI research on encryption",
+            "url": "https://mastodon.social/@elfolio/117746855659604189"
+          }
+        ]
+      },
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "ff4ed5260630"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "US intelligence points to contacts with Chinese secret services",
+            "url": "https://mastodon.social/@elfolio/117752788923464707"
+          }
+        ]
+      },
+      "aoc-announces-2028-senate-run": {
+        "counts": {
+          "f1": 1,
+          "none": 1
+        },
+        "seen": [
+          "2862be0ffc71",
+          "630e63e32249"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "chooses the Senate for 2028 and sets aside the White House",
+            "url": "https://mastodon.social/@elfolio/117751705983989548"
           }
         ]
       }
@@ -966,16 +1026,23 @@
       },
       "nvidia-investigates-jensen-huang": {
         "counts": {
-          "f4": 1
+          "f4": 1,
+          "f1": 1
         },
         "seen": [
-          "9865f9622c16"
+          "9865f9622c16",
+          "56a394027a48"
         ],
         "evidence": [
           {
             "framing": "f4",
             "quote": "Nvidia stock suddenly tumbled even further and is now under $130.",
             "url": "https://mastodon.social/@rameshgupta/117650428407714124"
+          },
+          {
+            "framing": "f1",
+            "quote": "ringleader JensenHuang not only goes free, he is exalted back into his cushy job",
+            "url": "https://mastodon.social/@rameshgupta/117751919877157760"
           }
         ]
       }
@@ -1368,6 +1435,21 @@
             "url": "https://www.urbanmind.net/display/f7dd981d-297f22dc-f3a7d6eac968c059"
           }
         ]
+      },
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "bc07c7d8de14"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "flawed congressional testimony may have landed him in a perjury trap",
+            "url": "https://www.urbanmind.net/display/f7dd981d-fd5087f3-9803b8d042edd1a3"
+          }
+        ]
       }
     }
   },
@@ -1474,12 +1556,13 @@
       },
       "nvidia-investigates-jensen-huang": {
         "counts": {
-          "none": 1,
+          "none": 2,
           "f3": 1
         },
         "seen": [
           "de20661453fa",
-          "86c49abb190e"
+          "86c49abb190e",
+          "a7e414678012"
         ],
         "evidence": [
           {
@@ -1625,6 +1708,21 @@
             "url": "https://masto.ai/@Nonilex/117731881721726573"
           }
         ]
+      },
+      "iran-war": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "173f1b0a52c3"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Anyone trust the WhiteHouse? Democrats say they're close to deal",
+            "url": "https://masto.ai/@Nonilex/117752869919978398"
+          }
+        ]
       }
     }
   },
@@ -1716,7 +1814,7 @@
       },
       "iran-war": {
         "counts": {
-          "f3": 2,
+          "f3": 4,
           "f5": 3
         },
         "seen": [
@@ -1724,7 +1822,9 @@
           "fc0968f56e2e",
           "aac007be2f6d",
           "049105a0812e",
-          "4bcd810126d9"
+          "4bcd810126d9",
+          "27620e598961",
+          "b5476c2d6bdf"
         ],
         "evidence": [
           {
@@ -2364,7 +2464,8 @@
         "counts": {
           "none": 1,
           "f3": 19,
-          "f5": 3
+          "f5": 6,
+          "f2": 1
         },
         "seen": [
           "6254abeeaa7e",
@@ -2389,7 +2490,11 @@
           "96b966d7ba0c",
           "6f7a10bf437e",
           "c225b7ec713f",
-          "3da940d5d0d8"
+          "3da940d5d0d8",
+          "f7a9b3244a18",
+          "0e731ac9914d",
+          "7078e9ec159f",
+          "3301ff4070dd"
         ],
         "evidence": [
           {
@@ -2448,6 +2553,21 @@
             "framing": "f1",
             "quote": "Step up or step aside",
             "url": "https://mastodon.social/@DrALJONES/117609975443777207"
+          }
+        ]
+      },
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "7f864017630a"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Eisenkot Says He Has Formed a Government, Setting Up a Vote to Oust Netanyahu",
+            "url": "https://mastodon.social/@DrALJONES/117750281528253079"
           }
         ]
       }
@@ -2742,14 +2862,24 @@
       },
       "eisenkot-forms-israeli-government": {
         "counts": {
-          "f4": 3,
-          "f1": 1
+          "f4": 11,
+          "f1": 1,
+          "f5": 1
         },
         "seen": [
           "29d80fcb4f5a",
           "f811b245d618",
           "ba1dd5cd91fd",
-          "7a5afcbce85b"
+          "7a5afcbce85b",
+          "25aea75309e0",
+          "a4e6438ebef5",
+          "95cd455ac673",
+          "45ae17405690",
+          "f647e1e76f63",
+          "9ddd1ece8951",
+          "fc45b09a072b",
+          "51c9879e729b",
+          "9b616a2d3528"
         ],
         "evidence": [
           {
@@ -2771,6 +2901,11 @@
             "framing": "f1",
             "quote": "Eisenkot forms the new government in Israel, Netanyahu out",
             "url": "https://mastodon.ozioso.online/@ItalianNews/117743861941917214"
+          },
+          {
+            "framing": "f4",
+            "quote": "Si avvicina l'intesa tra Gadi Eisenkot e il partito ultraortodosso",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117753644197135503"
           }
         ]
       },
@@ -2834,6 +2969,21 @@
             "framing": "f1",
             "quote": "Odissea e Fjord fanno incetta di candidature",
             "url": "https://mastodon.ozioso.online/@ItalianNews/117746017057281696"
+          }
+        ]
+      },
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "a391780d3819"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "una vera e propria spy story",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117752112667359452"
           }
         ]
       }
@@ -2974,6 +3124,28 @@
             "url": "https://mastodon.social/@killbait/117617595591252662"
           }
         ]
+      },
+      "schumer-exit-and-democratic-leadership": {
+        "counts": {
+          "f3": 1,
+          "f1": 1
+        },
+        "seen": [
+          "73fee98c84f7",
+          "e9717a3c0d44"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Opens Path for AOC in 2028 Senate Race",
+            "url": "https://mastodon.social/@killbait/117744458350504546"
+          },
+          {
+            "framing": "f1",
+            "quote": "Schumer reveals surprise retirement announcement",
+            "url": "https://mastodon.social/@killbait/117739745237001010"
+          }
+        ]
       }
     }
   },
@@ -3024,15 +3196,18 @@
       },
       "nvidia-investigates-jensen-huang": {
         "counts": {
-          "none": 2,
+          "none": 3,
           "f4": 1,
-          "f5": 1
+          "f5": 1,
+          "f3": 1
         },
         "seen": [
           "1c26182a2b15",
           "fe917afaa849",
           "f1db077c3c45",
-          "a2860e33adba"
+          "a2860e33adba",
+          "69a19034206a",
+          "5ee63baa38b8"
         ],
         "evidence": [
           {
@@ -3044,6 +3219,11 @@
             "framing": "f5",
             "quote": "threw tantrums in the office, dressed down tech execs",
             "url": "https://mastodon.social/@top_news/117649687343523983"
+          },
+          {
+            "framing": "f3",
+            "quote": "19 of the 23 Senators Who Questioned Nvidia CEO Jensen Huang Received Political Donations",
+            "url": "https://mastodon.social/@top_news/117753372756443439"
           }
         ]
       },
@@ -3230,6 +3410,87 @@
             "framing": "f1",
             "quote": "can't agree on how much Tesla is worth",
             "url": "https://mastodon.social/@top_news/117745874766849215"
+          }
+        ]
+      },
+      "ai-cryptanalysis-restrictions-and-nsa": {
+        "counts": {
+          "none": 3
+        },
+        "seen": [
+          "24dada562bcd",
+          "c7df0dd1642a",
+          "e904fcd2a38c"
+        ],
+        "evidence": []
+      },
+      "aoc-announces-2028-senate-run": {
+        "counts": {
+          "f2": 2,
+          "f3": 1,
+          "none": 2,
+          "f1": 1
+        },
+        "seen": [
+          "3eb378a3aaa4",
+          "85ffe62c27f3",
+          "b11d9b4ac65c",
+          "395978088bc2",
+          "9861e50105b8",
+          "98e0cb28dd5d"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "puts White House ambitions on hold with safer bet on Senate run",
+            "url": "https://mastodon.social/@top_news/117753144509823431"
+          },
+          {
+            "framing": "f3",
+            "quote": "AOC and El-Sayed test-drive a national platform for the left",
+            "url": "https://mastodon.social/@top_news/117452853237245010"
+          },
+          {
+            "framing": "f2",
+            "quote": "AOC decides to play the long game",
+            "url": "https://mastodon.social/@top_news/117754871213553898"
+          },
+          {
+            "framing": "f1",
+            "quote": "announces run for US Senate in 2028",
+            "url": "https://mastodon.social/@top_news/117751008955179829"
+          }
+        ]
+      },
+      "frank-miller-dies": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "ec92311d4e9d"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Robert Rodriguez leads tributes to brother Frank Miller",
+            "url": "https://mastodon.social/@top_news/117754463874916421"
+          }
+        ]
+      },
+      "schumer-exit-and-democratic-leadership": {
+        "counts": {
+          "none": 1,
+          "f4": 1
+        },
+        "seen": [
+          "ec06d99278ad",
+          "55ac873a2d71"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "It was time for him to retire",
+            "url": "https://mastodon.social/@top_news/117751828496260376"
           }
         ]
       }
@@ -4135,6 +4396,21 @@
             "url": "https://flipboard.social/@fediboard_mix/117744287280764363"
           }
         ]
+      },
+      "schumer-exit-and-democratic-leadership": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "2814d919a257"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "said he will step down in 2028",
+            "url": "https://flipboard.social/@fediboard_mix/117744279990209993"
+          }
+        ]
       }
     }
   },
@@ -4201,12 +4477,13 @@
       },
       "nvidia-investigates-jensen-huang": {
         "counts": {
-          "none": 1,
+          "none": 2,
           "f3": 1
         },
         "seen": [
           "645d08474344",
-          "4934cee85581"
+          "4934cee85581",
+          "042c5deb82d0"
         ],
         "evidence": [
           {
@@ -4283,7 +4560,7 @@
           "f3": 1,
           "f2": 1,
           "f1": 1,
-          "none": 2,
+          "none": 3,
           "f5": 1
         },
         "seen": [
@@ -4292,7 +4569,8 @@
           "fbcddb5101d5",
           "8d5010b49730",
           "ed8a76c54af4",
-          "4bf7efebc2b0"
+          "4bf7efebc2b0",
+          "96f3cb033631"
         ],
         "evidence": [
           {
@@ -5752,6 +6030,21 @@
             "url": "https://todon.eu/@faab64/116977089256007094"
           }
         ]
+      },
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "e186c7622727"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "I am not giving up, I will fight until the end",
+            "url": "https://todon.eu/@faab64/117752714773561186"
+          }
+        ]
       }
     }
   },
@@ -6006,16 +6299,37 @@
       },
       "nvidia-investigates-jensen-huang": {
         "counts": {
-          "f2": 1
+          "f2": 2
         },
         "seen": [
-          "859f787de659"
+          "859f787de659",
+          "bf5f33e641fa"
         ],
         "evidence": [
           {
             "framing": "f2",
             "quote": "Nvidia chips and the Chinese military: What did Jensen know?",
             "url": "https://www.israelhayom.com/2026/11/19/alibaba-megaspeed-nvidia-ai-chips-china/"
+          },
+          {
+            "framing": "f2",
+            "quote": "Megaspeed's ties to Chinese intelligence uncovered",
+            "url": "https://www.israelhayom.com/2026/12/08/megaspeed-executives-chinese-intelligence-nvidia-scandal/"
+          }
+        ]
+      },
+      "afd-takes-power-in-saxony-anhalt": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "40a3909a1a92"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "first AfD premier elected",
+            "url": "https://www.israelhayom.com/2026/12/08/afd-ulrich-siegmund-saxony-anhalt-premier/"
           }
         ]
       }
@@ -6082,6 +6396,15 @@
         "seen": [
           "14002d99292b",
           "e35c29c484a6"
+        ],
+        "evidence": []
+      },
+      "afd-takes-power-in-saxony-anhalt": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "bbbd215f9a54"
         ],
         "evidence": []
       }
@@ -6673,6 +6996,21 @@
             "framing": "f3",
             "quote": "In Flanders fields the poppies blow Between the crosses, row on row",
             "url": "https://mastodon.social/@Karen5Lund/117598642539304273"
+          }
+        ]
+      },
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "12f4275c7b08"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Trump thinks it's perfectly OK and maybe even a good thing",
+            "url": "https://mastodon.social/@Karen5Lund/117751377716936499"
           }
         ]
       }
@@ -7676,6 +8014,21 @@
             "url": "https://mastodon.social/@newsevoce/117719938961928060"
           }
         ]
+      },
+      "frank-miller-dies": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "ee34a2dd38f2"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "quadrinista de 300 e Sin City, aos 69",
+            "url": "https://mastodon.social/@newsevoce/117754486381984118"
+          }
+        ]
       }
     }
   },
@@ -7825,12 +8178,35 @@
       },
       "iran-war": {
         "counts": {
-          "none": 1
+          "none": 1,
+          "f5": 1
         },
         "seen": [
-          "0aac4441883a"
+          "0aac4441883a",
+          "c5c0269785ba"
         ],
-        "evidence": []
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "14 Sailors Committed Suicide 124 attempted to commit suicide",
+            "url": "https://universeodon.com/@digyoursoul/117747326064432362"
+          }
+        ]
+      },
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "76f30ade4b22"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Multiple Megaspeed executives were in contact with China's spy agency",
+            "url": "https://universeodon.com/@digyoursoul/117752087299234329"
+          }
+        ]
       }
     }
   },
@@ -8100,6 +8476,21 @@
           "76babe449872"
         ],
         "evidence": []
+      },
+      "afd-takes-power-in-saxony-anhalt": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "d024e9fce091"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Il primo governo di estrema destra in Germania dal 1945",
+            "url": "https://mastodon.uno/@valigiablu/117755361124831681"
+          }
+        ]
       }
     }
   },
@@ -8405,6 +8796,21 @@
           "a7c002c1bb62"
         ],
         "evidence": []
+      },
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "e88a1b33e158"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Netanyahu convoca a seguidores a impedir formación del nuevo Gobierno",
+            "url": "https://www.telesurtv.net/israel-netanyahu-impedir-formacion-gobierno/"
+          }
+        ]
       }
     }
   },
@@ -8498,6 +8904,21 @@
             "framing": "f1",
             "quote": "USA executes Nidal Hasan, perpetrator of the Fort Hood massacre: first military execution in 65 years",
             "url": "https://mastodon.cl/@biobiochile/117736187721307516"
+          }
+        ]
+      },
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "81336d56f30e"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Netanyahu calls for a demonstration before parliament to stop Eisenkot's government",
+            "url": "https://mastodon.cl/@biobiochile/117753764309914082"
           }
         ]
       }
@@ -9454,6 +9875,21 @@
             "url": "https://mastodon.scot/@AGT/117727821209423189"
           }
         ]
+      },
+      "afd-takes-power-in-saxony-anhalt": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "fea96c62eac6"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "There are no excuses for empowering the far right.",
+            "url": "https://mastodon.scot/@AGT/117751859512772426"
+          }
+        ]
       }
     }
   },
@@ -9524,12 +9960,14 @@
         "counts": {
           "none": 1,
           "f2": 1,
-          "f1": 1
+          "f1": 1,
+          "f5": 1
         },
         "seen": [
           "54d8f3b336d3",
           "b45a4b8dc338",
-          "5cb3a5651cb9"
+          "5cb3a5651cb9",
+          "2bdab8886655"
         ],
         "evidence": [
           {
@@ -9541,6 +9979,11 @@
             "framing": "f1",
             "quote": "Eisenkot will Minderheitsregierung bilden",
             "url": "https://friendicadev.sekretaerbaer.de/display/faccf368-5947bd00-492c7e0ed88af31d"
+          },
+          {
+            "framing": "f5",
+            "quote": "Israel in upheaval: Netanyahu faces loss of power",
+            "url": "https://friendicadev.sekretaerbaer.de/display/faccf368-d0163e15-6cfea9d0165c5d4a"
           }
         ]
       },
@@ -9773,6 +10216,15 @@
             "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:epi5fsta2mfja2jqbua4dl2f/post/3n3sava6qdc26"
           }
         ]
+      },
+      "ai-cryptanalysis-restrictions-and-nsa": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "70ee5518fc4e"
+        ],
+        "evidence": []
       }
     }
   },
@@ -9810,6 +10262,15 @@
         },
         "seen": [
           "427b8c743729"
+        ],
+        "evidence": []
+      },
+      "ai-cryptanalysis-restrictions-and-nsa": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "7abf17459c7f"
         ],
         "evidence": []
       }
@@ -9939,6 +10400,15 @@
           "5febee29eb0f"
         ],
         "evidence": []
+      },
+      "ai-cryptanalysis-restrictions-and-nsa": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "42db20cb10f3"
+        ],
+        "evidence": []
       }
     }
   },
@@ -10021,12 +10491,14 @@
       },
       "nvidia-investigates-jensen-huang": {
         "counts": {
-          "none": 3
+          "none": 5
         },
         "seen": [
           "019fcc2fac8a",
           "c116214b3e60",
-          "950e11b8e917"
+          "950e11b8e917",
+          "b03b455f18f6",
+          "cd1cf365aa5f"
         ],
         "evidence": []
       },
@@ -10057,6 +10529,23 @@
             "framing": "f1",
             "quote": "failing to agree on terms including valuation",
             "url": "https://mastodon.social/@newisty/117745507499746507"
+          }
+        ]
+      },
+      "ai-cryptanalysis-restrictions-and-nsa": {
+        "counts": {
+          "none": 1,
+          "f1": 1
+        },
+        "seen": [
+          "f80cdab33b3b",
+          "7fd7e3e55d8e"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Decrypt reports NSA wants security clearances for AI cryptography research",
+            "url": "https://mastodon.social/@newisty/117748218475261192"
           }
         ]
       }
@@ -10242,6 +10731,21 @@
             "framing": "f3",
             "quote": "In GTA 6, chapter one includes the optional mission of repairing Jason's house",
             "url": "https://mastodon.social/@codorco/117650358738357341"
+          }
+        ]
+      },
+      "frank-miller-dies": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "ab158f262118"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "revolucionou personagens como Batman e Demolidor",
+            "url": "https://mastodon.social/@codorco/117753400912675393"
           }
         ]
       }
@@ -10979,14 +11483,16 @@
           "f5": 2,
           "f4": 1,
           "none": 1,
-          "f2": 1
+          "f2": 1,
+          "f3": 1
         },
         "seen": [
           "b789b63449e3",
           "6464d7f5e502",
           "fd7d1af3d1d3",
           "6d567031edb1",
-          "dc2b52ee6fa9"
+          "dc2b52ee6fa9",
+          "64fd4fd73dc0"
         ],
         "evidence": [
           {
@@ -11008,6 +11514,11 @@
             "framing": "f2",
             "quote": "Another lie. I hope someone is keeping count.",
             "url": "https://infosec.exchange/@AAKL/117724225340106659"
+          },
+          {
+            "framing": "f3",
+            "quote": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate",
+            "url": "https://infosec.exchange/@AAKL/117751467047991646"
           }
         ]
       },
@@ -11714,6 +12225,21 @@
             "url": "https://www.comingsoon.net/movies/news/2227196-sydney-sweeney-new-james-bond-girl-robert-pattinson-movie"
           }
         ]
+      },
+      "frank-miller-dies": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "89aa66491163"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Robert Rodriguez Mourns Frank Miller With Emotional Sin City Tribute",
+            "url": "https://www.comingsoon.net/movies/news/2240890-robert-rodriguez-frank-miller-sin-city-tribute"
+          }
+        ]
       }
     }
   },
@@ -12086,6 +12612,21 @@
             "url": "https://mastodon.social/@nomi78/117737832941968887"
           }
         ]
+      },
+      "schumer-exit-and-democratic-leadership": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "2d06e4603e56"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "says he will not seek re-election in 2028, ending a nearly 50-year career",
+            "url": "https://mastodon.social/@nomi78/117742083047308370"
+          }
+        ]
       }
     }
   },
@@ -12103,6 +12644,21 @@
             "framing": "f3",
             "quote": "Iran Is Emboldened After Trump and GOP's Election Losses",
             "url": "https://www.nytimes.com/2026/11/17/us/politics/iran-trump-midterms.html"
+          }
+        ]
+      },
+      "schumer-exit-and-democratic-leadership": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "1d3e0808d70c"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "A Timeline of Chuck Schumer's Long Political Career",
+            "url": "https://www.nytimes.com/2026/12/06/us/politics/schumer-political-career-timeline.html"
           }
         ]
       }
@@ -13769,12 +14325,20 @@
     "topics": {
       "iran-war": {
         "counts": {
-          "none": 1
+          "none": 1,
+          "f1": 1
         },
         "seen": [
-          "292bfa76aef6"
+          "292bfa76aef6",
+          "6cb689bf3765"
         ],
-        "evidence": []
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "The strike on Riyadh's Faisaliah Tower, Saudi Arabia's first skyscraper",
+            "url": "https://bibleforlife.uk/@news/117753409550984103"
+          }
+        ]
       }
     }
   },
@@ -13813,16 +14377,23 @@
       },
       "eisenkot-forms-israeli-government": {
         "counts": {
-          "f2": 1
+          "f2": 1,
+          "f5": 1
         },
         "seen": [
-          "a3af3b44866c"
+          "a3af3b44866c",
+          "77381fcee93d"
         ],
         "evidence": [
           {
             "framing": "f2",
             "quote": "Eisenkot's shaky government structure. He still has no majority",
             "url": "https://ard.social/@tagesschau/117745436743383708"
+          },
+          {
+            "framing": "f5",
+            "quote": "Netanyahu faces loss of power",
+            "url": "https://ard.social/@tagesschau/117754362786353129"
           }
         ]
       }
@@ -14080,6 +14651,21 @@
             "framing": "f3",
             "quote": "The Day Republicans Fell Out of Line",
             "url": "https://mastodon.social/@killer_rabbit90/117728379697425333"
+          }
+        ]
+      },
+      "ai-cryptanalysis-restrictions-and-nsa": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "0afd30e81e15"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "NSA Push to Nationalize AI Encryption Research Is Dangerous Threat to Speech",
+            "url": "https://mastodon.social/@killer_rabbit90/117752295881312562"
           }
         ]
       }
@@ -15109,12 +15695,13 @@
       },
       "nvidia-investigates-jensen-huang": {
         "counts": {
-          "none": 3
+          "none": 4
         },
         "seen": [
           "ea2fcaee03fc",
           "4b560e057fa8",
-          "314b8eb508cd"
+          "314b8eb508cd",
+          "206bab40bf0e"
         ],
         "evidence": []
       },
@@ -15160,6 +15747,21 @@
             "framing": "f3",
             "quote": "Golden Globes Highlight Female Directors' Limited Opportunities",
             "url": "https://mastodon.social/@earthdailyrecordnews/117745849574241950"
+          }
+        ]
+      },
+      "afd-takes-power-in-saxony-anhalt": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "0b696bd8618e"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "first time a far-right politician has secured a German state leadership position since World War II",
+            "url": "https://mastodon.social/@earthdailyrecordnews/117752035222634676"
           }
         ]
       }
@@ -15485,6 +16087,21 @@
             "url": "https://mastodon.social/@Dailynewstodaylive/117746215683665364"
           }
         ]
+      },
+      "schumer-exit-and-democratic-leadership": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "8ba42212e9b9"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "forces AOC to choose between the Senate and a 2028 presidential run",
+            "url": "https://mastodon.social/@Dailynewstodaylive/117746236673170302"
+          }
+        ]
       }
     }
   },
@@ -15502,6 +16119,21 @@
             "framing": "f5",
             "quote": "They believe might makes right, and we have to fight.",
             "url": "https://mastodon.social/@classwario/117735582949525322"
+          }
+        ]
+      },
+      "schumer-exit-and-democratic-leadership": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "4688a1e81f51"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "forcing aoc into newyork senate role",
+            "url": "https://mastodon.social/@classwario/117744653373328099"
           }
         ]
       }
@@ -16320,6 +16952,21 @@
             "url": "https://mastodon.cl/@adnradio/117745504966605604"
           }
         ]
+      },
+      "frank-miller-dies": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "cd1762e762fd"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Muere Frank Miller a los 69 años: el legendario autor",
+            "url": "https://mastodon.cl/@adnradio/117753290747678460"
+          }
+        ]
       }
     }
   },
@@ -16540,6 +17187,1057 @@
             "framing": "f2",
             "quote": "reflection on Nazis, ICE and the timeless appeal of depravity",
             "url": "https://mstdn.social/@charliearchy/117744834686008080"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:JohnMeils@hessen.social": {
+    "topics": {
+      "afd-takes-power-in-saxony-anhalt": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "f9548a4ab79a"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Does anyone actually notice what's going on here?",
+            "url": "https://hessen.social/@JohnMeils/117755091411768942"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:wigbert@mastodon.world": {
+    "topics": {
+      "afd-takes-power-in-saxony-anhalt": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "6d5bbf08ad8c"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "We will not look the other way!",
+            "url": "https://mastodon.world/@wigbert/117750770272262149"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:i47i@social.i47i.cc": {
+    "topics": {
+      "afd-takes-power-in-saxony-anhalt": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "3d328e11f317"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Germany's far right will run a state for the first time since 1945",
+            "url": "https://social.i47i.cc/@i47i/statuses/01M9BZM2DG3R3G0JSSGP3569HT"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:robertmeyer@troet.cafe": {
+    "topics": {
+      "afd-takes-power-in-saxony-anhalt": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "71456fd8ae1d"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:the_roamer@mastodonapp.uk": {
+    "topics": {
+      "afd-takes-power-in-saxony-anhalt": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "83995a135bb2"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "Aufruf zum Widerstand vom Ende des King Lear",
+            "url": "https://mastodonapp.uk/@the_roamer/117752384409393438"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:dieinsider@newsie.social": {
+    "topics": {
+      "afd-takes-power-in-saxony-anhalt": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "422ae9a3e8ba"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "Eigener Protest legitim, fremder Protest respektlos! #LautGegenNazis #NiemalsAfD",
+            "url": "https://newsie.social/@dieinsider/117755336867671390"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:rmblaber1956": {
+    "topics": {
+      "afd-takes-power-in-saxony-anhalt": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "80f0d545e1c6"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "BSW has a lot to answer for, allowing the AfD into power",
+            "url": "https://mastodon.social/@rmblaber1956/117752006312273192"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:pixelcode@social.tchncs.de": {
+    "topics": {
+      "afd-takes-power-in-saxony-anhalt": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "56a06d48d60f"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Conservative-party representatives have betrayed democracy by voting for UlrichSiegmund",
+            "url": "https://social.tchncs.de/@pixelcode/117750565727206161"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:Athavariel@vivaldi.net": {
+    "topics": {
+      "afd-takes-power-in-saxony-anhalt": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "038556e5da97"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "Heute wählt das Parlament einen Faschisten in Regierungsverantwortung",
+            "url": "https://social.vivaldi.net/@Athavariel/117755171956965833"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:sherpadee": {
+    "topics": {
+      "afd-takes-power-in-saxony-anhalt": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "738145d94f24"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Die Brandmauer hat zweimal still nachgegeben",
+            "url": "https://mastodon.social/@sherpadee/117755080907803827"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:ahaachja.bsky.social@bsky.brid.gy": {
+    "topics": {
+      "afd-takes-power-in-saxony-anhalt": {
+        "counts": {
+          "f2": 1,
+          "f1": 1,
+          "f4": 1
+        },
+        "seen": [
+          "cb8c95869ca4",
+          "bf595ba960c9",
+          "09defaac830b"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Saxony-Anhalt has fallen to the AfD internal-enemy situation",
+            "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:3qwbuj4v4rln64olfdrw5py2/post/3n464r7hqls2b"
+          },
+          {
+            "framing": "f1",
+            "quote": "Germany elects first far-right",
+            "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:3qwbuj4v4rln64olfdrw5py2/post/3n464dwujlc2b"
+          },
+          {
+            "framing": "f4",
+            "quote": "Hilfe für Sachsen-Anhalt organisieren Widerstand",
+            "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:3qwbuj4v4rln64olfdrw5py2/post/3n4634cluls2b"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:heisec@social.heise.de": {
+    "topics": {
+      "ai-cryptanalysis-restrictions-and-nsa": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "cba325d5cd27"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:kiberblick": {
+    "topics": {
+      "ai-cryptanalysis-restrictions-and-nsa": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "c3d0f32a3665"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "We consider this the wrong path, because mathematics belongs to no one",
+            "url": "https://mastodon.social/@kiberblick/117747501481437803"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:WhisprNews": {
+    "topics": {
+      "ai-cryptanalysis-restrictions-and-nsa": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "0aa27df6372d"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Bitcoin fell 13% in 35 minutes to $41,666",
+            "url": "https://mastodon.social/@WhisprNews/117747002125903897"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:networkpro@infosec.exchange": {
+    "topics": {
+      "ai-cryptanalysis-restrictions-and-nsa": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "4ca03adaaa30"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "NSA Urging Rapid Transition to Post-Quantum Cryptography",
+            "url": "https://infosec.exchange/@networkpro/117743642021949722"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:georgemcbay": {
+    "topics": {
+      "ai-cryptanalysis-restrictions-and-nsa": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "4d54bd8ea55c"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "all complied over the course of the last week",
+            "url": "https://news.ycombinator.com/item?id=50820085"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:heiseonline@social.heise.de": {
+    "topics": {
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "16b40c53b4d9"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "Nvidia could be hit hard by the Mellanox acquisition",
+            "url": "https://social.heise.de/@heiseonline/117751350798205822"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:HoosLeft": {
+    "topics": {
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "24ba9da62298"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "This is straight-up mob behavior. Will Trump get off",
+            "url": "https://mastodon.social/@HoosLeft/117752702610495305"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:ElpasYou_2@mastodon.online": {
+    "topics": {
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "d859e0cea824"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "when the CEO runs after his dick",
+            "url": "https://mastodon.online/@ElpasYou_2/117751474208720072"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:aseantoday": {
+    "topics": {
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "5ad8c080a8eb"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:jcafesin": {
+    "topics": {
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "4c6454cd007c"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Are U having an OfficeAffair with Your Boss? infidelity divorce affair cheating",
+            "url": "https://mastodon.social/@jcafesin/117751909320138151"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:koltregaskes": {
+    "topics": {
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "103b196a7460"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:heise.de@bsky.brid.gy": {
+    "topics": {
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "a382549d4096"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:sipirtu": {
+    "topics": {
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "96f866ba58cd"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:thedailyfathom": {
+    "topics": {
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "2b6e86cea06f"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:Axomamma@mastodon.online": {
+    "topics": {
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "14e94908861a"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Don't get hysterical if it takes time to bring any of these motherfuckers to justice",
+            "url": "https://mastodon.online/@Axomamma/117753992884842452"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:9x0rg@mamot.fr": {
+    "topics": {
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "41e412ae5bec"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "multiple people at Megaspeed were in contact with China's Ministry of State Security",
+            "url": "https://mamot.fr/@9x0rg/117753896634669618"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:shagie": {
+    "topics": {
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "9f2de60c33a8"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Things like having a compliance officer",
+            "url": "https://news.ycombinator.com/item?id=50768287"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:ginganoticias": {
+    "topics": {
+      "aoc-announces-2028-senate-run": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "026793998358"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "confirmed her intention to run for the United States Senate in 2028",
+            "url": "https://mastodon.social/@ginganoticias/117751529232809362"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:skinnylatte@hachyderm.io": {
+    "topics": {
+      "jacky-liang-subway-killing": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "abe84888d010"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Some days I feel like the horrors that Chinese immigrants faced in the 1800s",
+            "url": "https://hachyderm.io/@skinnylatte/117748900855808710"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:1bertolhs@pixelfed.com.br": {
+    "topics": {
+      "frank-miller-dies": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "2c8c4df9ede6"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Frank Miller transformou o que as histórias em quadrinhos poderiam ser",
+            "url": "https://pixelfed.com.br/p/1bertolhs/1036142779273602858"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:amro@todon.nl": {
+    "topics": {
+      "frank-miller-dies": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "da93d9f6d9c4"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:Gotterdammerung@glitch.social": {
+    "topics": {
+      "frank-miller-dies": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "c1893473d1f8"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "My favorite of his is Daredevil #191, the end of his run",
+            "url": "https://glitch.social/@Gotterdammerung/117754158102617367"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:barbapulpe@gayfr.social": {
+    "topics": {
+      "frank-miller-dies": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "02955b05b735"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Le géant de la BD américaine Frank Miller, père de Sin City, est mort",
+            "url": "https://gayfr.social/@barbapulpe/117753138336352352"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:TheWookieman@brettspiel.space": {
+    "topics": {
+      "frank-miller-dies": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "d81645e88d42"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Ohne dich wäre Batman heute weniger brüchig & schmutzig.",
+            "url": "https://brettspiel.space/@TheWookieman/117755096515408542"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:Bossi": {
+    "topics": {
+      "frank-miller-dies": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "a747bf4a4d31"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:fahrenheit@f-t.net.pl": {
+    "topics": {
+      "frank-miller-dies": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "626c271176d8"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:kenweber": {
+    "topics": {
+      "frank-miller-dies": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "4f378ee1738f"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "the man who resurrected Batman, and made Superhero's cool again",
+            "url": "https://mastodon.social/@kenweber/117754924775354121"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:nickscott": {
+    "topics": {
+      "frank-miller-dies": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "1929d3c72871"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "He has a complicated legacy.",
+            "url": "https://mastodon.social/@nickscott/117754914388504822"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:nerdist.com@web.brid.gy": {
+    "topics": {
+      "frank-miller-dies": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "21a3b5ba3743"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Comic Book Legend, Dies at 69",
+            "url": "https://nerdist.com/article/frank-miller-comic-book-legend-dies-at-69-sin-city-300-batman/"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:fumettologica.it@web.brid.gy": {
+    "topics": {
+      "frank-miller-dies": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "b8cb2bae8e64"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "È morto Frank Miller, l'innovatore oscuro del fumetto americano",
+            "url": "https://fumettologica.it/2026/12/frank-miller-morto/"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:keremgoart@mstdn.social": {
+    "topics": {
+      "frank-miller-dies": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "f4cc2b4e8d48"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:shawnisbald@mstdn.social": {
+    "topics": {
+      "frank-miller-dies": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "67b119d6954c"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "created by a not so good person",
+            "url": "https://mstdn.social/@shawnisbald/111494008099433812"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:BigTTYGothGF": {
+    "topics": {
+      "frank-miller-dies": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "c0b4d5e7a3d3"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "he should not have done many of the things he did in life",
+            "url": "https://news.ycombinator.com/item?id=50816720"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:vor_": {
+    "topics": {
+      "frank-miller-dies": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "2e487fed2396"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "Frank Miller openly described it as deliberate propaganda that he hoped would anger people",
+            "url": "https://news.ycombinator.com/item?id=50816338"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:reenorap": {
+    "topics": {
+      "frank-miller-dies": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "507aa054eb9b"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "He made Wolverine, Batman and Daredevil darker and more interesting",
+            "url": "https://news.ycombinator.com/item?id=50815973"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:PaulHoule": {
+    "topics": {
+      "frank-miller-dies": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "fcd27de0a344"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "the cavalier attitude towards violence and particularly sexual violence is disturbing",
+            "url": "https://news.ycombinator.com/item?id=50815753"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:argv_minus_one@mastodon.sdf.org": {
+    "topics": {
+      "schumer-exit-and-democratic-leadership": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "b0e399f89bc1"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:famousblueben@mas.to": {
+    "topics": {
+      "schumer-exit-and-democratic-leadership": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "54183a28b70c"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "wanted somebody who isn't from the coasts as the next SML",
+            "url": "https://mas.to/@famousblueben/117753241546840048"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:Quokka@quokk.au": {
+    "topics": {
+      "schumer-exit-and-democratic-leadership": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "091d0604c1d5"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Top Democratic senator Chuck Schumer announces 2028 retirement",
+            "url": "https://quokk.au/c/usa/p/1414757/top-democratic-senator-chuck-schumer-announces-2028-retirement"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:jimpalimpa@mastodon.nu": {
+    "topics": {
+      "schumer-exit-and-democratic-leadership": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "04c846f1e667"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:fedifind@flipboard.social": {
+    "topics": {
+      "schumer-exit-and-democratic-leadership": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "88de92e604c8"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Why Chuck Schumer's retirement matters",
+            "url": "https://flipboard.social/@fedifind/117744313035316822"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:fedifind": {
+    "topics": {
+      "schumer-exit-and-democratic-leadership": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "63e6bbed0be2"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Why Chuck Schumer's retirement matters",
+            "url": "https://mastodon.social/@fedifind/117744313077964790"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:montef": {
+    "topics": {
+      "schumer-exit-and-democratic-leadership": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "48d91d9d7e0a"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "Public service was never meant to be a lifelong career.",
+            "url": "https://mastodon.social/@montef/117741869267985320"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:federalnewsnetwork.com@web.brid.gy": {
+    "topics": {
+      "schumer-exit-and-democratic-leadership": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "6cb65724f64a"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:FTVMoyen_Orient@mastox.eu": {
+    "topics": {
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "4fb728598841"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "we review his positions",
+            "url": "https://mastox.eu/@FTVMoyen_Orient/117749691676857567"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:archipielago@bonito.cafe": {
+    "topics": {
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "78c2d35627fd"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "will he manage to have a stable government",
+            "url": "https://bonito.cafe/@archipielago/117748420846435824"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:JaZone@universeodon.com": {
+    "topics": {
+      "iran-war": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "5cb6d800a9e7"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "exhausted troops and intelligence suggesting Tehran believes it can outlast Washington",
+            "url": "https://universeodon.com/@JaZone/117750953501614325"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:antisananews": {
+    "topics": {
+      "iran-war": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "675b5e273b67"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "massacre of children during attack on Iranian school",
+            "url": "https://mastodon.social/@antisananews/117753679848958223"
           }
         ]
       }

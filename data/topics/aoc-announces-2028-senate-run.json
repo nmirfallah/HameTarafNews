@@ -1,0 +1,41 @@
+{
+  "topic": "AOC announces 2028 Senate run",
+  "has_distinct_framings": true,
+  "framings": [
+    {
+      "id": "f1",
+      "label": "Straight news: Senate bid replaces Schumer",
+      "description": "Reports the announcement factually as a 2028 Senate run to succeed the retiring Schumer, noting she is passing on a presidential bid."
+    },
+    {
+      "id": "f2",
+      "label": "Why she chose Senate over presidency",
+      "description": "Explains or speculates about her reasoning and strategy for picking the Senate instead of a White House run."
+    },
+    {
+      "id": "f3",
+      "label": "Ripple effects on 2028 presidential field",
+      "description": "Frames the announcement through what it means for the Democratic presidential primary, including who might fill the progressive lane (e.g., El-Sayed) and polling of other contenders."
+    },
+    {
+      "id": "f4",
+      "label": "Fracture or opportunity for the left",
+      "description": "Presents her decision as either a scramble or split for progressives, or as a move that paradoxically boosts the presidential contest or the party's general-election prospects."
+    },
+    {
+      "id": "f5",
+      "label": "Endorsements and local reactions",
+      "description": "Highlights support from unions, parties, prominent Democrats and constituents, and other politicians eyeing Senate runs in response."
+    }
+  ],
+  "created": "2026-12-09",
+  "history": [
+    {
+      "date": "2026-12-09",
+      "verdict": "strong",
+      "kappa": 0.59,
+      "n_items": 151,
+      "n_framed": 42
+    }
+  ]
+}
