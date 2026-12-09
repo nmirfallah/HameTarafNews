@@ -233,7 +233,7 @@ def extract_claims(items_block, predicates):
         "or described as unconfirmed, 'denied' if the article reports that the relation is denied.\n"
         "- subject_type / object_type: one of outlet, account, person, politician, company, state, "
         "government_body, movement, party, institution, other.\n"
-        "Return a JSON list (empty if nothing qualifies). Each object has keys: i (the item index), subject, "
+        "Return a JSON list. If nothing qualifies reply with exactly [] and no words. Each object has keys: i (the item index), subject, "
         "subject_type, predicate, object, object_type, status, quote. Use normal JSON escaping inside quote.\n\n"
         f"{items_block}"
     )

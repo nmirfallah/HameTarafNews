@@ -117,6 +117,64 @@ class RunTests(Case):
         self.assertEqual(added, 0)
 
 
+REAL_PAGE = ("Press TV (stylised as PRESSTV) is an Iranian state-owned news media organisation, owned by Islamic "
+             "Republic of Iran Broadcasting (IRIB), that broadcasts in English and Spanish.")
+REAL_REPLY = [
+    {"i": "0", "subject": "Press TV", "subject_type": "outlet", "predicate": "owned_by",
+     "object": "Islamic Republic of Iran Broadcasting (IRIB)", "object_type": "institution", "status": "reported",
+     "quote": "owned by Islamic Republic of Iran Broadcasting (IRIB)"},
+    {"i": "0", "subject": "Press TV", "subject_type": "outlet", "predicate": "state_linked", "object": "Iran",
+     "object_type": "state", "status": "reported",
+     "quote": "Press TV (stylised as PRESSTV) is an Iranian state-owned news media organisation"}]
+
+
+class PageAboutTheOutletTests(Case):
+    def test_the_replies_the_model_really_gave_for_press_tv_are_accepted(self):
+        llm = helpers.ScriptedLLM(handler=lambda prompt, tier: REAL_REPLY)
+        with mock.patch("requests.get", wikipedia({"Press TV": REAL_PAGE})):
+            added, _ = research.run(llm, self.kb, {}, self.data, ["Press TV"], "2026-12-10")
+        self.assertEqual(added, 2)
+        rows = extract.load(self.data)
+        self.assertEqual({(p["predicate"], p["object"]) for p in rows},
+                         {("owned_by", "Islamic Republic of Iran Broadcasting (IRIB)"), ("state_linked", "Iran")})
+        self.assertTrue(all(p["asserted_by"] == "Wikipedia" for p in rows))
+
+    def test_a_quote_about_someone_else_still_needs_both_parties_in_it(self):
+        other = dict(REAL_REPLY[0], subject="Radio Farda")             # the page is about Press TV, not Radio Farda
+        llm = helpers.ScriptedLLM(handler=lambda prompt, tier: [other])
+        with mock.patch("requests.get", wikipedia({"Press TV": REAL_PAGE})):
+            added, _ = research.run(llm, self.kb, {}, self.data, ["Press TV"], "2026-12-10")
+        self.assertEqual(added, 0)
+
+
+class ShowRepliesTests(Case):
+    def test_the_replies_are_kept_only_when_asked_for(self):
+        llm = helpers.ScriptedLLM(handler=lambda prompt, tier: "[]")
+        with mock.patch("requests.get", wikipedia({"Press TV": PAGE})):
+            quiet, loud = {}, {"debug": True}
+            research.run(llm, self.kb, {}, self.data, ["Press TV"], "2026-12-10", quiet)
+            research.run(llm, self.kb, {}, self.data, ["Press TV"], "2026-12-10", loud)
+        self.assertNotIn("replies", quiet)
+        self.assertEqual(loud["replies"], ["[]"])
+
+
+class UnreadableTests(Case):
+    def test_outlets_whose_ai_reply_could_not_be_read_are_not_remembered_so_they_are_tried_again(self):
+        filler = "is a news organisation that publishes reports and analysis every day of the week."
+        pages = {"Press TV": PAGE, "Aaa Daily": "Aaa Daily " + filler, "Bbb Daily": "Bbb Daily " + filler,
+                 "Tasnim": "Tasnim is a news agency in Iran associated with the Revolutionary Guard Corps."}
+        # the outlets are read three to a call: Press TV shares a call with the two fillers, Tasnim has its own
+        llm = helpers.ScriptedLLM(handler=lambda prompt, tier: '[{"i": 0, "subject": "x' if "Press TV" in prompt
+                                  else "no ties here")
+        names = ["Press TV", "Aaa Daily", "Bbb Daily", "Tasnim"]
+        with mock.patch("requests.get", wikipedia(pages)), mock.patch.object(extract, "log"):
+            added, report = research.run(llm, self.kb, {}, self.data, names, "2026-12-10")
+        self.assertEqual(added, 0)
+        self.assertEqual(research._load(self.data), {"Tasnim": "2026-12-10"})
+        self.assertEqual([(n, why) for n, _t, why in report],
+                         [("Press TV", "failed"), ("Aaa Daily", "failed"), ("Bbb Daily", "failed"), ("Tasnim", "")])
+
+
 class CliTests(Case):
     def test_the_dry_run_reads_pages_without_an_ai_call_and_saves_nothing(self):
         with mock.patch("requests.get", wikipedia({"Press TV": PAGE})):

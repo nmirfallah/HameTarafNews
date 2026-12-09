@@ -252,11 +252,19 @@ def cmd_research(kb, ix, args):
         return chr(10).join(lines)
     from ..llm import get_llm
     from datetime import date
-    added, report = research.run(get_llm(cfg["llm"]), kb, cfg, args.data_dir, names, date.today().isoformat())
-    lines = [f"Looked up {len(names)} outlet(s); {added} new proposal(s) waiting."]
-    lines += [f"- {n}: " + (f"read the Wikipedia page {t!r}" if t else
-                             "Wikipedia could not be asked, will be retried next time" if why == "failed" else
-                             "no matching Wikipedia page") for n, t, why in report]
+    stats = {"debug": bool(args.show_replies)}
+    added, report = research.run(get_llm(cfg["llm"]), kb, cfg, args.data_dir, names, date.today().isoformat(), stats)
+    lines = [f"Looked up {len(names)} outlet(s); {added} new proposal(s) waiting.",
+             f"The AI proposed {stats.get('proposed', 0)} tie(s); {stats.get('passed', 0)} passed the checks "
+             "(the quote is in the page and both parties are named in it)."]
+    for n, t, why in report:
+        if why == "failed":
+            lines.append(f"- {n}: " + ("page read, but the AI's reply could not be read: it will be tried again next time"
+                                      if t else "Wikipedia could not be asked: it will be tried again next time"))
+        else:
+            lines.append(f"- {n}: " + (f"read the Wikipedia page {t!r}" if t else "no matching Wikipedia page"))
+    for n, text in enumerate(stats.get("replies", []), 1):
+        lines.append(f"--- the AI's reply {n} ---" + chr(10) + (text or "(empty)")[:2000])
     lines.append("Review them with: python kb.py proposals")
     return chr(10).join(lines)
 
@@ -316,6 +324,7 @@ def build_parser():
     p.add_argument("--outlet", action="append", help="an outlet to look up (repeatable); default: the ones you cover")
     p.add_argument("--limit", type=int, default=10, help="how many outlets when none are named (default 10)")
     p.add_argument("--dry-run", action="store_true", help="only show what would be read; no AI call, nothing saved")
+    p.add_argument("--show-replies", action="store_true", help="print what the AI answered, to see why nothing was proposed")
     p = add("approve", cmd_approve, "turn proposed claims into claims")
     p.add_argument("ids", nargs="*")
     p.add_argument("--all", action="store_true", help="approve every waiting proposal")

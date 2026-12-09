@@ -7,8 +7,10 @@ vault/inbox/). Proposals live in data/kb/proposals.jsonl; a proposal counts as a
 """
 import json
 import os
+import re
 
 from .. import prompts
+from ..llm.base import parse_json_reply
 from ..util import clip, log
 from .schema import ENTITY_TYPES, PREDICATES, KBError, entity_id, norm
 from .store import _hash
@@ -87,6 +89,18 @@ def _in(text, names):
     return any(f" {n} " in f" {text} " for n in names)
 
 
+def _named(text, names, type_):
+    """Is one of `names` in the normalised text? For a state, its adjective counts too ('Iranian' names Iran, 'Qatari'
+    names Qatar): a quote such as 'an Iranian state-owned outlet' does state a tie to the state."""
+    if _in(text, names):
+        return True
+    if type_ != "state":
+        return False
+    words = text.split()
+    return any(len(n) >= 4 and " " not in n and any(w.startswith(n) and 0 < len(w) - len(n) <= 4 for w in words)
+               for n in names)
+
+
 def check(kb, item, raw, allowed=None):
     """A normalised proposal if `raw` is well formed and its quote is genuinely in the article, else None.
     `allowed` limits the predicates (default: every extractable one)."""
@@ -109,7 +123,10 @@ def check(kb, item, raw, allowed=None):
         return None
     if not any(q in norm(t) for t in (item.text, item.text_en)):        # the quote must really be in the article
         return None
-    if not (_in(q, _names(kb, p["subject"], p["subject_type"])) and _in(q, _names(kb, p["object"], p["object_type"]))):
+    subject_names = _names(kb, p["subject"], p["subject_type"])
+    about = norm(getattr(item, "about", ""))      # the outlet a page is about: its own sentences need not repeat its name
+    if not ((_named(q, subject_names, p["subject_type"]) or (about and about in subject_names))
+            and _named(q, _names(kb, p["object"], p["object_type"]), p["object_type"])):
         return None                                                      # both parties must be named in it
     p.update(asserted_by=item.outlet, source_url=item.url if item.url.startswith(("http://", "https://")) else "",
              published=(item.created_at or "")[:10], quote=quote)
@@ -117,8 +134,68 @@ def check(kb, item, raw, allowed=None):
     return p
 
 
-def propose(llm, items, kb, cfg, day):
-    """Ask the model for relations stated in the articles; return the verified, new proposals."""
+_OBJECT = re.compile(r"\{[^{}]*\}")
+
+
+def _loose_object(chunk):
+    """One object whose JSON is broken (typically a double quote inside the quote text): the plain fields are read
+    one by one and the quote is everything between its opening quotation mark and the last one in the object.
+    The quote is verified against the article afterwards, so a misread one is simply dropped."""
+    simple = {}
+    for key in ("i", "subject", "subject_type", "predicate", "object", "object_type", "status"):
+        m = re.search(r'"%s"\s*:\s*(?:"([^"]*)"|(\d+))' % key, chunk)
+        if m:
+            simple[key] = m.group(1) if m.group(1) is not None else m.group(2)
+    q = re.search(r'"quote"\s*:\s*"(.*)"\s*\}?\s*$', chunk, re.S)
+    if q and simple.get("subject"):
+        simple["quote"] = q.group(1)
+        return simple
+    return None
+
+
+def salvage_rows(text):
+    """Recover from a reply that is not valid JSON: the objects that can be read (a quote with an unescaped double quote
+    breaks the whole list otherwise), or [{}] (nothing found) when the reply contains no claim at all, as when the model
+    answers in plain words because an article states no tie. None when it holds a claim that cannot be read."""
+    rows = []
+    for chunk in _OBJECT.findall(text or ""):
+        try:
+            row = json.loads(chunk)
+        except json.JSONDecodeError:
+            row = _loose_object(chunk)
+        if isinstance(row, dict) and row:
+            rows.append(row)
+    if rows:
+        return rows
+    return [{}] if '"subject"' not in (text or "") else None
+
+
+def _ask(llm, prompt, tier, record=None):
+    """The model's list of relations. An unreadable reply is asked for once more, more strictly; if that fails too, the
+    start of the reply goes into the log, so the cause can be seen."""
+    text = llm.complete(prompts.SYSTEM, prompt, tier, 3000)
+    if record is not None:
+        record.append(text)
+    try:
+        return parse_json_reply(text, salvage_rows)
+    except ValueError:
+        pass
+    retry = (prompt + "\n\nYour previous reply was not valid JSON. Reply with ONLY a JSON list (exactly [] if "
+             "nothing qualifies), and escape or avoid double quotes inside strings.")
+    text = llm.complete(prompts.SYSTEM, retry, tier, 3000)
+    if record is not None:
+        record.append(text)
+    try:
+        return parse_json_reply(text, salvage_rows)
+    except ValueError:
+        log.warning("unreadable claim-extraction reply (%d characters), starting %r ... ending %r", len(text or ""),
+                    (text or "")[:200], (text or "")[-120:])
+        raise
+
+
+def propose(llm, items, kb, cfg, day, failed=None, stats=None):
+    """Ask the model for relations stated in the articles; return the verified, new proposals. The urls of articles in
+    a batch whose reply could not be read at all are added to `failed` (when given), so a caller can try them again."""
     x = cfg.get("extraction", {})
     articles = [it for it in items if it.kind == "article" and len((it.en or "").split()) >= 6][: x.get("max_items", 40)]
     allowed = tuple(p for p in (x.get("predicates") or TIES) if p in EXTRACTABLE) or TIES
@@ -128,17 +205,23 @@ def propose(llm, items, kb, cfg, day):
         block = "\n".join(f'<item i="{n}" outlet="{it.outlet.replace(chr(34), chr(39))}">'
                           f'{clip(it.en, x.get("max_item_chars", 1200))}</item>' for n, it in enumerate(batch))
         try:
-            raws = llm.complete_json(prompts.SYSTEM, prompts.extract_claims(block, allowed),
-                                     tier=x.get("tier", "fast"), max_tokens=1500)
+            raws = _ask(llm, prompts.extract_claims(block, allowed), x.get("tier", "fast"),
+                        stats.setdefault("replies", []) if stats is not None and stats.get("debug") else None)
         except Exception as e:
             log.warning("claim extraction failed for one batch: %s", e)
+            if failed is not None:
+                failed.extend(it.url for it in batch)
             continue
         for raw in raws if isinstance(raws, list) else []:
             try:
                 item = batch[int(raw["i"])]
             except (KeyError, TypeError, ValueError, IndexError):
                 continue
+            if stats is not None and isinstance(raw, dict) and raw.get("subject"):
+                stats["proposed"] = stats.get("proposed", 0) + 1
             p = check(kb, item, raw, allowed)
+            if p and stats is not None:
+                stats["passed"] = stats.get("passed", 0) + 1
             if p and p["id"] not in seen and claim_id(kb, p) not in kb.claims:
                 p["day"] = day
                 seen.add(p["id"])
@@ -174,11 +257,12 @@ def merge_repeats(kb, rows, new):
     return fresh, changed
 
 
-def run(llm, items, kb, root, cfg, day):
+def run(llm, items, kb, root, cfg, day, failed=None, stats=None):
     """Propose from today's articles and add what is new to data/kb/proposals.jsonl. Returns how many were added."""
     rows = load(root)
     known = {p["id"] for p in rows}
-    new, changed = merge_repeats(kb, rows, [p for p in propose(llm, items, kb, cfg, day) if p["id"] not in known])
+    new, changed = merge_repeats(kb, rows, [p for p in propose(llm, items, kb, cfg, day, failed, stats)
+                                            if p["id"] not in known])
     cap = cfg.get("extraction", {}).get("max_pending", 100)
     room = max(0, cap - len(pending(kb, rows)))
     new = new[:room]

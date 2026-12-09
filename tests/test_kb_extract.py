@@ -1,3 +1,4 @@
+import json
 import os
 import tempfile
 import unittest
@@ -110,6 +111,68 @@ class FocusTests(Case):
         cfg = {"extraction": {"predicates": ["employs"]}}
         self.assertEqual(len(extract.propose(self.llm([raw]), [article(text)], self.kb, cfg, "d")), 1)
         self.assertEqual(extract.propose(self.llm([raw]), [article(text)], self.kb, self.cfg, "d"), [])
+
+
+class UnreadableReplyTests(Case):
+    def test_complete_objects_are_recovered_from_a_broken_list_and_prose_means_nothing_found(self):
+        broken = ('[{"i": 0, "subject": "A", "predicate": "owned_by"}, {"i": 1, "quote": "He said "no" twice"}, '
+                  '{"i": 2, "subject": "B"}')
+        rows = extract.salvage_rows(broken)
+        self.assertEqual([r["i"] for r in rows], [0, 2])
+        self.assertEqual(extract.salvage_rows("None of the articles states who owns or funds anyone."), [{}])
+        self.assertIsNone(extract.salvage_rows('[{"i": 0, "subject": "A", "quote": "x" y"'))
+
+    def test_a_prose_reply_is_no_failure_and_a_hopeless_one_is_reported_for_retrying(self):
+        item = article()
+        failed = []
+        out = extract.propose(self.llm("Nothing here states a tie."), [item], self.kb, self.cfg, "d", failed)
+        self.assertEqual((out, failed), ([], []))
+        out = extract.propose(self.llm('[{"i": 0, "subject": "x'), [item], self.kb, self.cfg, "d", failed)
+        self.assertEqual((out, failed), ([], [item.url]))
+
+
+class AdjectiveTests(Case):
+    def test_a_states_adjective_names_the_state_but_only_for_states(self):
+        text = "Radio Farda is an Iranian service funded by the US Congress, a report said."
+        raw = dict(good(), subject="Radio Farda", object="Iran", quote="Radio Farda is an Iranian service funded by")
+        self.assertIsNotNone(extract.check(self.kb, article(text), raw))
+        self.assertIsNone(extract.check(self.kb, article(text), dict(raw, object_type="company")))
+        self.assertIsNone(extract.check(self.kb, article(text), dict(raw, object="Iran Air", object_type="state")))
+
+
+class BrokenQuoteTests(Case):
+    def test_a_quote_with_unescaped_double_quotes_is_recovered_and_still_checked_against_the_text(self):
+        text = 'Iran International, nicknamed "the channel", is funded by Saudi Arabia, according to a leaked memo.'
+        reply = ('[{"i":0,"subject":"Iran International","subject_type":"outlet","predicate":"funded_by",'
+                 '"object":"Saudi Arabia","object_type":"state","status":"alleged","quote":"Iran International, '
+                 'nicknamed "the channel", is funded by Saudi Arabia"},'
+                 '{"i":0,"subject":"Iran International","subject_type":"outlet","predicate":"funded_by",'
+                 '"object":"Qatar","object_type":"state","status":"alleged","quote":"is funded by "Qatar" too, they say"}]')
+        found = extract.propose(self.llm(reply), [article(text)], self.kb, self.cfg, "d")
+        self.assertEqual([(p["object"], p["quote"]) for p in found],
+                         [("Saudi Arabia", 'Iran International, nicknamed "the channel", is funded by Saudi Arabia')])
+
+    def test_a_truncated_reply_keeps_the_objects_that_were_complete(self):
+        reply = json.dumps([good()])[:-1] + ', {"i":0,"subject":"Iran Intern'
+        rows = extract.salvage_rows(reply)
+        self.assertEqual([r["object"] for r in rows], ["Saudi Arabia"])
+
+
+class StatsTests(Case):
+    def test_it_counts_what_the_model_proposed_and_what_passed_the_checks(self):
+        replies = [good(), good(quote="Iran International is owned by Saudi Arabia, said the memo."),
+                   good(predicate="employs")]
+        stats, failed = {}, []
+        found = extract.propose(self.llm(replies), [article()], self.kb, self.cfg, "d", failed, stats)
+        self.assertEqual((len(found), stats, failed), (1, {"proposed": 3, "passed": 1}, []))
+
+    def test_a_reply_with_braces_but_no_claim_is_nothing_found_and_a_second_try_is_made_for_a_broken_one(self):
+        self.assertEqual(extract.salvage_rows("The {Houthis} are not an outlet."), [{}])
+        replies = iter(['[{"i": 0, "subject": "Iran Intern', json.dumps([good()])])
+        llm = helpers.ScriptedLLM(handler=lambda prompt, tier: next(replies))
+        self.assertEqual(len(extract.propose(llm, [article()], self.kb, self.cfg, "d")), 1)
+        self.assertEqual(len(llm.calls), 2)
+        self.assertIn("not valid JSON", llm.calls[1]["prompt"])
 
 
 class RepeatTests(Case):

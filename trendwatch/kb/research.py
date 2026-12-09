@@ -106,7 +106,7 @@ def candidates(kb, cfg, root, limit=10, today=None):
     """Outlets worth looking up: the ones you named in config.yaml first, then the most covered in your saved reports,
     skipping those that already have a tie in the knowledge base or were looked up recently."""
     today = today or date.today()
-    names = [str(x.get("name")) for key in ("news_feeds", "news_sites") for x in (cfg.get(key) or [])
+    names = [str(x.get("name")) for key in ("news_sites", "news_feeds") for x in (cfg.get(key) or [])
              if isinstance(x, dict) and x.get("name")]
     counts = {}
     for path in sorted(os.listdir(os.path.join(root, "reports"))) if os.path.isdir(os.path.join(root, "reports")) else []:
@@ -141,10 +141,10 @@ def candidates(kb, cfg, root, limit=10, today=None):
     return out
 
 
-def run(llm, kb, cfg, root, names, day):
+def run(llm, kb, cfg, root, names, day, stats=None):
     """Look each outlet up, propose ties from what the page says, remember the lookups that worked. Returns
     (proposals added, [(name, wikipedia title, 'no page' or 'failed')])."""
-    items, report, looked = [], [], []
+    items, report, looked, names_by_url = [], [], [], {}
     for name in names:
         try:
             page = intro(name)
@@ -156,14 +156,20 @@ def run(llm, kb, cfg, root, names, day):
         report.append((name, page[0] if page else None, "" if page else "no page"))
         if page:
             title, url, text = page
-            items.append(Item(id=url, kind="article", platform="news", outlet="Wikipedia", text=text, url=url))
-    added = 0
+            it = Item(id=url, kind="article", platform="news", outlet="Wikipedia", text=text, url=url)
+            it.about = name                                   # the page is about this outlet
+            items.append(it)
+            names_by_url[url] = name
+    added, failed = 0, []
     if items:
         scoped = dict(cfg, extraction=dict(cfg.get("extraction", {}), max_items=len(items), batch_size=3))
-        added = extract.run(llm, items, kb, root, scoped, day)
+        added = extract.run(llm, items, kb, root, scoped, day, failed, stats)
+    unread = {names_by_url[u] for u in failed if u in names_by_url}      # the AI's reply could not be read: retry later
+    report = [(n, t, "failed" if n in unread else why) for n, t, why in report]
     done = _load(root)
     for name in looked:
-        done[name] = day
+        if name not in unread:
+            done[name] = day
     _save(root, done)
     log.info("looked up %d outlet(s), %d proposal(s) added", len(items), added)
     return added, report
