@@ -137,7 +137,7 @@ class EndToEndTests(unittest.TestCase):
         # outlet classification is cached and editable; a second run must not ask again
         self.assertEqual(self.store.read("outlet_groups.json")["Outlet0"], "Israeli media")
         self.assertEqual(self.store.read("outlet_leanings.json")["Outlet0"],
-                         {"leaning": "right", "source": "AI estimate"})
+                         {"leaning": "right", "source": "AI estimate", "v": 2})
         run(llm, self.cfg, self.store)
         self.assertEqual(llm.calls.count("classify_outlets"), 1)
         self.assertEqual(llm.calls.count("classify_leanings"), 1)

@@ -40,8 +40,36 @@ class AssignLeaningsTests(unittest.TestCase):
         assign_leanings(llm, items, self.store, cfg())
         self.assertEqual([(i.leaning, i.leaning_source) for i in items],
                          [("right", "AI estimate"), ("center-left", "AI estimate")])
-        self.assertEqual(self.store.read(FILE)["Foo"], {"leaning": "right", "source": "AI estimate"})
+        self.assertEqual(self.store.read(FILE)["Foo"], {"leaning": "right", "source": "AI estimate", "v": 2})
         self.assertEqual(llm.calls[0]["tier"], "fast")
+
+    def test_old_ai_unknowns_are_asked_again_once_but_your_own_entries_and_real_answers_are_not(self):
+        self.store.write(FILE, {"Old": {"leaning": "unknown", "source": "AI estimate"},
+                                "Kept": {"leaning": "center", "source": "AI estimate"},
+                                "Mine": {"leaning": "unknown", "source": "user"},
+                                "Plain": "right"})
+        llm = ScriptedLLM([self.reply(Old="right")])
+        items = [item(1, outlet="Old"), item(2, outlet="Kept")]
+        assign_leanings(llm, items, self.store, cfg())
+        self.assertEqual(llm.calls[0]["prompt"].count("- "), 1)             # only "Old" was asked
+        self.assertIn("- Old", llm.calls[0]["prompt"])
+        self.assertEqual(items[0].leaning, "right")
+        cache = self.store.read(FILE)
+        self.assertEqual(cache["Old"], {"leaning": "right", "source": "AI estimate", "v": 2})
+        self.assertEqual(cache["Mine"], {"leaning": "unknown", "source": "user"})
+        assign_leanings(llm, items, self.store, cfg())                      # now up to date: nothing more is asked
+        self.assertEqual(len(llm.calls), 1)
+
+    def test_an_unknown_from_the_current_prompt_is_not_asked_again_and_only_a_batch_per_run_is_redone(self):
+        from trendwatch import leanings
+        old = {f"O{i:03d}": {"leaning": "unknown", "source": "AI estimate"} for i in range(250)}
+        old["Fresh"] = {"leaning": "unknown", "source": "AI estimate", "v": leanings.PROMPT_VERSION}
+        self.store.write(FILE, old)
+        llm = ScriptedLLM(handler=lambda p, t: [])
+        assign_leanings(llm, [item(1, outlet="Fresh")], self.store, cfg())
+        asked = "".join(c["prompt"] for c in llm.calls)
+        self.assertEqual(asked.count("- O"), leanings.REASK_PER_RUN)
+        self.assertNotIn("- Fresh", asked)
 
     def test_cached_outlets_are_not_asked_again_and_lookup_ignores_case(self):
         llm = ScriptedLLM([self.reply(Foo="right")])

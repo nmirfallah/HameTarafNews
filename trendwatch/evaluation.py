@@ -11,6 +11,7 @@ Tasks (each mirrors one step of the pipeline, with the same wording and the same
 A run is never part of the daily job: it only runs when you start it, and it spends real money.
 """
 import csv
+import glob
 import json
 import os
 import random
@@ -43,7 +44,7 @@ def _clean_group(value):
 # candidate names, and how a label looks to a human. Add a variant here to compare it with the others.
 TASKS = {
     "leanings": {
-        "prompts": {"v1": prompts.classify_leanings},
+        "prompts": {"v1": prompts.classify_leanings_v1, "v2": prompts.classify_leanings},
         "field": "leaning",
         "clean": _clean_leaning,
         "source": "outlet_leanings.json",
@@ -69,18 +70,44 @@ def runs_path(root="."):
 
 # ---- the labelled cases -----------------------------------------------------------------------------------------
 
-def make_candidates(task, data_dir="data", n=100, seed=1, root="."):
-    """Write eval/labels/<task>.csv with a random sample of outlets the pipeline has met and an empty `expected`
-    column for you to fill in. Existing labels are kept; only the missing rows are added. The model's own answers
-    are deliberately NOT filled in: labelling on top of them would make the score measure your agreement with the
-    model instead of its correctness."""
+def known_outlets(data_dir="data", cfg=None):
+    """Outlets you are likely to recognise, most important first: the ones you named in config.yaml, then the ones that
+    appeared in your saved reports, the most often covered first."""
+    names = [str(x.get("name")) for key in ("news_feeds", "news_sites") for x in ((cfg or {}).get(key) or [])
+             if isinstance(x, dict) and x.get("name")]
+    counts = {}
+    for path in sorted(glob.glob(os.path.join(data_dir, "reports", "????-??-??.json"))):
+        try:
+            with open(path, encoding="utf-8") as f:
+                topics = json.load(f)
+        except (OSError, ValueError):
+            continue
+        for t in topics if isinstance(topics, list) else []:
+            for o in ((t.get("rows") or {}).get("outlets") or []):
+                if o.get("name"):
+                    counts[o["name"]] = counts.get(o["name"], 0) + int(o.get("n") or 0)
+    ordered = names + [n for n, _ in sorted(counts.items(), key=lambda kv: (-kv[1], kv[0]))]
+    return list(dict.fromkeys(ordered))
+
+
+def make_candidates(task, data_dir="data", n=100, seed=1, root=".", cfg=None, pool="known"):
+    """Write eval/labels/<task>.csv with outlets to label and an empty `expected` column for you to fill in.
+    pool="known" (default) uses the outlets from config.yaml and your reports, most important first, so they are ones
+    you can recognise; pool="cache" takes a random sample of every outlet the pipeline has ever met (mostly obscure).
+    Existing labels are kept; only missing rows are added. The model's own answers are deliberately NOT filled in:
+    labelling on top of them would make the score measure your agreement with the model instead of its correctness."""
     spec = TASKS[task]
-    with open(os.path.join(data_dir, spec["source"]), encoding="utf-8") as f:
-        pool = sorted(json.load(f))
+    if pool == "cache":
+        with open(os.path.join(data_dir, spec["source"]), encoding="utf-8") as f:
+            names = sorted(json.load(f))
+        random.Random(seed).shuffle(names)
+    else:
+        with open(os.path.join(data_dir, spec["source"]), encoding="utf-8") as f:
+            cached = set(json.load(f))
+        names = [o for o in known_outlets(data_dir, cfg) if o in cached] or known_outlets(data_dir, cfg)
     path = label_path(task, root)
     have = {r["outlet"]: r for r in load_labels(task, root, labelled_only=False)}
-    free = [o for o in pool if o not in have]
-    random.Random(seed).shuffle(free)
+    free = [o for o in names if o not in have]
     rows = list(have.values()) + [{"outlet": o, "expected": ""} for o in free[:max(0, n - len(have))]]
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w", encoding="utf-8", newline="") as f:
@@ -197,6 +224,11 @@ def pct(x):
     return f"{x * 100:.0f}%"
 
 
+def _tiny(x):
+    """Dollars with enough digits for amounts well below a cent."""
+    return money(x) if x >= 0.01 else f"${x:.4f}"
+
+
 def describe(record, mistakes=10):
     lines = [f"{record['task']} / prompt {record['prompt']} / {record['model']}: "
              f"{record['correct']}/{record['n']} right = {pct(record['accuracy'])}, "
@@ -207,7 +239,7 @@ def describe(record, mistakes=10):
                      f"on the right side (left / centre / right): {pct(record['same_side'])}")
     lines.append(f"  right when it answered: {pct(record['accuracy_when_answered'])}; cost {money(record['cost'])} "
                  f"in {record['calls']} calls" +
-                 (f", {money(record['cost_per_point'])} per accuracy point" if record.get("cost_per_point") else ""))
+                 (f", {_tiny(record['cost_per_point'])} per accuracy point" if record.get("cost_per_point") else ""))
     for m in record["mistakes"][:mistakes]:
         lines.append(f"  - {m['outlet']}: you said {m['expected']}, model said {m['got']}")
     if len(record["mistakes"]) > mistakes:
@@ -221,5 +253,5 @@ def history_table(runs):
     for r in runs:
         rows.append(f"{r['time'][:16].replace('T', ' '):<17}{r['task']:<10}{r['prompt']:<8}{str(r['model'])[:19]:<20}"
                     f"{r['n']:>4}{pct(r['accuracy']):>6}{r['wrong']:>7}{money(r['cost']):>9}"
-                    f"{money(r.get('cost_per_point')):>9}  {r.get('note', '')}")
+                    f"{_tiny(r['cost_per_point']) if r.get('cost_per_point') else 'n/a':>9}  {r.get('note', '')}")
     return "\n".join(rows)

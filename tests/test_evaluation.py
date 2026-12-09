@@ -26,17 +26,33 @@ class CandidateTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as root, tempfile.TemporaryDirectory() as data:
             with open(os.path.join(data, "outlet_leanings.json"), "w", encoding="utf-8") as f:
                 json.dump({f"Outlet {i}": {"leaning": "center"} for i in range(30)}, f)
-            path, n = ev.make_candidates("leanings", data, 10, root=root)
+            path, n = ev.make_candidates("leanings", data, 10, root=root, pool="cache")
             self.assertEqual(n, 10)
             rows = ev.load_labels("leanings", root, labelled_only=False)
             self.assertEqual({r["expected"] for r in rows}, {""})            # the model's answer is not pre-filled
             self.assertEqual(ev.load_labels("leanings", root), [])           # nothing labelled yet
             first = rows[0]["outlet"]
             write_labels(root, "leanings", [(first, "left")] + [(r["outlet"], "") for r in rows[1:]])
-            ev.make_candidates("leanings", data, 15, root=root)
+            ev.make_candidates("leanings", data, 15, root=root, pool="cache")
             again = ev.load_labels("leanings", root, labelled_only=False)
             self.assertEqual(len(again), 15)
             self.assertEqual(ev.load_labels("leanings", root), [{"outlet": first, "expected": "left"}])
+
+
+class KnownOutletTests(unittest.TestCase):
+    def test_your_named_outlets_come_first_then_the_most_covered_ones_in_your_reports(self):
+        with tempfile.TemporaryDirectory() as root, tempfile.TemporaryDirectory() as data:
+            os.makedirs(os.path.join(data, "reports"))
+            topic = lambda *rows: {"rows": {"outlets": [{"name": n, "n": k} for n, k in rows]}}
+            with open(os.path.join(data, "reports", "2026-12-01.json"), "w", encoding="utf-8") as f:
+                json.dump([topic(("BBC", 5), ("Rare", 1)), topic(("CNN", 9), ("BBC", 2))], f)
+            with open(os.path.join(data, "outlet_leanings.json"), "w", encoding="utf-8") as f:
+                json.dump({n: {} for n in ("BBC", "CNN", "Rare", "Mine", "Obscure Blog")}, f)
+            config = {"news_sites": [{"name": "Mine", "site": "mine.example"}], "news_feeds": []}
+            self.assertEqual(ev.known_outlets(data, config), ["Mine", "CNN", "BBC", "Rare"])
+            ev.make_candidates("leanings", data, 3, root=root, cfg=config)
+            self.assertEqual([r["outlet"] for r in ev.load_labels("leanings", root, labelled_only=False)],
+                             ["Mine", "CNN", "BBC"])                      # never the obscure one nobody covers
 
 
 class ScoreTests(unittest.TestCase):
@@ -111,6 +127,20 @@ class RunTests(unittest.TestCase):
             write_labels(root, "leanings", [("A", "left")])
             with self.assertRaisesRegex(ValueError, "Unknown prompt"):
                 ev.run_eval(ScriptedLLM(), cfg(), "leanings", prompt="v9", root=root)
+
+
+class PromptVariantTests(unittest.TestCase):
+    def test_v2_rates_state_aligned_outlets_instead_of_declining_and_uses_the_same_answer_format(self):
+        with tempfile.TemporaryDirectory() as root:
+            write_labels(root, "leanings", [("Tasnim", "right")])
+            llm = ScriptedLLM(handler=reply_with({"Tasnim": "right"}))
+            record = ev.run_eval(llm, cfg(), "leanings", prompt="v2", root=root)
+            self.assertEqual(record["prompt"], "v2")
+            self.assertEqual(record["correct"], 1)
+            text = llm.calls[0]["prompt"]
+            self.assertIn("state-owned", text)
+            self.assertNotIn("does not meaningfully apply", text)
+            self.assertTrue(text.startswith("TASK:classify_leanings"))        # parsed by the same code
 
 
 class HistoryTests(unittest.TestCase):

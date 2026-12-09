@@ -32,6 +32,8 @@ def main(argv=None):
     mk = sub.add_parser("make", help="create (or extend) the file of cases to label")
     mk.add_argument("--task", required=True, choices=sorted(evaluation.TASKS))
     mk.add_argument("--n", type=int, default=100, help="how many cases in total (default 100)")
+    mk.add_argument("--pool", choices=("known", "cache"), default="known",
+                    help="known: outlets from config.yaml and your reports (default); cache: random, mostly obscure")
     rn = sub.add_parser("run", help="score a model on your labelled cases")
     rn.add_argument("--task", required=True, choices=sorted(evaluation.TASKS))
     rn.add_argument("--model", help="fast, smart, or a model id (default: fast)")
@@ -45,7 +47,8 @@ def main(argv=None):
 
     try:
         if args.cmd == "make":
-            path, n = evaluation.make_candidates(args.task, args.data_dir, args.n)
+            path, n = evaluation.make_candidates(args.task, args.data_dir, args.n, pool=args.pool,
+                                                 cfg=load_config(args.config))
             print(f"{n} cases in {path}. Fill in the `expected` column "
                   f"({evaluation.TASKS[args.task]['help']}); leave rows you are unsure of empty: they are skipped.")
         elif args.cmd == "history":

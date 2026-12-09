@@ -126,7 +126,8 @@ def group_narratives(topic, groups_block):
     )
 
 
-def classify_leanings(names):
+def classify_leanings_v1(names):
+    """The first wording (kept as the baseline in eval.py): it told the model to answer 'unknown' for state-aligned outlets."""
     lst = "\n".join(f"- {n}" for n in names)
     return (
         "TASK:classify_leanings\n"
@@ -136,6 +137,23 @@ def classify_leanings(names):
         "not on any single story. Use 'unknown' if you are not sure, if the outlet is too obscure, or if "
         "a left/right scale does not meaningfully apply (for example outlets whose line follows a "
         "government rather than a domestic political camp). Do not guess.\n"
+        "Return a JSON list of objects with keys: outlet (exactly as given), leaning.\n\n"
+        f"{lst}"
+    )
+
+
+def classify_leanings(names):
+    """Current wording (v2 in eval.py): state-owned and state-aligned outlets are rated by how they report too."""
+    lst = "\n".join(f"- {n}" for n in names)
+    return (
+        "TASK:classify_leanings\n"
+        "For each news outlet below, give the position of its usual editorial line on a left-to-right "
+        "political spectrum, using exactly one of: left, center-left, center, center-right, right, unknown. "
+        "Judge how the outlet usually reports and what it advocates (its stance on domestic and foreign "
+        "policy, social issues and the economy), as described by media-bias raters and independent analysts, "
+        "not any single story. This applies to every outlet, including state-owned, state-funded and "
+        "government-aligned ones: rate them by the line they actually take in their coverage, not by who owns "
+        "them. Use 'unknown' only if you do not know the outlet well enough to place it. Do not guess.\n"
         "Return a JSON list of objects with keys: outlet (exactly as given), leaning.\n\n"
         f"{lst}"
     )

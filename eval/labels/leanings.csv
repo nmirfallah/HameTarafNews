@@ -1,101 +1,81 @@
 outlet,expected
-Town & Country Magazine,
-ReliefWeb,
-آخر خبر,
-ITVX,
-Creative Bloq,
-ScreenRant,
-Global Banking & Finance Review,
-Independent Institute,
-Philenews,
-Rockstar Games,
-WHQR,
-المدينة نيوز,
-Diplomacy and Law,
-The Equation - Union of Concerned Scientists,
-Watermark Out News,
-Norwalk Hour,
-CBC,
-מקור ראשון,
-BKReader,
-Men's Journal,
-KMOV,
-כלכליסט,
-China Daily Global Edition,
-The Defence Blog,
-Today's Medical Developments,
-Notebookcheck,
-White River Now,
-Middle East Monitor,
-San Francisco Public Press,
-International Business Times,
-Yahoo Lifestyle Canada,
-Internazionale,
-Le Monde.fr,
-Legis1,
-NBC Sports,
-شبكة رؤية الإخبارية,
-annahar.com,
-People Matters - HR News,
-KSNB,
-Crux Investor,
-NBC Boston,
-MercoPress,
-ethereum.org,
-The Salt Lake Tribune,
-firstandgoal.ru,
-Washington Times,
-Business Traveller,
-The Statesman,
-shape.nato.int,
-جريدة المال,
-Castanet,
-KNKX,
-Page Six,
-Electric Choice,
-Curaçao Chronicle,
-SpaceNews,
-The Daily Beast,
-Carolina Journal,
-WLBT,
-The Canberra Times,
-BankInfoSecurity,
-Stuff,
-U.S. Central Command (.mil),
-Storyboard18,
-Military Times,
-EL PAÍS English,
-WORLD News Group,
-Pounding The Rock,
-kaohoon international,
-www.tcnjsignalnews.com,
-WUSA9,
-ספורט 1,
-Civic Media,
-WYFF,
-LSE Blogs,
-WPLG Local 10,
-MMA Fighting,
-gCaptain,
-News-Press NOW,
-FOX4KC.com,
-explainx.ai,
-Coinpedia,
-Al Jazeera,
-RTE.ie,
-GOV.UK,
-Vanity Fair,
-80 Level,
-ahdath24.com,
-Quincy Institute for Responsible Statecraft,
-Cyber Press,
-Spaceflight Now,
-Breakingviews,
-Unite.AI,
-CleanTechnica,
-CarExpert,
-PlayStation.Blog,
-The Western Producer,
-גלובס,
-WMTW,
-FedScoop,
+NPR,center-left
+The New York Times,center-left
+The Washington Post,center-left
+CNN,center-left
+Fox News,right
+New York Post,center-right
+Mother Jones,left
+Axios,center
+Politico,center
+IranWire,center
+Al-Monitor,center
+The Times of Israel,center
+Haaretz,center-left
+Al Jazeera,center-left
+BBC News,center
+The Guardian,center-left
+The Grayzone,left
+Tasnim News Agency,right
+Fars News Agency,right
+Press TV,center-right
+Iran International,right
+Reuters,center
+The Logic,center
+The Jerusalem Post,center-right
+Israel Hayom,right
+TASS,unknown
+The Moscow Times,center
+Arab News,unknown
+Al Arabiya English,unknown
+BBC,center
+CBS News,center-left
+AP News,center
+WSJ,center-right
+PBS,center
+The Independent,center-left
+Anadolu Ajansı,
+Financial Times,center
+NBC News,center-left
+Bloomberg.com,center-left
+Yahoo,
+Crude Oil Prices Today | OilPrice.com,unknown
+"ABC News - Breaking News, Latest News and Videos",center-left
+DW.com,center
+The Hill,center
+NDTV,center-right
+CNBC,center
+TechCrunch,unknown
+Euronews.com,center
+The Telegraph,center-right
+Sky News,center
+USA Today,center
+Gulf News,unknown
+Barron's,center-right
+MS NOW,left
+The Times of India,center-right
+ICE | U.S. Immigration and Customs Enforcement (.gov),right
+South China Morning Post,unknown
+The Times,center-right
+Time Magazine,center-left
+Le Monde.fr,center-left
+ASHARQ AL-AWSAT English,unknown
+BigGo Finance,unknown
+Forbes,center
+NewsNation,center
+The Conversation,center-left
+ABC7 New York,center-left
+Facebook,unknown
+The Economist,center
+Ynetnews,center
+تسنیم,right
+Brookings,center-left
+CBC,center-left
+Fortune,center-right
+France 24,center
+Global News,center
+The National,unknown
+Council on Foreign Relations,center
+Houston Chronicle,center-left
+Los Angeles Times,center-left
+The Hindu,center
