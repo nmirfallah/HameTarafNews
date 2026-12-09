@@ -330,6 +330,20 @@ publish mainly in other languages and will only show up when they publish Englis
 as closed or unreachable: Argentina's Telam (reported closed in 2024) and KCNA (no searchable domain).
 Run `python check_sources.py` to see which agencies actually return results.
 
+## Cheaper AI calls (batch and caching)
+
+Set in `config.yaml` under `llm.options`:
+
+- `batch: true` sends the two labelling passes of each topic through Anthropic's Message Batches API, which costs half.
+  The answers take minutes instead of seconds. A request the batch cannot answer (or a batch that is late, after
+  `batch_timeout_minutes`, default 20) is asked the normal way, so a batch problem costs time, not results. Batch usage
+  appears in the "AI usage of this run" footer as `<model> (batch)` at half the configured price.
+- `cache: true` marks the system prompt for prompt caching. The models only cache prefixes of 512 tokens or more, and our
+  prompts are short and different on every call, so it is off: it would save nothing today.
+
+To see what it saves, compare the cost in the footer of a run before and after (a run on 2026-12-07 cost $0.80 with
+no batching: $0.28 on Haiku, $0.53 on Sonnet).
+
 ## Other languages
 
 HameTarafNews reads sources in any language the AI model understands.

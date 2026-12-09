@@ -22,6 +22,20 @@ class LLM(ABC):
     def complete(self, system, prompt, tier="fast", max_tokens=2000):
         """Return the model's reply as plain text."""
 
+    batching = False   # True when complete_many() really goes through a cheaper asynchronous batch endpoint
+
+    def complete_many(self, requests):
+        """Answer several independent requests, each a (system, prompt, tier, max_tokens) tuple. Returns one entry
+        per request, in order: the reply text, or None when that request failed (the caller then asks again with
+        complete()). Providers with a batch endpoint override this; the default simply asks one by one."""
+        out = []
+        for system, prompt, tier, max_tokens in requests:
+            try:
+                out.append(self.complete(system, prompt, tier, max_tokens))
+            except Exception:
+                out.append(None)
+        return out
+
     def complete_json(self, system, prompt, tier="fast", max_tokens=2000, salvage=None):
         """Ask for JSON. On an unreadable reply, `salvage(text)` may recover usable data (return a falsy value
         if it cannot); otherwise the request is retried once with a stricter prompt."""
@@ -42,6 +56,17 @@ class LLM(ABC):
             if recovered:
                 return recovered
             raise
+
+
+def parse_json_reply(text, salvage=None):
+    """JSON from one reply, or what `salvage` recovers from it; raises ValueError when neither works."""
+    try:
+        return extract_json(text)
+    except ValueError:
+        recovered = salvage(text) if salvage else None
+        if recovered:
+            return recovered
+        raise
 
 
 def _drop_trailing_commas(text):

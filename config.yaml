@@ -5,7 +5,14 @@ llm:
   models:
     fast: claude-haiku-5-5       # high-volume labelling (cheap)
     smart: claude-sonnet-5-5     # clustering, framings, report writing
-  options: {}
+  options:
+    # batch: the two labelling passes of each topic go through the Message Batches API at half price; the answers
+    # take minutes instead of seconds. If a batch fails or is late, they are asked normally. (Other steps still run
+    # one by one: the Sonnet steps, which are most of the bill, are not batched yet.)
+    batch: true
+    # cache: marks the system prompt for prompt caching, but our prompts are short and differ on every call, so
+    # nothing reaches the 512-token minimum and it saves nothing today. Leave false unless prompts grow.
+    cache: false
   # Dollars per million tokens, copied by hand from the provider's price page (checked 2026-11-03: check again
   # before relying on them). Used only to show the cost of each run; a model with no entry shows no dollar figure.
   # cache_read / cache_write are optional (default: 10% / 125% of the input price).

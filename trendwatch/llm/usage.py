@@ -5,6 +5,9 @@ config.yaml (llm.prices, dollars per million tokens), so check them against your
 no price listed gets no dollar figure, never a guess.
 """
 
+BATCH_SUFFIX = " (batch)"       # usage of the Batch API is kept under its own model key: it is billed at half price
+BATCH_DISCOUNT = 0.5
+
 FIELDS = ("calls", "input", "output", "cache_read", "cache_write")
 
 
@@ -27,12 +30,22 @@ class UsageMeter:
         rows, total = [], dict.fromkeys(FIELDS, 0)
         total["cost"] = 0.0
         for model, row in sorted(self.by_model.items()):
-            cost = cost_of(row, prices.get(model))
+            cost = cost_of(row, price_for(model, prices))
             rows.append({"model": model, **row, "cost": cost})
             for k in FIELDS:
                 total[k] += row[k]
             total["cost"] = None if (cost is None or total["cost"] is None) else total["cost"] + cost
         return {"models": rows, "total": total}
+
+
+def price_for(model, prices):
+    """The configured price of `model`; a '<model> (batch)' row costs half of the '<model>' price."""
+    if model in prices:
+        return prices[model]
+    if model.endswith(BATCH_SUFFIX) and prices.get(model[:-len(BATCH_SUFFIX)]):
+        base = prices[model[:-len(BATCH_SUFFIX)]]
+        return {k: float(v) * BATCH_DISCOUNT for k, v in base.items()}
+    return None
 
 
 def cost_of(row, price):

@@ -5,6 +5,7 @@ import re
 from datetime import date
 
 from . import prompts
+from .llm.base import parse_json_reply
 from .util import clip, log
 
 
@@ -67,20 +68,39 @@ def salvage_label_rows(text):
     return rows
 
 
-def _label_pass(llm, topic_name, framings, items, a, seed, reverse):
+def _label_chunks(items, a, seed):
+    """The batches of items one labelling pass sends, in the order it sends them."""
     order = list(range(len(items)))
     if seed is not None:
         random.Random(seed).shuffle(order)
+    bs = a["batch_size"]
+    return [[items[i] for i in order[start:start + bs]] for start in range(0, len(order), bs)]
+
+
+def _label_request(topic_name, framings, chunk, a, reverse):
+    shown = list(reversed(framings)) if reverse else framings
+    return (prompts.SYSTEM, prompts.label(topic_name, shown, _block(chunk, a["max_item_chars"])), "fast", 1500)
+
+
+def _label_pass(llm, topic_name, framings, items, a, seed, reverse, replies=None):
+    """One labelling pass. `replies` may hold the already-fetched reply text of each chunk (from a batch); a chunk
+    whose reply is missing or unreadable is simply asked again the normal way."""
     shown = list(reversed(framings)) if reverse else framings
     allowed = {f["id"] for f in framings} | {"none", "unclear"}
     out = {}
-    bs = a["batch_size"]
 
-    def run_batch(batch):
+    def run_batch(batch, text=None):
         try:
-            data = llm.complete_json(prompts.SYSTEM,
-                                     prompts.label(topic_name, shown, _block(batch, a["max_item_chars"])),
-                                     tier="fast", max_tokens=1500, salvage=salvage_label_rows)
+            data = None
+            if text is not None:
+                try:
+                    data = parse_json_reply(text, salvage_label_rows)
+                except ValueError:
+                    data = None
+            if data is None:
+                data = llm.complete_json(prompts.SYSTEM,
+                                         prompts.label(topic_name, shown, _block(batch, a["max_item_chars"])),
+                                         tier="fast", max_tokens=1500, salvage=salvage_label_rows)
         except ValueError:          # unreadable even after the retry: split the batch to isolate the cause
             if len(batch) > 1:
                 mid = len(batch) // 2
@@ -108,8 +128,9 @@ def _label_pass(llm, topic_name, framings, items, a, seed, reverse):
             except (KeyError, ValueError, TypeError, AttributeError):
                 continue
 
-    for start in range(0, len(order), bs):
-        run_batch([items[i] for i in order[start:start + bs]])
+    chunks = _label_chunks(items, a, seed)
+    for n, chunk in enumerate(chunks):
+        run_batch(chunk, replies[n] if replies and n < len(replies) else None)
     for it in items:
         out.setdefault(it.id, {"label": "unclear", "confidence": 0.0, "evidence": ""})
     return out
@@ -132,8 +153,15 @@ def label_with_consensus(llm, topic_name, framings, items, cfg):
     if both passes agree; otherwise it is 'unclear'. Agreement is reported as Cohen's kappa."""
     a = cfg["analysis"]
     fr = framings["framings"]
-    p1 = _label_pass(llm, topic_name, fr, items, a, seed=None, reverse=False)
-    p2 = _label_pass(llm, topic_name, fr, items, a, seed=7, reverse=True)
+    r1 = r2 = None
+    if getattr(llm, "batching", False):      # both passes in one cheaper batch request (they are independent)
+        c1, c2 = _label_chunks(items, a, None), _label_chunks(items, a, 7)
+        reqs = ([_label_request(topic_name, fr, c, a, False) for c in c1]
+                + [_label_request(topic_name, fr, c, a, True) for c in c2])
+        got = llm.complete_many(reqs)
+        r1, r2 = got[:len(c1)], got[len(c1):]
+    p1 = _label_pass(llm, topic_name, fr, items, a, seed=None, reverse=False, replies=r1)
+    p2 = _label_pass(llm, topic_name, fr, items, a, seed=7, reverse=True, replies=r2)
     labels = {}
     for it in items:
         x, y = p1[it.id], p2[it.id]
