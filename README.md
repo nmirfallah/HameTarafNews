@@ -374,6 +374,25 @@ support. In the report each sentence is followed by its source link(s); a senten
 It costs one extra Haiku call per topic. Switch it off with `narratives: {check_citations: false}` in `config.yaml`.
 If the check itself fails, sentences show no marks and the line says how many "could not be checked".
 
+## Ask an AI about your data (MCP server)
+
+`kb_mcp.py` serves the knowledge base and the daily reports to an AI assistant over MCP (Model Context Protocol), so it
+can answer questions like "which outlets covering Iran are tied to its government, and how do they frame this story?"
+by calling tools over your data instead of guessing. It is read-only: nothing it does can change the knowledge base or a report.
+
+    pip install -r requirements-mcp.txt
+    claude mcp add hametarafnews -- python C:/path/to/HameTarafNews/kb_mcp.py      # Claude Code
+    python kb_mcp.py --list-tools                                                  # see what it offers
+
+For Claude Desktop, add `{"hametarafnews": {"command": "python", "args": ["C:/path/to/HameTarafNews/kb_mcp.py"]}}`
+under `mcpServers` in `claude_desktop_config.json`.
+
+Tools: `list_topics` and `get_topic` (a day's topics: framings, main story, how each source group differs, and the outlets
+covering it, each with the ties the knowledge base records for it); `search_entities`, `entity_profile`, `claims_about`,
+`connections`, `tied_to` (everything with a chain of ownership/funding/state links to a target), `disputed_claims`,
+`kb_stats`, and `sql` (a read-only SELECT). Every claim keeps its status (documented ... alleged, denied) and source link,
+so the assistant can say how firm a tie is. The daily job does not use or need the `mcp` package.
+
 ## Other languages
 
 HameTarafNews reads sources in any language the AI model understands.

@@ -1,0 +1,2 @@
+# Only needed for the MCP server (kb_mcp.py); the daily job does not use it.
+mcp>=2.0
