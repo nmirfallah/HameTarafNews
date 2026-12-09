@@ -56,6 +56,7 @@ extraction:
   enabled: true
   max_items: 40                  # articles read per topic
   max_pending: 100               # stop proposing while this many wait for review
+  # predicates: [owned_by, funded_by, publicly_funded_by, state_linked, affiliated_with, part_of]   # the default: ties behind an outlet
 
 # Your own left/right ratings win over the AI's estimate. Scale: left, center-left, center,
 # center-right, right. Outlets you leave out get a labelled AI estimate (or none if unsure).

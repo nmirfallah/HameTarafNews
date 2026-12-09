@@ -531,6 +531,11 @@ such as "X is owned by Y". Each proposal carries the exact words of the article 
 words really occur in the article and that both parties are named in them; anything else is dropped. A proposal is
 never `documented`: it is `reported`, `alleged` or `denied`, with the article's outlet as "asserted by".
 
+It looks only for ties behind a party (owned_by, funded_by, publicly_funded_by, state_linked, affiliated_with, part_of)
+where at least one side is an outlet, account, state, government body, movement, party or institution; "Nvidia employs its
+CEO" is ignored. Change the list with `extraction: predicates:`. The same relation stated by several outlets is one
+proposal that lists the others ("also stated by ...").
+
 Proposals wait in `data/kb/proposals.jsonl` and are listed, with their quotes, in `vault/generated/_proposed-claims.md`.
 **Nothing enters the knowledge base until you approve it:**
 

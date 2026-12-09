@@ -84,6 +84,58 @@ class ProposeTests(Case):
         self.assertEqual(extract.run(self.llm([good()]), [article()], self.kb, self.data, self.cfg, "d"), 0)
 
 
+class FocusTests(Case):
+    def test_by_default_only_ties_behind_an_outlet_are_proposed_not_employment_or_company_gossip(self):
+        text = ("Nvidia chief executive Jensen Huang spoke in Taipei. The Houthis are backed by Iran, "
+                "officials said on Monday. Tesla is affiliated with Elon Musk, the report said.")
+        replies = [
+            {"i": 0, "subject": "Nvidia", "subject_type": "company", "predicate": "employs", "object": "Jensen Huang",
+             "object_type": "person", "status": "reported", "quote": "Nvidia chief executive Jensen Huang spoke in Taipei"},
+            {"i": 0, "subject": "Tesla", "subject_type": "company", "predicate": "affiliated_with", "object": "Elon Musk",
+             "object_type": "person", "status": "reported", "quote": "Tesla is affiliated with Elon Musk, the report said"},
+            {"i": 0, "subject": "Houthis", "subject_type": "movement", "predicate": "state_linked", "object": "Iran",
+             "object_type": "state", "status": "reported", "quote": "The Houthis are backed by Iran, officials said on Monday"}]
+        llm = self.llm(replies)
+        found = extract.propose(llm, [article(text)], self.kb, self.cfg, "2026-12-07")
+        self.assertEqual([(p["subject"], p["predicate"]) for p in found], [("Houthis", "state_linked")])
+        allowed_line = llm.calls[0]["prompt"].split("Allowed predicates:")[1].splitlines()[0]
+        self.assertNotIn("employs", allowed_line)
+        self.assertIn("funded_by", llm.calls[0]["prompt"])
+
+    def test_the_predicates_can_be_widened_in_the_config(self):
+        text = "Nvidia chief executive Jensen Huang spoke in Taipei on Monday after the keynote."
+        raw = {"i": 0, "subject": "Nvidia", "subject_type": "institution", "predicate": "employs",
+               "object": "Jensen Huang", "object_type": "person", "status": "reported",
+               "quote": "Nvidia chief executive Jensen Huang spoke in Taipei on Monday"}
+        cfg = {"extraction": {"predicates": ["employs"]}}
+        self.assertEqual(len(extract.propose(self.llm([raw]), [article(text)], self.kb, cfg, "d")), 1)
+        self.assertEqual(extract.propose(self.llm([raw]), [article(text)], self.kb, self.cfg, "d"), [])
+
+
+class RepeatTests(Case):
+    def test_the_same_relation_from_several_outlets_is_one_proposal_listing_the_others(self):
+        llm = self.llm([good()])
+        self.cfg["extraction"]["batch_size"] = 1                  # one article per call, so each outlet is its own source
+        items = [article(outlet=o, url=f"https://example.com/{o}") for o in ("BBC", "CNN", "NPR")]
+        self.assertEqual(extract.run(llm, items, self.kb, self.data, self.cfg, "2026-12-07"), 1)
+        rows = extract.load(self.data)
+        self.assertEqual(len(rows), 1)
+        self.assertEqual((rows[0]["asserted_by"], rows[0]["also_by"]), ("BBC", ["CNN", "NPR"]))
+        # a later day adds one more outlet to the same waiting proposal instead of a new row
+        later = [article(outlet="AFP", url="https://example.com/afp")]
+        self.assertEqual(extract.run(self.llm([good()]), later, self.kb, self.data, self.cfg, "2026-12-08"), 0)
+        rows = extract.load(self.data)
+        self.assertEqual((len(rows), rows[0]["also_by"]), (1, ["CNN", "NPR", "AFP"]))
+        self.assertIn("also stated by CNN, NPR, AFP", extract.render_note(self.kb, rows))
+
+    def test_a_different_status_is_a_different_proposal(self):
+        items = [article(outlet="BBC", url="https://example.com/1"), article(outlet="CNN", url="https://example.com/2")]
+        replies = iter([[good(status="alleged")], [good(status="reported")]])
+        llm = helpers.ScriptedLLM(handler=lambda prompt, tier: next(replies))
+        cfg = {"extraction": {"enabled": True, "batch_size": 1}}
+        self.assertEqual(extract.run(llm, items, self.kb, self.data, cfg, "2026-12-07"), 2)
+
+
 class ApprovalTests(Case):
     def setUp(self):
         super().setUp()
