@@ -4,7 +4,7 @@ import os
 import sys
 
 from ..config import build_config, load_config
-from . import extract, obsidian
+from . import extract, obsidian, research
 from .index import KBIndex
 from .schema import DEFAULT_INCLUDE, ENTITY_TYPES, PREDICATES, STATUSES, KBError
 from .seed import seed_all
@@ -235,6 +235,32 @@ def cmd_reject(kb, ix, args):
     return f"Rejected {len(args.ids)} proposal(s); they will not be proposed again."
 
 
+def cmd_research(kb, ix, args):
+    path = args.config or os.path.join(os.path.dirname(os.path.abspath(args.data_dir)), "config.yaml")
+    cfg = load_config(path) if os.path.exists(path) else build_config({})
+    names = args.outlet or research.candidates(kb, cfg, args.data_dir, args.limit)
+    if not names:
+        return "Nothing to look up: every outlet you cover already has a tie recorded or was looked up recently."
+    if args.dry_run:
+        lines = [f"Would look up {len(names)} outlet(s) on Wikipedia (no AI call, nothing saved):"]
+        for name in names:
+            try:
+                page = research.intro(name)
+                lines.append(f"- {name}: " + (f"{page[0]}: {page[2][:160]}..." if page else "no matching page"))
+            except research.LookupFailed as e:
+                lines.append(f"- {name}: could not ask Wikipedia ({e})")
+        return chr(10).join(lines)
+    from ..llm import get_llm
+    from datetime import date
+    added, report = research.run(get_llm(cfg["llm"]), kb, cfg, args.data_dir, names, date.today().isoformat())
+    lines = [f"Looked up {len(names)} outlet(s); {added} new proposal(s) waiting."]
+    lines += [f"- {n}: " + (f"read the Wikipedia page {t!r}" if t else
+                             "Wikipedia could not be asked, will be retried next time" if why == "failed" else
+                             "no matching Wikipedia page") for n, t, why in report]
+    lines.append("Review them with: python kb.py proposals")
+    return chr(10).join(lines)
+
+
 def build_parser():
     ap = argparse.ArgumentParser(prog="kb.py", description="HameTarafNews knowledge base: who is connected to whom, with sources.")
     ap.add_argument("--data-dir", default="data", help="the data folder (default: data)")
@@ -286,6 +312,10 @@ def build_parser():
     p.add_argument("--valid-to", dest="valid_to")
     p.add_argument("--note")
     add("proposals", cmd_proposals, "claims the AI proposed from the day's articles, waiting for your approval")
+    p = add("research", cmd_research, "look up who owns/funds outlets on Wikipedia and propose ties (costs a few cents)")
+    p.add_argument("--outlet", action="append", help="an outlet to look up (repeatable); default: the ones you cover")
+    p.add_argument("--limit", type=int, default=10, help="how many outlets when none are named (default 10)")
+    p.add_argument("--dry-run", action="store_true", help="only show what would be read; no AI call, nothing saved")
     p = add("approve", cmd_approve, "turn proposed claims into claims")
     p.add_argument("ids", nargs="*")
     p.add_argument("--all", action="store_true", help="approve every waiting proposal")

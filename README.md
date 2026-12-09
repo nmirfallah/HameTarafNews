@@ -536,6 +536,20 @@ where at least one side is an outlet, account, state, government body, movement,
 CEO" is ignored. Change the list with `extraction: predicates:`. The same relation stated by several outlets is one
 proposal that lists the others ("also stated by ...").
 
+News about a trending topic rarely says who owns or funds the outlet reporting it, so by hand you can also look the
+outlets up:
+
+```
+python kb.py research --dry-run            # show which outlets would be read and the first words of each Wikipedia intro
+python kb.py research                      # propose ties from those intros (costs a few cents); then: python kb.py proposals
+python kb.py research --outlet "Press TV"  # just this one
+```
+
+It reads the opening of the outlet's own Wikipedia article (for the outlets you named in `config.yaml`, then the most covered
+ones in your reports, skipping any that already have a tie), and the same agent proposes ties with an exact quote that code
+checks. The proposal names Wikipedia as the one asserting it, with the link: judge it, and follow it to its references,
+before you approve. Outlets are not looked up again for 90 days. This is not part of the daily job.
+
 Proposals wait in `data/kb/proposals.jsonl` and are listed, with their quotes, in `vault/generated/_proposed-claims.md`.
 **Nothing enters the knowledge base until you approve it:**
 
