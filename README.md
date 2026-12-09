@@ -344,6 +344,24 @@ Set in `config.yaml` under `llm.options`:
 To see what it saves, compare the cost in the footer of a run before and after (a run on 2026-12-07 cost $0.80 with
 no batching: $0.28 on Haiku, $0.53 on Sonnet).
 
+## Scoring the AI against your own labels (eval.py)
+
+The two labelling passes agree with each other (Cohen's kappa), but that does not show they are right. `eval.py` checks
+the AI against labels you write yourself, so a change of model or prompt can be judged by a number.
+
+1. `python eval.py make --task leanings` writes `eval/labels/leanings.csv`: a random sample of outlets the pipeline has met,
+   with an empty `expected` column. (`--task groups` does the same for the country group.) The model's own answer is
+   deliberately not filled in, so you are not anchored by it.
+2. Fill in `expected` for the ones you know (leave the rest empty; they are skipped). Leanings: left, center-left, center,
+   center-right, right, or unknown. Aim for 50-100.
+3. `python eval.py run --task leanings` asks the model exactly as the pipeline does, then prints accuracy, how many it got
+   wrong vs. answered "unknown", kappa with your labels, the cost, the cost per accuracy point, and its mistakes.
+   `--model smart` (or a model id) compares another model; `--note "text"` labels the run.
+4. `python eval.py history` lists every saved run (`eval/runs.jsonl`) side by side.
+
+A run costs a few cents and is never part of the daily job. To compare a new prompt wording, add it as `v2` next to `v1` in
+`TASKS` in `trendwatch/evaluation.py` and run with `--prompt v2`.
+
 ## Other languages
 
 HameTarafNews reads sources in any language the AI model understands.
