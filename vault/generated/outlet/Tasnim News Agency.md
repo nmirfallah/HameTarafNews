@@ -27,6 +27,10 @@ tags:
 - state_linked [[generated/state/Iran|Iran]] (said by HameTarafNews agency list) - Described as state-run, state-owned or state-affiliated in the agency list; the exact relation is not specified. Verify against a primary source.
 - state_linked [[generated/state/Iran|Iran]] (said by HameTarafNews agency list) - Described as state-run, state-owned or state-affiliated in the agency list; the exact relation is not specified. Verify against a primary source.
 
+### inferred
+
+- leaning **right** (said by HameTarafNews AI estimate)
+
 ## Observed
 
 5 labelled items on 2 topic(s) over 4 day(s). Framings seen: none (2), Live military operations and blockade (2), End of the Netanyahu era (1)

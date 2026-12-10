@@ -21,6 +21,10 @@ tags:
 
 - based_in [[generated/state/Saudi Arabia|Saudi Arabia]] (said by HameTarafNews config (obsidian outlets)) - Taken from the outlet list in config.yaml; verify against a primary source.
 
+### inferred
+
+- leaning **center-right** (said by HameTarafNews AI estimate)
+
 ## Observed
 
-7 labelled items on 5 topic(s) over 5 day(s). Framings seen: Live military operations and blockade (3), none (2), Operational rollout and troop logistics (1), Transparency and unanswered questions (1)
+10 labelled items on 7 topic(s) over 6 day(s). Framings seen: none (3), Live military operations and blockade (3), Operational rollout and troop logistics (1), Transparency and unanswered questions (1), Neutral breaking-news announcement (1), Asian American community fear and mobilization (1)

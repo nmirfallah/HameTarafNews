@@ -22,4 +22,4 @@ tags:
 
 ## Observed
 
-10 labelled items on 8 topic(s) over 4 day(s). Framings seen: none (5), Power grab and gerrymandering warning (1), Unusual career move or comeback (1), Straight news: Senate bid replaces Schumer (1), Coalition bargaining and obstacles (1), Asian American community fear and mobilization (1)
+12 labelled items on 8 topic(s) over 5 day(s). Framings seen: none (6), Straight news: Senate bid replaces Schumer (2), Power grab and gerrymandering warning (1), Unusual career move or comeback (1), Coalition bargaining and obstacles (1), Asian American community fear and mobilization (1)

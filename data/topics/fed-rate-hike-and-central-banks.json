@@ -1,0 +1,41 @@
+{
+  "topic": "Fed rate hike and central banks",
+  "has_distinct_framings": true,
+  "framings": [
+    {
+      "id": "f1",
+      "label": "Fed defies Trump's pressure",
+      "description": "Presents the hike as a political confrontation in which the Fed ignores or resists presidential demands for cuts, and Trump's influence over the central bank is described as limited."
+    },
+    {
+      "id": "f2",
+      "label": "Trump blames Fed for economy",
+      "description": "Reports the president's own statements and letters pushing for lower rates and accusing the Fed of harming or killing the economy."
+    },
+    {
+      "id": "f3",
+      "label": "Market reaction and trader nerves",
+      "description": "Treats the hike as a market event, focusing on stock moves, rate-hike bets, volatility, gold and silver prices, and how traders read the Fed's signals."
+    },
+    {
+      "id": "f4",
+      "label": "Personal finance impact explainer",
+      "description": "Uses a practical, service-oriented tone to explain how the hike affects household borrowing costs such as mortgages, car loans and credit cards, and business budgets."
+    },
+    {
+      "id": "f5",
+      "label": "Inflation data and policy path",
+      "description": "Frames the decision as a response to elevated inflation, tracking data releases, Fed forecasts and expectations of further hikes in 2027, including parallel moves at other central banks."
+    }
+  ],
+  "created": "2026-12-10",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "verdict": "strong",
+      "kappa": 0.67,
+      "n_items": 160,
+      "n_framed": 75
+    }
+  ]
+}

@@ -21,6 +21,10 @@ tags:
 
 - publicly_funded_by [[generated/government_body/U.S. government|U.S. government]] (said by Wikipedia; [source](https://en.wikipedia.org/wiki/Radio_Farda)) - Quote: "the U.S. government-funded Radio Free Europe/Radio Liberty (RFE/RL)"
 
+### inferred
+
+- leaning **center** (said by HameTarafNews AI estimate)
+
 ## Claims pointing to it
 
 ### reported
@@ -29,4 +33,4 @@ tags:
 
 ## Observed
 
-4 labelled items on 3 topic(s) over 3 day(s). Framings seen: Historic spectacle but few breakthroughs (1), Live military operations and blockade (1), none (1), Vague or softened official terminology (1)
+5 labelled items on 4 topic(s) over 4 day(s). Framings seen: Historic spectacle but few breakthroughs (1), Live military operations and blockade (1), none (1), Vague or softened official terminology (1), Diplomacy as limited or failing (1)

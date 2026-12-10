@@ -1,14 +1,15 @@
 # Knowledge base
 
-63 of 1801 entities shown (1025 claims in all). Generated; add claims in [[inbox/claims]].
+64 of 2052 entities shown (1360 claims in all). Generated; add claims in [[inbox/claims]].
 
 See also [[generated/_import-report|the last import report]].
 
-## outlet (49)
+## outlet (50)
 
 - [[generated/outlet/Al Arabiya English|Al Arabiya English]]
 - [[generated/outlet/Al Jazeera|Al Jazeera]]
 - [[generated/outlet/Arab News|Arab News]]
+- [[generated/outlet/Asharq Al-Awsat|Asharq Al-Awsat]]
 - [[generated/outlet/ASHARQ AL-AWSAT English|ASHARQ AL-AWSAT English]]
 - [[generated/outlet/Associated Press|Associated Press]]
 - [[generated/outlet/Axios|Axios]]

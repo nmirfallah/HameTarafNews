@@ -1,0 +1,42 @@
+[
+  {
+    "report": "reports/2026-12-10.md",
+    "models": [
+      {
+        "model": "claude-haiku-5-5",
+        "calls": 138,
+        "input": 254264,
+        "output": 195430,
+        "cache_read": 0,
+        "cache_write": 0,
+        "cost": 0.1231414
+      },
+      {
+        "model": "claude-haiku-5-5 (batch)",
+        "calls": 250,
+        "input": 426908,
+        "output": 317051,
+        "cache_read": 0,
+        "cache_write": 0,
+        "cost": 0.10060815
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "calls": 18,
+        "input": 148092,
+        "output": 23077,
+        "cache_read": 0,
+        "cache_write": 0,
+        "cost": 0.526954
+      }
+    ],
+    "total": {
+      "calls": 406,
+      "input": 829264,
+      "output": 535558,
+      "cache_read": 0,
+      "cache_write": 0,
+      "cost": 0.75070355
+    }
+  }
+]

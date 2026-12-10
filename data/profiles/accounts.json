@@ -140,6 +140,21 @@
           "5b931dd3f6fe"
         ],
         "evidence": []
+      },
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "ed708ee9108d"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Netanyahu ordered to vacate parliamentary office by tomorrow",
+            "url": "https://social.vir.group/@analytics/117758836081037713"
+          }
+        ]
       }
     }
   },
@@ -213,9 +228,9 @@
       },
       "iran-war": {
         "counts": {
-          "f1": 23,
+          "f1": 24,
           "f2": 4,
-          "none": 8,
+          "none": 9,
           "f3": 3
         },
         "seen": [
@@ -256,7 +271,9 @@
           "bae40767267f",
           "af2b52ed95ea",
           "117a0dcb81dd",
-          "b17431b48a78"
+          "b17431b48a78",
+          "685ba3574ad2",
+          "d796981c89e9"
         ],
         "evidence": [
           {
@@ -331,6 +348,15 @@
             "url": "https://journa.host/@ScottLucas/117750628197294861"
           }
         ]
+      },
+      "aoc-announces-2028-senate-run": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "c53a380646a7"
+        ],
+        "evidence": []
       }
     }
   },
@@ -594,11 +620,12 @@
       },
       "iran-war": {
         "counts": {
-          "none": 2
+          "none": 3
         },
         "seen": [
           "1a4c57cb8d11",
-          "5ef66744558b"
+          "5ef66744558b",
+          "fb7357d0b2e8"
         ],
         "evidence": []
       }
@@ -805,6 +832,43 @@
             "url": "https://mastodon.social/@Mathrubhumi_English/117745211281878271"
           }
         ]
+      },
+      "afd-takes-power-in-saxony-anhalt": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "602bb09e3b2c"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "breaching the political firewall maintained by mainstream parties for decades",
+            "url": "https://mastodon.social/@Mathrubhumi_English/117753940145295965"
+          }
+        ]
+      },
+      "fed-rate-hike-and-central-banks": {
+        "counts": {
+          "f3": 1,
+          "f5": 1
+        },
+        "seen": [
+          "2a123c0f6e23",
+          "fb9226267ff1"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "what it means for India rupee, gold and silver prices",
+            "url": "https://mastodon.social/@Mathrubhumi_English/117759319197070011"
+          },
+          {
+            "framing": "f5",
+            "quote": "its higher inflation forecast",
+            "url": "https://mastodon.social/@Mathrubhumi_English/116697117377386139"
+          }
+        ]
       }
     }
   },
@@ -952,6 +1016,15 @@
             "url": "https://mastodon.social/@desnips/117732434449006949"
           }
         ]
+      },
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "e4af8bde5a2b"
+        ],
+        "evidence": []
       }
     }
   },
@@ -1622,19 +1695,26 @@
       "nvidia-investigates-jensen-huang": {
         "counts": {
           "none": 3,
-          "f3": 1
+          "f3": 1,
+          "f1": 1
         },
         "seen": [
           "de20661453fa",
           "86c49abb190e",
           "a7e414678012",
-          "f7d1cf74778c"
+          "f7d1cf74778c",
+          "85e84523ed97"
         ],
         "evidence": [
           {
             "framing": "f3",
             "quote": "rare bipartisan unity and fury – this may only be the beginning of congressional action",
             "url": "https://rssfeed.media/@guardianfeeds/117728320133812693"
+          },
+          {
+            "framing": "f1",
+            "quote": "retention bonuses for executives handling the scandal",
+            "url": "https://rssfeed.media/@guardianfeeds/117758912352562366"
           }
         ]
       },
@@ -1804,6 +1884,21 @@
             "url": "https://masto.ai/@Nonilex/117752869919978398"
           }
         ]
+      },
+      "fed-rate-hike-and-central-banks": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "67c41548b2ea"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Fed raises rates again, defying calls from Trump for a rate cut",
+            "url": "https://masto.ai/@Nonilex/117757921353285952"
+          }
+        ]
       }
     }
   },
@@ -1897,7 +1992,8 @@
         "counts": {
           "f3": 5,
           "f5": 3,
-          "f1": 1
+          "f1": 1,
+          "none": 2
         },
         "seen": [
           "af1e4b98a3d5",
@@ -1908,7 +2004,9 @@
           "27620e598961",
           "b5476c2d6bdf",
           "2d57d90bc5c6",
-          "3c0ab5e92d9c"
+          "3c0ab5e92d9c",
+          "f6a9a3c6ba7c",
+          "d37edc1862e7"
         ],
         "evidence": [
           {
@@ -2579,7 +2677,7 @@
           "none": 3,
           "f3": 19,
           "f5": 6,
-          "f2": 2
+          "f2": 4
         },
         "seen": [
           "6254abeeaa7e",
@@ -2611,7 +2709,9 @@
           "3301ff4070dd",
           "0a943b3dcdb5",
           "3f28c4ecaff8",
-          "806bb83d5103"
+          "806bb83d5103",
+          "68abcc476b4b",
+          "1af4700368ec"
         ],
         "evidence": [
           {
@@ -3093,28 +3193,41 @@
       },
       "nvidia-investigates-jensen-huang": {
         "counts": {
-          "f2": 1
+          "f2": 1,
+          "none": 3,
+          "f1": 1
         },
         "seen": [
-          "a391780d3819"
+          "a391780d3819",
+          "76f2bb41b406",
+          "ced713aa5183",
+          "81ba008e6786",
+          "993bea3a0fb2"
         ],
         "evidence": [
           {
             "framing": "f2",
             "quote": "una vera e propria spy story",
             "url": "https://mastodon.ozioso.online/@ItalianNews/117752112667359452"
+          },
+          {
+            "framing": "f1",
+            "quote": "Il Cda di Nvidia abbatte il compenso di Jensen Huang",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117760808831405135"
           }
         ]
       },
       "ukraine-war-diplomacy": {
         "counts": {
-          "none": 2,
+          "none": 4,
           "f4": 1
         },
         "seen": [
           "bd22bcac6c6d",
           "e2964aaaed71",
-          "79d2babb34ea"
+          "79d2babb34ea",
+          "b95dda835cb2",
+          "41c793f29637"
         ],
         "evidence": [
           {
@@ -3324,6 +3437,21 @@
             "framing": "f1",
             "quote": "Schumer reveals surprise retirement announcement",
             "url": "https://mastodon.social/@killbait/117739745237001010"
+          }
+        ]
+      },
+      "jacky-liang-subway-killing": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "f78c8ddfda45"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Brooklyn Bridge protest demands justice for subway attack victim Jacky Liang",
+            "url": "https://mastodon.social/@killbait/117737618906068280"
           }
         ]
       }
@@ -3688,13 +3816,17 @@
       },
       "eisenkot-forms-israeli-government": {
         "counts": {
-          "f5": 2,
-          "f4": 1
+          "f5": 3,
+          "f4": 2,
+          "f3": 1
         },
         "seen": [
           "a385003230e5",
           "caa203fa21a4",
-          "b78073ca0da8"
+          "b78073ca0da8",
+          "02fdfe38a0f7",
+          "04fd98bcd737",
+          "a915e1800202"
         ],
         "evidence": [
           {
@@ -3711,6 +3843,16 @@
             "framing": "f4",
             "quote": "Eisenkot drafts deal with ultra-orthodox party in bid for Jewish majority",
             "url": "https://mastodon.social/@top_news/117752013997772334"
+          },
+          {
+            "framing": "f4",
+            "quote": "reached a deal with United Torah Judaism",
+            "url": "https://mastodon.social/@top_news/117758191284321766"
+          },
+          {
+            "framing": "f5",
+            "quote": "Eisenkot's first significant legislative win repeals the controversial 2025 law",
+            "url": "https://mastodon.social/@top_news/117756647818444770"
           }
         ]
       },
@@ -3728,6 +3870,16 @@
             "url": "https://mastodon.social/@top_news/117752102092334782"
           }
         ]
+      },
+      "ukraine-war-diplomacy": {
+        "counts": {
+          "none": 2
+        },
+        "seen": [
+          "4ea45d32407a",
+          "6ef82a735ba0"
+        ],
+        "evidence": []
       }
     }
   },
@@ -3976,6 +4128,21 @@
             "framing": "f3",
             "quote": "Shutdown extortion is what 47 is running",
             "url": "https://thedemocracyadvocate.com/trump-watch/shutdown-extortion/"
+          }
+        ]
+      },
+      "iran-war": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "f1d789175a31"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "House Stopgap Funding Bill Passes as Senate Megabill Stalls",
+            "url": "https://thedemocracyadvocate.com/u-s-politics/house-stopgap-funding-bill/"
           }
         ]
       }
@@ -4488,6 +4655,46 @@
           "4f26bdcb0a19"
         ],
         "evidence": []
+      },
+      "fed-rate-hike-and-central-banks": {
+        "counts": {
+          "f5": 1,
+          "f3": 4
+        },
+        "seen": [
+          "9bfd900b899d",
+          "f89366630359",
+          "e19c491fba9c",
+          "dd0cd50ca33c",
+          "b60aff73e857"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "European Central Bank is widely expected to hike interest rates",
+            "url": "https://mastodon.social/@fllics/117242080249975838"
+          },
+          {
+            "framing": "f3",
+            "quote": "markets were still getting ahead of themselves by pricing in interest rate hikes",
+            "url": "https://mastodon.social/@fllics/116330765931438292"
+          },
+          {
+            "framing": "f3",
+            "quote": "markets pricing in a one-in-three chance of a rate hike",
+            "url": "https://mastodon.social/@fllics/116992068384923077"
+          },
+          {
+            "framing": "f3",
+            "quote": "Wall Street closes lower on Fed rate hike bets",
+            "url": "https://mastodon.social/@fllics/116768415955151078"
+          },
+          {
+            "framing": "f3",
+            "quote": "Nasdaq's slide reflects rate-hike, AI cost jitters",
+            "url": "https://mastodon.social/@fllics/116699996491767960"
+          }
+        ]
       }
     }
   },
@@ -4873,7 +5080,7 @@
           "f3": 1,
           "f2": 1,
           "f1": 1,
-          "none": 3,
+          "none": 4,
           "f5": 1
         },
         "seen": [
@@ -4883,7 +5090,8 @@
           "8d5010b49730",
           "ed8a76c54af4",
           "4bf7efebc2b0",
-          "96f3cb033631"
+          "96f3cb033631",
+          "295e56e63bf5"
         ],
         "evidence": [
           {
@@ -4905,6 +5113,34 @@
             "framing": "f5",
             "quote": "survivors' accounts contradict Army's finding that it made 'every effort'",
             "url": "https://www.urbanmind.net/display/f7dd981d-15b2ffcc-dc6723ef332fb78b"
+          }
+        ]
+      },
+      "fed-rate-hike-and-central-banks": {
+        "counts": {
+          "f5": 2,
+          "f2": 1
+        },
+        "seen": [
+          "ca2d1148f0cb",
+          "61a9ad91b123",
+          "95381cb76c30"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "An inflation report on Thursday will provide a key gauge of prices",
+            "url": "https://www.urbanmind.net/display/f7dd981d-53ebaf5e-883c7fe3f47e70f2"
+          },
+          {
+            "framing": "f5",
+            "quote": "in an effort to beat back a monthslong surge of inflation",
+            "url": "https://www.urbanmind.net/display/f7dd981d-1d6e9505-54bc403488c42a5e"
+          },
+          {
+            "framing": "f2",
+            "quote": "Trump tells Fed to cut interest rates in email",
+            "url": "https://www.urbanmind.net/display/f7dd981d-ef47caa7-13bf217c0ac5dbe8"
           }
         ]
       }
@@ -5980,6 +6216,15 @@
           "865771094fd8"
         ],
         "evidence": []
+      },
+      "ukraine-war-diplomacy": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "438d1720a12e"
+        ],
+        "evidence": []
       }
     }
   },
@@ -6204,6 +6449,21 @@
             "framing": "f1",
             "quote": "SpaceX achieves historic capture of spacecraft",
             "url": "https://bots.fedi.cr/@crhoy/117617507837344910"
+          }
+        ]
+      },
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "63cb7d1671b0"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "accepted an annual base salary of one dollar upon returning to his post",
+            "url": "https://bots.fedi.cr/@crhoy/117759107118997668"
           }
         ]
       }
@@ -6538,11 +6798,12 @@
       },
       "ukraine-war-diplomacy": {
         "counts": {
-          "none": 2
+          "none": 3
         },
         "seen": [
           "fcdb2d73a55c",
-          "d959676d7aef"
+          "d959676d7aef",
+          "c046b0e1e832"
         ],
         "evidence": []
       }
@@ -6645,13 +6906,14 @@
     "topics": {
       "iran-war": {
         "counts": {
-          "none": 1,
+          "none": 2,
           "f1": 2
         },
         "seen": [
           "59dba6649bb3",
           "037329658338",
-          "1a5efe57187c"
+          "1a5efe57187c",
+          "d98e34eae380"
         ],
         "evidence": [
           {
@@ -6669,12 +6931,13 @@
       "nvidia-investigates-jensen-huang": {
         "counts": {
           "f2": 2,
-          "none": 1
+          "none": 2
         },
         "seen": [
           "859f787de659",
           "bf5f33e641fa",
-          "cb251bca8f4b"
+          "cb251bca8f4b",
+          "40dd5f563383"
         ],
         "evidence": [
           {
@@ -6853,12 +7116,28 @@
       },
       "nvidia-investigates-jensen-huang": {
         "counts": {
-          "none": 1
+          "none": 2
         },
         "seen": [
-          "7feac3f54cd4"
+          "7feac3f54cd4",
+          "b386ee2ee516"
         ],
         "evidence": []
+      },
+      "fed-rate-hike-and-central-banks": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "ec358c6547d0"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Fed expected to raise interest rates despite Trump pressure",
+            "url": "https://halo.nu/@theguardian_world_news/117756120748636196"
+          }
+        ]
       }
     }
   },
@@ -6866,16 +7145,22 @@
     "topics": {
       "iran-war": {
         "counts": {
-          "f3": 1
+          "f3": 2
         },
         "seen": [
-          "927142d80d65"
+          "927142d80d65",
+          "9c21011d8c42"
         ],
         "evidence": [
           {
             "framing": "f3",
             "quote": "The Straight of Hormuz Midterms",
             "url": "https://fed.brid.gy/r/https://www.truthdig.com/articles/the-straight-of-hormuz-midterms/?utm_source=rss&utm_medium=rss&utm_campaign=the-straight-of-hormuz-midterms"
+          },
+          {
+            "framing": "f3",
+            "quote": "Democrats Will Own the Iran War if They Cave on Defunding",
+            "url": "https://www.truthdig.com/articles/democrats-will-own-war-if-they-cave-on-defunding-ending-blockade/?utm_source=rss&utm_medium=rss&utm_campaign=democrats-will-own-war-if-they-cave-on-defunding-ending-blockade"
           }
         ]
       }
@@ -6885,11 +7170,12 @@
     "topics": {
       "iran-war": {
         "counts": {
-          "none": 2
+          "none": 3
         },
         "seen": [
           "7e2b7ec4be80",
-          "576e074919c3"
+          "576e074919c3",
+          "c6b678617a8e"
         ],
         "evidence": []
       }
@@ -7035,6 +7321,36 @@
             "url": "https://mastodon.vtip.me/@whatyoumissed/117597461548845313"
           }
         ]
+      },
+      "fed-rate-hike-and-central-banks": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "765754118de3"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Warsh is ignoring plunging stocks and White House pressure to lower rates",
+            "url": "https://mastodon.vtip.me/@whatyoumissed/117758850238730387"
+          }
+        ]
+      },
+      "iran-war": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "867519bd1e51"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Can endless war really be justified by presidential decree?",
+            "url": "https://mastodon.vtip.me/@whatyoumissed/117759911939836983"
+          }
+        ]
       }
     }
   },
@@ -7173,6 +7489,15 @@
             "url": "https://mastodon.social/@cypherreport/117595946589583421"
           }
         ]
+      },
+      "fed-rate-hike-and-central-banks": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "37a3ff21430b"
+        ],
+        "evidence": []
       }
     }
   },
@@ -9134,16 +9459,22 @@
     "topics": {
       "iran-war": {
         "counts": {
-          "f3": 1
+          "f3": 2
         },
         "seen": [
-          "b63fa6b2cf26"
+          "b63fa6b2cf26",
+          "a86a4aa57431"
         ],
         "evidence": [
           {
             "framing": "f3",
             "quote": "Years of this....because Trump won't fix it and the Dems probably can't",
             "url": "https://mastodon.social/@Lazarou/117609588072262812"
+          },
+          {
+            "framing": "f3",
+            "quote": "The American people voted for Change and an end to the Iran War",
+            "url": "https://mastodon.social/@Lazarou/117762330405420985"
           }
         ]
       },
@@ -9230,16 +9561,23 @@
       },
       "eisenkot-forms-israeli-government": {
         "counts": {
-          "f5": 1
+          "f5": 1,
+          "f1": 1
         },
         "seen": [
-          "e88a1b33e158"
+          "e88a1b33e158",
+          "36b0d6783d10"
         ],
         "evidence": [
           {
             "framing": "f5",
             "quote": "Netanyahu convoca a seguidores a impedir formación del nuevo Gobierno",
             "url": "https://www.telesurtv.net/israel-netanyahu-impedir-formacion-gobierno/"
+          },
+          {
+            "framing": "f1",
+            "quote": "Eisenkot presenta ante la Knéset su Gobierno para reemplazar a Netanyahu",
+            "url": "https://www.telesurtv.net/israel-eisenkot-presenta-gobierno-reemplazo-netanyahu/"
           }
         ]
       }
@@ -9566,6 +9904,21 @@
             "url": "https://mastodon.social/@zubiqo/117471732056607667"
           }
         ]
+      },
+      "fed-rate-hike-and-central-banks": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "ac9ad189a04f"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "projected 50 basis points more in 2027",
+            "url": "https://mastodon.social/@zubiqo/117758023954545412"
+          }
+        ]
       }
     }
   },
@@ -9577,6 +9930,15 @@
         },
         "seen": [
           "8f620bcdc64b"
+        ],
+        "evidence": []
+      },
+      "fed-rate-hike-and-central-banks": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "54e5e0d2b279"
         ],
         "evidence": []
       }
@@ -10399,7 +10761,7 @@
       "eisenkot-forms-israeli-government": {
         "counts": {
           "none": 1,
-          "f2": 1,
+          "f2": 2,
           "f1": 1,
           "f5": 1
         },
@@ -10407,7 +10769,8 @@
           "54d8f3b336d3",
           "b45a4b8dc338",
           "5cb3a5651cb9",
-          "2bdab8886655"
+          "2bdab8886655",
+          "a1c080eb498f"
         ],
         "evidence": [
           {
@@ -10424,6 +10787,11 @@
             "framing": "f5",
             "quote": "Israel in upheaval: Netanyahu faces loss of power",
             "url": "https://friendicadev.sekretaerbaer.de/display/faccf368-d0163e15-6cfea9d0165c5d4a"
+          },
+          {
+            "framing": "f2",
+            "quote": "a minority government would face difficult compromises",
+            "url": "https://friendicadev.sekretaerbaer.de/display/faccf368-0ff3b75b-c63607761e693020"
           }
         ]
       },
@@ -10433,6 +10801,15 @@
         },
         "seen": [
           "cdd463407080"
+        ],
+        "evidence": []
+      },
+      "afd-takes-power-in-saxony-anhalt": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "e34fffc8f0f2"
         ],
         "evidence": []
       }
@@ -10499,6 +10876,15 @@
             "url": "https://mastodon.cl/@df/117756959080917533"
           }
         ]
+      },
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "e4b1dfc1d43f"
+        ],
+        "evidence": []
       }
     }
   },
@@ -10616,6 +11002,15 @@
             "url": "https://www.brasildefato.com.br/2026/11/19/declaracao-de-xi-trump-e-putin-sobre-armas-nucleares-e-so-sinalizacao-diplomatica-diz-analista/"
           }
         ]
+      },
+      "fed-rate-hike-and-central-banks": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "9058f4d6b282"
+        ],
+        "evidence": []
       }
     }
   },
@@ -10968,16 +11363,24 @@
       },
       "nvidia-investigates-jensen-huang": {
         "counts": {
-          "none": 5
+          "none": 5,
+          "f1": 1
         },
         "seen": [
           "019fcc2fac8a",
           "c116214b3e60",
           "950e11b8e917",
           "b03b455f18f6",
-          "cd1cf365aa5f"
+          "cd1cf365aa5f",
+          "eb178257a3ea"
         ],
-        "evidence": []
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Franklin Templeton CEO says Nvidia scandal shows why leaders must follow HR rules",
+            "url": "https://mastodon.social/@newisty/117759856704331902"
+          }
+        ]
       },
       "post-quantum-encryption-warning": {
         "counts": {
@@ -11023,6 +11426,28 @@
             "framing": "f1",
             "quote": "Decrypt reports NSA wants security clearances for AI cryptography research",
             "url": "https://mastodon.social/@newisty/117748218475261192"
+          }
+        ]
+      },
+      "fed-rate-hike-and-central-banks": {
+        "counts": {
+          "f5": 1,
+          "f3": 1
+        },
+        "seen": [
+          "d561d94d627e",
+          "1628308cd2c0"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "signals two more hikes in 2027",
+            "url": "https://mastodon.social/@newisty/117759825046959258"
+          },
+          {
+            "framing": "f3",
+            "quote": "Prediction markets shift to favor a Fed rate increase in September",
+            "url": "https://mastodon.social/@newisty/117195324035321022"
           }
         ]
       }
@@ -12496,6 +12921,21 @@
             "url": "https://infosec.exchange/@precinctroom/117650430923582141"
           }
         ]
+      },
+      "afd-takes-power-in-saxony-anhalt": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "789e6fd8fc06"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "the party has filed a motion to terminate public broadcasting treaties",
+            "url": "https://infosec.exchange/@precinctroom/117762641171859759"
+          }
+        ]
       }
     }
   },
@@ -13248,16 +13688,23 @@
     "topics": {
       "nvidia-investigates-jensen-huang": {
         "counts": {
-          "f3": 1
+          "f3": 1,
+          "f1": 1
         },
         "seen": [
-          "f138f2202bf2"
+          "f138f2202bf2",
+          "16fcc82600f2"
         ],
         "evidence": [
           {
             "framing": "f3",
             "quote": "Both parties. Same doubts.",
             "url": "https://mastodon.social/@cbarbermd/117724364210627573"
+          },
+          {
+            "framing": "f1",
+            "quote": "It won't make the probes & lawsuits disappear",
+            "url": "https://mastodon.social/@cbarbermd/117762237580554727"
           }
         ]
       },
@@ -13824,6 +14271,15 @@
           "c95035b90455"
         ],
         "evidence": []
+      },
+      "afd-takes-power-in-saxony-anhalt": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "8a20eceee473"
+        ],
+        "evidence": []
       }
     }
   },
@@ -13940,6 +14396,15 @@
             "url": "https://social.dromografos.report/notes/aubhuwk0e4c6009j"
           }
         ]
+      },
+      "afd-takes-power-in-saxony-anhalt": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "d54ec6c5f0d8"
+        ],
+        "evidence": []
       }
     }
   },
@@ -14229,6 +14694,15 @@
             "url": "https://mastodon.cl/@cooperativa/117720154812816545"
           }
         ]
+      },
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "f96ae57624c8"
+        ],
+        "evidence": []
       }
     }
   },
@@ -14682,20 +15156,35 @@
       },
       "eisenkot-forms-israeli-government": {
         "counts": {
-          "f5": 1,
+          "f5": 2,
           "none": 1
         },
         "seen": [
           "b5c9811f0593",
-          "3714b7575d00"
+          "3714b7575d00",
+          "681c155ae781"
         ],
         "evidence": [
           {
             "framing": "f5",
             "quote": "Netanyahu calls for a demonstration in front of the Israeli Parliament to stop Eisenkot",
             "url": "https://mastodon.cl/@latercera/117752875267092839"
+          },
+          {
+            "framing": "f5",
+            "quote": "Netanyahu warns that he will not back down before the government of terrorists",
+            "url": "https://mastodon.cl/@latercera/117758857573283545"
           }
         ]
+      },
+      "ukraine-war-diplomacy": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "1b59bd121c17"
+        ],
+        "evidence": []
       }
     }
   },
@@ -15748,6 +16237,15 @@
             "url": "https://zpravobot.news/@novinysk/117727654011439729"
           }
         ]
+      },
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "42927c2ced49"
+        ],
+        "evidence": []
       }
     }
   },
@@ -16250,13 +16748,14 @@
       },
       "nvidia-investigates-jensen-huang": {
         "counts": {
-          "none": 4
+          "none": 5
         },
         "seen": [
           "ea2fcaee03fc",
           "4b560e057fa8",
           "314b8eb508cd",
-          "206bab40bf0e"
+          "206bab40bf0e",
+          "effed009e520"
         ],
         "evidence": []
       },
@@ -16595,6 +17094,15 @@
         },
         "seen": [
           "014ba43dcf08"
+        ],
+        "evidence": []
+      },
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "a07c0b0d00cc"
         ],
         "evidence": []
       }
@@ -17834,16 +18342,22 @@
     "topics": {
       "afd-takes-power-in-saxony-anhalt": {
         "counts": {
-          "f4": 1
+          "f4": 2
         },
         "seen": [
-          "6d5bbf08ad8c"
+          "6d5bbf08ad8c",
+          "63b15fbfbb84"
         ],
         "evidence": [
           {
             "framing": "f4",
             "quote": "We will not look the other way!",
             "url": "https://mastodon.world/@wigbert/117750770272262149"
+          },
+          {
+            "framing": "f4",
+            "quote": "The absolute destruction of Nazism is our device",
+            "url": "https://mastodon.world/@wigbert/117750703847363816"
           }
         ]
       }
@@ -18001,12 +18515,13 @@
         "counts": {
           "f2": 1,
           "f1": 1,
-          "f4": 1
+          "f4": 2
         },
         "seen": [
           "cb8c95869ca4",
           "bf595ba960c9",
-          "09defaac830b"
+          "09defaac830b",
+          "5c61ff954ba6"
         ],
         "evidence": [
           {
@@ -18023,6 +18538,11 @@
             "framing": "f4",
             "quote": "Hilfe für Sachsen-Anhalt organisieren Widerstand",
             "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:3qwbuj4v4rln64olfdrw5py2/post/3n4634cluls2b"
+          },
+          {
+            "framing": "f4",
+            "quote": "Es ist in eurer Hand ... seid Menschen!",
+            "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:3qwbuj4v4rln64olfdrw5py2/post/3n45xvfikvk2b"
           }
         ]
       }
@@ -18239,12 +18759,21 @@
     "topics": {
       "nvidia-investigates-jensen-huang": {
         "counts": {
-          "none": 1
+          "none": 2,
+          "f3": 1
         },
         "seen": [
-          "96f866ba58cd"
+          "96f866ba58cd",
+          "037d1a0d47ed",
+          "7c967326a728"
         ],
-        "evidence": []
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Rep. Josh Gottheimer hopes to grill Huang on what he knew",
+            "url": "https://mastodon.social/@sipirtu/117761603141264275"
+          }
+        ]
       }
     }
   },
@@ -19390,11 +19919,12 @@
       "ukraine-war-diplomacy": {
         "counts": {
           "f4": 1,
-          "none": 1
+          "none": 2
         },
         "seen": [
           "cf340371ac25",
-          "bb5a98c9c262"
+          "bb5a98c9c262",
+          "a6e1d25053ef"
         ],
         "evidence": [
           {
@@ -19464,6 +19994,43 @@
             "framing": "f5",
             "quote": "Republicans control Washington but can't agree on keeping it open",
             "url": "https://mastodon.social/@BombshellDAILY/117754946338652150"
+          }
+        ]
+      },
+      "fed-rate-hike-and-central-banks": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "9f7901669c74"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Trump's demands do not control monetary policy",
+            "url": "https://mastodon.social/@BombshellDAILY/117761020739870266"
+          }
+        ]
+      },
+      "iran-war": {
+        "counts": {
+          "f5": 1,
+          "f3": 1
+        },
+        "seen": [
+          "c742a8e6f979",
+          "f80582f07ed7"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Warnings about the lack of preparation for Iran's aftermath went unheeded",
+            "url": "https://mastodon.social/@BombshellDAILY/117762740136507024"
+          },
+          {
+            "framing": "f3",
+            "quote": "Democrats have the power to stop Trump's Iran war",
+            "url": "https://mastodon.social/@BombshellDAILY/117757784987978013"
           }
         ]
       }
@@ -19585,6 +20152,551 @@
             "framing": "f2",
             "quote": "allows the high ranking Iranian diplomat Mr. Araghchi the opportunity to clar",
             "url": "https://onenessofhumanity.wordpress.com/2026/12/07/iran-foreign-minister-abbas-araghchi-talks-to-tucker-carlson-setting-the-record-straight/"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:giuliocavalli@mastodon.uno": {
+    "topics": {
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "efa6ec0a94e3"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "a minority one, dependent on Arab parties, blocked on many laws",
+            "url": "https://mastodon.uno/@giuliocavalli/117760952910356951"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:newsbotes": {
+    "topics": {
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "753ff20163f3"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:rhys@rhys.wtf": {
+    "topics": {
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "3b7aaddef36b"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Netanyahu and Likud have dominated Israeli politics for two decades",
+            "url": "https://mastodon.rhys.wtf/@rhys/117761935848217557"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:leilana.bsky.social@bsky.brid.gy": {
+    "topics": {
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "8877554663c5"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "What changes (and what doesn't) with Netanyahu's exit?",
+            "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:hxw5azesrnwgq6mxomfwhjwp/post/3n4bdrf4ivk2g"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:newstwitch": {
+    "topics": {
+      "aoc-announces-2028-senate-run": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "af49485b09a7"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:mf_analysis@mastodon.mediafaro.org": {
+    "topics": {
+      "ukraine-war-diplomacy": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "64f03ea87be4"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "hackernews:tremon": {
+    "topics": {
+      "ukraine-war-diplomacy": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "1dffe248a11e"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:greenpeace": {
+    "topics": {
+      "afd-takes-power-in-saxony-anhalt": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "76e61832b9f1"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "Feeling worn out is human, but autocrats, tech billionaires",
+            "url": "https://mastodon.social/@greenpeace/117762350467617434"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:VoltEuropa@mstdn.social": {
+    "topics": {
+      "afd-takes-power-in-saxony-anhalt": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "edb17d76e3fe"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "Now is the time to organise.",
+            "url": "https://mstdn.social/@VoltEuropa/117761155044839727"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:WigeFa@mastodon.de": {
+    "topics": {
+      "afd-takes-power-in-saxony-anhalt": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "2ac7b60bc3eb"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "strengthen our resilience",
+            "url": "https://mastodon.de/@WigeFa/117762372271111808"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:GR_BsB": {
+    "topics": {
+      "afd-takes-power-in-saxony-anhalt": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "09ccaff0f8d2"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "the Berlin CDU's firewall against the AfD is wobbling",
+            "url": "https://mastodon.social/@GR_BsB/117762630623268244"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:weekendstories": {
+    "topics": {
+      "afd-takes-power-in-saxony-anhalt": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "9624cc9f9bdb"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "for the first time since 1945, a far-right party took charge",
+            "url": "https://mastodon.social/@weekendstories/117758934016580270"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:diesachsen@dju.social": {
+    "topics": {
+      "afd-takes-power-in-saxony-anhalt": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "50ca0649133f"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:annsev@troet.cafe": {
+    "topics": {
+      "afd-takes-power-in-saxony-anhalt": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "4149e3f0020d"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "the one who voices loud criticism while others seem to wait first",
+            "url": "https://troet.cafe/@annsev/117762256263342875"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:jungewelt@social.redflag.ps": {
+    "topics": {
+      "afd-takes-power-in-saxony-anhalt": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "fcc71c78a907"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "First his party helps the AfD to power",
+            "url": "https://social.redflag.ps/@jungewelt/117762196018270358"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:sebastianschroeder@mastodon.trueten.de": {
+    "topics": {
+      "afd-takes-power-in-saxony-anhalt": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "0bb7043d0a9a"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:CIIEEpiiee": {
+    "topics": {
+      "afd-takes-power-in-saxony-anhalt": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "1d45e38cffaa"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Jetzt kein Überprüfungsverfahren zu starten kommt dem Ritterschlag",
+            "url": "https://mastodon.social/@CIIEEpiiee/117762483446460037"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:timmi-allen.bsky.social@bsky.brid.gy": {
+    "topics": {
+      "afd-takes-power-in-saxony-anhalt": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "3c9c63e5e63a"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Mit der AfD in SA wird man sich schon einig",
+            "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:ictolg64q3b5a36toicamx3a/post/3n4czfvdf3k2n"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:dieniedersachsen@niedersachsen.social": {
+    "topics": {
+      "afd-takes-power-in-saxony-anhalt": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "126303ce0a45"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "AfD-Regierungschef in Sachsen-Anhalt ist keine Normalität",
+            "url": "https://niedersachsen.social/@dieniedersachsen/117762303468168524"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:douuuu": {
+    "topics": {
+      "afd-takes-power-in-saxony-anhalt": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "b899a1ade430"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "Shouldn't we be reading everything written on how the left and opposition failed",
+            "url": "https://mastodon.social/@douuuu/117757542694476727"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:jaclarke@wandering.shop": {
+    "topics": {
+      "afd-takes-power-in-saxony-anhalt": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "ac1a878b9594"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "shows exactly how far to right mainstream parties have become",
+            "url": "https://wandering.shop/@jaclarke/117750939736865532"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:tecnopunta": {
+    "topics": {
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "b51ad5eb2bb8"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:evdelen@mstdn.ca": {
+    "topics": {
+      "fed-rate-hike-and-central-banks": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "261eecbbefcf"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "on first blush, the bond market seems to like The Fed's decision to hike rates",
+            "url": "https://mstdn.ca/@evdelen/117282143618545433"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:openonline@social.thelab.uno": {
+    "topics": {
+      "fed-rate-hike-and-central-banks": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "160cc176e6c9"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "what changes now for mortgages, euros and bills in Europe",
+            "url": "https://social.thelab.uno/@openonline/117758070389050980"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:dbcurren.bsky.social@bsky.brid.gy": {
+    "topics": {
+      "fed-rate-hike-and-central-banks": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "bb6bf75ddbbd"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "spurring interest rate-hike bets",
+            "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:5zca2ola2zxpkw37w4f3wxtu/post/3mp6wzfd6ts2q"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:basisdesk@mstdn.social": {
+    "topics": {
+      "fed-rate-hike-and-central-banks": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "df4eddc01c7f"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Bitcoin Slides Below $50,000 Following Fed Rate Hike",
+            "url": "https://mstdn.social/@basisdesk/117761511901834221"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:freeonemedia": {
+    "topics": {
+      "fed-rate-hike-and-central-banks": {
+        "counts": {
+          "f5": 1,
+          "none": 1
+        },
+        "seen": [
+          "914a339863da",
+          "937c87929697"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "inflation still high",
+            "url": "https://mastodon.social/@freeonemedia/117759010201743350"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:hamza32": {
+    "topics": {
+      "fed-rate-hike-and-central-banks": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "b79fa3c15c30"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Wall Street declines sharply as investors worry Federal Reserve may raise rates",
+            "url": "https://mastodon.social/@hamza32/116769096096773604"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:ExTradersGlobal": {
+    "topics": {
+      "fed-rate-hike-and-central-banks": {
+        "counts": {
+          "none": 3
+        },
+        "seen": [
+          "fc21c2a7b5de",
+          "767f75301861",
+          "96a37a13cc89"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:TCatInReality": {
+    "topics": {
+      "iran-war": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "585a3b299a10"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Trump and Netanyahu's reckless war on Iran",
+            "url": "https://mastodon.social/@TCatInReality/117762349363460144"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:amparolucas@gamepad.club": {
+    "topics": {
+      "iran-war": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "8f08d96e3f42"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "unpack the collapse of Washington's Iran strategy",
+            "url": "https://gamepad.club/@amparolucas/117762149256955014"
           }
         ]
       }

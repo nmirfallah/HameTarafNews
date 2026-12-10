@@ -29,4 +29,4 @@ tags:
 
 ## Observed
 
-6 labelled items on 4 topic(s) over 4 day(s). Framings seen: none (3), Waste and harm critique (1), Critical and policy-angled takes (1), Signalgate baggage and controversy (1)
+7 labelled items on 4 topic(s) over 5 day(s). Framings seen: none (3), Waste and harm critique (1), Critical and policy-angled takes (1), Signalgate baggage and controversy (1), Straight news: Senate bid replaces Schumer (1)

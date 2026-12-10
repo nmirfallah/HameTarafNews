@@ -25,4 +25,4 @@ tags:
 
 ## Observed
 
-3 labelled items on 3 topic(s) over 2 day(s). Framings seen: none (2), Neutral breaking-news announcement (1)
+4 labelled items on 3 topic(s) over 3 day(s). Framings seen: none (3), Neutral breaking-news announcement (1)

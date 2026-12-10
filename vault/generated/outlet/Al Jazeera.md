@@ -35,6 +35,10 @@ tags:
 - state_linked [[generated/state/Qatar|Qatar]] (said by HameTarafNews agency list) - Described as state-run, state-owned or state-affiliated in the agency list; the exact relation is not specified. Verify against a primary source.
 - state_linked [[generated/state/Qatar|Qatar]] (said by HameTarafNews agency list) - Described as state-run, state-owned or state-affiliated in the agency list; the exact relation is not specified. Verify against a primary source.
 
+### inferred
+
+- leaning **center-left** (said by HameTarafNews AI estimate)
+
 ## Observed
 
-27 labelled items on 21 topic(s) over 5 day(s). Framings seen: none (10), Market-moves tape reporting (1), Record-breaking commercial and economic phenomenon (1), Historic spectacle but few breakthroughs (1), Official 'decade of drift' ending (1), Operational rollout and troop logistics (1), Federal balance and minority concerns (1), Power grab and gerrymandering warning (1)
+31 labelled items on 23 topic(s) over 6 day(s). Framings seen: none (11), Straight news: Senate bid replaces Schumer (2), Market-moves tape reporting (1), Record-breaking commercial and economic phenomenon (1), Historic spectacle but few breakthroughs (1), Official 'decade of drift' ending (1), Operational rollout and troop logistics (1), Federal balance and minority concerns (1)

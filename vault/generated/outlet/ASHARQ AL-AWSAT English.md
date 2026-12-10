@@ -21,6 +21,10 @@ tags:
 
 - funded_by [[generated/state/Saudi Arabia|Saudi Arabia]] (said by me; added by hand) - Added by the maintainer; source not recorded in this repo.
 
+### inferred
+
+- leaning **center-right** (said by HameTarafNews AI estimate)
+
 ## Observed
 
-5 labelled items on 3 topic(s) over 4 day(s). Framings seen: none (2), Live military operations and blockade (2), Operational rollout and troop logistics (1)
+6 labelled items on 3 topic(s) over 5 day(s). Framings seen: none (3), Live military operations and blockade (2), Operational rollout and troop logistics (1)
