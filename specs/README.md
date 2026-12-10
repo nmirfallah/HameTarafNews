@@ -9,6 +9,7 @@ these describe what is planned, why, and what was decided.
 | [sources.md](sources.md) | News feeds, agencies, social platforms and their gaps | In progress |
 | [analysis.md](analysis.md) | Framing detection, labels, narratives, trend history | In progress |
 | [scoring.md](scoring.md) | Scores linking sources to claimers (documented connection, narrative alignment, combined) | Draft |
+| [omissions.md](omissions.md) | What one source group reported and another left out; emphasis differences across languages | Design only |
 | [operations.md](operations.md) | Scheduling, cost, testing, deployment | In progress |
 
 ## Conventions
