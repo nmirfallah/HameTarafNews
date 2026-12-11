@@ -1,0 +1,41 @@
+{
+  "topic": "Rubio 2028 and Cuba",
+  "has_distinct_framings": true,
+  "framings": [
+    {
+      "id": "f1",
+      "label": "Rubio as rising 2028 frontrunner",
+      "description": "Coverage treats Rubio as an increasingly plausible or favored nominee, citing polls, donor support, and GOP buzz after foreign-policy events such as Venezuela and Iran."
+    },
+    {
+      "id": "f2",
+      "label": "Vance versus Rubio succession contest",
+      "description": "Posts frame the Republican 2028 field as a two-man rivalry between Vance and Rubio, comparing their standing, coalitions, and foreign-policy differences like Iran, Nvidia, and 'America First'."
+    },
+    {
+      "id": "f3",
+      "label": "Trump's hints and endorsement signals",
+      "description": "Items read Trump's offhand remarks and Oval Office exchanges as possible clues about whom he favors as successor, and Rubio's own responses as coy or evasive."
+    },
+    {
+      "id": "f4",
+      "label": "Cuba focus as political liability",
+      "description": "Articles present Rubio's Cuba agenda as in tension with a presidential run, questioning timelines for regime change and whether the issue could hinder his national ambitions."
+    },
+    {
+      "id": "f5",
+      "label": "Critical scrutiny of Rubio's record",
+      "description": "Some pieces challenge Rubio's fitness or conduct, alleging State Department corruption, questioning his handling of Nvidia dangers, or warning of trouble if he became nominee."
+    }
+  ],
+  "created": "2026-12-11",
+  "history": [
+    {
+      "date": "2026-12-11",
+      "verdict": "weak",
+      "kappa": 0.75,
+      "n_items": 147,
+      "n_framed": 29
+    }
+  ]
+}

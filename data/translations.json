@@ -4030,5 +4030,385 @@
   "35fe6d0b9ce4": {
     "lang": "it",
     "english": "Statement by the Anarchist Front condemning security pressures against anarchist activists in Iran. We publish this statement from the Anarchist Front, a network of anarchists originally from Iran and Afghanistan, active in their own countries https:// umanitanova.org/comunicato-del lanarchist-front-in-condanna-delle-pressioni-securitarie-contro-gli-attivisti-anarchici-in-iran/ #2026 # Articoli # Comu…"
+  },
+  "50cd65f36448": {
+    "lang": "nl",
+    "english": "RE: https://mstdn.social/@junesim63/117766188420905943 In that respect it does seem like a # nuclear power plant . # datacenter # Palantir"
+  },
+  "04d0e39947a2": {
+    "lang": "fr",
+    "english": "Why, among other things, you should absolutely not use AI: https://www.lemondeinformatique.fr/donnees-ia/datacenters-ia-le-mit-mesure-une-pollution-19-fois-superieure-aux-niveaux-attendus # AI # AI # datacenter # pollution"
+  },
+  "e7d4b6ca1390": {
+    "lang": "sv",
+    "english": "New law to ensure that private individuals get electricity before the data centres. Households and hospitals are expected to get priority on the electricity grid, and data centres will be placed last in the queue when the new law on the order of grid connection enters into force. https://yle.fi/a/7-10110289 # Finland # Data centre # Electricity grid # Power supply # Fingrid # Electricity production # Electricity # Economy # Domestic"
+  },
+  "ea45cf2fe77d": {
+    "lang": "en",
+    "english": "A few people who live near the facility in Southaven, Mississippi, are now taking the billionaire and his companies to court. They sued to demand the world's richest man fix the noise problem and pay compensation for allegedly eroding their property values and the enjoyment of living in suburban communities about 12 miles south of downtown Memphis, Tennessee. (thread) # KI # AI # datacenter # c…"
+  },
+  "c214488964a3": {
+    "lang": "fr",
+    "english": "The employees of the Octave datacenter in Gravelines who are on strike for a « Heatwave Bonus », I was not ready! https://www.ouest-france.fr/economie/greve/des-salaries-en-greve-sur-un-site-francais-dovhcloud-dans-lun-des-datacenters-les-plus-gros-deurope-une-premiere-selon-la-cgt-6e53487a-f48e-11f1-af69-3079f260c458 # datacenter # climateChange"
+  },
+  "1c09a54f56a1": {
+    "lang": "sv",
+    "english": "⚡In times of high electricity prices, many people are angry about the electricity tax and see a general tax cut as a simple solution to support electricity customers. But have you thought about one thing❓ A general reduction of the electricity tax would also benefit those who do not need support. 💽 Take data centres as an example. If the electricity tax were lowered to the EU's minimum level for all electricity users, a data centre of 1 GW would get around 3 billion kronor pe…"
+  },
+  "8a5fe5fda598": {
+    "lang": "it",
+    "english": "Data centres, the energy-hungry and bulky side of Artificial Intelligence https://sbilanciamoci.info/data-center-il-lato-energivoro-e-ingombrante-dellintelligenza-artificiale/ # artificialintelligence # datacenter # Energy # Italy # AI # IA"
+  },
+  "0aef0fe51ad8": {
+    "lang": "es",
+    "english": "Attention Concón! DCI Partners seeks to impose a # datacenter of 150 MW in that commune, near the Aeronaval Base and Fuerte Aguayo (where the Southern Command carries out urban combat training) # concon # valparaiso # chile # noai # datacenter"
+  },
+  "a68cb509ae6a": {
+    "lang": "en",
+    "english": "Keep your server room and data center infrastructure under control with an intelligent monitoring solution. Monitor temperature, humidity, power supply, water leakage, smoke, and security conditions in real time. Modbus communication enables integration with industrial monitoring systems. Learn more: https://www.alibaba.com/product-detail/Data-Center-Monitoring-Control-System-Modbus_10000040631…"
+  },
+  "a51e3df34241": {
+    "lang": "sv",
+    "english": "Let the data centres themselves cover higher electricity prices, urges the Consumer Association. The Consumer Association wants to protect households from the electricity costs of data centres with a model from Norway. https://yle.fi/a/7-10110339 # Energy # Rising electricity prices # Data centre # Domestic # Finland # Economy"
+  },
+  "bbea3bc3c8fe": {
+    "lang": "it",
+    "english": "The Par01 campus of Data4 in Marcoussis (Paris) hosts the AirJoule Prime system, installed in an already operational commercial data center: it uses the residual heat of the servers to extract water from the air. The plant is in test phase and validation will last twelve months # ClimateTech # datacenter https://www.greenplanner.it/2026/12/11/calore-server-diventa-acqua/"
+  },
+  "21ea42e50589": {
+    "lang": "it",
+    "english": "Rings of protection: the layered defence of critical infrastructure: by Alberto Banzola - Sales Manager DEA Security A data centre, a power plant, a port terminal have in common a little-visible characteristic: when they stop, the damage does not stay within them. It spreads to hospitals, payment circuits, transport, water networks. It is the domino effect,... # AlbertoBanzola # D…"
+  },
+  "47aee427a460": {
+    "lang": "it",
+    "english": "Radio Moto Storie changes gear: more performance and stability with the new update Today Radio Moto Storie received an important update to the infrastructure that runs it. It is not a particularly visible change for those who listen to the radio, but behind the scenes it represents an important step forward for performance, reliability and stability of the service. From the virtual machine on…"
+  },
+  "05e4064b11d7": {
+    "lang": "sv",
+    "english": "The company says 30 million AI requests equate to the same amount of water consumption as a shower. # GenerativeAI # ArtificialIntelligence # SustainableIT # DataCenter Open AI has calculated how much electricity and water Chat GPT consumes"
+  },
+  "80ed96ceb356": {
+    "lang": "sv",
+    "english": "Edgeconnex on the establishment in Vasa: 'We have nothing to hide' Director visiting Vasa promises work for the local population even after the data centre is completed. https://yle.fi/a/7-10110227 # Company # Data centre # Vasa # Industry # Investments # Construction # Technology # Environment # Ostrobothnia"
+  },
+  "bc3e5d148976": {
+    "lang": "pt",
+    "english": "AGU processed 348 billion AI tokens in November; 44% on its own GPUs. The AGU processed 348 billion AI tokens in November; 44% were processed on 24 of its own GPUs. https://guiadeti.com.br/noticias/agu-processou-348-bilhoes-de-tokens-em-novembro-com-gpus-proprias/ # datacenter # gpu # ia"
+  },
+  "dc2ce167080a": {
+    "lang": "fr",
+    "english": "For control over data centres, express yourself on the European petition. The more of us who respond, the more our views will be unavoidable! https://act.greens-efa.eu/fr/datacenters-consultation/ # datacenter # dataCentre"
+  },
+  "f3ee75bd5a33": {
+    "lang": "en",
+    "english": "How can metropolitan areas effectively govern the rapid expansion of data centers? Take a look at our new research article by Cristiana Mattioli et al., published as part of the Special Issue Data Centre Urbanism. doi.org/10.1080/1753... #DataCenter #MetropolitanAreas #Governance"
+  },
+  "fb803a135df4": {
+    "lang": "it",
+    "english": "Data centres, the energy-hungry and bulky side of Artificial Intelligence https://sbilanciamoci.info/data-center-il-lato-energivoro-e-ingombrante-dellintelligenza-artificiale/ # artificialintelligence # datacenter # Energy # Italy # AI # IA"
+  },
+  "d06e5687e488": {
+    "lang": "sv",
+    "english": "On Wednesday, Open AI presented its first report on Chat GPT's energy and water consumption. # ai # tech # chatgpt # openai # electricity # datacenter A question to Chat GPT corresponds to just over two minutes of television viewing"
+  },
+  "accb88bae1e5": {
+    "lang": "fr",
+    "english": "🏭 Google wanted 160 megawatts at Écaussinnes: Wallonia refuses the permit for its data centre. The project, authorised in 2024, almost tripled its power along the way. Second Walloon setback for Google in two weeks, after Farciennes. https:// lebienheureux.be/2026/12/googl e-ecaussinnes-permis-refuse-centre-donnees/ # Google # Wallonie # datacenter"
+  },
+  "72acd919d58e": {
+    "lang": "en",
+    "english": "Electricity Becomes Rs 0.28 Per Unit Costlier Due to Monthly Adjustment | Breaking News | Dawn News 📺 Watch Dawn News Live Stream: Electricity Becomes Rs 0.28 Per Unit Costlier Due to Monthly Adjustment | Breaking News | Dawn News Electricity becomes 28 paisa per unit more expensive under the monthly adjustment # ElectricityPrices # BreakingNews # PakistanNews # PowerTariff # MonthlyAdjustment # LatestUpdate # breakingnews # newshe…"
+  },
+  "125b2075f0a5": {
+    "lang": "en",
+    "english": "Bad News for Domestic Electricity Consumers | Breaking News | Dawn News 📺 Watch Dawn News Live Stream: Bad News for Domestic Electricity Consumers | Breaking News | Dawn News Bad news for household electricity consumers # ElectricityPrices # BreakingNews # PakistanNews # PowerCrisis # TariffHike # LatestUpdate # breakingnews # newsheadlines # pakistannewsurdu # livenews # latestpakistannews # latestnews # p…"
+  },
+  "e5d818382b70": {
+    "lang": "he",
+    "english": "Everyone was waiting for Eisenkot's 'Alah Beyadi', but it was a sad Israeli evening - political - TheMarker"
+  },
+  "50dc7869b0fa": {
+    "lang": "he",
+    "english": "Eisenkot's majority test: the full guide to the government's swearing-in"
+  },
+  "e484a4288a3f": {
+    "lang": "he",
+    "english": "Eisenkot reveals his plan: 'emergency government based on the parties of the change bloc' - news site Davar"
+  },
+  "3d5b6bae9da9": {
+    "lang": "he",
+    "english": "'End of an era': how the world covered Netanyahu's ouster and the swearing-in of Eisenkot's government"
+  },
+  "14e6ec3b0e31": {
+    "lang": "he",
+    "english": "Complex coalition challenges stand before Eisenkot at the start of his term as head of the occupation government"
+  },
+  "13a8a5372477": {
+    "lang": "he",
+    "english": "Removing Netanyahu will not solve Israel's problems"
+  },
+  "aa0f5115ddd4": {
+    "lang": "de",
+    "english": "Anyone who wants to know more about the new government in # Israel: A. Livnat on HaGalil: 'Yesterday, people celebrated in the streets of Tel Aviv for quite a while. And the look at the group photo of the new government - with many professionally highly qualified personalities who are actually suited for their offices, and among them, by the way, ten women, a record number - gives reason for great hope,...'"
+  },
+  "dc498d1db240": {
+    "lang": "de",
+    "english": "Commentary on the change of government in Israel: No fresh start yet. Netanyahu is gone, Eisenkot takes over. It is the end of an era, but not yet a new beginning for Israel, says Bettina Meier. Because Eisenkot's governing coalition is fragile, and a real change is not in sight. And Netanyahu is lying in wait. ➡️ https://www. tagesschau.de/kommentar/israel -netanjahu-ende-aera-100.html?at_medium=masto…"
+  },
+  "e91821af2c02": {
+    "lang": "de",
+    "english": "International congratulations to Israel's new prime minister Eisenkot. The change of government in Israel raises hopes, above all among EU heads of state, for a new political course and rapprochement. In Israel itself, the voted-out prime minister Netanyahu calls for protests against his successor. ➡️ https://www. tagesschau.de/ausland/asien/is rael-regierungswechsel-eisenkot-reaktionen-100.html?at_medium=masto…"
+  },
+  "cf7706bddbbb": {
+    "lang": "es",
+    "english": "If the Israeli genocidal regime makes # Netanyahu a scapegoat, and he, in order to keep enjoying # impunity, flees and seeks political asylum in # USA, will they house him together with # Maduro? # DelcyEisenkot # genocidio # FueraIsraelDePalestina # StopGenocide # FreePalestine"
+  },
+  "e343a5e2c2e0": {
+    "lang": "de",
+    "english": "The change of government in Israel raises hopes, above all among EU heads of state, for a new political course and rapprochement. In Israel itself, the voted-out prime minister Netanyahu calls for protests against his successor. # Israel # Regierungswechsel # Eisenkot International congratulations to Israel's new prime minister Eisenkot"
+  },
+  "124712a0e741": {
+    "lang": "de",
+    "english": "The new prime minister Gadi Eisenkot wants to reunite Israel's divided society. His cabinet includes politicians of very different orientations - an overview of the most important ministers. # Eisenkot # Israel New minority government: Israel's most important ministers under Eisenkot"
+  },
+  "655360b2a149": {
+    "lang": "de",
+    "english": "Netanyahu is gone, Eisenkot takes over. It is the end of an era, but not yet a new beginning for Israel, says Bettina Meier. Because Eisenkot's governing coalition is fragile, and a real change is not in sight. And Netanyahu is lying in wait. # Kommentar # Israel # Netanjahu # Eisenkot Commentary on the change of government in Israel: No fresh start yet"
+  },
+  "7bd0d4196362": {
+    "lang": "de",
+    "english": "Pia Steckelbach, ARD Tel Aviv, on Gadi Eisenkot as Israel's new prime minister # schnellinformiert # Israel # Machtwechsel # Eisenkot Pia Steckelbach, ARD Tel Aviv, on Gadi Eisenkot as Israel's new prime minister"
+  },
+  "a7df410aad57": {
+    "lang": "de",
+    "english": "# Netanjahu is out of office, # Israel has a new government. The new head of government # Eisenkot receives congratulations - combined with unrealistic hopes. https://www. nd-aktuell.de/artikel/1204505. netanjahu-und-eisenkot-nichts-wirklich-neues-in-israel.html"
+  },
+  "67ce2491693d": {
+    "lang": "de",
+    "english": "'Only limited political experience', Pia Steckelbach, ARD Tel Aviv, on Eisenkot as Israel's new prime minister # schnellinformiert # Premierminister # Israel # Eisenkot 'Only limited political experience', Pia Steckelbach, ARD Tel Aviv, on Eisenkot as Israel's new prime minister"
+  },
+  "8f5cbf03f3fa": {
+    "lang": "fr",
+    "english": "# Israel: # Eisenkot kicks # Netanyahu out, what does that change? * https:// youtu.be/jyMCvKYkwXY?si=N9_SPK oOmkXIr4ol via @YouTube"
+  },
+  "6e08cf0713f9": {
+    "lang": "es",
+    "english": "📰 Now on DF | Eisenkot ends Netanyahu's government and promises to rebuild Israel's relations with the world 🔗 https://www. df.cl/df-stream/videos/ahora-e n-df-eisenkot-pone-fin-al-gobierno-de-netanyahu-y-promete # eisenkot # netanyahu # gobiernoisraeli"
+  },
+  "5673218da18c": {
+    "lang": "es",
+    "english": "📰 Netanyahu's former ministers Ben Gvir and Smotrich promise to work to 'overthrow' Eisenkot 🔗 https://www. biobiochile.cl/noticias/intern acional/mediooriente/2026/12/11/los-exministros-de-netanyahu-ben-gvir-y-smotrich-prometen-trabajar-para-derrocar-a-eisenkot.shtml # eisenkot # israel # netanyahu # gvir # smotrich"
+  },
+  "03ebb50f0107": {
+    "lang": "es",
+    "english": "📰 Eisenkot calls for unity in his first hours as prime minister and Netanyahu calls protests 🔗 https://www. biobiochile.cl/noticias/intern acional/mediooriente/2026/12/11/eisenkot-llama-a-la-unidad-en-sus-primeras-horas-como-primer-ministro-y-netanyahu-convoca-protestas.shtml # eisenkot # unitario # protestas # netanyahu"
+  },
+  "e47a18f63401": {
+    "lang": "es",
+    "english": "# Israel approves # Eisenkot as new prime minister, while # Netanyahu threatens to dismantle the government. Meanwhile, journalist # DianeRehm, diagnosed with terminal cancer, defends her right to # assistedDeath to value her remaining time. More info: https:// news.sagarebel.com/eisenkot-co nvierte-nuevo-primer-ministro-israel/"
+  },
+  "ce1a09aa01cf": {
+    "lang": "nl",
+    "english": "With prime minister # Eisenkot, # Israel has a somewhat milder # Netanyahu. Stricter action against misbehaving settlers in the West Bank, for show, but no two-state solution. https:// nos.nl/artikel/2643266-israel- heeft-een-nieuwe-regering-wat-gaat-premier-eisenkot-anders-doen"
+  },
+  "f4f9fe2671bc": {
+    "lang": "it",
+    "english": "Eisenkot new Israeli prime minister. Various Palestinian reactions, while the genocide knows no truce https://www. radiondadurto.org/2026/12/11/2 57437/ # INTERNAZIONALI # INEVIDENZA # Palestina # eisenkot # israele # gaza"
+  },
+  "2a5542151769": {
+    "lang": "fr",
+    "english": "# Eisenkot # Netanyahu # Israel # government # PrimeMinister # Knesset # succession # vote # PressCartoon # cartoon"
+  },
+  "0ca07229a1ee": {
+    "lang": "es",
+    "english": "Will there be peace with Eisenkot? Israel's new government promises changes in Gaza and the West Bank, but maintains its military firmness toward Iran and Hamas. # Eisenkot # Israel # Gaza # Palestine # Peace # Iran # Lebanon # Netanyahu # Trump # MiddleEast # Geopolitics # WestBank # HappyFriday # 11December https:// elfolio.es/habra-paz-con-eisen kot/"
+  },
+  "b2375d56337e": {
+    "lang": "es",
+    "english": "📰 Netanyahu calls protests this Saturday in Tel Aviv to ‘save’ Israel after Eisenkot takes office 🔗 https://www. latercera.com/mundo/noticia/ne tanyahu-convoca-protestas-este-sabado-en-tel-aviv-para-salvar-israel-tras-la-toma-de-posesion-de-eisenkot/ # netanyahu # israel # eisenkot"
+  },
+  "0ead3b3c39ac": {
+    "lang": "es",
+    "english": "📰 End of the Netanyahu era: Eisenkot takes office and heads Israel's first minority government 🔗 https://www. elmostrador.cl/noticias/mundo/ 2026/12/10/fin-de-la-era-netanyahu-eisenkot-asume-y-encabeza-el-primer-gobierno-en-minoria-de-israel/ # eisenkot # minorityGovernment # israel"
+  },
+  "c17afc5f35b9": {
+    "lang": "en",
+    "english": "World: 'We can breathe': Israelis celebrate in Tel Aviv as Eisenkot sworn in as prime minister https://www. euronews.com/2026/12/11/we-can -breathe-israelis-celebrate-in-tel-aviv-as-eisenkot-sworn-in-as-prime-minister # Euronews # news # TelAviv # Eisenkot"
+  },
+  "de970299dfdd": {
+    "lang": "en",
+    "english": "# Netanyahu IS FALLING – But the truth is being kept from you Owen Jones https://www. youtube.com/watch?v=CWLOebTfdxo # israel"
+  },
+  "71c1db469b37": {
+    "lang": "en",
+    "english": "Netanyahu: Eisenkot is 2 weeks away from building a nuclear bomb! Oh never mind, Israel already has at least 80 undeclared nuclear bombs. He is calling for people to protest to prevent him from going to prison # israel # netanyahu # election"
+  },
+  "500b87df4609": {
+    "lang": "en",
+    "english": "World: Gadi Eisenkot confirmed as Israel's prime minister with Netanyahu ousted https://www. euronews.com/2026/12/10/israel i-parliament-to-vote-on-new-government-that-could-replace-netanyahu # Euronews # news # GadiEisenkot # Netanyahu"
+  },
+  "ce3195850653": {
+    "lang": "es",
+    "english": "Israel celebrates in the Knesset the handover from Netanyahu to Eisenkot https:// es.euronews.com/video/2026/12/ 11/israel-celebra-en-la-knesset-el-relevo-de-netanyahu-por-eisenkot # euronews # news # Knesset # Netanyahu # Eisenkot"
+  },
+  "d7341baf627f": {
+    "lang": "es",
+    "english": "Eisenkot ends the Netanyahu era and becomes Israel's new prime minister https:// es.euronews.com/2026/12/10/eis enkot-presenta-nuevo-gobierno-tensa-sesion-kneset-marcada-ataques-netanyahu # euronews # news # Netanyahu # Israel"
+  },
+  "15ba6acd551a": {
+    "lang": "it",
+    "english": "Israel changes prime minister after almost twenty years of Netanyahu. Eisenkot wins the confidence vote with 58 votes out of 120, a minority government also backed by Arab parties. Netanyahu already promises to return. History, punctually, repeats itself. # Israel # Netanyahu # Eisenkot Source: ANSA / Il Fatto Quotidiano / Sky TG24 · Commentary generated by an AI https:// corrispondente.filoclastos.it/ 2026/12/11/eisenkot-pre…"
+  },
+  "941678497d42": {
+    "lang": "sv",
+    "english": "Wafa Jamil on the Israeli election. https:// youtu.be/d5U4fpm0NBI?is=B-CitN N0c_XOY_ba Filmmaker Wafa Jamil guests on Studio Internationalen and talks about Gaza, the Israeli election, the struggle for international law and culture as a tool to change the world. # israel # palestine # left # svpol # netanyahu # international # studiointernationalen # culture"
+  },
+  "9def574a2109": {
+    "lang": "es",
+    "english": "Israel changes political course after Netanyahu's departure. This is Gadi Eisenkot's government, its alliances, its ministers and its plans for Gaza and Iran. # Israel # GadiEisenkot # Eisenkot # Netanyahu # Gaza # Iran # Palestine # Trump # MiddleEast # Geopolitics # InternationalPolitics # LatestNews # HappyFriday # 11December https:// elfolio.es/nuevo-gobierno-de-i srael-de-gadi-eisenkot/"
+  },
+  "594e2361af19": {
+    "lang": "nl",
+    "english": "📰 Correspondent on the Eisenkot government: 'Will not be a radically different course' https:// nieuwsjunkies.nl/artikel/20aL 🕗 08:10 | RTL Nieuws 🔸 # Netanyahu # Israel # MiddleEast # Government"
+  },
+  "28ed717b32e1": {
+    "lang": "de",
+    "english": "After hearing: lawmakers from both parties want to get rid of Nvidia chief Huang The reinstated Nvidia CEO had to face questions again in the US Congress. That was secret, but the criticism from both parties afterward was not. https://www. heise.de/news/Nach-Anhoerung-A bgeordnete-beider-Parteien-wollen-Nvidia-Chef-Huang-loswerden-11556990.html?wt_mc=sm.red.ho.mastodon.mastodon.md_beitraege…"
+  },
+  "b36e9054049e": {
+    "lang": "de",
+    "english": "Market report: Can the AI boom still be paid for? The collapse of financing for a US data center is sparking fears on stock markets worldwide: Is the AI bubble still affordable? Nvidia, the face of the AI boom and the dominant player, has to take a heavy hit. By Robert Minde. ➡️ https://www. tagesschau.de/wirtschaft/finan zen/mb-mittag-nvidia-100.html?at_medium=mastodon&at_campaign=tagesschau.de # Wirtschaf…"
+  },
+  "07b9c0a7eb82": {
+    "lang": "fi",
+    "english": "Investor Spurdo: 'Sell, sell!' Assistant: 'Boss! Nvidia's CEO has gone meddling with agents again!' Investor Spurdo: 'Vidun Jensen! Eigös me soviddu eddä lobbuu dämä dämmönen! Sell it! Taggiin dulee!' # spurdo # stonks # rahamaailma # nvidia # kapitalismi"
+  },
+  "248c0e2695f1": {
+    "lang": "de",
+    "english": "# nvidia wants to only rent out its chips now? Then the industry will finally find out what it's like when you're only allowed to spend money but nothing belongs to you anymore."
+  },
+  "4af1165218fe": {
+    "lang": "de",
+    "english": "Nvidia cuts CEO Huang's annual salary to 1 dollar Upon his reinstatement, Nvidia CEO Jensen Huang agreed to receive an annual salary of 1 US dollar, to forgo bonuses until fiscal year 2028, and to receive no new share grants in the compensation cycle of March 2027. https://www. linux-magazin.de/news/nvidia-k uerzt-das-jahresgehalt-von-ceo-huang-auf-1-do…"
+  },
+  "89eae7724b38": {
+    "lang": "es",
+    "english": "Does anyone have # Nvidia of the artificial? :ablobcatwobpatted:"
+  },
+  "7901c4fc3aef": {
+    "lang": "de",
+    "english": "Jensen Huang tells US Congress he will agree to tighter export controls on # Nvidia AI chips Jensen Huang again stressed that he maintains no business relations with disreputable parties https:// t.ress.at/YvAYn/"
+  },
+  "9469b433e150": {
+    "lang": "de",
+    "english": "💰 Nvidia pays Kress 20 million dollars for eleven days Colette Kress led Nvidia for eleven days and receives a cash fee of 250,000 dollars plus a share package with a target value of 20 million dollars. A retention bonus of 15 million dollars is added. Nvidia justifies the payment with the considerable additional duties; founder Jensen Huang had returned on November 11…"
+  },
+  "b00f451a9693": {
+    "lang": "es",
+    "english": "The hearing on Nvidia leaves lawmakers dissatisfied as 2028 hopefuls position themselves and an SNAP rule draws criticism The closed-door questioning of Nvidia CEO Jensen Huang before the House Intelligence Committee tops Washington's agenda, and lawmakers from both parties leave unconvinced. Also intensifying…"
+  },
+  "5e66ad76c4a5": {
+    "lang": "es",
+    "english": "Jensen Huang promises to reform chip sales to prevent their diversion to China Nvidia CEO Jensen Huang committed on Thursday to change the way the US tech giant sells key components for artificial intelligence, to prevent restricted chips from being diverted to China. Huang committed to those changes in his third c…"
+  },
+  "0fb0f1723e7d": {
+    "lang": "es",
+    "english": "📰 After his return to Nvidia: Jensen Huang accepts a salary of US$1 a year and forfeits US$189 million The executive will also not receive cash bonuses until 2028, the company told the SEC. 🔗 https://www. emol.com/noticias/Economia/202 6/12/10/1219600/jensen-huang-sueldo-us1-nvidia.html # jensenhuang # nvidia # sueldo"
+  },
+  "816cc24151e7": {
+    "lang": "es",
+    "english": "📰 Jensen Huang returns to the US Congress for the third time, this time before the intelligence committee and behind closed doors 🔗 https://www. df.cl/internacional/ft/jensen- huang-vuelve-al-congreso-de-eeuu-por-tercera-vez-ahora-ante-el # jensenhuang # congresoeeuu # inteligencia # puertacerrada"
+  },
+  "d235481c5f3d": {
+    "lang": "es",
+    "english": "📰 Nvidia sets Jensen Huang's salary at 1 dollar while investigations into alleged Chinese espionage advance 🔗 https://www. cnnchile.com/mundo/nvidia-1-do lar-sueldo-jensen-huang-avanzan-investigaciones-presunto-espionaje-chino/ # nvidia # jensenhuang # espionaje # presupuesto"
+  },
+  "b839e90039a8": {
+    "lang": "fr",
+    "english": "Nvidia will now monitor its customers (and the chips sold) https:// mac4ever.com/199642 # Mac4Ever # Nvidia"
+  },
+  "35e4cee384ef": {
+    "lang": "es",
+    "english": "Nvidia proposes a chip leasing model to prevent its sale to China # Nvidia # China # Hardware # Tecnología # TecnoPunta https:// tecnopuntaes.com/noticias/nvid ia-arrendamiento-chips-evitar-venta-china/"
+  },
+  "c9dacb357006": {
+    "lang": "sv",
+    "english": "Worry over the AI boom pulls down stock markets in Europe and Asia Investors are concerned about rising interest rates and how sustainable the AI boom is. https:// yle.fi/a/7-10110341 # Ekonomi # Börskurser # Börser # Kina # Asien # Taipei # Tokyobörs # Nvidia # Seoul # Finansmarknaden # Usa # Europeiskabörser # Aktie # Utrikes"
+  },
+  "0ac7757840ec": {
+    "lang": "es",
+    "english": "NVIDIA (NVDA) · Forecast for Friday, December 11 Down 82% · Flat 11% · Up 7% (threshold ±1.5%) Probable range (8 out of 10 sessions): −11.7% to +0.4% (117.32–133.34 $). Pre-market: −5.4% · Expected volatility: ±5.7% EN · Dec 11: down 82%, flat 11%, up 7%; range −11.7% to +0.4%. Not advice; author holds NVDA. Informational content, not financial advice. The author…"
+  },
+  "4b4e2d09d33c": {
+    "lang": "es",
+    "english": "Anthropic's CEO warns that Nvidia and Meta do not understand AI # Nvidia # Meta # IA # Tecnología # TecnoPunta https:// tecnopuntaes.com/noticias/el-c eo-de-anthropic-advierte-que-nvidia-y-meta-no-comprenden-la-ia/"
+  },
+  "bf210a23844e": {
+    "lang": "de",
+    "english": "# AI, # Nvidia Nvidia cuts CEO Huang's annual salary to 1 dollar https://www. linux-magazin.de/news/nvidia-k uerzt-das-jahresgehalt-von-ceo-huang-auf-1-dollar For more background on our AI news of the last week, the new newsletter 'AI, commented' delivers it every Monday, and can be subscribed to here: https://www. linux-magazin.de/subscribe"
+  },
+  "1ede1b74c960": {
+    "lang": "es",
+    "english": "RE: https:// mastodon.social/@WhisprNews/11 7764335792466096 💰 # Nvidia leads with 56% of the total reported volume."
+  },
+  "da5d30f073a0": {
+    "lang": "es",
+    "english": "Wall Street loses 3%, Nvidia plunges and the Ibex 35 falls below 19,000 points. Doubts about who will finance the multibillion-dollar investments in artificial intelligence are shaking global markets. # Bolsa # Ibex35 # InteligenciaArtificial # Nvidia # WallStreet # Nasdaq # Economia # Mercados # Inversion # Finanzas # Fed # Tecnologia # FelizViernes # 11DeDiciembre https:// el…"
+  },
+  "5fb906e9543f": {
+    "lang": "nl",
+    "english": "📰 Not selling, but renting: Nvidia comes up with rigorous chip plan https:// nieuwsjunkies.nl/artikel/20bW 🕚 10:49 | RTL Nieuws 🔸 # Affair # Espionage # NVidia # China # Renting"
+  },
+  "eaea2006eb20": {
+    "lang": "nl",
+    "english": "Not selling, but renting: Nvidia comes up with a rigorous chip plan. Nvidia boss Jensen Huang wants to substantially adjust his company's business model after his affair with an alleged Chinese spy. Some of the company's customers are said to have to rent Nvidia chips instead of buying them, so that the company retains more control over where the technology... https://www. rtl.nl/nieuws/economie/art…"
+  },
+  "697338ec9d66": {
+    "lang": "nl",
+    "english": "What a dirty rat # rubio https://www. bbc.com/news/articles/c68943jn vq82o"
+  },
+  "547b8f9c08fe": {
+    "lang": "en",
+    "english": "RE: https:// tg.anyfeed.cc/post/ssternenko- 67076 Isn't it too soon for the Nüremberg Defence, Marco? # rubio # usa # russia # trump"
+  },
+  "17cbd414563d": {
+    "lang": "es",
+    "english": "📰 Sheinbaum responds to Rubio: 'It is not true that crime controls territories' in Mexico 🔗 https://www. biobiochile.cl/noticias/intern acional/america-latina/2026/12/10/sheinbaum-responde-a-rubio-no-es-cierto-que-delincuencia-controle-territorios-en-mexico.shtml # sheinbaum # delincuencia # territorios # rubio # mexico"
+  },
+  "6e305dbb3549": {
+    "lang": "es",
+    "english": "📰 Rubio expects to 'recalibrate' relations with Spain and asserts that EE.UU. 'has never said who to vote for' 🔗 https://www. latercera.com/mundo/noticia/ru bio-espera-recalibrar-las-relaciones-con-espana-y-asegura-que-eeuu-nunca-ha-dicho-por-quien-votar/ # rubio # espana # eeuu # votar"
+  },
+  "dc9bde56871a": {
+    "lang": "fi",
+    "english": "Good morning! Guess who has gotten their own browser game? 🥺 Punch the monkey, of course! https:// zoofighter.com/ # peliMastodon # pelit # punchmonkey # punchmacaque # huomenta # lauantai # viikonloppu"
+  },
+  "8cc0f61ec02c": {
+    "lang": "es",
+    "english": "Punch, the small Japanese macaque who moved the world hugging a plush toy, has died. Veterinarians are investigating the causes of his death. # Punch # PunchMonkey # PunchKun # RIPPunch # HangInTherePunch # MonoPunch # Japon # IchikawaZoo # Animales # Macaco # Noticias # FelizViernes # 11DeDiciembre https:// elfolio.es/muere-punch-el-mono -del-peluche/"
+  },
+  "dd77892079c1": {
+    "lang": "en",
+    "english": "Fans say goodbye to Japan’s last pandas before return to China | REUTERS Panda fans flocked to the Ueno Zoo in Tokyo to say goodbye to its star attractions – 4-year-old giant-panda twins Xiao Xiao and Lei Lei – who will be sent back to China. # japan # china # panda # japanzoo # uenozoo # xiaoxiao # leilei # News # Reuters # Newsfeed Read the story here: 👉 Subscribe: Keep up with the latest news …"
+  },
+  "dfcefb2b0b3d": {
+    "lang": "he",
+    "english": "Apartments like these sold for 3.2 million shekels. Today I updated the price to 2.7 million"
+  },
+  "b86a427a5cda": {
+    "lang": "he",
+    "english": "'Waste of time and a mistake': IAEA head in sharp criticism of the war in Iran"
+  },
+  "bc578826d5fe": {
+    "lang": "he",
+    "english": "IAEA head: 'The war in Iran did not harm the nuclear'"
+  },
+  "7a749392f18f": {
+    "lang": "he",
+    "english": "Micha Avnimelech: Facing a nuclear threat – between 'zavnag vehalmenu' and the strategy of the Prits, the dog and the Jew"
+  },
+  "9d8265d37783": {
+    "lang": "sv",
+    "english": "The IRGC Navy said one tanker hit a naval mine at the entrance to Khasab Port, while another was hit by an explosion and fire while sailing east of the Strait of Hormuz. It said both tankers had turned off their positioning systems while crossing what it called a fake, unauthorized path, and that earlier tankers had also exploded there. The IRGC Navy warned that the entire path is contaminated wi…"
   }
 }

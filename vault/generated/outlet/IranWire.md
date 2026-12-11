@@ -18,3 +18,7 @@ tags:
 ### reported
 
 - covers [[generated/state/Iran|Iran]] (said by HameTarafNews config (obsidian outlets)) - Taken from the outlet list in config.yaml (an outlet about this country, not necessarily based there).
+
+## Observed
+
+1 labelled items on 1 topic(s) over 1 day(s). Framings seen: Live military operations and blockade (1)

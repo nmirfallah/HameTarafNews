@@ -27,4 +27,4 @@ tags:
 
 ## Observed
 
-6 labelled items on 4 topic(s) over 4 day(s). Framings seen: none (3), Neutral breaking-news announcement (2), Operational rollout and troop logistics (1)
+8 labelled items on 4 topic(s) over 5 day(s). Framings seen: none (4), Neutral breaking-news announcement (2), Operational rollout and troop logistics (1), Live military operations and blockade (1)

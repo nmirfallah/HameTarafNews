@@ -1,0 +1,41 @@
+{
+  "topic": "Passport and immigration systems breach",
+  "has_distinct_framings": true,
+  "framings": [
+    {
+      "id": "f1",
+      "label": "Celebrity and royal exposure",
+      "description": "Headlines lead with famous names such as Harry, Meghan, Sam Altman, Bill Gates, Modi and Macron, treating the breach as a story about who was caught up in it."
+    },
+    {
+      "id": "f2",
+      "label": "Government investigation and official response",
+      "description": "Coverage centers on the UK government urgently investigating and on Nigeria confirming the breach, presenting it as an institutional response story."
+    },
+    {
+      "id": "f3",
+      "label": "Security flaws and researcher disclosure",
+      "description": "Posts describe the incident as technical vulnerabilities in border and immigration systems across six countries, found or claimed by a hacker or researcher who published the data."
+    },
+    {
+      "id": "f4",
+      "label": "Scale of mass data exposure",
+      "description": "Some items stress the millions of ordinary people's passports and travel data exposed, including the 830,000 records in Nigeria, rather than the famous names."
+    },
+    {
+      "id": "f5",
+      "label": "Lessons and accountability analysis",
+      "description": "Explainer and opinion pieces ask what the breach means for ordinary people, what lessons it offers, and who is responsible under international law."
+    }
+  ],
+  "created": "2026-12-11",
+  "history": [
+    {
+      "date": "2026-12-11",
+      "verdict": "strong",
+      "kappa": 0.73,
+      "n_items": 115,
+      "n_framed": 54
+    }
+  ]
+}

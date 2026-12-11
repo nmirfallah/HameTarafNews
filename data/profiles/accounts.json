@@ -30,9 +30,10 @@
       },
       "iran-war": {
         "counts": {
-          "f1": 49,
-          "none": 2,
-          "f2": 2
+          "f1": 65,
+          "none": 3,
+          "f2": 2,
+          "f4": 1
         },
         "seen": [
           "cff0cbf07138",
@@ -87,7 +88,25 @@
           "1c7820e9274c",
           "51f03db1acfe",
           "be5f483b98d6",
-          "26e80eb09ebe"
+          "26e80eb09ebe",
+          "6f7b589acf64",
+          "96b471e1f0fa",
+          "099e82e7ab31",
+          "3054e0c7d2e8",
+          "e833dbf719bd",
+          "6ca9e6682038",
+          "e80f2be11ff5",
+          "fe81ee00564d",
+          "57e4faa27921",
+          "92806a3e62b4",
+          "24137b979892",
+          "9c93dc0206f3",
+          "f14fad4068da",
+          "326007ededa4",
+          "f560e89a3b52",
+          "e0f38c8c75c6",
+          "b2dd7e6800db",
+          "77f844961598"
         ],
         "evidence": [
           {
@@ -228,10 +247,11 @@
       },
       "iran-war": {
         "counts": {
-          "f1": 24,
+          "f1": 25,
           "f2": 4,
-          "none": 9,
-          "f3": 3
+          "none": 11,
+          "f3": 3,
+          "f5": 1
         },
         "seen": [
           "ef3213cc3097",
@@ -273,7 +293,11 @@
           "117a0dcb81dd",
           "b17431b48a78",
           "685ba3574ad2",
-          "d796981c89e9"
+          "d796981c89e9",
+          "ba70f4c1562b",
+          "e180ab81f4bb",
+          "330409601fa3",
+          "3a0cfa8e4c7b"
         ],
         "evidence": [
           {
@@ -355,6 +379,15 @@
         },
         "seen": [
           "c53a380646a7"
+        ],
+        "evidence": []
+      },
+      "rubio-2028-and-cuba": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "af6fa594c132"
         ],
         "evidence": []
       }
@@ -471,12 +504,14 @@
       "eisenkot-forms-israeli-government": {
         "counts": {
           "f4": 2,
-          "f1": 1
+          "f1": 1,
+          "none": 1
         },
         "seen": [
           "dfe0002bd59a",
           "6be6087b6bc3",
-          "2808e2666ebd"
+          "2808e2666ebd",
+          "0ca07229a1ee"
         ],
         "evidence": [
           {
@@ -1666,14 +1701,15 @@
       "iran-war": {
         "counts": {
           "f1": 1,
-          "none": 4
+          "none": 5
         },
         "seen": [
           "958f51438505",
           "ed4f8460eabf",
           "bf024827240f",
           "276edf79d4d9",
-          "28746532647f"
+          "28746532647f",
+          "0563db93ae97"
         ],
         "evidence": [
           {
@@ -1990,7 +2026,7 @@
       },
       "iran-war": {
         "counts": {
-          "f3": 5,
+          "f3": 8,
           "f5": 3,
           "f1": 1,
           "none": 2
@@ -2006,7 +2042,10 @@
           "2d57d90bc5c6",
           "3c0ab5e92d9c",
           "f6a9a3c6ba7c",
-          "d37edc1862e7"
+          "d37edc1862e7",
+          "005708cd0015",
+          "ecb60b0bced1",
+          "200265bad566"
         ],
         "evidence": [
           {
@@ -2063,6 +2102,21 @@
             "framing": "f5",
             "quote": "averts a govt shutdown on Dec 11th",
             "url": "https://toad.social/@KimPerales/117752248315964013"
+          }
+        ]
+      },
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "1ff2f56ec12d"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Lutnick has tried to shift blame for China's access to American chips",
+            "url": "https://toad.social/@KimPerales/117768273170135307"
           }
         ]
       }
@@ -2442,6 +2496,16 @@
             "url": "https://mastodon.social/@walletsum95/117572147901521393"
           }
         ]
+      },
+      "data-center-backlash": {
+        "counts": {
+          "none": 2
+        },
+        "seen": [
+          "6b5312cb89ec",
+          "76908a618fb1"
+        ],
+        "evidence": []
       }
     }
   },
@@ -3081,8 +3145,8 @@
         "counts": {
           "f4": 11,
           "f1": 1,
-          "f5": 1,
-          "none": 1
+          "f5": 4,
+          "none": 2
         },
         "seen": [
           "29d80fcb4f5a",
@@ -3098,7 +3162,11 @@
           "fc45b09a072b",
           "51c9879e729b",
           "9b616a2d3528",
-          "9bffd02e4388"
+          "9bffd02e4388",
+          "eb10c9f82948",
+          "883f521567f6",
+          "39b725e78791",
+          "877d8e9fc2bf"
         ],
         "evidence": [
           {
@@ -3195,14 +3263,16 @@
         "counts": {
           "f2": 1,
           "none": 3,
-          "f1": 1
+          "f1": 1,
+          "f5": 1
         },
         "seen": [
           "a391780d3819",
           "76f2bb41b406",
           "ced713aa5183",
           "81ba008e6786",
-          "993bea3a0fb2"
+          "993bea3a0fb2",
+          "612f46db404c"
         ],
         "evidence": [
           {
@@ -3214,6 +3284,11 @@
             "framing": "f1",
             "quote": "Il Cda di Nvidia abbatte il compenso di Jensen Huang",
             "url": "https://mastodon.ozioso.online/@ItalianNews/117760808831405135"
+          },
+          {
+            "framing": "f5",
+            "quote": "relazione con Alice Huang grave errore personale, avrei dovuto essere piu' attento",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117763553001549222"
           }
         ]
       },
@@ -3257,6 +3332,21 @@
             "url": "https://mastodon.ozioso.online/@ItalianNews/117755216581436245"
           }
         ]
+      },
+      "rubio-2028-and-cuba": {
+        "counts": {
+          "none": 7
+        },
+        "seen": [
+          "a524da18e2d2",
+          "0c1abb4078ea",
+          "7c2660c32eb3",
+          "e503f7628067",
+          "069a638d80ea",
+          "cbe22c0b21be",
+          "0a03e3e03bb2"
+        ],
+        "evidence": []
       }
     }
   },
@@ -3334,6 +3424,27 @@
             "framing": "f1",
             "quote": "Republican Hegseth readies memo to suspend all Ukraine support if government shuts down",
             "url": "https://mastodon.social/@SteveThompson/117748334184481019"
+          }
+        ]
+      },
+      "rubio-2028-and-cuba": {
+        "counts": {
+          "f5": 2
+        },
+        "seen": [
+          "5cb93ef12dba",
+          "da471a81d4c0"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Now do weasel Witkoff. Rubio finally admits what everyone knows",
+            "url": "https://mastodon.social/@SteveThompson/117743300344791604"
+          },
+          {
+            "framing": "f5",
+            "quote": "Rubio Downplayed Hacks Days Ago, Now State Department Payment System Breach",
+            "url": "https://mastodon.social/@SteveThompson/117748468302827328"
           }
         ]
       }
@@ -3454,6 +3565,25 @@
             "url": "https://mastodon.social/@killbait/117737618906068280"
           }
         ]
+      },
+      "data-center-backlash": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "9775ca64f615"
+        ],
+        "evidence": []
+      },
+      "rubio-2028-and-cuba": {
+        "counts": {
+          "none": 2
+        },
+        "seen": [
+          "993eb257f195",
+          "a13d29495684"
+        ],
+        "evidence": []
       }
     }
   },
@@ -3577,11 +3707,14 @@
       "iran-war": {
         "counts": {
           "f3": 1,
-          "f2": 1
+          "f2": 1,
+          "f1": 2
         },
         "seen": [
           "031f14b48f66",
-          "5e5a10f3f9da"
+          "5e5a10f3f9da",
+          "420014512ecf",
+          "7be5bb5f9a07"
         ],
         "evidence": [
           {
@@ -3593,6 +3726,16 @@
             "framing": "f2",
             "quote": "Iran insists on peaceful resolution to end war",
             "url": "https://mastodon.social/@top_news/117728424928421913"
+          },
+          {
+            "framing": "f1",
+            "quote": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
+            "url": "https://mastodon.social/@top_news/117703485131259344"
+          },
+          {
+            "framing": "f1",
+            "quote": "Five oil tankers catch fire in Strait of Hormuz",
+            "url": "https://mastodon.social/@top_news/117739559412993313"
           }
         ]
       },
@@ -3818,7 +3961,8 @@
         "counts": {
           "f5": 3,
           "f4": 2,
-          "f3": 1
+          "f3": 1,
+          "none": 1
         },
         "seen": [
           "a385003230e5",
@@ -3826,7 +3970,8 @@
           "b78073ca0da8",
           "02fdfe38a0f7",
           "04fd98bcd737",
-          "a915e1800202"
+          "a915e1800202",
+          "52d9824c5584"
         ],
         "evidence": [
           {
@@ -3880,6 +4025,32 @@
           "6ef82a735ba0"
         ],
         "evidence": []
+      },
+      "rubio-2028-and-cuba": {
+        "counts": {
+          "none": 3
+        },
+        "seen": [
+          "eb6186f604d4",
+          "9ac6054c88e0",
+          "d2a6b63e4273"
+        ],
+        "evidence": []
+      },
+      "don-mclean-dies": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "eb0942ef145c"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "mythological hit stands alone in a way that pop songs rarely do",
+            "url": "https://mastodon.social/@top_news/117765507030386592"
+          }
+        ]
       }
     }
   },
@@ -3949,6 +4120,21 @@
             "framing": "f5",
             "quote": "PressSecretary who lasted less than a week",
             "url": "https://mastodon.social/@drmike/117452744093567805"
+          }
+        ]
+      },
+      "don-mclean-dies": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "c45e23a7aeb4"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "legends & anthems of the days",
+            "url": "https://mastodon.social/@drmike/117764800648963959"
           }
         ]
       }
@@ -4244,6 +4430,21 @@
             "framing": "f1",
             "quote": "five tankers were struck and burned in the Strait of Hormuz",
             "url": "https://mastodon.social/@astigdotph/117738822993979573"
+          }
+        ]
+      },
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "b8cd96fac45d"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Huang testified Thursday to the House Intelligence Committee in a closed",
+            "url": "https://mastodon.social/@astigdotph/117762886668954805"
           }
         ]
       }
@@ -4695,6 +4896,16 @@
             "url": "https://mastodon.social/@fllics/116699996491767960"
           }
         ]
+      },
+      "data-center-backlash": {
+        "counts": {
+          "none": 2
+        },
+        "seen": [
+          "72acd919d58e",
+          "125b2075f0a5"
+        ],
+        "evidence": []
       }
     }
   },
@@ -4882,6 +5093,21 @@
             "url": "https://flipboard.com/@econopass/flipboard-exchange-feed-%F0%9F%97%9E%EF%B8%8F-a2ri49sqz/-/a-K1uYia0dRQu5oIOW_-0-Zw%3Aa%3A4091604380-%2F0"
           }
         ]
+      },
+      "don-mclean-dies": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "62d4a29d11b5"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "stands apart in a way few pop hits manage",
+            "url": "https://flipboard.com/@econopass/flipboard-exchange-feed-%F0%9F%97%9E%EF%B8%8F-a2ri49sqz/-/a-kS_mY1TUQOSH_VBrpddooQ%3Aa%3A4091604380-%2F0"
+          }
+        ]
       }
     }
   },
@@ -4998,18 +5224,24 @@
       "nvidia-investigates-jensen-huang": {
         "counts": {
           "none": 2,
-          "f3": 1
+          "f3": 2
         },
         "seen": [
           "645d08474344",
           "4934cee85581",
-          "042c5deb82d0"
+          "042c5deb82d0",
+          "b00f451a9693"
         ],
         "evidence": [
           {
             "framing": "f3",
             "quote": "legisladores afinando sus preguntas para el director de Nvidia",
             "url": "https://mastodon.social/@akerix/117743398920603581"
+          },
+          {
+            "framing": "f3",
+            "quote": "lawmakers from both parties leave unconvinced",
+            "url": "https://mastodon.social/@akerix/117766053854366729"
           }
         ]
       },
@@ -5025,6 +5257,21 @@
             "framing": "f1",
             "quote": "after turning Berkshire Hathaway into a global investment giant",
             "url": "https://mastodon.social/@akerix/117715908700215002"
+          }
+        ]
+      },
+      "don-mclean-dies": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "3304e1ab2e05"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "muere a los 81 años",
+            "url": "https://mastodon.social/@akerix/117765448050325549"
           }
         ]
       }
@@ -5044,6 +5291,21 @@
             "framing": "f2",
             "quote": "American voters have emphatically endorsed socialism to oppose the corruption",
             "url": "https://kolektiva.social/@DoomsdaysCW/117566524759168140"
+          }
+        ]
+      },
+      "data-center-backlash": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "16068e9af475"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "My town just voted for a 180-day Datacenter moratorium",
+            "url": "https://kolektiva.social/@DoomsdaysCW/117765228069897142"
           }
         ]
       }
@@ -5077,10 +5339,10 @@
       },
       "iran-war": {
         "counts": {
-          "f3": 1,
+          "f3": 2,
           "f2": 1,
           "f1": 1,
-          "none": 4,
+          "none": 5,
           "f5": 1
         },
         "seen": [
@@ -5091,7 +5353,9 @@
           "ed8a76c54af4",
           "4bf7efebc2b0",
           "96f3cb033631",
-          "295e56e63bf5"
+          "295e56e63bf5",
+          "1c9a141c080e",
+          "61f72b30174a"
         ],
         "evidence": [
           {
@@ -5113,6 +5377,11 @@
             "framing": "f5",
             "quote": "survivors' accounts contradict Army's finding that it made 'every effort'",
             "url": "https://www.urbanmind.net/display/f7dd981d-15b2ffcc-dc6723ef332fb78b"
+          },
+          {
+            "framing": "f3",
+            "quote": "Democrats won robust new majorities in Congress",
+            "url": "https://www.urbanmind.net/display/f7dd981d-bbe138c8-6813e799a31120ab"
           }
         ]
       },
@@ -6417,6 +6686,21 @@
             "url": "https://mastodon.cl/@emol/117578256701527844"
           }
         ]
+      },
+      "don-mclean-dies": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "6114815f6bab"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Muere a los 81 años Don McLean",
+            "url": "https://mastodon.cl/@emol/117764747783183947"
+          }
+        ]
       }
     }
   },
@@ -6544,6 +6828,15 @@
             "url": "https://social.ahlroos.me/@svenska_yle/117614546397807726"
           }
         ]
+      },
+      "data-center-backlash": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "80ed96ceb356"
+        ],
+        "evidence": []
       }
     }
   },
@@ -6583,13 +6876,14 @@
     "topics": {
       "iran-war": {
         "counts": {
-          "none": 4
+          "none": 5
         },
         "seen": [
           "ac55d54a8598",
           "629eb739d4a0",
           "cd4db76b6bb4",
-          "59075399927b"
+          "59075399927b",
+          "a6753ea8f3c1"
         ],
         "evidence": []
       }
@@ -6599,9 +6893,9 @@
     "topics": {
       "iran-war": {
         "counts": {
-          "f1": 4,
+          "f1": 5,
           "f5": 3,
-          "none": 1,
+          "none": 2,
           "f3": 1
         },
         "seen": [
@@ -6613,7 +6907,9 @@
           "7bbf52fcc58a",
           "75bf4502cd4d",
           "6ca07c1984fb",
-          "81812d0f8db9"
+          "81812d0f8db9",
+          "9d8265d37783",
+          "f4edf347e5fa"
         ],
         "evidence": [
           {
@@ -6671,7 +6967,7 @@
     "topics": {
       "iran-war": {
         "counts": {
-          "f3": 7,
+          "f3": 8,
           "f5": 3,
           "f2": 1
         },
@@ -6686,7 +6982,8 @@
           "f73b122aaa9b",
           "1b934148a0e9",
           "91730eb133be",
-          "b48959ee4002"
+          "b48959ee4002",
+          "82f670299648"
         ],
         "evidence": [
           {
@@ -6737,6 +7034,21 @@
             "framing": "f1",
             "quote": "That will require bold leadership",
             "url": "https://mastodon.social/@RonSupportsYou/117609303615131163"
+          }
+        ]
+      },
+      "don-mclean-dies": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "dc875dc1928d"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "the day the guy who wrote about the day the music died died",
+            "url": "https://mastodon.social/@RonSupportsYou/117764552624051527"
           }
         ]
       }
@@ -6806,6 +7118,21 @@
           "c046b0e1e832"
         ],
         "evidence": []
+      },
+      "don-mclean-dies": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "1f4b54cee803"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "est décédé à l'âge de 81 ans",
+            "url": "https://mastodon.social/@LThinkTank/117766182574431279"
+          }
+        ]
       }
     }
   },
@@ -6975,7 +7302,7 @@
         "counts": {
           "f1": 3,
           "f2": 1,
-          "none": 2
+          "none": 3
         },
         "seen": [
           "99ee9e474fb2",
@@ -6983,7 +7310,8 @@
           "14729488ac60",
           "cf60673ba029",
           "d869f9fcc479",
-          "34579e98c897"
+          "34579e98c897",
+          "912c2792c82a"
         ],
         "evidence": [
           {
@@ -7057,6 +7385,16 @@
         },
         "seen": [
           "87bdbd92485b"
+        ],
+        "evidence": []
+      },
+      "data-center-backlash": {
+        "counts": {
+          "none": 2
+        },
+        "seen": [
+          "c1fff59c24ac",
+          "0d84334525c7"
         ],
         "evidence": []
       }
@@ -9459,11 +9797,12 @@
     "topics": {
       "iran-war": {
         "counts": {
-          "f3": 2
+          "f3": 3
         },
         "seen": [
           "b63fa6b2cf26",
-          "a86a4aa57431"
+          "a86a4aa57431",
+          "6952eef8139e"
         ],
         "evidence": [
           {
@@ -9475,6 +9814,11 @@
             "framing": "f3",
             "quote": "The American people voted for Change and an end to the Iran War",
             "url": "https://mastodon.social/@Lazarou/117762330405420985"
+          },
+          {
+            "framing": "f3",
+            "quote": "Democrats absolutely pissing away the mandate from the Public",
+            "url": "https://mastodon.social/@Lazarou/117762351682830862"
           }
         ]
       },
@@ -9697,6 +10041,15 @@
         },
         "seen": [
           "1bf2d93e4c5b"
+        ],
+        "evidence": []
+      },
+      "rubio-2028-and-cuba": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "17cbd414563d"
         ],
         "evidence": []
       }
@@ -10428,6 +10781,21 @@
             "url": "https://mastodon.social/@rtlnieuws/117745444618653207"
           }
         ]
+      },
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "eaea2006eb20"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "his affair with an alleged Chinese spy",
+            "url": "https://mastodon.social/@rtlnieuws/117767056740258232"
+          }
+        ]
       }
     }
   },
@@ -10852,12 +11220,14 @@
       "eisenkot-forms-israeli-government": {
         "counts": {
           "f5": 2,
-          "f4": 1
+          "f4": 1,
+          "f1": 1
         },
         "seen": [
           "b664f4a2b3de",
           "3abbb98eef3e",
-          "04bff7597c78"
+          "04bff7597c78",
+          "6e08cf0713f9"
         ],
         "evidence": [
           {
@@ -10874,6 +11244,11 @@
             "framing": "f4",
             "quote": "Eisenkot sella un acuerdo con los ultraortodoxos",
             "url": "https://mastodon.cl/@df/117756959080917533"
+          },
+          {
+            "framing": "f1",
+            "quote": "Eisenkot ends Netanyahu's government and promises to rebuild Israel's relations",
+            "url": "https://mastodon.cl/@df/117767812931541502"
           }
         ]
       },
@@ -10912,6 +11287,21 @@
           "b8ea75a43fa1"
         ],
         "evidence": []
+      },
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "0ead3b3c39ac"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "End of the Netanyahu era: Eisenkot takes office",
+            "url": "https://mastodon.cl/@elmostrador/117767104373579756"
+          }
+        ]
       }
     }
   },
@@ -11363,8 +11753,9 @@
       },
       "nvidia-investigates-jensen-huang": {
         "counts": {
-          "none": 5,
-          "f1": 1
+          "none": 6,
+          "f1": 1,
+          "f4": 1
         },
         "seen": [
           "019fcc2fac8a",
@@ -11372,13 +11763,20 @@
           "950e11b8e917",
           "b03b455f18f6",
           "cd1cf365aa5f",
-          "eb178257a3ea"
+          "eb178257a3ea",
+          "9db9a95f6d6e",
+          "26c7c181efce"
         ],
         "evidence": [
           {
             "framing": "f1",
             "quote": "Franklin Templeton CEO says Nvidia scandal shows why leaders must follow HR rules",
             "url": "https://mastodon.social/@newisty/117759856704331902"
+          },
+          {
+            "framing": "f4",
+            "quote": "Nvidia shares declined as CEO Jensen Huang faces new scrutiny",
+            "url": "https://mastodon.social/@newisty/117765609128434034"
           }
         ]
       },
@@ -11501,6 +11899,15 @@
             "url": "https://toot.majorshouse.com/@majorlinux/117642980375255329"
           }
         ]
+      },
+      "data-center-backlash": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "84045d61b57f"
+        ],
+        "evidence": []
       }
     }
   },
@@ -11902,16 +12309,30 @@
       },
       "nvidia-investigates-jensen-huang": {
         "counts": {
-          "f1": 1
+          "f1": 1,
+          "f3": 1,
+          "f4": 1
         },
         "seen": [
-          "02dcdc0dd6f4"
+          "02dcdc0dd6f4",
+          "2c35d1e8d2d2",
+          "2c77aa43038c"
         ],
         "evidence": [
           {
             "framing": "f1",
             "quote": "Don't Bring Jensen Back",
             "url": "https://www.wired.com/story/dont-bring-jensen-back/"
+          },
+          {
+            "framing": "f3",
+            "quote": "Classified Testimony Enrages Members of House Intel Committee",
+            "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/"
+          },
+          {
+            "framing": "f4",
+            "quote": "Is Nvidia Too Big to Fail?",
+            "url": "https://www.wired.com/story/uncanny-valley-podcast-is-nvidia-too-big-to-fail/"
           }
         ]
       },
@@ -11962,6 +12383,16 @@
         },
         "seen": [
           "14d32a88717d"
+        ],
+        "evidence": []
+      },
+      "data-center-backlash": {
+        "counts": {
+          "none": 2
+        },
+        "seen": [
+          "9a701c2c5f04",
+          "a32eebb21350"
         ],
         "evidence": []
       }
@@ -13514,12 +13945,14 @@
     "topics": {
       "iran-war": {
         "counts": {
-          "f1": 3
+          "f1": 3,
+          "none": 1
         },
         "seen": [
           "67d1a2997cf0",
           "08328ded48e1",
-          "fedb0ac0b18e"
+          "fedb0ac0b18e",
+          "67e1e2fcfafd"
         ],
         "evidence": [
           {
@@ -13650,16 +14083,22 @@
     "topics": {
       "nvidia-investigates-jensen-huang": {
         "counts": {
-          "f1": 1
+          "f1": 2
         },
         "seen": [
-          "46c51ac3835e"
+          "46c51ac3835e",
+          "0baffba1a925"
         ],
         "evidence": [
           {
             "framing": "f1",
             "quote": "Huang kept things from him; Nvidia's still running him as primary",
             "url": "https://ppb.social/@ppb1701/117724440701710785"
+          },
+          {
+            "framing": "f1",
+            "quote": "Nvidia's own GC says he told Jensen about the Megaspeed block",
+            "url": "https://ppb.social/@ppb1701/117764210493883721"
           }
         ]
       }
@@ -13679,6 +14118,21 @@
             "framing": "f4",
             "quote": "Nvidia shares dropped about 1.25% today, trading near $149.83",
             "url": "https://veganism.social/@Geri/117724341698612941"
+          }
+        ]
+      },
+      "iran-war": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "f498def6a4a8"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "House passes war powers act directing Trump to withdraw US forces",
+            "url": "https://veganism.social/@Geri/117766255711209580"
           }
         ]
       }
@@ -13729,10 +14183,11 @@
     "topics": {
       "nvidia-investigates-jensen-huang": {
         "counts": {
-          "none": 1
+          "none": 2
         },
         "seen": [
-          "3e93c4bf436e"
+          "3e93c4bf436e",
+          "518687316417"
         ],
         "evidence": []
       },
@@ -15156,13 +15611,14 @@
       },
       "eisenkot-forms-israeli-government": {
         "counts": {
-          "f5": 2,
+          "f5": 3,
           "none": 1
         },
         "seen": [
           "b5c9811f0593",
           "3714b7575d00",
-          "681c155ae781"
+          "681c155ae781",
+          "b2375d56337e"
         ],
         "evidence": [
           {
@@ -15174,6 +15630,11 @@
             "framing": "f5",
             "quote": "Netanyahu warns that he will not back down before the government of terrorists",
             "url": "https://mastodon.cl/@latercera/117758857573283545"
+          },
+          {
+            "framing": "f5",
+            "quote": "Netanyahu calls protests this Saturday in Tel Aviv",
+            "url": "https://mastodon.cl/@latercera/117767113489102089"
           }
         ]
       },
@@ -15183,6 +15644,15 @@
         },
         "seen": [
           "1b59bd121c17"
+        ],
+        "evidence": []
+      },
+      "rubio-2028-and-cuba": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "6e305dbb3549"
         ],
         "evidence": []
       }
@@ -15259,6 +15729,21 @@
             "framing": "f5",
             "quote": "The numbers are also drastically under-counted",
             "url": "https://news.ycombinator.com/item?id=50752644"
+          }
+        ]
+      },
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "68b892c435c3"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "Ra'am has a verbal (off the books) agreement with Eisenkot to enter his government",
+            "url": "https://news.ycombinator.com/item?id=50846472"
           }
         ]
       }
@@ -16748,14 +17233,15 @@
       },
       "nvidia-investigates-jensen-huang": {
         "counts": {
-          "none": 5
+          "none": 6
         },
         "seen": [
           "ea2fcaee03fc",
           "4b560e057fa8",
           "314b8eb508cd",
           "206bab40bf0e",
-          "effed009e520"
+          "effed009e520",
+          "bf800e214456"
         ],
         "evidence": []
       },
@@ -16831,6 +17317,28 @@
             "framing": "f1",
             "quote": "Thirteen people sustained injuries after a projectile struck the top",
             "url": "https://mastodon.social/@earthdailyrecordnews/117755505597983011"
+          }
+        ]
+      },
+      "don-mclean-dies": {
+        "counts": {
+          "f1": 1,
+          "f3": 1
+        },
+        "seen": [
+          "ba8e298f2af7",
+          "ec01e9395702"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "American Pie Singer Don McLean Dies in California at 81",
+            "url": "https://mastodon.social/@earthdailyrecordnews/117764601637070831"
+          },
+          {
+            "framing": "f3",
+            "quote": "era-defining anthem captured a changing culture",
+            "url": "https://mastodon.social/@earthdailyrecordnews/117766385801516541"
           }
         ]
       }
@@ -17064,6 +17572,21 @@
             "url": "https://universeodon.com/@TomHicks713/117744829729780948"
           }
         ]
+      },
+      "iran-war": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "16a3920912a7"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "How many times should Congress be allowed to manufacture the same crisis",
+            "url": "https://universeodon.com/@TomHicks713/117761959620762021"
+          }
+        ]
       }
     }
   },
@@ -17122,6 +17645,21 @@
             "framing": "f1",
             "quote": "pronounced dead at 1:17 p.m. CT. The first US military execution in 65 years",
             "url": "https://mastodon.social/@trendpulseusa/117737933389855567"
+          }
+        ]
+      },
+      "don-mclean-dies": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "7aab90929f9a"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "what was the song really about?",
+            "url": "https://mastodon.social/@trendpulseusa/117765627176279092"
           }
         ]
       }
@@ -17428,6 +17966,21 @@
             "url": "https://www.lindipendente.online/2026/12/07/israele-il-leader-dellopposizione-gadi-eisenkot-ha-annunciato-laccordo-per-il-nuovo-governo/?utm_source=rss&utm_medium=rss&utm_campaign=israele-il-leader-dellopposizione-gadi-eisenkot-ha-annunciato-laccordo-per-il-nuovo-governo"
           }
         ]
+      },
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "3dfabd88bd79"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "NVIDIA aveva un patto segreto con la Cina su Israele",
+            "url": "https://www.lindipendente.online/2026/12/10/nvidia-aveva-un-patto-segreto-con-la-cina-su-israele/?utm_source=rss&utm_medium=rss&utm_campaign=nvidia-aveva-un-patto-segreto-con-la-cina-su-israele"
+          }
+        ]
       }
     }
   },
@@ -17678,6 +18231,15 @@
             "url": "https://mastodon.social/@mac4ever/117745393929421564"
           }
         ]
+      },
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "b839e90039a8"
+        ],
+        "evidence": []
       }
     }
   },
@@ -17701,6 +18263,31 @@
           "9a2b43133258"
         ],
         "evidence": []
+      },
+      "data-center-backlash": {
+        "counts": {
+          "none": 2
+        },
+        "seen": [
+          "6b18e325d369",
+          "ca3dfcc67a55"
+        ],
+        "evidence": []
+      },
+      "don-mclean-dies": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "db64fa7cd3b1"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Singer-Songwriter of American Pie and Vincent, Dies at 81",
+            "url": "https://mastodon.social/@h4ckernews/117767091770480073"
+          }
+        ]
       }
     }
   },
@@ -17786,6 +18373,21 @@
             "url": "https://newsie.social/@ZhiZhu/117745589817035699"
           }
         ]
+      },
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "6650aaf2f895"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "said it had cut CEO Jensen Huang's salary to $1",
+            "url": "https://newsie.social/@ZhiZhu/117762900326865861"
+          }
+        ]
       }
     }
   },
@@ -17822,6 +18424,21 @@
             "framing": "f5",
             "quote": "replaced an incompetent woman with a lesscompetent man",
             "url": "https://mastodon.sdf.org/@Breedlov/117733997676082259"
+          }
+        ]
+      },
+      "rubio-2028-and-cuba": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "1bd609ae588c"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "The R behind a presidential candidate's name need to mean reject",
+            "url": "https://mastodon.sdf.org/@Breedlov/117762384551689868"
           }
         ]
       }
@@ -18092,6 +18709,21 @@
             "framing": "f1",
             "quote": "Muere Frank Miller a los 69 años: el legendario autor",
             "url": "https://mastodon.cl/@adnradio/117753290747678460"
+          }
+        ]
+      },
+      "don-mclean-dies": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "20af80ec4e03"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "el legendario cantautor de American Pie",
+            "url": "https://mastodon.cl/@adnradio/117764969087693893"
           }
         ]
       }
@@ -18642,18 +19274,25 @@
       "nvidia-investigates-jensen-huang": {
         "counts": {
           "f4": 1,
-          "none": 2
+          "none": 2,
+          "f3": 1
         },
         "seen": [
           "16b40c53b4d9",
           "77a2ab3082b1",
-          "a4b78d3527e3"
+          "a4b78d3527e3",
+          "28ed717b32e1"
         ],
         "evidence": [
           {
             "framing": "f4",
             "quote": "Nvidia could be hit hard by the Mellanox acquisition",
             "url": "https://social.heise.de/@heiseonline/117751350798205822"
+          },
+          {
+            "framing": "f3",
+            "quote": "lawmakers from both parties want to get rid of Nvidia chief Huang",
+            "url": "https://social.heise.de/@heiseonline/117766241903295956"
           }
         ]
       }
@@ -18746,12 +19385,20 @@
     "topics": {
       "nvidia-investigates-jensen-huang": {
         "counts": {
-          "none": 1
+          "none": 1,
+          "f3": 1
         },
         "seen": [
-          "a382549d4096"
+          "a382549d4096",
+          "7a37fba85f90"
         ],
-        "evidence": []
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Kritik aus beiden Parteien danach aber nicht",
+            "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:zv657bpskxtjkvbdd5wymjam/post/3n4eqyoek452m"
+          }
+        ]
       }
     }
   },
@@ -19898,6 +20545,27 @@
             "url": "https://mastodon.social/@mse_eu/117756046577454344"
           }
         ]
+      },
+      "rubio-2028-and-cuba": {
+        "counts": {
+          "f5": 2
+        },
+        "seen": [
+          "6663b145f9b6",
+          "5f8d80824def"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Rubio should explain why Trump (and he too) supports Russian imperialism",
+            "url": "https://mastodon.social/@mse_eu/117763103888086642"
+          },
+          {
+            "framing": "f5",
+            "quote": "Rubio wants Ukraine to be grateful to Trump",
+            "url": "https://mastodon.social/@mse_eu/117763007794481705"
+          }
+        ]
       }
     }
   },
@@ -20082,6 +20750,15 @@
         },
         "seen": [
           "5d90391b525b"
+        ],
+        "evidence": []
+      },
+      "data-center-backlash": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "d42cfa12f743"
         ],
         "evidence": []
       }
@@ -20587,6 +21264,23 @@
             "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:5zca2ola2zxpkw37w4f3wxtu/post/3mp6wzfd6ts2q"
           }
         ]
+      },
+      "data-center-backlash": {
+        "counts": {
+          "f3": 1,
+          "none": 1
+        },
+        "seen": [
+          "7830d8f62ceb",
+          "6e1a48dfedf3"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "adding to worries about a slowdown in the datacenter buildout",
+            "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:5zca2ola2zxpkw37w4f3wxtu/post/3n4fkuukrr22o"
+          }
+        ]
       }
     }
   },
@@ -20697,6 +21391,1103 @@
             "framing": "f5",
             "quote": "unpack the collapse of Washington's Iran strategy",
             "url": "https://gamepad.club/@amparolucas/117762149256955014"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:bazil": {
+    "topics": {
+      "data-center-backlash": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "04d0e39947a2"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:cobalt123@beige.party": {
+    "topics": {
+      "data-center-backlash": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "1f63de10f0d7"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:BenjaminHCCarr@hachyderm.io": {
+    "topics": {
+      "data-center-backlash": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "2a2b78134138"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:JimG@toot.cat": {
+    "topics": {
+      "data-center-backlash": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "e46a07a23a3d"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:mf_newsdigest@mastodon.mediafaro.org": {
+    "topics": {
+      "data-center-backlash": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "8c18a0ecbf71"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:mfeilner": {
+    "topics": {
+      "data-center-backlash": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "ea45cf2fe77d"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:gregr@mamot.fr": {
+    "topics": {
+      "data-center-backlash": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "c214488964a3"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:sbilanciamoci@sociale.network": {
+    "topics": {
+      "data-center-backlash": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "8a5fe5fda598"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:patrhv": {
+    "topics": {
+      "data-center-backlash": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "0aef0fe51ad8"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:Coho@mountains.social": {
+    "topics": {
+      "data-center-backlash": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "cebaf6779887"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "protesters storm a Microsoft data center construction site",
+            "url": "https://mountains.social/@Coho/117571238587908225"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:akashi90": {
+    "topics": {
+      "data-center-backlash": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "a68cb509ae6a"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:insideclimatenews.org@web.brid.gy": {
+    "topics": {
+      "data-center-backlash": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "6fc343499f5d"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:bsmall2@fedibird.com": {
+    "topics": {
+      "data-center-backlash": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "6a51a990fc65"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "the data centre backlash is now officially global",
+            "url": "https://fedibird.com/@bsmall2/117556182315084367"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:gtbarry": {
+    "topics": {
+      "data-center-backlash": {
+        "counts": {
+          "none": 2
+        },
+        "seen": [
+          "65eac89dce4f",
+          "65af9fdda1e0"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:gruby@mas.to": {
+    "topics": {
+      "data-center-backlash": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "6f09d682807e"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "if you want to keep datacenter in control",
+            "url": "https://mas.to/@gruby/117767433639526615"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:GreenPlanner@mastodon.uno": {
+    "topics": {
+      "data-center-backlash": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "bbea3bc3c8fe"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:espivblogs.net@web.brid.gy": {
+    "topics": {
+      "data-center-backlash": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "c599818f5cc7"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "Presidio sotto il Comune di Torino",
+            "url": "https://nodatacenterlucento.espivblogs.net/2026/12/10/presidio-sotto-il-comune-di-torino/"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:maxpool@mathstodon.xyz": {
+    "topics": {
+      "data-center-backlash": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "9ef5b64908de"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "I got an offer to participate OpenAI stock pre-IPO buy",
+            "url": "https://mathstodon.xyz/@maxpool/117764354812918268"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:computersweden@friendica.helvetet.eu": {
+    "topics": {
+      "data-center-backlash": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "05e4064b11d7"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:guiadeti@flipboard.social": {
+    "topics": {
+      "data-center-backlash": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "bc3e5d148976"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:techlens2026": {
+    "topics": {
+      "data-center-backlash": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "f3955d843201"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:j369@mamot.fr": {
+    "topics": {
+      "data-center-backlash": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "dc2ce167080a"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "For control over data centres, express yourself on the European petition.",
+            "url": "https://mamot.fr/@j369/117762289642660305"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:journalurp.bsky.social@bsky.brid.gy": {
+    "topics": {
+      "data-center-backlash": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "f3ee75bd5a33"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:sbilanciamoci@mastodon.bida.im": {
+    "topics": {
+      "data-center-backlash": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "fb803a135df4"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:dagb@snabelen.no": {
+    "topics": {
+      "data-center-backlash": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "bf152df6c907"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:nyteknik@friendica.helvetet.eu": {
+    "topics": {
+      "data-center-backlash": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "d06e5687e488"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:MoveTheNeedle@masto.nu": {
+    "topics": {
+      "data-center-backlash": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "6fecb9e87e45"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:lebienheureux": {
+    "topics": {
+      "data-center-backlash": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "accb88bae1e5"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:kellypresnell": {
+    "topics": {
+      "data-center-backlash": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "0de914f3d5a6"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:Saxafi": {
+    "topics": {
+      "data-center-backlash": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "6359f908b724"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:politicalbillsc@universeodon.com": {
+    "topics": {
+      "data-center-backlash": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "68f8443f7b51"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "lawmakers MUST take into consideration the enormous energy requirements of AI data centers",
+            "url": "https://universeodon.com/@politicalbillsc/115470573888413894"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:The14@mastodon.world": {
+    "topics": {
+      "data-center-backlash": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "2ec11e84d804"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:QudsNen@mastodon.neometropolis.net": {
+    "topics": {
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "69c019991880"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "after being ousted from power",
+            "url": "https://mastodon.neometropolis.net/@QudsNen/117767340645994541"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:yoavm": {
+    "topics": {
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "59b108039761"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "hackernews:beloch": {
+    "topics": {
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "0ed5ae7be19c"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "The coalition could break apart at any time",
+            "url": "https://news.ycombinator.com/item?id=50846810"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:smsm42": {
+    "topics": {
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "d00ec23d0e81"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "hackernews:monocasa": {
+    "topics": {
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "194b5e949bc6"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "The other parties in Eisenkot's coalition have said they'll leave",
+            "url": "https://news.ycombinator.com/item?id=50846690"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:mrkeen": {
+    "topics": {
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "265e97264f41"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "hackernews:oliwarner": {
+    "topics": {
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "d67b624822c4"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "supplant, replace, depose, expell Netanyahu from his role PM",
+            "url": "https://news.ycombinator.com/item?id=50845434"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:gypsyvegan@sfba.social": {
+    "topics": {
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "4c9d43629820"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "NVIDIA no longer looks invincible",
+            "url": "https://sfba.social/@gypsyvegan/117765157265552838"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:cmnews@mastodon.world": {
+    "topics": {
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "7901c4fc3aef"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:gamechosis": {
+    "topics": {
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "4b9508ed2542"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "hackernews:smelendez": {
+    "topics": {
+      "nvidia-investigates-jensen-huang": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "6bd301c5f771"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "If Alice Huang's actions never endangered U.S. national security",
+            "url": "https://news.ycombinator.com/item?id=50790757"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:Radio_Azureus@ioc.exchange": {
+    "topics": {
+      "rubio-2028-and-cuba": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "8fe1c146fe02"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Meeks AMO call out Rubio for imposing backdoor ban",
+            "url": "https://ioc.exchange/@Radio_Azureus/117747710283179808"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:chiamaluca@mastodon.world": {
+    "topics": {
+      "rubio-2028-and-cuba": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "031104eb8d5b"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "he believes he has a political future after Trump",
+            "url": "https://mastodon.world/@chiamaluca/117762397682405028"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:AutokratDaily": {
+    "topics": {
+      "rubio-2028-and-cuba": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "581899e59a06"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Rubio now says it openly: flattering Putin is part of the US approach",
+            "url": "https://mastodon.social/@AutokratDaily/117761768669613293"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:Szipek": {
+    "topics": {
+      "rubio-2028-and-cuba": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "547b8f9c08fe"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Isn't it too soon for the Nuremberg Defence, Marco?",
+            "url": "https://mastodon.social/@Szipek/117763485916580285"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:marcovanduijn@mastodon.online": {
+    "topics": {
+      "rubio-2028-and-cuba": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "7a9103f56e57"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "hackernews:SilentM68": {
+    "topics": {
+      "rubio-2028-and-cuba": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "c2a4dfb39615"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Trump should actually pay more attention to Rubio and the Red Florida Cubans",
+            "url": "https://news.ycombinator.com/item?id=50387647"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:jaldhar": {
+    "topics": {
+      "rubio-2028-and-cuba": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "c3918fc8d5c4"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "hackernews:musha68k": {
+    "topics": {
+      "rubio-2028-and-cuba": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "136d1ecaed81"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Rubio like most of the other China hawks",
+            "url": "https://news.ycombinator.com/item?id=50835304"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:Long_live_rock_n_roll@mastodon.world": {
+    "topics": {
+      "don-mclean-dies": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "074c42602a1f"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "The day the music died",
+            "url": "https://mastodon.world/@Long_live_rock_n_roll/117766821648864891"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:muschelschloss.eurosky.social@bsky.brid.gy": {
+    "topics": {
+      "don-mclean-dies": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "0aec0d250297"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Der US-Musiker starb im Alter von 81 Jahren",
+            "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:dw2xtuvplzhav54qcvggwfbp/post/3n4egcxysp223"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:kommadieb@norden.social": {
+    "topics": {
+      "don-mclean-dies": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "af68a7d7dc09"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Ein Song für die Ewigkeit",
+            "url": "https://norden.social/@kommadieb/117767655810086924"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:FoucPerotin@eldritch.cafe": {
+    "topics": {
+      "don-mclean-dies": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "042941566a1a"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:fucinafibonacci@mastodon.uno": {
+    "topics": {
+      "don-mclean-dies": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "a704b8179a51"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:hardgruv": {
+    "topics": {
+      "don-mclean-dies": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "c9eba64a56c1"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:times99": {
+    "topics": {
+      "don-mclean-dies": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "989875e25761"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "became an American anthem, has died at 81",
+            "url": "https://mastodon.social/@times99/117767682830022342"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:Kzad_Bhat@chaos.social": {
+    "topics": {
+      "don-mclean-dies": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "46a324b90300"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:cinerama": {
+    "topics": {
+      "don-mclean-dies": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "96bab41ee75d"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "has died aged 81",
+            "url": "https://mastodon.social/@cinerama/117767528354006499"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:musiquealliance": {
+    "topics": {
+      "don-mclean-dies": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "e1f2dfc903b1"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "est mort le 10 décembre 2026 à 81 ans",
+            "url": "https://mastodon.social/@musiquealliance/117767347711316054"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:wgom@wgom.org": {
+    "topics": {
+      "don-mclean-dies": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "74bfef175290"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:guidomengelberg": {
+    "topics": {
+      "don-mclean-dies": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "f58ac8143ef6"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Einige Lieder berühren direkt die Seele",
+            "url": "https://mastodon.social/@guidomengelberg/117767049894403067"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:taxet@vivaldi.net": {
+    "topics": {
+      "don-mclean-dies": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "c45da7deaee0"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:YvanDaSilva@hachyderm.io": {
+    "topics": {
+      "don-mclean-dies": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "2bd95c048561"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:jnthnprez": {
+    "topics": {
+      "don-mclean-dies": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "d9ba6e255bfc"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Murió Don McLean a los 81 años",
+            "url": "https://mastodon.social/@jnthnprez/117765263282965147"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:Dekko_Publishing": {
+    "topics": {
+      "don-mclean-dies": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "53a56c5cbc5e"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "has died at 81",
+            "url": "https://mastodon.social/@Dekko_Publishing/117764797259016298"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:sportscourier": {
+    "topics": {
+      "don-mclean-dies": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "d28970498b57"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "RIP legendary singer/songwriter Don McLean",
+            "url": "https://mastodon.social/@sportscourier/117764748788790585"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:miohtama": {
+    "topics": {
+      "passport-and-immigration-systems-breach": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "48d9de04eb69"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "systemic API flaws that threatened their national security",
+            "url": "https://news.ycombinator.com/item?id=50841313"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:NorthSouthNorth": {
+    "topics": {
+      "passport-and-immigration-systems-breach": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "90df468a1197"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "what will stop or at least force this wave of individual creators",
+            "url": "https://news.ycombinator.com/item?id=50501110"
           }
         ]
       }

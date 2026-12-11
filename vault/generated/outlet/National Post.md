@@ -22,4 +22,4 @@ tags:
 
 ## Observed
 
-2 labelled items on 1 topic(s) over 2 day(s). Framings seen: Explainer: what happens next (2)
+3 labelled items on 2 topic(s) over 3 day(s). Framings seen: Explainer: what happens next (2), none (1)

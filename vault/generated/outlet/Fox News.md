@@ -26,4 +26,4 @@ tags:
 
 ## Observed
 
-12 labelled items on 8 topic(s) over 4 day(s). Framings seen: none (5), Social concerns and industry costs (1), Breaking death announcements (1), Straight news: Senate bid replaces Schumer (1), Allied reassurance and downplaying (1), Domestic politics and midterm fallout (1), Partisan and political blame contest (1), Subway safety and policing response (1)
+15 labelled items on 10 topic(s) over 5 day(s). Framings seen: none (7), Social concerns and industry costs (1), Breaking death announcements (1), Straight news: Senate bid replaces Schumer (1), Allied reassurance and downplaying (1), Domestic politics and midterm fallout (1), Partisan and political blame contest (1), Subway safety and policing response (1)

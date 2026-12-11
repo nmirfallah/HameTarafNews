@@ -27,4 +27,4 @@ tags:
 
 ## Observed
 
-6 labelled items on 3 topic(s) over 5 day(s). Framings seen: none (3), Live military operations and blockade (2), Operational rollout and troop logistics (1)
+7 labelled items on 3 topic(s) over 6 day(s). Framings seen: none (3), Live military operations and blockade (3), Operational rollout and troop logistics (1)

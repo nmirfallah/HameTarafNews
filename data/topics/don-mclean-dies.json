@@ -1,0 +1,41 @@
+{
+  "topic": "Don McLean dies",
+  "has_distinct_framings": true,
+  "framings": [
+    {
+      "id": "f1",
+      "label": "Straight news obituary",
+      "description": "Reports the death in neutral wire-style headlines, giving his age and 'American Pie' (sometimes 'Vincent') as the identifying credit."
+    },
+    {
+      "id": "f2",
+      "label": "Song meaning and 'day music died'",
+      "description": "Uses the death to revisit what 'American Pie' is about, framing it as a eulogy for Buddy Holly and a mystery the songwriter long left unexplained."
+    },
+    {
+      "id": "f3",
+      "label": "Cultural legacy and masterpiece",
+      "description": "Casts McLean as a chronicler of the 1960s and the song as an enduring anthem, using words like 'masterpiece,' 'legend' and 'immortalized.'"
+    },
+    {
+      "id": "f4",
+      "label": "Personal grief and celebrity gossip",
+      "description": "Focuses on private life, such as his much younger girlfriend's quoted devastation and his real estate holdings, rather than his music."
+    },
+    {
+      "id": "f5",
+      "label": "Place and political identity angles",
+      "description": "Highlights specific biographical hooks like his Camden, Maine residency, his Palm Springs death, or his longtime support for Israel."
+    }
+  ],
+  "created": "2026-12-11",
+  "history": [
+    {
+      "date": "2026-12-11",
+      "verdict": "strong",
+      "kappa": 0.51,
+      "n_items": 160,
+      "n_framed": 73
+    }
+  ]
+}
