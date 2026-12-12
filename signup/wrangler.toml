@@ -11,4 +11,4 @@ GITHUB_REPO = "nmirfallah/HameTarafNews"
 [[d1_databases]]
 binding = "DB"
 database_name = "hametaraf-signup"
-database_id = "PASTE-THE-DATABASE-ID-HERE"      # D1 > your database > the ID shown on its page
+database_id = "917a9c5a-1af8-46c9-a45b-5e0a6c3e57cc"
