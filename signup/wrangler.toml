@@ -1,0 +1,14 @@
+# Deploy settings for the sign-up Worker, used when Cloudflare builds it from GitHub (see README.md).
+# Secrets (ADMIN_TOKEN, GITHUB_TOKEN) are NOT here: add them in the Worker's Settings > Variables and Secrets.
+name = "hametaraf-signup"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+SITE_URL = "https://nmirfallah.github.io/HameTarafNews/"
+GITHUB_REPO = "nmirfallah/HameTarafNews"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "hametaraf-signup"
+database_id = "PASTE-THE-DATABASE-ID-HERE"      # D1 > your database > the ID shown on its page

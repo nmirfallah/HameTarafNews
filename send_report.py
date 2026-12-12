@@ -44,10 +44,10 @@ def main(argv=None):
         print(summary["skipped"])
     elif summary.get("dry_run"):
         print(f"Dry run: nothing was sent.\nSubject:     {summary['subject']}\n"
-              f"Recipients:  {', '.join(summary['recipients'])}\nAttachments: {', '.join(summary['attachments']) or 'none'}\n"
+              f"Recipients:  {len(summary['recipients'])}\nAttachments: {', '.join(summary['attachments']) or 'none'}\n"
               f"Preview:     {summary['preview']}  (open it in a browser)")
     else:
-        print(f"Sent to {summary['sent']} recipient(s) via port {summary['port']}: {', '.join(summary['recipients'])}\n"
+        print(f"Sent to {summary['sent']} recipient(s) via port {summary['port']}\n"
               f"Subject: {summary['subject']}")
 
 

@@ -1,6 +1,7 @@
 import copy
 
 DEFAULTS = {
+    "site": {"title": "HameTarafNews", "url": "https://nmirfallah.github.io/HameTarafNews/", "subscribe_url": "", "since": ""},
     "llm": {
         "provider": "anthropic",
         "models": {"fast": "claude-haiku-5-5", "smart": "claude-sonnet-5-5"},

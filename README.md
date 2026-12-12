@@ -659,6 +659,17 @@ packages. A GitHub Actions workflow (`.github/workflows/tests.yml`) runs it on e
 New code should come with tests. Tests that guard a behaviour you rely on (for example "an item is never
 counted twice") should fail loudly if that behaviour changes.
 
+## Website and email sign-up
+
+`python build_site.py` writes a static website into `site/` (open `site/index.html`): the latest report, an archive of past
+ones, an About page, an RSS feed and a sign-up box. The daily workflow runs it after each report and publishes it to GitHub
+Pages (one-time setting: repo Settings > Pages > Source: GitHub Actions). Set `site.since` in `config.yaml` to publish only
+reports from a date on.
+
+People who sign up on the site are stored by a small free Cloudflare Worker (`signup/`), confirm their address by email, and
+get the daily report with an unsubscribe link. Setup is a 15-minute copy-and-paste in the Cloudflare dashboard, see
+[`signup/README.md`](signup/README.md). Addresses never enter the repository or the (public) Actions logs.
+
 ## Plans and specs
 
 Planned work and design decisions live in [`specs/`](specs/README.md), one file per subject:

@@ -19,6 +19,7 @@ import yaml
 
 from . import pdf as pdf_mod
 from . import report as report_mod
+from . import subscribers
 from .util import log
 
 ADDRESS = re.compile(r"^[^@\s,;<>()\[\]\"']+@[^@\s,;<>()\[\]\"']+\.[^@\s,;<>()\[\]\"']{2,}$")
@@ -147,12 +148,20 @@ def make_subject(prefix, day, results, how_many=3):
 
 
 def build_message(sender, recipient, subject, text, html, attachments=(), inline=()):
+    """One message for one recipient. A recipient with an "unsubscribe" link (a website subscriber) also gets the link
+    in a footer and in the List-Unsubscribe headers, which mail apps show as an Unsubscribe button."""
+    unsubscribe = recipient.get("unsubscribe")
+    if unsubscribe:
+        text, html = subscribers.with_footer(text, html, unsubscribe)
     msg = EmailMessage()
     msg["Subject"] = re.sub(r"[\r\n]+", " ", subject)
     msg["From"] = sender
     msg["To"] = formataddr((recipient.get("name", ""), recipient["address"]))
     msg["Date"] = formatdate()
     msg["Message-ID"] = make_msgid(domain=sender.split("@")[-1] if "@" in sender else None)
+    if unsubscribe:
+        msg["List-Unsubscribe"] = f"<{unsubscribe}>"
+        msg["List-Unsubscribe-Post"] = "List-Unsubscribe=One-Click"
     msg.set_content(text)
     msg.add_alternative(html, subtype="html")
     for cid, data, mime in inline:          # images the HTML refers to as src="cid:<cid>"
@@ -453,6 +462,20 @@ def diagnose(host="smtp.gmail.com", ports=(587, 465), make=None, net=None):
     return "\n".join(lines)
 
 
+def _with_subscribers(recipients, environ, client=None):
+    """The people who signed up on the website, added to the fixed list. If the sign-up service cannot be reached the
+    report still goes to everyone else: a problem there must not cost the others their email."""
+    try:
+        client = client or subscribers.Client.from_env(environ)
+        known = {r["address"].lower() for r in recipients}
+        extra = [r for r in subscribers.recipients(client) if r["address"].lower() not in known]
+    except subscribers.SignupError as e:
+        log.warning("website subscribers not included: %s", e)
+        return recipients
+    log.info("%d website subscriber(s) included", len(extra))
+    return recipients + extra
+
+
 def send_report(data_dir, settings_path, environ=None, day=None, to=None, dry_run=False, connect=None):
     """Email the newest report to everyone in emails.yaml (or just `to`). Returns a summary dict."""
     settings = load_settings(settings_path)
@@ -468,6 +491,8 @@ def send_report(data_dir, settings_path, environ=None, day=None, to=None, dry_ru
                 recipients.append(r)
     if to and not ADDRESS.match(to):
         raise EmailError(f"{to!r} does not look like an email address.")
+    if not to and subscribers.configured(environ):
+        recipients = _with_subscribers(recipients, environ)
     if not recipients:
         raise EmailError(f"No recipients in {settings_path} or the EMAIL_RECIPIENTS secret. Add at least one address.")
 

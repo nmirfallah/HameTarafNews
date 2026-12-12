@@ -1,0 +1,37 @@
+name: Send sign-up confirmations
+
+# Started by the sign-up service (a Cloudflare Worker) each time someone signs up on the website. Emails everyone who
+# is waiting a "confirm your address" message. No inputs, because this repository is public and anything passed in
+# would show in the run page: the addresses are fetched from the sign-up service instead and never printed.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# One at a time, so two quick sign-ups cannot both send the same confirmation.
+concurrency:
+  group: send-confirmations
+  cancel-in-progress: false
+
+jobs:
+  confirm:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Send the confirmation emails
+        env:
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USERNAME: ${{ secrets.SMTP_USERNAME }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          MAIL_FROM: ${{ secrets.MAIL_FROM }}
+          SIGNUP_URL: ${{ secrets.SIGNUP_URL }}
+          SIGNUP_ADMIN_TOKEN: ${{ secrets.SIGNUP_ADMIN_TOKEN }}
+        run: python send_confirmations.py

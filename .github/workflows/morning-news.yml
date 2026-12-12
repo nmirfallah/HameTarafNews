@@ -50,6 +50,8 @@ jobs:
           SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
           MAIL_FROM: ${{ secrets.MAIL_FROM }}
           EMAIL_RECIPIENTS: ${{ secrets.EMAIL_RECIPIENTS }}
+          SIGNUP_URL: ${{ secrets.SIGNUP_URL }}
+          SIGNUP_ADMIN_TOKEN: ${{ secrets.SIGNUP_ADMIN_TOKEN }}
           TEST_TO: ${{ github.event.inputs.test_to }}
         run: |
           if [ -n "$TEST_TO" ]; then python send_report.py --to "$TEST_TO"; else python send_report.py; fi
@@ -128,4 +130,39 @@ jobs:
           SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
           MAIL_FROM: ${{ secrets.MAIL_FROM }}
           EMAIL_RECIPIENTS: ${{ secrets.EMAIL_RECIPIENTS }}
+          SIGNUP_URL: ${{ secrets.SIGNUP_URL }}                    # website subscribers (optional)
+          SIGNUP_ADMIN_TOKEN: ${{ secrets.SIGNUP_ADMIN_TOKEN }}
         run: python send_report.py
+
+  # Publishes the website (latest report, archive, sign-up box) to GitHub Pages. Separate from the report job, so a
+  # problem here can never stop the report or the email. One-time setup: Settings > Pages > Source: GitHub Actions.
+  pages:
+    needs: report
+    if: ${{ !cancelled() && github.event.inputs.email_only != 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}        # the report job pushed a newer commit than the one that started this run
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Build the website
+        run: python build_site.py
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - name: Publish to GitHub Pages
+        id: deploy
+        uses: actions/deploy-pages@v4

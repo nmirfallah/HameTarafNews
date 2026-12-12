@@ -26,6 +26,29 @@ def step(workflow, fragment):
     return next(s for s in steps(workflow) if fragment.lower() in (s.get("name") or s.get("uses") or "").lower())
 
 
+class PagesJobTests(unittest.TestCase):
+    def setUp(self):
+        self.wf = load("morning-news.yml")
+        self.job = self.wf["jobs"]["pages"]
+
+    def test_the_website_is_published_by_its_own_job_after_the_report(self):
+        self.assertEqual(self.job["needs"], "report")
+        self.assertNotIn("pages", self.wf["jobs"]["report"].get("needs", []))      # the report never waits for the site
+        self.assertEqual(self.job["permissions"], {"contents": "read", "pages": "write", "id-token": "write"})
+
+    def test_it_builds_the_site_from_the_newest_commit_and_deploys_it(self):
+        text = [s.get("run", "") + " " + s.get("uses", "") for s in self.job["steps"]]
+        self.assertTrue(any("build_site.py" in t for t in text))
+        self.assertTrue(any("deploy-pages" in t for t in text))
+        checkout = next(s for s in self.job["steps"] if "checkout" in s.get("uses", ""))
+        self.assertIn("ref", checkout["with"])               # not the commit that started the run: the report job pushed a newer one
+
+    def test_it_also_runs_when_the_email_step_failed_but_not_for_a_resend(self):
+        cond = self.job["if"]
+        self.assertIn("!cancelled()", cond)
+        self.assertIn("email_only != 'true'", cond)
+
+
 class DailyWorkflowTests(unittest.TestCase):
     def setUp(self):
         self.wf = load("morning-news.yml")
@@ -68,7 +91,7 @@ class DailyWorkflowTests(unittest.TestCase):
 
     def test_every_environment_variable_the_analysis_needs_is_passed_to_that_step(self):
         needed = self.env_names_in("trendwatch/*.py", "trendwatch/llm/*.py", "trendwatch/sources/*.py") - {"OPENAI_API_KEY"}
-        needed -= self.env_names_in("trendwatch/emailer.py", "trendwatch/pdf.py")     # their own steps
+        needed -= self.env_names_in("trendwatch/emailer.py", "trendwatch/pdf.py", "trendwatch/subscribers.py")     # their own steps
         env = step(self.wf, "Run analysis")["env"]
         self.assertTrue({"ANTHROPIC_API_KEY", "BSKY_HANDLE", "BSKY_APP_PASSWORD"} <= needed, needed)
         for name in needed:

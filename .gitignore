@@ -7,3 +7,4 @@ vault/.obsidian/*
 !vault/.obsidian/graph.json
 vault/**/.trash/
 data/reports/*.pdf
+site/

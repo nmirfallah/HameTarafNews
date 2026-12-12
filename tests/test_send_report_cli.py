@@ -39,7 +39,8 @@ class SendReportCliTests(unittest.TestCase):
         text = self.main("--dry-run")
         self.assertIn("Dry run: nothing was sent.", text)
         self.assertIn("HameTarafNews 2026-11-10: Midterms", text)
-        self.assertIn("a@example.com", text)
+        self.assertIn("Recipients:  1", text)
+        self.assertNotIn("a@example.com", text)      # addresses stay out of public logs
         self.assertIn("HameTarafNews-2026-11-10.html", text)
         self.assertIn("email-preview.html", text)
 
@@ -48,7 +49,8 @@ class SendReportCliTests(unittest.TestCase):
                                                                    "subject": "S"}) as sr:
             text = self.main("--to", "a@x.com", "--date", "2026-11-10")
         self.assertEqual(sr.call_args[1], {"day": "2026-11-10", "to": "a@x.com", "dry_run": False})
-        self.assertIn("Sent to 2 recipient(s) via port 465: a@x.com, b@x.com", text)
+        self.assertIn("Sent to 2 recipient(s) via port 465", text)
+        self.assertNotIn("a@x.com", text)            # the Actions logs of this repository are public
 
     def test_a_switched_off_file_says_so_and_exits_normally(self):
         with open(self.yaml, "w", encoding="utf-8") as f:
