@@ -1,7 +1,7 @@
 """Email the daily report.
 
 Standard library only (smtplib), so there is nothing extra to install and no third-party action ever
-sees the credentials. Recipients come from emails.yaml; SMTP credentials come from environment variables
+sees the credentials. Recipients are the website subscribers, the EMAIL_RECIPIENTS secret and an optional emails.yaml; SMTP credentials come from environment variables
 (GitHub secrets in the workflow). Each recipient gets their own message, so addresses are never shared.
 """
 import glob
@@ -38,7 +38,7 @@ def load_settings(path):
         with open(path, encoding="utf-8") as f:
             raw = yaml.safe_load(f) or {}
     except FileNotFoundError:
-        raise EmailError(f"{path} not found. It lists who receives the report (see the README).")
+        raw = {"attach": ["pdf"]}        # no file is normal now: recipients are the website subscribers and the optional secret
     except yaml.YAMLError as e:
         raise EmailError(f"{path} is not valid YAML: {e}")
     settings = {**DEFAULTS, **{k: v for k, v in raw.items() if k != "recipients"}}
@@ -477,7 +477,7 @@ def _with_subscribers(recipients, environ, client=None):
 
 
 def send_report(data_dir, settings_path, environ=None, day=None, to=None, dry_run=False, connect=None):
-    """Email the newest report to everyone in emails.yaml (or just `to`). Returns a summary dict."""
+    """Email the newest report to the website subscribers, the EMAIL_RECIPIENTS secret and emails.yaml, if present (or just `to`). Returns a summary dict."""
     settings = load_settings(settings_path)
     if not settings["enabled"] and not to:
         return {"sent": 0, "skipped": f"emails are switched off in {settings_path} (enabled: false)"}
@@ -494,7 +494,7 @@ def send_report(data_dir, settings_path, environ=None, day=None, to=None, dry_ru
     if not to and subscribers.configured(environ):
         recipients = _with_subscribers(recipients, environ)
     if not recipients:
-        raise EmailError(f"No recipients in {settings_path} or the EMAIL_RECIPIENTS secret. Add at least one address.")
+        raise EmailError(f"No recipients: nobody has subscribed on the website, and {settings_path} and the EMAIL_RECIPIENTS secret are empty or missing.")
 
     report = find_report(data_dir, day)
     results = json.loads(_read(report["json"])) if os.path.exists(report["json"]) else []

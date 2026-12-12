@@ -171,7 +171,7 @@ class EmailAttachmentTests(unittest.TestCase):
     def test_the_pdf_is_a_known_attachment_kind_with_the_right_type(self):
         self.assertEqual(emailer.ATTACHMENTS["pdf"], ("application/pdf", ".pdf"))
 
-    def test_the_shipped_settings_attach_the_pdf(self):
+    def test_the_default_settings_attach_the_pdf(self):
         self.assertEqual(emailer.load_settings(os.path.join(helpers.ROOT, "emails.yaml"))["attach"], ["pdf"])
 
 

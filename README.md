@@ -153,7 +153,7 @@ feed or endpoint never stops a run. Remove or fix any source that keeps warning.
 3. `.github/workflows/morning-news.yml` runs every day at 10:00 New York time. Each run: installs the dependencies, checks the
    secret exists (failing with a clear message if not), runs `python run.py`, shows the report in the job
    summary, keeps the HTML report as a downloadable artifact for 14 days, commits the new files in `data/`, and finally
-   emails the report to everyone in `emails.yaml`.
+   emails the report to the website's confirmed subscribers (see "Website and email sign-up" below).
 4. **Test it once by hand:** *Actions* tab, **Morning News**, **Run workflow**. You can enter a subject, or
    a number of topics to analyse in depth (for a cheaper first run, try 2). Open the run and check that
    "Run analysis" ends with `report written` and that "Commit results" made a commit.
@@ -177,28 +177,23 @@ Cost: GitHub Actions minutes are free for this (a private repo has 2,000 a month
 
 ## Email the report
 
-**Keeping addresses out of the repository:** add a repository secret named `EMAIL_RECIPIENTS` holding addresses
-separated by commas, semicolons or spaces. The daily job adds them to the people listed in `emails.yaml`
-(duplicates are ignored), so `emails.yaml` can stay empty.
+**Who gets it:** the people who signed up on the website and confirmed (see "Website and email sign-up" below), plus anyone
+in the optional `EMAIL_RECIPIENTS` repository secret (addresses separated by commas, semicolons or spaces) or an optional
+`emails.yaml` file. Each address gets its own message, so nobody sees anyone else's address. Keep addresses out of the
+repository, which is public: use the sign-up service or the secret, never a committed file.
 
-After every daily run the workflow emails the report to the people listed in `emails.yaml`:
+The email contains the main story, how each side differs and the points of disagreement for every analysed topic, plus the
+"Also trending" headlines, with the full report attached as a PDF. The subject reads `HameTarafNews 2026-11-10: <top topics>`.
+
+`emails.yaml` is optional. Without it the defaults apply (attach the PDF, subject prefix `HameTarafNews`, three topics in the
+subject). To change them, create it next to `config.yaml`:
 
 ```yaml
-enabled: true
-recipients:
-  - s.n.mirfallah@gmail.com
-  # - address: someone@example.com
-  #   name: Someone Else
+enabled: true                 # false pauses emails without touching the workflow
 subject_prefix: HameTarafNews
 topics_in_subject: 3
-attach: [html]          # html = full readable report, markdown = plain-text copy, [] = none
+attach: [pdf]                 # pdf, html = the full readable report, markdown = plain text; [] = none
 ```
-
-Add addresses under `recipients` and commit. Each person gets their own message, so nobody sees anyone
-else's address. The email contains the main story, how each side differs and the points of disagreement for
-every analysed topic, plus the "Also trending" headlines; the full report with its tables is attached as an
-HTML file. The subject reads `HameTarafNews 2026-11-10: <top topics>`. Keep the repository private: the addresses are
-stored in it. Set `enabled: false` to pause emails without touching the workflow.
 
 **One-time setup with Gmail** (any SMTP provider works; change `SMTP_HOST` and `SMTP_PORT`):
 1. In the Google Account that will *send* the mail, turn on 2-Step Verification, then create an **app password**
@@ -217,8 +212,8 @@ stored in it. Set `enabled: false` to pause emails without touching the workflow
 python send_report.py --dry-run          # no credentials needed: builds the email, saves data\email-preview.html
 $env:SMTP_USERNAME = "you@gmail.com"
 $env:SMTP_PASSWORD = "xxxx xxxx xxxx xxxx"       # the app password; this lasts for the current window only
-python send_report.py --to s.n.mirfallah@gmail.com   # send only to this address
-python send_report.py                    # send to everyone in emails.yaml
+python send_report.py --to you@example.com   # send only to this address
+python send_report.py                    # send to everyone (needs SIGNUP_URL and SIGNUP_ADMIN_TOKEN to include website subscribers)
 python run.py --email                    # run the analysis, then email it
 ```
 
@@ -596,7 +591,7 @@ trendwatch/
   groups.py, leanings.py    source groups and outlet political leaning
   narratives.py             the "According to X..." summaries
   report.py, pipeline.py    report rendering (Markdown, HTML, email) and the daily flow
-  emailer.py + send_report.py + emails.yaml   emailing the report to the people listed
+  emailer.py + send_report.py   emailing the report to the subscribers and the optional lists
   kb/ and kb.py             the knowledge base (entities, claims, observations), its command and the Obsidian export/import
   prompts.py                every prompt in one place
   llm/                      model-independent AI layer and providers
@@ -678,13 +673,13 @@ dashboard, see [`signup/README.md`](signup/README.md).
 1. Someone enters their address on the site. The Worker stores it as *pending* and starts the *Send sign-up confirmations*
    workflow, which emails a "confirm" link through your Gmail (the same `SMTP_*` secrets).
 2. They press the link, then the button on the page that opens. Only then are they *confirmed*.
-3. The daily email goes to the people in `emails.yaml`, the `EMAIL_RECIPIENTS` secret and the confirmed subscribers (each
-   address once). If the sign-up service is down, the fixed list still gets the report.
+3. The daily email goes to the confirmed subscribers, plus anyone in the optional `EMAIL_RECIPIENTS` secret or `emails.yaml`
+   (each address once). If the sign-up service is down, those fixed lists still get the report.
 
 **Unsubscribing:** every email to a subscriber has an unsubscribe link at the bottom and the `List-Unsubscribe` headers (the
 Unsubscribe button of Gmail and Apple Mail). The site's Unsubscribe page emails a link to a typed address; typing an address
 never unsubscribes anyone by itself. Pressing the final button deletes the row, so nothing is kept about someone who leaves.
-People in `EMAIL_RECIPIENTS` or `emails.yaml` are removed by editing those lists.
+Anyone in the optional `EMAIL_RECIPIENTS` secret or `emails.yaml` is removed by editing them.
 
 **Privacy:** addresses live only in the Cloudflare database. They never enter the repository, and this repository's Actions logs
 are public, so every program prints counts, never addresses (`subscribers.mask` exists for any message that needs one).

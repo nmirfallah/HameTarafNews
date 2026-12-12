@@ -73,9 +73,10 @@ class FilesCase(unittest.TestCase):
 
 
 class LoadSettingsTests(FilesCase):
-    def test_the_shipped_file_keeps_no_addresses_because_the_repo_is_public(self):
-        s = emailer.load_settings(os.path.join(helpers.ROOT, "emails.yaml"))
-        self.assertEqual(s["recipients"], [])          # addresses come from the EMAIL_RECIPIENTS secret
+    def test_the_repository_has_no_recipients_file_because_it_is_public_and_the_defaults_attach_the_pdf(self):
+        self.assertFalse(os.path.exists(os.path.join(helpers.ROOT, "emails.yaml")))
+        s = emailer.load_settings(os.path.join(helpers.ROOT, "emails.yaml"))       # a missing file means the defaults
+        self.assertEqual(s["recipients"], [])          # subscribers come from the sign-up service
         self.assertTrue(s["enabled"])
         self.assertEqual(s["attach"], ["pdf"])
 
@@ -124,10 +125,9 @@ class LoadSettingsTests(FilesCase):
             emailer.load_settings(self.settings("recipients: [a@example.com]\nattach: [docx]"))
         self.assertIn("pdf", str(cm.exception))
 
-    def test_a_missing_or_broken_file_has_a_helpful_message(self):
-        with self.assertRaises(EmailError) as cm:
-            emailer.load_settings(os.path.join(self.dir, "nope.yaml"))
-        self.assertIn("not found", str(cm.exception))
+    def test_a_missing_file_means_the_defaults_and_a_broken_one_has_a_helpful_message(self):
+        s = emailer.load_settings(os.path.join(self.dir, "nope.yaml"))
+        self.assertEqual((s["recipients"], s["attach"], s["enabled"]), ([], ["pdf"], True))
         with self.assertRaises(EmailError) as cm:
             emailer.load_settings(self.settings("recipients: [unclosed"))
         self.assertIn("not valid YAML", str(cm.exception))

@@ -13,7 +13,7 @@ Run once a day unattended, cheaply, with failures that are visible and never sil
 - Every data source fails softly with a warning; one broken feed never stops a run.
 - Console output is forced to UTF-8 for Windows.
 - 2026-11-10: the daily report is emailed through SMTP using only the standard library (no third-party action
-  sees the credentials); recipients live in `emails.yaml`, credentials in repository secrets; the email step is
+  sees the credentials); recipients are the website's confirmed subscribers (Cloudflare database; emails.yaml and the EMAIL_RECIPIENTS secret are optional extras), credentials in repository secrets; the email step is
   last so a mail failure cannot lose results; one message per recipient.
 - Keep `check_sources.py` as the first thing to run when something looks wrong.
 - Offline test suite (unittest, no dependencies beyond the app's own) runs on every push via

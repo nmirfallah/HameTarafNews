@@ -17,7 +17,7 @@ on:
         description: "With email_only: send to this one address instead of everyone in EMAIL_RECIPIENTS (a test)"
         required: false
       send_email:
-        description: "Email the report to the people in emails.yaml"
+        description: "Email the report to the subscribers"
         type: boolean
         default: true
 
