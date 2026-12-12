@@ -49,6 +49,24 @@ class PagesJobTests(unittest.TestCase):
         self.assertIn("email_only != 'true'", cond)
 
 
+class PublishSiteWorkflowTests(unittest.TestCase):
+    def test_the_button_builds_and_deploys_the_site_without_the_analysis_or_any_secret(self):
+        wf = load("publish-site.yml")
+        on = wf[True] if True in wf else wf["on"]
+        self.assertEqual(list(on), ["workflow_dispatch"])
+        text = open(os.path.join(WORKFLOWS, "publish-site.yml"), encoding="utf-8").read()
+        self.assertIn("build_site.py", text)
+        self.assertIn("deploy-pages", text)
+        for forbidden in ("run.py", "send_report.py", "secrets."):
+            self.assertNotIn(forbidden, text)
+
+    def test_it_uses_the_same_build_and_deploy_steps_as_the_daily_job(self):
+        def uses(job):
+            return [s.get("uses") or s.get("run") for s in job["steps"]]
+        daily = uses(load("morning-news.yml")["jobs"]["pages"])
+        self.assertEqual(uses(load("publish-site.yml")["jobs"]["publish"]), daily)
+
+
 class DailyWorkflowTests(unittest.TestCase):
     def setUp(self):
         self.wf = load("morning-news.yml")
