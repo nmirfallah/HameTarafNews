@@ -230,5 +230,5 @@ obsidian:
 # The public website (python build_site.py; the daily workflow publishes it to GitHub Pages).
 site:
   url: "https://nmirfallah.github.io/HameTarafNews/"   # used in the RSS feed
-  subscribe_url: ""              # where the sign-up form posts to (the signup/ service); empty = "sign-up not open yet"
+  subscribe_url: "https://hametaraf-signup.hametarafnews.workers.dev/subscribe"   # the signup/ Cloudflare Worker
   since: ""                      # publish only reports from this date on (YYYY-MM-DD); empty = all of them
