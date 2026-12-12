@@ -16,7 +16,7 @@ REPORT_FILE = re.compile(r"^(\d{4}-\d{2}-\d{2})(?:-([a-z0-9-]+))?\.html$")
 LOGO_SOURCE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "assets", "logo", "logo-site.png")
 DEFAULTS = {
     "title": "HameTarafNews",
-    "tagline": "The same story, as each side tells it",
+    "tagline": "Every news, from every side",
     "url": "https://nmirfallah.github.io/HameTarafNews/",
     "subscribe_url": "",       # where the sign-up form posts to; empty = sign-up not open yet
     "since": "",               # publish only reports from this date (YYYY-MM-DD) on; empty = all
