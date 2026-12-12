@@ -17,7 +17,7 @@ def main():
         sent = send_confirmations()
     except (EmailError, SignupError) as e:
         sys.exit(f"Error: {e}")
-    print(f"Sent {sent} confirmation email(s).")
+    print(f"Sent {sent} sign-up email(s) (confirmations and unsubscribe links).")
 
 
 if __name__ == "__main__":

@@ -61,6 +61,9 @@ def settings(cfg):
     out = dict(DEFAULTS)
     out.update({k: v for k, v in ((cfg or {}).get("site") or {}).items() if v is not None})
     out["url"] = str(out["url"]).rstrip("/") + "/"
+    if not out.get("unsubscribe_url") and out["subscribe_url"]:         # the same Worker, another address
+        out["unsubscribe_url"] = re.sub(r"/subscribe/?$", "", out["subscribe_url"]) + "/unsubscribe-request"
+    out.setdefault("unsubscribe_url", "")
     return out
 
 
@@ -109,7 +112,8 @@ def _page(cfg, title, body, root=""):
         f"<nav><a href='{root}archive.html'>Archive</a><a href='{root}about.html'>About</a>"
         f"<a href='{root}index.html#subscribe'>Subscribe</a></nav></header>{body}"
         f"<footer>Summaries are written by an AI from headlines and short snippets and can be wrong. They describe what "
-        f"each group of sources says, not what is true. <a href='{root}about.html'>About this project</a></footer>"
+        f"each group of sources says, not what is true. <a href='{root}about.html'>About this project</a> · "
+        f"<a href='{root}unsubscribe.html'>Unsubscribe</a></footer>"
         "</div></body></html>")
 
 
@@ -199,6 +203,30 @@ relying on anything here.</p>
     return _page(cfg, f"About | {site['title']}", body)
 
 
+def unsubscribe_page(cfg):
+    site = settings(cfg)
+    if site["unsubscribe_url"]:
+        form = ("<form class='sub' method='post' action='" + _e(site["unsubscribe_url"]) + "'>"
+                "<div class='row'><input type='email' name='email' required autocomplete='email' "
+                "placeholder='you@example.com' aria-label='Your email address'>"
+                "<input class='hp' type='text' name='website' tabindex='-1' autocomplete='off' aria-hidden='true'>"
+                "<button type='submit'>Send me an unsubscribe link</button></div>"
+                "<p class='fine'>We email a link to that address. Typing an address here never unsubscribes anyone by itself.</p></form>")
+    else:
+        form = "<p class='muted'>E-mail sign-up is not open yet, so there is nothing to unsubscribe from.</p>"
+    body = ("<h1>Unsubscribe</h1><p class='lead'>Every report email has an unsubscribe link at the bottom, and Gmail and "
+            "Apple Mail show an Unsubscribe button next to the sender. Lost the email? Enter your address and we will send "
+            "you a new link.</p>" + form)
+    return _page(cfg, f"Unsubscribe | {site['title']}", body)
+
+
+def unsubscribe_sent(cfg):
+    body = ("<h1>Check your email</h1><p class='lead'>If that address is subscribed, we have sent it a link to "
+            "unsubscribe. It can take a few minutes, and may land in spam.</p>"
+            "<p><a class='btn' href='index.html'>Back to the site</a></p>")
+    return _page(cfg, f"Check your email | {settings(cfg)['title']}", body)
+
+
 def check_email(cfg):
     body = ("<h1>Check your email</h1><p class='lead'>If that address can receive the report, we have sent a message to "
             "confirm it. Press the button in it to finish subscribing. It can take a few minutes, and may land in "
@@ -227,7 +255,7 @@ def with_bar(report_html):
     bar = ("<div class='bar'><style>.bar{background:#000;border-bottom:1px solid #2e2e2e;padding:10px 16px;font:14px "
            "system-ui,sans-serif;display:flex;gap:16px;flex-wrap:wrap}.bar a{color:#ff5468;text-decoration:none}</style>"
            "<a href='../index.html'>&larr; HameTarafNews</a><a href='../archive.html'>Archive</a>"
-           "<a href='../index.html#subscribe'>Subscribe by email</a></div>")
+           "<a href='../index.html#subscribe'>Subscribe by email</a><a href='../unsubscribe.html'>Unsubscribe</a></div>")
     return report_html.replace("<body>", "<body>" + bar, 1) if "<body>" in report_html else bar + report_html
 
 
@@ -251,6 +279,8 @@ def build(data_dir, out_dir, cfg=None):
     write("archive.html", archive(cfg, reports))
     write("about.html", about(cfg))
     write("check-email.html", check_email(cfg))
+    write("unsubscribe.html", unsubscribe_page(cfg))
+    write("unsubscribe-sent.html", unsubscribe_sent(cfg))
     write("feed.xml", feed(cfg, reports))
     write(".nojekyll", "")
     if os.path.exists(LOGO_SOURCE):

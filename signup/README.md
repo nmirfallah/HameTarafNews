@@ -13,6 +13,7 @@ GitHub Action ──asks the Worker who is waiting──> sends "confirm" emails
 
 - A person signs up, gets an email, presses **Confirm**. Only then do they receive reports.
 - Every newsletter has an unsubscribe link (and the Unsubscribe button of Gmail/Apple Mail). Unsubscribing deletes the address.
+- The site's **Unsubscribe** page takes an address and emails it a link; typing an address never unsubscribes anyone by itself.
 - Addresses live only in the Cloudflare database. They are never in the repository and never printed in the Actions logs.
 
 ## One-time setup (about 15 minutes)

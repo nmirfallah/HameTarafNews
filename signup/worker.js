@@ -1,11 +1,13 @@
 // HameTarafNews sign-up service: a Cloudflare Worker with a D1 database. No dependencies.
 //
+//   POST /unsubscribe-request the "Unsubscribe" form on the website: emails that address a link to unsubscribe (typing an
+//                            address never unsubscribes anyone by itself, so nobody can remove other people).
 //   POST /subscribe          the form on the website. Stores the address as "pending" and asks GitHub to send the
 //                            confirmation email.
 //   GET|POST /confirm?t=     the link in the confirmation email. GET shows a button, POST confirms (so mail scanners
 //                            that open links cannot confirm for someone).
 //   GET|POST /unsubscribe?t= the link in every newsletter. POST (also the one-click button of mail apps) deletes the row.
-//   GET  /admin/pending      }  used only by the daily job, with "Authorization: Bearer <ADMIN_TOKEN>"
+//   GET  /admin/pending      }  (people waiting for an email: a confirmation, or an unsubscribe link) used only by the daily job, with "Authorization: Bearer <ADMIN_TOKEN>"
 //   POST /admin/sent         }  (never called from a browser)
 //   GET  /admin/subscribers  }
 //
@@ -26,6 +28,7 @@ export default {
     const url = new URL(request.url);
     try {
       if (url.pathname === "/subscribe" && request.method === "POST") return await subscribe(request, env, ctx);
+      if (url.pathname === "/unsubscribe-request" && request.method === "POST") return await unsubscribeRequest(request, env, ctx);
       if (url.pathname === "/confirm") return await tokenAction(request, env, url, "confirm");
       if (url.pathname === "/unsubscribe") return await tokenAction(request, env, url, "unsubscribe");
       if (url.pathname.startsWith("/admin/")) return await admin(request, env, url);
@@ -40,31 +43,18 @@ export default {
 
 // ------------------------------------------------------------------ sign-up
 async function subscribe(request, env, ctx) {
-  const origin = request.headers.get("Origin");
-  const allowed = siteOrigin(env);
-  if (origin && origin !== "null" && allowed && origin !== allowed) return new Response("Forbidden", { status: 403 });
-
-  const form = await request.formData();
-  const done = Response.redirect(env.SITE_URL + "check-email.html", 303);     // the same answer whatever happens below
-  if (String(form.get("website") || "").trim() !== "") return done;           // the hidden field only a bot fills in
-
-  const email = String(form.get("email") || "").trim().toLowerCase();
-  if (email.length > 254 || !EMAIL.test(email)) {
-    return page("That does not look like an email address", `<p>Please go back and check it.</p>${back(env)}`, env, 400);
-  }
+  const early = await checkForm(request, env, "check-email.html");
+  if (early.response) return early.response;
+  const { email } = early;
 
   const now = Date.now();
   await env.DB.prepare("DELETE FROM subscribers WHERE status = 'pending' AND requested_at < ?").bind(now - 7 * DAY).run();
-
-  const today = await env.DB.prepare("SELECT COUNT(*) AS n FROM subscribers WHERE requested_at > ?").bind(now - DAY).first();
-  const limit = Number(env.MAX_PENDING_PER_DAY || 100);
-  if (today && today.n >= limit) {
-    return page("Busy right now", `<p>Many people signed up today. Please try again tomorrow.</p>${back(env)}`, env, 429);
-  }
+  const busy = await tooBusy(env, now);
+  if (busy) return busy;
 
   const row = await env.DB.prepare("SELECT status, requested_at FROM subscribers WHERE email = ?").bind(email).first();
-  if (row && row.status === "confirmed") return done;                          // already subscribed: say nothing different
-  if (row && now - row.requested_at < HOUR) return done;                       // asked within the last hour: do not send another
+  if (row && row.status === "confirmed") return early.done;                    // already subscribed: say nothing different
+  if (row && now - row.requested_at < HOUR) return early.done;                 // asked within the last hour: do not send another
 
   const token = randomToken();
   await env.DB.prepare(
@@ -73,7 +63,50 @@ async function subscribe(request, env, ctx) {
   ).bind(email, token, now).run();
 
   ctx.waitUntil(startConfirmationJob(env));
-  return done;
+  return early.done;
+}
+
+// "Send me a link to unsubscribe": flags the row so the next mail job sends that address its own unsubscribe link.
+async function unsubscribeRequest(request, env, ctx) {
+  const early = await checkForm(request, env, "unsubscribe-sent.html");
+  if (early.response) return early.response;
+
+  const now = Date.now();
+  const busy = await tooBusy(env, now);
+  if (busy) return busy;
+  const row = await env.DB.prepare("SELECT requested_at FROM subscribers WHERE email = ?").bind(early.email).first();
+  if (!row || now - row.requested_at < HOUR) return early.done;                // unknown address or asked recently: same answer
+
+  await env.DB.prepare("UPDATE subscribers SET confirm_sent = 0, requested_at = ? WHERE email = ?").bind(now, early.email).run();
+  ctx.waitUntil(startConfirmationJob(env));
+  return early.done;
+}
+
+// The checks both forms share. Returns {response} to send straight back, or {email, done}: done is the answer to give
+// whatever happens next (it never says whether an address is known).
+async function checkForm(request, env, thanksPage) {
+  const origin = request.headers.get("Origin");
+  const allowed = siteOrigin(env);
+  if (origin && origin !== "null" && allowed && origin !== allowed) return { response: new Response("Forbidden", { status: 403 }) };
+
+  const form = await request.formData();
+  const done = Response.redirect(env.SITE_URL + thanksPage, 303);
+  if (String(form.get("website") || "").trim() !== "") return { response: done };    // the hidden field only a bot fills in
+
+  const email = String(form.get("email") || "").trim().toLowerCase();
+  if (email.length > 254 || !EMAIL.test(email)) {
+    return { response: page("That does not look like an email address", `<p>Please go back and check it.</p>${back(env)}`, env, 400) };
+  }
+  return { email, done };
+}
+
+async function tooBusy(env, now) {
+  const today = await env.DB.prepare("SELECT COUNT(*) AS n FROM subscribers WHERE requested_at > ?").bind(now - DAY).first();
+  const limit = Number(env.MAX_PENDING_PER_DAY || 100);
+  if (today && today.n >= limit) {
+    return page("Busy right now", `<p>Many requests came in today. Please try again tomorrow.</p>${back(env)}`, env, 429);
+  }
+  return null;
 }
 
 // Asks GitHub to run the workflow that emails the confirmations. It passes no address: the repository is public.
@@ -121,14 +154,14 @@ async function admin(request, env, url) {
 
   if (url.pathname === "/admin/pending" && request.method === "GET") {
     const rows = await env.DB.prepare(
-      "SELECT email, token FROM subscribers WHERE status = 'pending' AND confirm_sent = 0 AND requested_at > ? ORDER BY requested_at LIMIT 50"
+      "SELECT email, token, status FROM subscribers WHERE confirm_sent = 0 AND requested_at > ? ORDER BY requested_at LIMIT 50"
     ).bind(Date.now() - DAY).all();
     return json({ pending: rows.results || [] });
   }
   if (url.pathname === "/admin/sent" && request.method === "POST") {
     const body = await request.json();
     const emails = Array.isArray(body.emails) ? body.emails.slice(0, 200).map((e) => String(e).toLowerCase()) : [];
-    if (emails.length) await env.DB.batch(emails.map((e) => env.DB.prepare("UPDATE subscribers SET confirm_sent = 1 WHERE email = ? AND status = 'pending'").bind(e)));
+    if (emails.length) await env.DB.batch(emails.map((e) => env.DB.prepare("UPDATE subscribers SET confirm_sent = 1 WHERE email = ?").bind(e)));
     return json({ ok: true, marked: emails.length });
   }
   if (url.pathname === "/admin/subscribers" && request.method === "GET") {

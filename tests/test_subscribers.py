@@ -111,6 +111,22 @@ class SendConfirmationsTests(unittest.TestCase):
         post = [call for call in c.session.calls if call[0] == "post"][0]
         self.assertEqual(post[2]["json"], {"emails": ["a@x.com"]})
 
+    def test_a_subscriber_who_asked_to_leave_gets_an_unsubscribe_link_not_a_confirmation(self):
+        c = client({"/admin/pending": Resp({"pending": [{"email": "a@x.com", "token": "ta", "status": "pending"},
+                                                        {"email": "b@x.com", "token": "tb", "status": "confirmed"}]}),
+                    "/admin/sent": Resp({"ok": True})})
+        with mock.patch.object(emailer, "deliver") as deliver:
+            self.assertEqual(subscribers.send_confirmations(ENV, c), 2)
+        first, second = deliver.call_args[0][0]
+        self.assertEqual(first["Subject"], subscribers.CONFIRM_SUBJECT)
+        self.assertIn(f"{BASE}/confirm?t=ta", first.get_body(("plain",)).get_content())
+        self.assertEqual(second["Subject"], subscribers.UNSUBSCRIBE_SUBJECT)
+        body = second.get_body(("plain",)).get_content()
+        self.assertIn(f"{BASE}/unsubscribe?t=tb", body)
+        self.assertNotIn("/confirm?", body)
+        post = [call for call in c.session.calls if call[0] == "post"][0]
+        self.assertEqual(post[2]["json"], {"emails": ["a@x.com", "b@x.com"]})
+
     def test_a_mail_failure_leaves_them_waiting_so_the_next_run_tries_again(self):
         c = client(self.answers)
         with mock.patch.object(emailer, "deliver", side_effect=emailer.EmailError("down")):

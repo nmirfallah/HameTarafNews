@@ -77,6 +77,21 @@ class SiteTests(unittest.TestCase):
         self.assertIn("name='website'", home)                                           # the spam trap field
         self.assertIn("unsubscribe", home.lower())
 
+    def test_the_unsubscribe_page_posts_to_the_same_service_and_every_page_links_to_it(self):
+        self.report("2026-12-09", [topic("T", 1)])
+        site.build(self.data, self.out, {"site": {"subscribe_url": "https://signup.example.org/subscribe"}})
+        page = self.read("unsubscribe.html")
+        self.assertIn("action='https://signup.example.org/unsubscribe-request'", page)
+        self.assertIn("name='email'", page)
+        self.assertIn("name='website'", page)
+        self.assertIn("unsubscribe.html", self.read("index.html"))
+        self.assertIn("../unsubscribe.html", self.read("reports", "2026-12-09.html"))
+        self.assertIn("If that address is subscribed", self.read("unsubscribe-sent.html"))
+
+    def test_without_a_sign_up_service_the_unsubscribe_page_has_no_form(self):
+        site.build(self.data, self.out, {})
+        self.assertNotIn("<form", self.read("unsubscribe.html"))
+
     def test_a_subject_report_is_listed_after_the_daily_one_and_labelled(self):
         self.report("2026-11-06-iran", [topic("Iran story", 1)])
         self.report("2026-11-06", [topic("Daily story", 1)])

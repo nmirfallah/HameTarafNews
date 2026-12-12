@@ -16,6 +16,7 @@ from .util import log
 
 TIMEOUT = 20
 CONFIRM_SUBJECT = "Confirm your HameTarafNews subscription"
+UNSUBSCRIBE_SUBJECT = "Unsubscribe from HameTarafNews"
 
 
 class SignupError(Exception):
@@ -91,6 +92,22 @@ def confirmation_texts(confirm_url):
     return text, page
 
 
+def unsubscribe_texts(unsubscribe_url):
+    """The reply to "send me a link to unsubscribe" typed on the website."""
+    text = ("Someone (hopefully you) asked to stop the HameTarafNews daily report.\n\n"
+            f"Unsubscribe here:\n{unsubscribe_url}\n\n"
+            "If this was not you, ignore this email and nothing changes.")
+    page = ("<div style='background:#0a0a0a;padding:28px 12px;font-family:system-ui,Segoe UI,sans-serif'>"
+            "<div style='max-width:520px;margin:0 auto;background:#1a1a1a;border-radius:12px;padding:26px;color:#f2f2f2'>"
+            "<h2 style='margin:0 0 12px;font-family:Georgia,serif'>Unsubscribe</h2>"
+            "<p style='line-height:1.5'>Someone (hopefully you) asked to stop the HameTarafNews daily report.</p>"
+            f"<p><a href='{html.escape(unsubscribe_url, quote=True)}' style='display:inline-block;background:#c8102e;color:#fff;"
+            "padding:12px 20px;border-radius:8px;text-decoration:none;font-weight:600'>Unsubscribe me</a></p>"
+            "<p style='color:#a8a8a8;font-size:14px'>If this was not you, ignore this email and nothing changes.</p>"
+            "</div></div>")
+    return text, page
+
+
 def footer(unsubscribe_url):
     """(text, html) appended to the newsletter a subscriber receives."""
     text = f"\n\n--\nYou get this because you subscribed on the HameTarafNews website.\nUnsubscribe: {unsubscribe_url}\n"
@@ -108,7 +125,8 @@ def with_footer(text, page, unsubscribe_url):
 
 
 def send_confirmations(environ=None, client=None, connect=None):
-    """Send the confirmation email to everyone waiting for one. Returns how many were sent (addresses are not logged)."""
+    """Send the emails people are waiting for: a confirmation to each pending sign-up, and an unsubscribe link to each
+    subscriber who asked for one on the website. Returns how many were sent (addresses are not logged)."""
     from . import emailer
     environ = os.environ if environ is None else environ
     client = client or Client.from_env(environ)
@@ -120,12 +138,14 @@ def send_confirmations(environ=None, client=None, connect=None):
     for entry in waiting:
         if not emailer.ADDRESS.match(entry.get("email", "")):
             continue
-        text, page = confirmation_texts(client.link("confirm", entry["token"]))
-        messages.append(emailer.build_message(smtp["sender"], {"address": entry["email"], "name": ""},
-                                              CONFIRM_SUBJECT, text, page))
+        if entry.get("status") == "confirmed":          # a subscriber who asked for a link to leave
+            subject, (text, page) = UNSUBSCRIBE_SUBJECT, unsubscribe_texts(client.link("unsubscribe", entry["token"]))
+        else:
+            subject, (text, page) = CONFIRM_SUBJECT, confirmation_texts(client.link("confirm", entry["token"]))
+        messages.append(emailer.build_message(smtp["sender"], {"address": entry["email"], "name": ""}, subject, text, page))
         emails.append(entry["email"])
     if messages:
         emailer.deliver(messages, smtp, connect)
         client.mark_sent(emails)                 # only after the mail server accepted them: a failure is retried
-    log.info("sent %d confirmation email(s)", len(messages))
+    log.info("sent %d sign-up email(s)", len(messages))
     return len(messages)

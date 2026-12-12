@@ -234,6 +234,12 @@ class TestsWorkflowTests(unittest.TestCase):
         on = wf[True] if True in wf else wf["on"]
         self.assertIn("push", on)
 
+    def test_the_sign_up_worker_has_its_own_job_running_its_javascript_tests(self):
+        job = load("tests.yml")["jobs"]["worker"]
+        self.assertIn("node --test signup/worker.test.js", " ".join(s.get("run", "") for s in job["steps"]))
+        self.assertTrue(os.path.exists(os.path.join(helpers.ROOT, "signup", "worker.test.js")))
+        self.assertIn('"type": "module"', open(os.path.join(helpers.ROOT, "signup", "package.json")).read())
+
 
 if __name__ == "__main__":
     unittest.main()
