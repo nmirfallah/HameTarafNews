@@ -132,7 +132,7 @@ On macOS or Linux, use `python3`, `source .venv/bin/activate` and `export ANTHRO
 Run the tests (offline: no network and no API key needed):
 
 ```powershell
-python -m unittest discover -s tests            # everything, about 250 tests in under a second
+python -m unittest discover -s tests            # everything (about 900 tests, a minute or two)
 python -m unittest discover -s tests -v         # list each test
 python -m unittest tests.test_stance            # one file (run from the project folder)
 ```
@@ -644,6 +644,8 @@ unreadable batch is split in half and retried, so one bad item no longer costs i
 
 `python -m unittest discover -s tests` runs the whole suite with no network, no API key and no extra
 packages. A GitHub Actions workflow (`.github/workflows/tests.yml`) runs it on every push.
+The sign-up Worker is JavaScript with its own tests (`node --test signup/worker.test.js`, Node 20 or newer, nothing to install);
+the same workflow runs them in a second job. They use a fake in-memory database, so the real SQL is checked only against Cloudflare.
 
 - **Fakes, not mocks of internals:** `tests/helpers.py` has a scriptable fake AI (`ScriptedLLM`) that returns
   queued answers or answers by task, so tests exercise the real prompts, parsing and pipeline code.
@@ -661,14 +663,34 @@ counted twice") should fail loudly if that behaviour changes.
 
 ## Website and email sign-up
 
-`python build_site.py` writes a static website into `site/` (open `site/index.html`): the latest report, an archive of past
-ones, an About page, an RSS feed and a sign-up box. The daily workflow runs it after each report and publishes it to GitHub
-Pages (one-time setting: repo Settings > Pages > Source: GitHub Actions). Set `site.since` in `config.yaml` to publish only
-reports from a date on.
+**The website** is plain static files, built by `python build_site.py` into `site/` (open `site/index.html` to look at it):
+the latest report, an archive of past ones, an About page, an RSS feed, a sign-up box and an Unsubscribe page. GitHub Pages
+hosts it for free at `https://nmirfallah.github.io/HameTarafNews/`.
+- **Daily:** the *Morning News* workflow rebuilds and publishes it after each report (its `pages` job).
+- **On demand:** the *Publish website* workflow (Actions tab > Run workflow) rebuilds it from the saved reports with no AI
+  calls and no email. Use it after changing site text or `config.yaml`.
+- **One-time setting:** repo Settings > Pages > Source: GitHub Actions.
+- **Settings** (`site:` in `config.yaml`): `url`, `subscribe_url` (where the sign-up form posts to; empty hides the form),
+  `since` (publish only reports from this date on).
 
-People who sign up on the site are stored by a small free Cloudflare Worker (`signup/`), confirm their address by email, and
-get the daily report with an unsubscribe link. Setup is a 15-minute copy-and-paste in the Cloudflare dashboard, see
-[`signup/README.md`](signup/README.md). Addresses never enter the repository or the (public) Actions logs.
+**Email sign-up** is a small free Cloudflare Worker with a D1 database (`signup/`). Setup is a copy-and-paste in the Cloudflare
+dashboard, see [`signup/README.md`](signup/README.md).
+1. Someone enters their address on the site. The Worker stores it as *pending* and starts the *Send sign-up confirmations*
+   workflow, which emails a "confirm" link through your Gmail (the same `SMTP_*` secrets).
+2. They press the link, then the button on the page that opens. Only then are they *confirmed*.
+3. The daily email goes to the people in `emails.yaml`, the `EMAIL_RECIPIENTS` secret and the confirmed subscribers (each
+   address once). If the sign-up service is down, the fixed list still gets the report.
+
+**Unsubscribing:** every email to a subscriber has an unsubscribe link at the bottom and the `List-Unsubscribe` headers (the
+Unsubscribe button of Gmail and Apple Mail). The site's Unsubscribe page emails a link to a typed address; typing an address
+never unsubscribes anyone by itself. Pressing the final button deletes the row, so nothing is kept about someone who leaves.
+People in `EMAIL_RECIPIENTS` or `emails.yaml` are removed by editing those lists.
+
+**Privacy:** addresses live only in the Cloudflare database. They never enter the repository, and this repository's Actions logs
+are public, so every program prints counts, never addresses (`subscribers.mask` exists for any message that needs one).
+
+**Secrets:** GitHub `SIGNUP_URL` (the Worker address) and `SIGNUP_ADMIN_TOKEN` (same value as the Worker's `ADMIN_TOKEN`); in
+Cloudflare `ADMIN_TOKEN` and `GITHUB_TOKEN` (a token limited to Actions: read and write on this repository).
 
 ## Plans and specs
 
