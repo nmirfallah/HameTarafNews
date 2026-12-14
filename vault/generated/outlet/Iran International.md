@@ -31,4 +31,4 @@ tags:
 
 ## Observed
 
-7 labelled items on 2 topic(s) over 5 day(s). Framings seen: none (4), Live military operations and blockade (2), Skeptical assessments of war outcomes (1)
+8 labelled items on 2 topic(s) over 6 day(s). Framings seen: none (4), Live military operations and blockade (2), Skeptical assessments of war outcomes (1), End of the Netanyahu era (1)

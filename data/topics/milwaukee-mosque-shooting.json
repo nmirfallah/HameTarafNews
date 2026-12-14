@@ -1,0 +1,41 @@
+{
+  "topic": "Milwaukee mosque shooting",
+  "has_distinct_framings": true,
+  "framings": [
+    {
+      "id": "f1",
+      "label": "Breaking news and incident facts",
+      "description": "Wire and news-outlet pieces report the police account of a 'targeted attack,' the suspect's age and identity, the livestream and the sequence of events."
+    },
+    {
+      "id": "f2",
+      "label": "Personal grief and victim remembrance",
+      "description": "Pieces centered on David Alston, the volunteer guard, and on survivors and witnesses, using family tributes and first-person accounts to portray the human loss and the guards' heroism."
+    },
+    {
+      "id": "f3",
+      "label": "Anti-Muslim hate and rhetoric",
+      "description": "Coverage treats the shooting as an anti-Muslim hate attack, drawing on the swastika, the manifesto and its references, and calls for condemnation of hateful rhetoric from advocacy groups and officials."
+    },
+    {
+      "id": "f4",
+      "label": "Online amplification and extremist ideology",
+      "description": "Items examine how the shooter's video and manifesto spread on social platforms and what beliefs and influences the manifesto reflects."
+    },
+    {
+      "id": "f5",
+      "label": "Community security and solidarity response",
+      "description": "Reports on Muslim communities elsewhere and local supporters reacting with fear, heightened security at places of worship and displays of solidarity."
+    }
+  ],
+  "created": "2026-12-14",
+  "history": [
+    {
+      "date": "2026-12-14",
+      "verdict": "strong",
+      "kappa": 0.66,
+      "n_items": 153,
+      "n_framed": 68
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "topic": "Serbia explosives factory blasts",
+  "has_distinct_framings": true,
+  "framings": [
+    {
+      "id": "f1",
+      "label": "Casualty and damage news reporting",
+      "description": "Posts report the event as breaking news, focusing on rising death and injury tolls, satellite and photo evidence of devastation, and obstacles to accessing the site."
+    },
+    {
+      "id": "f2",
+      "label": "Cause, investigation and accountability",
+      "description": "Posts treat the blast as an open question to be explained, citing prosecutors' probes, the prime minister's hint of suspicious circumstances, and calls from a UN official for an investigation."
+    },
+    {
+      "id": "f3",
+      "label": "Suspected Russian sabotage and geopolitics",
+      "description": "Posts place the blast in a wider geopolitical context, asking whether Russia was behind it and linking Serbia's relations with other powers such as Israel and the EU."
+    },
+    {
+      "id": "f4",
+      "label": "Human impact and national mourning",
+      "description": "Posts center on residents' experiences, evacuated families and a country in mourning, using vivid or apocalyptic imagery of life after the blasts."
+    },
+    {
+      "id": "f5",
+      "label": "Humanitarian relief and security response",
+      "description": "Posts describe practical responses, including aid from MSF, the Red Cross and World Central Kitchen, tighter security at military sites, and arguments that the EU should help Serbia."
+    }
+  ],
+  "created": "2026-12-14",
+  "history": [
+    {
+      "date": "2026-12-14",
+      "verdict": "strong",
+      "kappa": 0.68,
+      "n_items": 150,
+      "n_framed": 75
+    }
+  ]
+}

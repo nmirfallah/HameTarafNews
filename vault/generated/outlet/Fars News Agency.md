@@ -33,4 +33,4 @@ tags:
 
 ## Observed
 
-3 labelled items on 2 topic(s) over 3 day(s). Framings seen: Neutral breaking-news announcement (2), Historic first since Nazi era (1)
+4 labelled items on 2 topic(s) over 4 day(s). Framings seen: Neutral breaking-news announcement (3), Historic first since Nazi era (1)

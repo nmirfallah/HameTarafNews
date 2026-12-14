@@ -26,4 +26,4 @@ tags:
 
 ## Observed
 
-39 labelled items on 25 topic(s) over 7 day(s). Framings seen: none (9), Domestic politics and midterm fallout (5), Political and congressional fallout (3), Neutral breaking-news announcement (2), Live results and vote tracking (1), Market-moves tape reporting (1), Record-breaking commercial and economic phenomenon (1), Personal affair and human interest (1)
+44 labelled items on 28 topic(s) over 8 day(s). Framings seen: none (11), Domestic politics and midterm fallout (5), Political and congressional fallout (3), Neutral breaking-news announcement (2), Live results and vote tracking (1), Market-moves tape reporting (1), Record-breaking commercial and economic phenomenon (1), Personal affair and human interest (1)

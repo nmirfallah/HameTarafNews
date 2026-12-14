@@ -30,7 +30,7 @@
       },
       "iran-war": {
         "counts": {
-          "f1": 65,
+          "f1": 78,
           "none": 3,
           "f2": 2,
           "f4": 1
@@ -106,7 +106,20 @@
           "f560e89a3b52",
           "e0f38c8c75c6",
           "b2dd7e6800db",
-          "77f844961598"
+          "77f844961598",
+          "6eb36c0658e5",
+          "2a7e2e4d8af3",
+          "61f15143f02d",
+          "a3bf27f364e7",
+          "484f9eab3633",
+          "098c233a0053",
+          "42536c46647e",
+          "44870fefb4a0",
+          "b99a60f5ac18",
+          "7e53adec7f13",
+          "c1a9699e346b",
+          "526c019e69e7",
+          "3010cc5a424c"
         ],
         "evidence": [
           {
@@ -172,6 +185,21 @@
             "framing": "f5",
             "quote": "Netanyahu ordered to vacate parliamentary office by tomorrow",
             "url": "https://social.vir.group/@analytics/117758836081037713"
+          }
+        ]
+      },
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "143bcbb9b323"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "plans to speak directly with President Putin at G20 summit",
+            "url": "https://social.vir.group/@analytics/117785211794745900"
           }
         ]
       }
@@ -247,9 +275,9 @@
       },
       "iran-war": {
         "counts": {
-          "f1": 25,
+          "f1": 33,
           "f2": 4,
-          "none": 11,
+          "none": 12,
           "f3": 3,
           "f5": 1
         },
@@ -297,7 +325,16 @@
           "ba70f4c1562b",
           "e180ab81f4bb",
           "330409601fa3",
-          "3a0cfa8e4c7b"
+          "3a0cfa8e4c7b",
+          "bae9b07ff548",
+          "c011eb4ec2ce",
+          "9a7cc2adbf02",
+          "8115b341902e",
+          "0dc218f15311",
+          "f282fea0457c",
+          "b9a6f09a6a97",
+          "c15f9ec2d491",
+          "a2e064b90596"
         ],
         "evidence": [
           {
@@ -390,6 +427,21 @@
           "af6fa594c132"
         ],
         "evidence": []
+      },
+      "ukraine-war-diplomacy": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "e946bcd91b05"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "Stand Up to Putin",
+            "url": "https://journa.host/@ScottLucas/117783448409866224"
+          }
+        ]
       }
     }
   },
@@ -505,13 +557,16 @@
         "counts": {
           "f4": 2,
           "f1": 1,
-          "none": 1
+          "none": 2,
+          "f5": 1
         },
         "seen": [
           "dfe0002bd59a",
           "6be6087b6bc3",
           "2808e2666ebd",
-          "0ca07229a1ee"
+          "0ca07229a1ee",
+          "2ba02a9e4459",
+          "167520d72f56"
         ],
         "evidence": [
           {
@@ -528,6 +583,11 @@
             "framing": "f1",
             "quote": "Gadi Eisenkot will face a decisive investiture this Thursday",
             "url": "https://mastodon.social/@elfolio/117755215192996231"
+          },
+          {
+            "framing": "f5",
+            "quote": "after Netanyahu's departure",
+            "url": "https://mastodon.social/@elfolio/117780542887428187"
           }
         ]
       },
@@ -594,6 +654,28 @@
             "framing": "f4",
             "quote": "warns of the consequences of the delay in military aid",
             "url": "https://mastodon.social/@elfolio/117755229798496050"
+          }
+        ]
+      },
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "f3": 1,
+          "f2": 1
+        },
+        "seen": [
+          "b3ec68f9cf99",
+          "9a250c2bc287"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "gigantic Trump tower of 86 floors and 920 million dollars",
+            "url": "https://mastodon.social/@elfolio/117785177562558431"
+          },
+          {
+            "framing": "f2",
+            "quote": "Zelensky denounces Washington's delays and calls on its allies to intervene at the G20",
+            "url": "https://mastodon.social/@elfolio/117784918788178936"
           }
         ]
       }
@@ -663,6 +745,30 @@
           "fb7357d0b2e8"
         ],
         "evidence": []
+      },
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "867f4b1244aa"
+        ],
+        "evidence": []
+      },
+      "serbia-explosives-factory-blasts": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "d49732435ca7"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "death toll from blasts rises",
+            "url": "https://mastodon.social/@publicnewsfeed/117782489567371721"
+          }
+        ]
       }
     }
   },
@@ -1540,6 +1646,27 @@
             "url": "https://masto.ai/@MusiqueNow/117742271810285832"
           }
         ]
+      },
+      "milwaukee-mosque-shooting": {
+        "counts": {
+          "f3": 2
+        },
+        "seen": [
+          "ef212ddb7f50",
+          "fc91ce456f8e"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "The Right Celebrates the MilwaukeeMosqueAttack",
+            "url": "https://masto.ai/@MusiqueNow/117779969878073742"
+          },
+          {
+            "framing": "f3",
+            "quote": "racist # islamophobic # MilwaukeeMosqueShooting",
+            "url": "https://masto.ai/@MusiqueNow/117775649963212587"
+          }
+        ]
       }
     }
   },
@@ -1812,6 +1939,28 @@
             "url": "https://rssfeed.media/@guardianfeeds/117745542920366706"
           }
         ]
+      },
+      "milwaukee-mosque-shooting": {
+        "counts": {
+          "f4": 1,
+          "f3": 1
+        },
+        "seen": [
+          "7f27308e50d5",
+          "9277e4b4e007"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "US mosque gunman inspired by Rupert Lowe report on grooming gangs",
+            "url": "https://rssfeed.media/@guardianfeeds/117779713422730974"
+          },
+          {
+            "framing": "f3",
+            "quote": "normalization of bigotry in wake of Milwaukee mosque shooting",
+            "url": "https://rssfeed.media/@guardianfeeds/117779988909979697"
+          }
+        ]
       }
     }
   },
@@ -1869,6 +2018,21 @@
             "framing": "f1",
             "quote": "F-16 fighter jet went down after incorrect targeting by US aircraft",
             "url": "https://halo.nu/@theguardian_us_news/117741925028491777"
+          }
+        ]
+      },
+      "milwaukee-mosque-shooting": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "78371eebb8bc"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Mamdani calls out normalization of bigotry in wake of",
+            "url": "https://halo.nu/@theguardian_us_news/117779976246872288"
           }
         ]
       }
@@ -2117,6 +2281,21 @@
             "framing": "f3",
             "quote": "Lutnick has tried to shift blame for China's access to American chips",
             "url": "https://toad.social/@KimPerales/117768273170135307"
+          }
+        ]
+      },
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "d07404299328"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Vietnam pays Trump a big chunk of cash via a new Trump Tower Vietnam",
+            "url": "https://toad.social/@KimPerales/117785296791052864"
           }
         ]
       }
@@ -2655,6 +2834,21 @@
             "url": "https://mstdn.social/@MaryAustinBooks/117728789875584935"
           }
         ]
+      },
+      "milwaukee-mosque-shooting": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "e8fbd25ddbdb"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "the response of internet Nazis to the Milwaukee shooting",
+            "url": "https://mstdn.social/@MaryAustinBooks/117785263300625383"
+          }
+        ]
       }
     }
   },
@@ -2741,7 +2935,7 @@
           "none": 3,
           "f3": 19,
           "f5": 6,
-          "f2": 4
+          "f2": 5
         },
         "seen": [
           "6254abeeaa7e",
@@ -2775,7 +2969,8 @@
           "3f28c4ecaff8",
           "806bb83d5103",
           "68abcc476b4b",
-          "1af4700368ec"
+          "1af4700368ec",
+          "9a17e27662ad"
         ],
         "evidence": [
           {
@@ -3294,21 +3489,42 @@
       },
       "ukraine-war-diplomacy": {
         "counts": {
-          "none": 4,
-          "f4": 1
+          "none": 12,
+          "f4": 1,
+          "f1": 2
         },
         "seen": [
           "bd22bcac6c6d",
           "e2964aaaed71",
           "79d2babb34ea",
           "b95dda835cb2",
-          "41c793f29637"
+          "41c793f29637",
+          "7b5cb08c7844",
+          "2cfd3240f22e",
+          "b153c21e3bd2",
+          "e8e5fde35dd1",
+          "46ea940bb4bf",
+          "40fe6a3e21c4",
+          "a969a11d1707",
+          "3b7649ebb816",
+          "72aeddca9b21",
+          "74e7d325478b"
         ],
         "evidence": [
           {
             "framing": "f4",
             "quote": "Trump should also do something for Russia",
             "url": "https://mastodon.ozioso.online/@ItalianNews/117753289687895821"
+          },
+          {
+            "framing": "f1",
+            "quote": "The Kremlin accepts the invitation.",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117780777576965954"
+          },
+          {
+            "framing": "f1",
+            "quote": "Ci concentreremo sulla pace anziché sulla guerra",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117785023493616854"
           }
         ]
       },
@@ -3347,6 +3563,34 @@
           "0a03e3e03bb2"
         ],
         "evidence": []
+      },
+      "serbia-explosives-factory-blasts": {
+        "counts": {
+          "f2": 1,
+          "f3": 2
+        },
+        "seen": [
+          "a1960a159059",
+          "570835b332c3",
+          "507988cb67c9"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Sarà difficile condurre un'indagine davvero obiettiva",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117785148366911766"
+          },
+          {
+            "framing": "f3",
+            "quote": "The shadow of Moscow hangs over the event",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117780817344645572"
+          },
+          {
+            "framing": "f3",
+            "quote": "Mosca è in cima alla lista",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117780461918759743"
+          }
+        ]
       }
     }
   },
@@ -3584,6 +3828,23 @@
           "a13d29495684"
         ],
         "evidence": []
+      },
+      "ai-policy-and-safeguards-debate": {
+        "counts": {
+          "none": 1,
+          "f5": 1
+        },
+        "seen": [
+          "a53bf186222a",
+          "a341e788cc5e"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Enhanced Cybersecurity Measures Amid AI Threat Concerns",
+            "url": "https://mastodon.social/@killbait/117771133527411459"
+          }
+        ]
       }
     }
   },
@@ -3708,13 +3969,16 @@
         "counts": {
           "f3": 1,
           "f2": 1,
-          "f1": 2
+          "f1": 3,
+          "none": 1
         },
         "seen": [
           "031f14b48f66",
           "5e5a10f3f9da",
           "420014512ecf",
-          "7be5bb5f9a07"
+          "7be5bb5f9a07",
+          "7a37dfb1e57d",
+          "6a9e29c76808"
         ],
         "evidence": [
           {
@@ -3736,6 +4000,11 @@
             "framing": "f1",
             "quote": "Five oil tankers catch fire in Strait of Hormuz",
             "url": "https://mastodon.social/@top_news/117739559412993313"
+          },
+          {
+            "framing": "f1",
+            "quote": "Revolutionary Guards say they hit 5 tankers in Strait of Hormuz",
+            "url": "https://mastodon.social/@top_news/117737786299460248"
           }
         ]
       },
@@ -3962,7 +4231,7 @@
           "f5": 3,
           "f4": 2,
           "f3": 1,
-          "none": 1
+          "none": 2
         },
         "seen": [
           "a385003230e5",
@@ -3971,7 +4240,8 @@
           "02fdfe38a0f7",
           "04fd98bcd737",
           "a915e1800202",
-          "52d9824c5584"
+          "52d9824c5584",
+          "2ce4b52f83a2"
         ],
         "evidence": [
           {
@@ -4049,6 +4319,41 @@
             "framing": "f3",
             "quote": "mythological hit stands alone in a way that pop songs rarely do",
             "url": "https://mastodon.social/@top_news/117765507030386592"
+          }
+        ]
+      },
+      "milwaukee-mosque-shooting": {
+        "counts": {
+          "f4": 2,
+          "f3": 1,
+          "f2": 1
+        },
+        "seen": [
+          "3cdd24362743",
+          "02807597e4ed",
+          "d17a02a5a136",
+          "e540f95ca0ff"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "How X amplified Milwaukee mosque shooter's video, manifesto",
+            "url": "https://mastodon.social/@top_news/117779773415990734"
+          },
+          {
+            "framing": "f3",
+            "quote": "normalization of bigotry",
+            "url": "https://mastodon.social/@top_news/117781091369525730"
+          },
+          {
+            "framing": "f4",
+            "quote": "inspired by Rupert Lowe report on grooming gangs",
+            "url": "https://mastodon.social/@top_news/117779771471477490"
+          },
+          {
+            "framing": "f2",
+            "quote": "credits Aurora security guard with saving him",
+            "url": "https://mastodon.social/@top_news/117783545406009563"
           }
         ]
       }
@@ -4331,6 +4636,21 @@
             "url": "https://thedemocracyadvocate.com/u-s-politics/house-stopgap-funding-bill/"
           }
         ]
+      },
+      "milwaukee-mosque-shooting": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "9c36b049c5cb"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Milwaukee Islamic Center Shooting Leaves Multiple Victims",
+            "url": "https://thedemocracyadvocate.com/us-news/milwaukee-islamic-center/"
+          }
+        ]
       }
     }
   },
@@ -4502,6 +4822,15 @@
           "7c8cbc402e8a"
         ],
         "evidence": []
+      },
+      "ukraine-war-diplomacy": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "6cae6abb7bf9"
+        ],
+        "evidence": []
       }
     }
   },
@@ -4587,6 +4916,21 @@
           "185772ff8ade"
         ],
         "evidence": []
+      },
+      "milwaukee-mosque-shooting": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "5e7251e9e583"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Six people detained near the Islamic center where the deadly shooting occurred.",
+            "url": "https://tardigram.com/m/Actualidad/t/148102"
+          }
+        ]
       }
     }
   },
@@ -4806,6 +5150,21 @@
             "framing": "f5",
             "quote": "Senate Republicans are weighing Democratic limits on offensive Iran war funding",
             "url": "https://mastodon.social/@Beezloopnews/117723790508285594"
+          }
+        ]
+      },
+      "ai-policy-and-safeguards-debate": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "4efbd8521c9d"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "asked Congress for laws allowing government testing and the power to block risky releases",
+            "url": "https://mastodon.social/@Beezloopnews/117712867668920893"
           }
         ]
       }
@@ -5341,8 +5700,8 @@
         "counts": {
           "f3": 2,
           "f2": 1,
-          "f1": 1,
-          "none": 5,
+          "f1": 2,
+          "none": 7,
           "f5": 1
         },
         "seen": [
@@ -5355,7 +5714,10 @@
           "96f3cb033631",
           "295e56e63bf5",
           "1c9a141c080e",
-          "61f72b30174a"
+          "61f72b30174a",
+          "33213df06c03",
+          "3589b35792e5",
+          "0ab113b43ad4"
         ],
         "evidence": [
           {
@@ -6894,7 +7256,7 @@
       "iran-war": {
         "counts": {
           "f1": 5,
-          "f5": 3,
+          "f5": 4,
           "none": 2,
           "f3": 1
         },
@@ -6909,7 +7271,8 @@
           "6ca07c1984fb",
           "81812d0f8db9",
           "9d8265d37783",
-          "f4edf347e5fa"
+          "f4edf347e5fa",
+          "e08de1799498"
         ],
         "evidence": [
           {
@@ -6967,7 +7330,7 @@
     "topics": {
       "iran-war": {
         "counts": {
-          "f3": 8,
+          "f3": 9,
           "f5": 3,
           "f2": 1
         },
@@ -6983,7 +7346,8 @@
           "1b934148a0e9",
           "91730eb133be",
           "b48959ee4002",
-          "82f670299648"
+          "82f670299648",
+          "6a6a0cbfab00"
         ],
         "evidence": [
           {
@@ -7110,12 +7474,13 @@
       },
       "ukraine-war-diplomacy": {
         "counts": {
-          "none": 3
+          "none": 4
         },
         "seen": [
           "fcdb2d73a55c",
           "d959676d7aef",
-          "c046b0e1e832"
+          "c046b0e1e832",
+          "f4c225a7fbe4"
         ],
         "evidence": []
       },
@@ -7424,11 +7789,13 @@
       "iran-war": {
         "counts": {
           "f1": 1,
-          "f3": 1
+          "f3": 1,
+          "none": 1
         },
         "seen": [
           "b594ae3940b6",
-          "6dca672f1a74"
+          "6dca672f1a74",
+          "e80b70ac2d7e"
         ],
         "evidence": [
           {
@@ -7638,6 +8005,21 @@
             "framing": "f5",
             "quote": "If only the under-30s had voted: just 1 Republican state",
             "url": "https://todon.nl/@LeNouvelEssai/117597580624984933"
+          }
+        ]
+      },
+      "milwaukee-mosque-shooting": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "9b8bad9ed04e"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Islamophobic attack in Milwaukee",
+            "url": "https://todon.nl/@LeNouvelEssai/117781757428831568"
           }
         ]
       }
@@ -8185,6 +8567,64 @@
             "framing": "f3",
             "quote": "Think of those who served. My father served. My uncle served.",
             "url": "https://mstdn.social/@Free_Press/117599191942872354"
+          }
+        ]
+      },
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "60b223f3ba51"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "The criminal Netanyahu has arranged riots and protests to try",
+            "url": "https://mstdn.social/@Free_Press/117783862212240371"
+          }
+        ]
+      },
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "3b66707d59f1"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "The venue is a Trump family resort.",
+            "url": "https://mstdn.social/@Free_Press/117784730606534011"
+          }
+        ]
+      },
+      "serbia-explosives-factory-blasts": {
+        "counts": {
+          "f3": 2,
+          "f1": 1
+        },
+        "seen": [
+          "654ccc40bf24",
+          "7e6487c5ee5d",
+          "eeba08926ac1"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Because it had to be done. We have been capturing Serbian ammunition from the Armed Forces of Ukraine",
+            "url": "https://mstdn.social/@Free_Press/117783906576742094"
+          },
+          {
+            "framing": "f3",
+            "quote": "openly celebrates the deadly explosions and fire at two Serbian defense plants",
+            "url": "https://mstdn.social/@Free_Press/117783919058166568"
+          },
+          {
+            "framing": "f1",
+            "quote": "Drone footage reveals widespread destruction following explosions at a Serbian explosives factory",
+            "url": "https://mstdn.social/@Free_Press/117783842540638301"
           }
         ]
       }
@@ -9470,6 +9910,30 @@
             "url": "https://mastodon.social/@rvps2001/117614384122506551"
           }
         ]
+      },
+      "ukraine-war-diplomacy": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "bc1230934f14"
+        ],
+        "evidence": []
+      },
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "bc1230934f14"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "US officials asked European counterparts to persuade Zelensky to soften remarks",
+            "url": "https://mastodon.social/@rvps2001/117785303632397926"
+          }
+        ]
       }
     }
   },
@@ -9924,6 +10388,21 @@
             "url": "https://www.telesurtv.net/israel-eisenkot-presenta-gobierno-reemplazo-netanyahu/"
           }
         ]
+      },
+      "serbia-explosives-factory-blasts": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "22a20f006b05"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Ascienden a 13 los muertos y a casi 1.800 los heridos",
+            "url": "https://www.telesurtv.net/fallecidos-heridos-explosion-serbia/"
+          }
+        ]
       }
     }
   },
@@ -10022,10 +10501,12 @@
       },
       "eisenkot-forms-israeli-government": {
         "counts": {
-          "f5": 1
+          "f5": 1,
+          "none": 1
         },
         "seen": [
-          "81336d56f30e"
+          "81336d56f30e",
+          "be5e4399fea6"
         ],
         "evidence": [
           {
@@ -10132,11 +10613,12 @@
       "iran-war": {
         "counts": {
           "f2": 1,
-          "f5": 1
+          "f5": 2
         },
         "seen": [
           "e378246970f6",
-          "c5b89843cb7d"
+          "c5b89843cb7d",
+          "c1c8b3b31b68"
         ],
         "evidence": [
           {
@@ -10148,6 +10630,11 @@
             "framing": "f5",
             "quote": "The timing of the leak seems intended to try to get Americans on board",
             "url": "https://mas.to/@gkmizuno/117641381472331033"
+          },
+          {
+            "framing": "f5",
+            "quote": "The US is probably violating parts of the international rules of war",
+            "url": "https://mas.to/@gkmizuno/117770446857517482"
           }
         ]
       }
@@ -10187,16 +10674,23 @@
       },
       "eisenkot-forms-israeli-government": {
         "counts": {
-          "f1": 1
+          "f1": 1,
+          "f5": 1
         },
         "seen": [
-          "fe37e9c11939"
+          "fe37e9c11939",
+          "65249f1257aa"
         ],
         "evidence": [
           {
             "framing": "f1",
             "quote": "Eisenkot has put together a government",
             "url": "https://mastodon.social/@NieuwsJunkies/117744231684590027"
+          },
+          {
+            "framing": "f5",
+            "quote": "Is the Netanyahu era now really over?",
+            "url": "https://mastodon.social/@NieuwsJunkies/117784936303578736"
           }
         ]
       },
@@ -11180,6 +11674,15 @@
           "e34fffc8f0f2"
         ],
         "evidence": []
+      },
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "e6fd7bb2f709"
+        ],
+        "evidence": []
       }
     }
   },
@@ -11302,6 +11805,15 @@
             "url": "https://mastodon.cl/@elmostrador/117767104373579756"
           }
         ]
+      },
+      "ukraine-war-diplomacy": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "f8b12178907b"
+        ],
+        "evidence": []
       }
     }
   },
@@ -11414,6 +11926,21 @@
           "51b04202d5dd"
         ],
         "evidence": []
+      },
+      "serbia-explosives-factory-blasts": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "a7148996e87b"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "begins three days of national mourning for the victims",
+            "url": "https://mastodon.world/@unofficialnewsasfacts/117781483768835970"
+          }
+        ]
       }
     }
   },
@@ -11671,6 +12198,16 @@
           "42db20cb10f3"
         ],
         "evidence": []
+      },
+      "ai-policy-and-safeguards-debate": {
+        "counts": {
+          "none": 2
+        },
+        "seen": [
+          "d1ec9ece11ab",
+          "28481445d859"
+        ],
+        "evidence": []
       }
     }
   },
@@ -11846,6 +12383,21 @@
             "framing": "f3",
             "quote": "Prediction markets shift to favor a Fed rate increase in September",
             "url": "https://mastodon.social/@newisty/117195324035321022"
+          }
+        ]
+      },
+      "serbia-explosives-factory-blasts": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "bbf47662b22a"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "amid suspected Russian sabotage campaign",
+            "url": "https://mastodon.social/@newisty/117782335984066191"
           }
         ]
       }
@@ -13239,6 +13791,21 @@
           "7d1357e8c7f9"
         ],
         "evidence": []
+      },
+      "serbia-explosives-factory-blasts": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "d6482edfb66c"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Death toll from the explosion in Barič rises to 14",
+            "url": "https://mastodon.world/@rawfeednews/117781264600599359"
+          }
+        ]
       }
     }
   },
@@ -14176,6 +14743,21 @@
             "url": "https://mastodon.social/@cbarbermd/117734430563825162"
           }
         ]
+      },
+      "milwaukee-mosque-shooting": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "11412ffabe3e"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "HERO: David Alston, 21, was on his FIRST DAY guarding his Milwaukee mosque",
+            "url": "https://mastodon.social/@cbarbermd/117780390862435417"
+          }
+        ]
       }
     }
   },
@@ -14505,6 +15087,21 @@
           "2000d9a86d18"
         ],
         "evidence": []
+      },
+      "ai-policy-and-safeguards-debate": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "9dabde98ce0f"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "called for new rules, including government-only frontier research and mandatory customer vetting",
+            "url": "https://infosec.exchange/@brian_greenberg/117756716083783874"
+          }
+        ]
       }
     }
   },
@@ -15414,6 +16011,21 @@
           "6a2b840c227b"
         ],
         "evidence": []
+      },
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "a588b8deb9f0"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Trump's business empire repeatedly collapsed, but bankruptcy laws and wealthy backers helped him survive",
+            "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:hj4kfvxi4xdr3i36mnc23unb/post/3n4n7k3cwms2c"
+          }
+        ]
       }
     }
   },
@@ -15612,13 +16224,14 @@
       "eisenkot-forms-israeli-government": {
         "counts": {
           "f5": 3,
-          "none": 1
+          "none": 2
         },
         "seen": [
           "b5c9811f0593",
           "3714b7575d00",
           "681c155ae781",
-          "b2375d56337e"
+          "b2375d56337e",
+          "a2e2b7322764"
         ],
         "evidence": [
           {
@@ -17218,16 +17831,22 @@
       },
       "iran-war": {
         "counts": {
-          "f1": 1
+          "f1": 2
         },
         "seen": [
-          "7794b8a650ea"
+          "7794b8a650ea",
+          "9cd0d48c5573"
         ],
         "evidence": [
           {
             "framing": "f1",
             "quote": "US Fighter Jet Crashes Near Strait of Hormuz After Friendly Fire",
             "url": "https://mastodon.social/@earthdailyrecordnews/117741454341343047"
+          },
+          {
+            "framing": "f1",
+            "quote": "Three vessels catch fire in the vital Persian Gulf waterway",
+            "url": "https://mastodon.social/@earthdailyrecordnews/117779360692710910"
           }
         ]
       },
@@ -17339,6 +17958,21 @@
             "framing": "f3",
             "quote": "era-defining anthem captured a changing culture",
             "url": "https://mastodon.social/@earthdailyrecordnews/117766385801516541"
+          }
+        ]
+      },
+      "milwaukee-mosque-shooting": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "a2da6f429480"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "religious centers can no longer rely solely on police protection",
+            "url": "https://mastodon.social/@earthdailyrecordnews/117778715921906264"
           }
         ]
       }
@@ -18155,6 +18789,16 @@
             "url": "https://mastodon.green/@Casey/117745620856801990"
           }
         ]
+      },
+      "iran-war": {
+        "counts": {
+          "none": 2
+        },
+        "seen": [
+          "9ec4c441c6aa",
+          "06e7671d610d"
+        ],
+        "evidence": []
       }
     }
   },
@@ -18386,6 +19030,21 @@
             "framing": "f1",
             "quote": "said it had cut CEO Jensen Huang's salary to $1",
             "url": "https://newsie.social/@ZhiZhu/117762900326865861"
+          }
+        ]
+      },
+      "iran-war": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "fc4fba74e5dc"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "appears to have been publishing stock images to convey it is winning",
+            "url": "https://newsie.social/@ZhiZhu/117773913574751567"
           }
         ]
       }
@@ -19011,6 +19670,15 @@
             "url": "https://social.i47i.cc/@i47i/statuses/01M9BZM2DG3R3G0JSSGP3569HT"
           }
         ]
+      },
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "83ea91065a34"
+        ],
+        "evidence": []
       }
     }
   },
@@ -20587,12 +21255,13 @@
       "ukraine-war-diplomacy": {
         "counts": {
           "f4": 1,
-          "none": 2
+          "none": 3
         },
         "seen": [
           "cf340371ac25",
           "bb5a98c9c262",
-          "a6e1d25053ef"
+          "a6e1d25053ef",
+          "e7b9954c1fea"
         ],
         "evidence": [
           {
@@ -21923,16 +22592,22 @@
     "topics": {
       "eisenkot-forms-israeli-government": {
         "counts": {
-          "f4": 1
+          "f4": 2
         },
         "seen": [
-          "194b5e949bc6"
+          "194b5e949bc6",
+          "be8fd9846306"
         ],
         "evidence": [
           {
             "framing": "f4",
             "quote": "The other parties in Eisenkot's coalition have said they'll leave",
             "url": "https://news.ycombinator.com/item?id=50846690"
+          },
+          {
+            "framing": "f4",
+            "quote": "they're pretty much explicitly holding the Interior Minister position open for Shas to join",
+            "url": "https://news.ycombinator.com/item?id=50847439"
           }
         ]
       }
@@ -22067,6 +22742,21 @@
             "framing": "f5",
             "quote": "he believes he has a political future after Trump",
             "url": "https://mastodon.world/@chiamaluca/117762397682405028"
+          }
+        ]
+      },
+      "ukraine-war-diplomacy": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "1e276ea33bbb"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Trump is a little irrelevant piece of shit",
+            "url": "https://mastodon.world/@chiamaluca/117785155441147882"
           }
         ]
       }
@@ -22490,6 +23180,772 @@
             "url": "https://news.ycombinator.com/item?id=50501110"
           }
         ]
+      }
+    }
+  },
+  "mastodon:serge@babka.social": {
+    "topics": {
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "7417a8c1ed87"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Eisenkot has a delicate/tenuous coalition government",
+            "url": "https://babka.social/@serge/117779997194679291"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:SrRochardBunson@universeodon.com": {
+    "topics": {
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "fb78ec91b5c3"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Netanyahu's insurrection just begun",
+            "url": "https://universeodon.com/@SrRochardBunson/117781857714857392"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:Lancker@digitalcourage.social": {
+    "topics": {
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "c70392e33663"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Now this government has been replaced, Gadi Eisenkot is prime minister",
+            "url": "https://digitalcourage.social/@Lancker/117783582462067174"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:steek_hutzee@mastodon.uno": {
+    "topics": {
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "34f24764ce36"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:webzwonull@ruhr.social": {
+    "topics": {
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "b77aedfa2b07"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Bibi and his fascist friends have lost power",
+            "url": "https://ruhr.social/@webzwonull/117781851251631550"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:euronews@twitoot.com": {
+    "topics": {
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "480953cdf43c"
+        ],
+        "evidence": []
+      },
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "5041176ea2e8"
+        ],
+        "evidence": []
+      },
+      "serbia-explosives-factory-blasts": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "b9db9deb8a02"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Scenes of devastation as residents return to blast-hit Barič",
+            "url": "https://twitoot.com/@euronews/117784841624966270"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:locallost": {
+    "topics": {
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "26058373470a"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "He was the prime minister, he was campaigning for another term and his bid was rejected",
+            "url": "https://news.ycombinator.com/item?id=50851448"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:claykkari": {
+    "topics": {
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "e4ff7c4b5c31"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "I'm glad Netanyahu is finally facing some consequences",
+            "url": "https://news.ycombinator.com/item?id=50851382"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:HollyCo26588808@universeodon.com": {
+    "topics": {
+      "milwaukee-mosque-shooting": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "bfd19c724ca8"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Jan 6'er and Nazi provocateur Jake Lang went to Milwaukee to celebrate the mosque shooting",
+            "url": "https://universeodon.com/@HollyCo26588808/117779271268712442"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:antyfaszysta.bsky.social@bsky.brid.gy": {
+    "topics": {
+      "milwaukee-mosque-shooting": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "b96e916a69b4"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "reçoit à son tour une vague de solidarité",
+            "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:2cte4wipyk47qjujtxrskqcx/post/3n4kv4qaejk2g"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:usanewsgrid": {
+    "topics": {
+      "milwaukee-mosque-shooting": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "52bf1be84895"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "police call Friday's attack at the Milwaukee Islamic Dawah Center a targeted attack",
+            "url": "https://mastodon.social/@usanewsgrid/117774432296219455"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:jacobware.bsky.social@bsky.brid.gy": {
+    "topics": {
+      "milwaukee-mosque-shooting": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "01398479115d"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "always exalt and honor the heroes who gave their lives",
+            "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:4m5lcbkzpf7n34obuajuvazd/post/3n4n3m7bdxs2c"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:sportponies.bsky.social@bsky.brid.gy": {
+    "topics": {
+      "ukraine-war-diplomacy": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "c54e1f8fd578"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "Trump is a TRAITOR to the US, EU, Ukraine and the whole free world",
+            "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:iopoxpxuveipyhammgrl6wsb/post/3n4n6e76wsk2s"
+          }
+        ]
+      },
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "c54e1f8fd578"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Trump is a TRAITOR to the US, EU, Ukraine",
+            "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:iopoxpxuveipyhammgrl6wsb/post/3n4n6e76wsk2s"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:eldiario": {
+    "topics": {
+      "ukraine-war-diplomacy": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "bfe4ff7ba340"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "False hopes",
+            "url": "https://mastodon.social/@eldiario/117781955015036636"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:ilfattoquotidiano.it@web.brid.gy": {
+    "topics": {
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "138d00cc8458"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Redistribuite i ricavi con i lavoratori o si rischia una rivoluzione socialista",
+            "url": "https://www.ilfattoquotidiano.it/2026/12/14/vance-imprenditori-usa-rivoluzione-socialista-notizie/8602255/"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:streetbump": {
+    "topics": {
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "3ffd2f9ae5b7"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Putin may be treated respectfully! Respect is for authoritarians",
+            "url": "https://mastodon.social/@streetbump/117784909772928316"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:emilydavis120297": {
+    "topics": {
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "a4401999e644"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Agenda is pure 'America First': growth, lighter regulation, 'secure AI,' energy security",
+            "url": "https://mastodon.social/@emilydavis120297/117784843440103271"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:tvtnews.com.br@web.brid.gy": {
+    "topics": {
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "f47c005bd4c6"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:elliott4mp": {
+    "topics": {
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "df2095af9bd3"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "steep U.S. tariffs on Canadian autos and parts loom for January",
+            "url": "https://mastodon.social/@elliott4mp/117784720446664557"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:trumpwatch.skyfleet.blue@bsky.brid.gy": {
+    "topics": {
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "none": 2,
+          "f4": 1
+        },
+        "seen": [
+          "e76b9ab8efb4",
+          "252cc670ac03",
+          "8b8287afd172"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "African leaders court the US at G20 without South Africa",
+            "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:sq6w6264xndxwnfxp6be3pwr/post/5enhrf3oinbsi"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:ElectricTrike@cycle.town": {
+    "topics": {
+      "iran-war": {
+        "counts": {
+          "f3": 2,
+          "f5": 1
+        },
+        "seen": [
+          "c8aa8b3a2972",
+          "721368068bd5",
+          "9a674b7b8562"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Let's dare him to veto a defense bill",
+            "url": "https://cycle.town/@ElectricTrike/117782831457104709"
+          },
+          {
+            "framing": "f3",
+            "quote": "Democrats of wanting to take victory away",
+            "url": "https://cycle.town/@ElectricTrike/117782938420392534"
+          },
+          {
+            "framing": "f5",
+            "quote": "Déjà vu from the TrumpDictatorship yada yada yada",
+            "url": "https://cycle.town/@ElectricTrike/117782789134557757"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:Tinido@chaos.social": {
+    "topics": {
+      "iran-war": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "453965068f3b"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:jonelmer@mastodon.neometropolis.net": {
+    "topics": {
+      "iran-war": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "bb74934ddeff"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Combined Zolfaghar short-range ballistic missiles and Shahed 136 one-way attack drones",
+            "url": "https://mastodon.neometropolis.net/@jonelmer/117783327425608615"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:Casey@newsie.social": {
+    "topics": {
+      "iran-war": {
+        "counts": {
+          "none": 2
+        },
+        "seen": [
+          "047d1450306f",
+          "7803629994fd"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:thefactwire": {
+    "topics": {
+      "serbia-explosives-factory-blasts": {
+        "counts": {
+          "f5": 1,
+          "f1": 1
+        },
+        "seen": [
+          "31206e732b49",
+          "4613e405ec09"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "hundreds of residents are waiting in the cold outside of the Red Cross",
+            "url": "https://mastodon.social/@thefactwire/117781283772583023"
+          },
+          {
+            "framing": "f1",
+            "quote": "Smoke continued to rise Sunday from the site",
+            "url": "https://mastodon.social/@thefactwire/117781283971595765"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:amai": {
+    "topics": {
+      "serbia-explosives-factory-blasts": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "75df0ea5697b"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "hackernews:holgerschurig": {
+    "topics": {
+      "serbia-explosives-factory-blasts": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "2b3d7115908d"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "We don't know exactly.",
+            "url": "https://news.ycombinator.com/item?id=50873887"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:m4rtink": {
+    "topics": {
+      "serbia-explosives-factory-blasts": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "2a7735a6b99a"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Russian spies trying to destroy what they can",
+            "url": "https://news.ycombinator.com/item?id=50869499"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:misalignedmag": {
+    "topics": {
+      "ai-policy-and-safeguards-debate": {
+        "counts": {
+          "none": 3
+        },
+        "seen": [
+          "4aecb53254ac",
+          "1eb86770f1ad",
+          "a9a10eb21e17"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:hndigest_show@welley.social": {
+    "topics": {
+      "ai-policy-and-safeguards-debate": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "cdb7639288f6"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "adds machine-readable 'artificially generated' markings to synthetic audio, image, video and text",
+            "url": "https://welley.social/g/hndigest/@show/posts/pt_01m978w92wepyteh54gs1zcdtk"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:rawveg@me.dm": {
+    "topics": {
+      "ai-policy-and-safeguards-debate": {
+        "counts": {
+          "f2": 3
+        },
+        "seen": [
+          "541c2d11d046",
+          "6c371af6296e",
+          "7a83ca84072d"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Safeguards and regulation are urgently needed.",
+            "url": "https://me.dm/@rawveg/117742676757780584"
+          },
+          {
+            "framing": "f2",
+            "quote": "Legal reform must recognise this to offer real protection.",
+            "url": "https://me.dm/@rawveg/117784550433188374"
+          },
+          {
+            "framing": "f2",
+            "quote": "regulators and registries must lead efforts to protect medical identities",
+            "url": "https://me.dm/@rawveg/117669066716365810"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:freezenet@noc.social": {
+    "topics": {
+      "ai-policy-and-safeguards-debate": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "7cc9c7b6fa9f"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Pan-African Parliament Calls for Stronger AI Regulation",
+            "url": "https://noc.social/@freezenet/117724600624839381"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:GeriAQuin@mstdn.social": {
+    "topics": {
+      "ai-policy-and-safeguards-debate": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "5e93a1cb9232"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "why can't we just slow this down rather than let people regulate",
+            "url": "https://mstdn.social/@GeriAQuin/117705753527859983"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:ORIOliver@newsie.social": {
+    "topics": {
+      "ai-policy-and-safeguards-debate": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "5551ee8cad14"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "demanding regulation, holding tech bros to account",
+            "url": "https://newsie.social/@ORIOliver/117689208547828436"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:marcocc@mastodon.uno": {
+    "topics": {
+      "ai-policy-and-safeguards-debate": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "c0965eae13a6"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "jail for bosses if AI does harm",
+            "url": "https://mastodon.uno/@marcocc/117758637463593395"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:hacksgr": {
+    "topics": {
+      "ai-policy-and-safeguards-debate": {
+        "counts": {
+          "f2": 1,
+          "none": 1
+        },
+        "seen": [
+          "b38a1fa0535d",
+          "872bbce8066f"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Australians for AI Safety asking the government to rule out local training",
+            "url": "https://mastodon.social/@hacksgr/117776021172540328"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:NeuralFrontier": {
+    "topics": {
+      "ai-policy-and-safeguards-debate": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "2d4194b99772"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "advocates for mandatory federal oversight and a statutory speed limit",
+            "url": "https://mastodon.social/@NeuralFrontier/117709528096954046"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:timesca.com@web.brid.gy": {
+    "topics": {
+      "ai-policy-and-safeguards-debate": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "cc5e76715d0b"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:quantidal": {
+    "topics": {
+      "ai-policy-and-safeguards-debate": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "60c32b22200e"
+        ],
+        "evidence": []
       }
     }
   }

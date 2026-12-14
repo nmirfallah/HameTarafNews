@@ -4,7 +4,19 @@ Found in the day's articles by the AI, each with the exact words that state it (
 
 Approve with `python kb.py approve <id>` (or `--all`), reject with `python kb.py reject <id>`, or paste the lines below into `inbox/claims.md`. Generated; do not edit.
 
-2 waiting
+3 waiting
+
+## FSB hackers affiliated_with FSB (alleged)
+
+> UK Blames Russia’s FSB Hackers for Cyberattack Targeting Critical Energy Infrastructure
+
+[GBHackers News](https://news.google.com/rss/articles/CBMid0FVX3lxTE9ickFwb0FQWWd6dkYtczh2dzdCZ2pnbHFoWnpld191VGlSWEtmSC13Vjl0ZU02aWd3TldpNldGYVpVdC1yNUFpdmQ4Rm9UaTdhMkxUdUZwaWN3Q0kwZG83SzVTLVpxekZEWUFFRjR3cEVxS3JIWW1J?oc=5), 2026-12-14 · id `p_6a3639026218`
+
+```
+- entity | other | FSB hackers
+- entity | government_body | FSB
+- FSB hackers | affiliated_with | FSB | alleged | GBHackers News | source=https://news.google.com/rss/articles/CBMid0FVX3lxTE9ickFwb0FQWWd6dkYtczh2dzdCZ2pnbHFoWnpld191VGlSWEtmSC13Vjl0ZU02aWd3TldpNldGYVpVdC1yNUFpdmQ4Rm9UaTdhMkxUdUZwaWN3Q0kwZG83SzVTLVpxekZEWUFFRjR3cEVxS3JIWW1J?oc=5 | published=2026-12-14 | note=Quote: "UK Blames Russia’s FSB Hackers for Cyberattack Targeting Critical Energy Infrastructure"
+```
 
 ## Houthis state_linked Iran (reported)
 

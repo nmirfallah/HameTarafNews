@@ -1,0 +1,41 @@
+{
+  "topic": "AI policy and safeguards debate",
+  "has_distinct_framings": true,
+  "framings": [
+    {
+      "id": "f1",
+      "label": "Global governance and inclusion",
+      "description": "Frames AI safeguards as a question of international rules, power-sharing and trust, covering UN, G20, EU, Pope and China-related coverage of who sets the rules."
+    },
+    {
+      "id": "f2",
+      "label": "Urgent call for binding regulation",
+      "description": "Presents safeguards as needing prompt, mandatory action from Congress or lawmakers, often citing threats such as cyberattacks, public harm or child protection."
+    },
+    {
+      "id": "f3",
+      "label": "Industry safeguards versus government dispute",
+      "description": "Focuses on AI companies setting their own usage limits against misuse and on conflicts between developers and government, such as the Anthropic-Pentagon dispute and security implications of specific model behavior."
+    },
+    {
+      "id": "f4",
+      "label": "Balancing innovation with caution",
+      "description": "Treats the debate as a trade-off between innovation and risk, questioning doomsday warnings or slowdown proposals and stressing measured, practical safeguards over blunt measures like a kill switch."
+    },
+    {
+      "id": "f5",
+      "label": "Security and technical risk management",
+      "description": "Casts safeguards in terms of cybersecurity, cryptography, open-source models, testing and standards, including restrictions on foreign models and sector-specific sandboxes."
+    }
+  ],
+  "created": "2026-12-14",
+  "history": [
+    {
+      "date": "2026-12-14",
+      "verdict": "weak",
+      "kappa": 0.54,
+      "n_items": 160,
+      "n_framed": 29
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "topic": "Trump hosts G20 summit in Florida",
+  "has_distinct_framings": true,
+  "framings": [
+    {
+      "id": "f1",
+      "label": "Trade and economic deal-making",
+      "description": "Coverage centers on the summit's agenda, such as the Vietnam trade deal, a Trump-Xi meeting, US-China rivalry and AI, presenting it as a working economic forum."
+    },
+    {
+      "id": "f2",
+      "label": "Geopolitical tensions and Ukraine",
+      "description": "Posts emphasize Putin's video call, confronting Russia, the Ukraine war and global divisions, treating the summit as a stage for conflict and diplomacy."
+    },
+    {
+      "id": "f3",
+      "label": "Conflict of interest and scrutiny",
+      "description": "Articles focus on the use of Trump's own resorts, room rates, free rooms and enrichment of his family business as a source of controversy."
+    },
+    {
+      "id": "f4",
+      "label": "Guest list, absences and waning clout",
+      "description": "Coverage highlights who was invited or left off, which leaders stayed away, and whether Trump's power and influence are diminished."
+    },
+    {
+      "id": "f5",
+      "label": "Leader-focused and ideological storylines",
+      "description": "Pieces spotlight individual figures and messages, such as Carney's clout, Burnham's stance and Vance declaring the era of globalism over, using the summit as a backdrop."
+    }
+  ],
+  "created": "2026-12-14",
+  "history": [
+    {
+      "date": "2026-12-14",
+      "verdict": "weak",
+      "kappa": 0.58,
+      "n_items": 160,
+      "n_framed": 38
+    }
+  ]
+}

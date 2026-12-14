@@ -33,4 +33,4 @@ tags:
 
 ## Observed
 
-6 labelled items on 5 topic(s) over 5 day(s). Framings seen: none (2), Historic spectacle but few breakthroughs (1), Live military operations and blockade (1), Vague or softened official terminology (1), Diplomacy as limited or failing (1)
+7 labelled items on 6 topic(s) over 6 day(s). Framings seen: none (2), Historic spectacle but few breakthroughs (1), Live military operations and blockade (1), Vague or softened official terminology (1), Diplomacy as limited or failing (1), Casualty and damage news reporting (1)

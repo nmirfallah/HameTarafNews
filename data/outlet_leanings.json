@@ -61,7 +61,17 @@
     "leaning": "center",
     "source": "AI estimate"
   },
+  "41NBC News": {
+    "leaning": "center",
+    "source": "AI estimate",
+    "v": 2
+  },
   "5 EYEWITNESS NEWS": {
+    "leaning": "unknown",
+    "source": "AI estimate",
+    "v": 2
+  },
+  "5Pillars": {
     "leaning": "unknown",
     "source": "AI estimate",
     "v": 2
@@ -95,6 +105,11 @@
     "v": 2
   },
   "98 Rock Baltimore": {
+    "leaning": "unknown",
+    "source": "AI estimate",
+    "v": 2
+  },
+  "980 CJME": {
     "leaning": "unknown",
     "source": "AI estimate",
     "v": 2
@@ -168,6 +183,11 @@
   "ABC7 New York": {
     "leaning": "center",
     "source": "AI estimate"
+  },
+  "ABNA English": {
+    "leaning": "unknown",
+    "source": "AI estimate",
+    "v": 2
   },
   "ABP Live English": {
     "leaning": "unknown",
@@ -350,6 +370,11 @@
     "source": "AI estimate",
     "v": 2
   },
+  "American Enterprise Institute - AEI": {
+    "leaning": "center-right",
+    "source": "AI estimate",
+    "v": 2
+  },
   "American Hospital Association": {
     "leaning": "unknown",
     "source": "AI estimate",
@@ -379,6 +404,11 @@
   },
   "Americas Quarterly": {
     "leaning": "center",
+    "source": "AI estimate",
+    "v": 2
+  },
+  "Amnesty International": {
+    "leaning": "center-left",
     "source": "AI estimate",
     "v": 2
   },
@@ -438,6 +468,11 @@
   },
   "Archaeology News Online Magazine": {
     "leaning": "unknown",
+    "source": "AI estimate",
+    "v": 2
+  },
+  "Arena.org.au": {
+    "leaning": "left",
     "source": "AI estimate",
     "v": 2
   },
@@ -648,6 +683,11 @@
     "source": "AI estimate",
     "v": 2
   },
+  "Balkan Insight": {
+    "leaning": "center-left",
+    "source": "AI estimate",
+    "v": 2
+  },
   "Baltimore Jewish Times": {
     "leaning": "unknown",
     "source": "AI estimate",
@@ -665,6 +705,11 @@
   },
   "BankInfoSecurity": {
     "leaning": "unknown",
+    "source": "AI estimate",
+    "v": 2
+  },
+  "Baptist News Global": {
+    "leaning": "center-left",
     "source": "AI estimate",
     "v": 2
   },
@@ -709,6 +754,11 @@
   "Belfast Telegraph": {
     "leaning": "center",
     "source": "AI estimate"
+  },
+  "Bella Caledonia": {
+    "leaning": "left",
+    "source": "AI estimate",
+    "v": 2
   },
   "Belleville News-Democrat": {
     "leaning": "unknown",
@@ -834,12 +884,22 @@
     "source": "AI estimate",
     "v": 2
   },
+  "Bozeman Daily Chronicle": {
+    "leaning": "center",
+    "source": "AI estimate",
+    "v": 2
+  },
   "Brave New Coin": {
     "leaning": "unknown",
     "source": "AI estimate",
     "v": 2
   },
   "Breaking Defense": {
+    "leaning": "unknown",
+    "source": "AI estimate",
+    "v": 2
+  },
+  "Breakingthenews.net": {
     "leaning": "unknown",
     "source": "AI estimate",
     "v": 2
@@ -968,6 +1028,11 @@
   "C14": {
     "leaning": "right",
     "source": "AI estimate"
+  },
+  "CAIR": {
+    "leaning": "center-left",
+    "source": "AI estimate",
+    "v": 2
   },
   "CASRAI": {
     "leaning": "unknown",
@@ -1149,6 +1214,11 @@
     "source": "AI estimate",
     "v": 2
   },
+  "Carnegie Endowment for International Peace": {
+    "leaning": "center",
+    "source": "AI estimate",
+    "v": 2
+  },
   "Carolina Journal": {
     "leaning": "right",
     "source": "AI estimate"
@@ -1177,6 +1247,11 @@
     "leaning": "left",
     "source": "AI estimate"
   },
+  "Center for European Policy Analysis (CEPA)": {
+    "leaning": "center",
+    "source": "AI estimate",
+    "v": 2
+  },
   "Center for International Policy": {
     "leaning": "center-left",
     "source": "AI estimate"
@@ -1184,6 +1259,11 @@
   "Center for Reproductive Rights": {
     "leaning": "left",
     "source": "AI estimate"
+  },
+  "Center for a New American Security | CNAS": {
+    "leaning": "center",
+    "source": "AI estimate",
+    "v": 2
   },
   "Central Florida Public Media": {
     "leaning": "center",
@@ -1238,6 +1318,11 @@
     "v": 2
   },
   "Chemical & Engineering News": {
+    "leaning": "unknown",
+    "source": "AI estimate",
+    "v": 2
+  },
+  "Chemistry World": {
     "leaning": "unknown",
     "source": "AI estimate",
     "v": 2
@@ -1324,6 +1409,11 @@
     "v": 2
   },
   "CityNews Calgary": {
+    "leaning": "center",
+    "source": "AI estimate",
+    "v": 2
+  },
+  "CityNews Ottawa": {
     "leaning": "center",
     "source": "AI estimate",
     "v": 2
@@ -1550,6 +1640,11 @@
     "source": "AI estimate",
     "v": 2
   },
+  "Credendo": {
+    "leaning": "unknown",
+    "source": "AI estimate",
+    "v": 2
+  },
   "Cricinfo": {
     "leaning": "unknown",
     "source": "AI estimate",
@@ -1601,6 +1696,11 @@
     "v": 2
   },
   "Cushman & Wakefield": {
+    "leaning": "unknown",
+    "source": "AI estimate",
+    "v": 2
+  },
+  "Cyber Magazine": {
     "leaning": "unknown",
     "source": "AI estimate",
     "v": 2
@@ -1886,6 +1986,11 @@
     "source": "AI estimate",
     "v": 2
   },
+  "Digital Trends": {
+    "leaning": "center",
+    "source": "AI estimate",
+    "v": 2
+  },
   "Digital Watch Observatory": {
     "leaning": "unknown",
     "source": "AI estimate",
@@ -1978,6 +2083,11 @@
     "source": "AI estimate",
     "v": 2
   },
+  "EPC, European Policy Centre": {
+    "leaning": "center",
+    "source": "AI estimate",
+    "v": 2
+  },
   "ESA": {
     "leaning": "unknown",
     "source": "AI estimate",
@@ -2013,6 +2123,11 @@
     "source": "AI estimate",
     "v": 2
   },
+  "EU Today": {
+    "leaning": "center",
+    "source": "AI estimate",
+    "v": 2
+  },
   "EUalive": {
     "leaning": "unknown",
     "source": "AI estimate",
@@ -2021,6 +2136,11 @@
   "EUobserver": {
     "leaning": "center",
     "source": "AI estimate"
+  },
+  "EX-YU Aviation News": {
+    "leaning": "unknown",
+    "source": "AI estimate",
+    "v": 2
   },
   "Eagle-Tribune": {
     "leaning": "center",
@@ -2234,6 +2354,11 @@
     "source": "AI estimate",
     "v": 2
   },
+  "European Western Balkans": {
+    "leaning": "center",
+    "source": "AI estimate",
+    "v": 2
+  },
   "Everything Zoomer": {
     "leaning": "center-right",
     "source": "AI estimate",
@@ -2309,6 +2434,11 @@
   },
   "FOX 8 News": {
     "leaning": "unknown",
+    "source": "AI estimate",
+    "v": 2
+  },
+  "FOX 9 Minneapolis-St. Paul": {
+    "leaning": "center",
     "source": "AI estimate",
     "v": 2
   },
@@ -2445,6 +2575,11 @@
     "source": "AI estimate",
     "v": 2
   },
+  "FinTech Weekly": {
+    "leaning": "unknown",
+    "source": "AI estimate",
+    "v": 2
+  },
   "Financial Post": {
     "leaning": "center-right",
     "source": "AI estimate"
@@ -2461,6 +2596,11 @@
   "Firstpost": {
     "leaning": "center-right",
     "source": "AI estimate"
+  },
+  "Florida Politics": {
+    "leaning": "center",
+    "source": "AI estimate",
+    "v": 2
   },
   "Floridian Press": {
     "leaning": "unknown",
@@ -2501,6 +2641,11 @@
   },
   "Foreign Policy Journal": {
     "leaning": "left",
+    "source": "AI estimate",
+    "v": 2
+  },
+  "Forex Factory": {
+    "leaning": "unknown",
     "source": "AI estimate",
     "v": 2
   },
@@ -2604,6 +2749,11 @@
     "source": "AI estimate",
     "v": 2
   },
+  "GBHackers News": {
+    "leaning": "unknown",
+    "source": "AI estimate",
+    "v": 2
+  },
   "GIS Reports": {
     "leaning": "unknown",
     "source": "AI estimate",
@@ -2663,6 +2813,11 @@
     "source": "AI estimate",
     "v": 2
   },
+  "Galaxy": {
+    "leaning": "unknown",
+    "source": "AI estimate",
+    "v": 2
+  },
   "Gallup News": {
     "leaning": "center",
     "source": "AI estimate"
@@ -2703,6 +2858,11 @@
     "v": 2
   },
   "Georgia Recorder": {
+    "leaning": "unknown",
+    "source": "AI estimate",
+    "v": 2
+  },
+  "Georgia Today": {
     "leaning": "unknown",
     "source": "AI estimate",
     "v": 2
@@ -3105,6 +3265,11 @@
     "leaning": "center",
     "source": "AI estimate"
   },
+  "IAPP": {
+    "leaning": "unknown",
+    "source": "AI estimate",
+    "v": 2
+  },
   "ICE | U.S. Immigration and Customs Enforcement (.gov)": {
     "leaning": "unknown",
     "source": "AI estimate",
@@ -3127,6 +3292,11 @@
   },
   "IFA Magazine": {
     "leaning": "unknown",
+    "source": "AI estimate",
+    "v": 2
+  },
+  "IFRC": {
+    "leaning": "center",
     "source": "AI estimate",
     "v": 2
   },
@@ -3165,6 +3335,11 @@
     "source": "AI estimate",
     "v": 2
   },
+  "IT Pro": {
+    "leaning": "unknown",
+    "source": "AI estimate",
+    "v": 2
+  },
   "ITVX": {
     "leaning": "unknown",
     "source": "AI estimate",
@@ -3173,6 +3348,11 @@
   "Idaho Capital Sun": {
     "leaning": "center",
     "source": "AI estimate"
+  },
+  "Idaho State Journal": {
+    "leaning": "center-right",
+    "source": "AI estimate",
+    "v": 2
   },
   "ImpactAlpha": {
     "leaning": "unknown",
@@ -3318,6 +3498,11 @@
     "source": "AI estimate",
     "v": 2
   },
+  "Institute for Strategic Dialogue": {
+    "leaning": "unknown",
+    "source": "AI estimate",
+    "v": 2
+  },
   "Institute for the Study of War": {
     "leaning": "center",
     "source": "AI estimate"
@@ -3347,6 +3532,11 @@
     "v": 2
   },
   "Interactive Investor": {
+    "leaning": "unknown",
+    "source": "AI estimate",
+    "v": 2
+  },
+  "Interconnects AI": {
     "leaning": "unknown",
     "source": "AI estimate",
     "v": 2
@@ -3488,6 +3678,11 @@
     "source": "AI estimate",
     "v": 2
   },
+  "Israel Defense": {
+    "leaning": "unknown",
+    "source": "AI estimate",
+    "v": 2
+  },
   "Israel Hayom": {
     "leaning": "right",
     "source": "AI estimate"
@@ -3529,6 +3724,11 @@
     "source": "AI estimate",
     "v": 2
   },
+  "Jakarta Globe": {
+    "leaning": "center",
+    "source": "AI estimate",
+    "v": 2
+  },
   "JamBase": {
     "leaning": "unknown",
     "source": "AI estimate",
@@ -3546,6 +3746,16 @@
   },
   "Japan Wire by Kyodo News": {
     "leaning": "center",
+    "source": "AI estimate",
+    "v": 2
+  },
+  "Jared Bernstein | Substack": {
+    "leaning": "center-left",
+    "source": "AI estimate",
+    "v": 2
+  },
+  "Jerusalem Center for Security and Foreign Affairs": {
+    "leaning": "center-right",
     "source": "AI estimate",
     "v": 2
   },
@@ -3772,6 +3982,16 @@
   "KTVU": {
     "leaning": "center",
     "source": "AI estimate"
+  },
+  "KUOW": {
+    "leaning": "center-left",
+    "source": "AI estimate",
+    "v": 2
+  },
+  "KVII": {
+    "leaning": "center",
+    "source": "AI estimate",
+    "v": 2
   },
   "KVUE": {
     "leaning": "center",
@@ -4119,6 +4339,11 @@
     "leaning": "center",
     "source": "AI estimate"
   },
+  "L’Express Franchise": {
+    "leaning": "unknown",
+    "source": "AI estimate",
+    "v": 2
+  },
   "MBC Radio": {
     "leaning": "unknown",
     "source": "AI estimate",
@@ -4161,6 +4386,11 @@
     "leaning": "left",
     "source": "AI estimate"
   },
+  "MSF - Médecins Sans Frontières": {
+    "leaning": "center",
+    "source": "AI estimate",
+    "v": 2
+  },
   "MSN": {
     "leaning": "center",
     "source": "AI estimate",
@@ -4173,6 +4403,11 @@
   },
   "Macworld": {
     "leaning": "unknown",
+    "source": "AI estimate",
+    "v": 2
+  },
+  "Madhyamam": {
+    "leaning": "center-left",
     "source": "AI estimate",
     "v": 2
   },
@@ -4251,6 +4486,11 @@
     "source": "AI estimate",
     "v": 2
   },
+  "MassLive": {
+    "leaning": "center",
+    "source": "AI estimate",
+    "v": 2
+  },
   "MassLive.com": {
     "leaning": "center-left",
     "source": "AI estimate",
@@ -4263,6 +4503,11 @@
   },
   "Matthew Huff | Substack": {
     "leaning": "unknown",
+    "source": "AI estimate",
+    "v": 2
+  },
+  "Mediaite": {
+    "leaning": "center-left",
     "source": "AI estimate",
     "v": 2
   },
@@ -4295,6 +4540,11 @@
     "source": "AI estimate"
   },
   "Meteora Web": {
+    "leaning": "unknown",
+    "source": "AI estimate",
+    "v": 2
+  },
+  "Metro State University": {
     "leaning": "unknown",
     "source": "AI estimate",
     "v": 2
@@ -4581,6 +4831,11 @@
     "source": "AI estimate",
     "v": 2
   },
+  "NBC 5 Chicago": {
+    "leaning": "center",
+    "source": "AI estimate",
+    "v": 2
+  },
   "NBC 5 Dallas-Fort Worth": {
     "leaning": "center",
     "source": "AI estimate",
@@ -4605,6 +4860,11 @@
     "v": 2
   },
   "NBC Los Angeles": {
+    "leaning": "center",
+    "source": "AI estimate",
+    "v": 2
+  },
+  "NBC Montana": {
     "leaning": "center",
     "source": "AI estimate",
     "v": 2
@@ -4736,6 +4996,11 @@
   },
   "Naharnet": {
     "leaning": "unknown",
+    "source": "AI estimate",
+    "v": 2
+  },
+  "NanaimoNewsNOW": {
+    "leaning": "center",
     "source": "AI estimate",
     "v": 2
   },
@@ -4955,6 +5220,11 @@
     "leaning": "center-left",
     "source": "AI estimate"
   },
+  "Newswise": {
+    "leaning": "center",
+    "source": "AI estimate",
+    "v": 2
+  },
   "Nextgov/FCW": {
     "leaning": "unknown",
     "source": "AI estimate",
@@ -5077,6 +5347,11 @@
     "source": "AI estimate",
     "v": 2
   },
+  "Odessa Journal": {
+    "leaning": "unknown",
+    "source": "AI estimate",
+    "v": 2
+  },
   "Office of the New York City Public Advocate (.gov)": {
     "leaning": "unknown",
     "source": "AI estimate",
@@ -5124,6 +5399,11 @@
     "source": "AI estimate",
     "v": 2
   },
+  "Orange County Register": {
+    "leaning": "center-right",
+    "source": "AI estimate",
+    "v": 2
+  },
   "OrcaRouter": {
     "leaning": "unknown",
     "source": "AI estimate",
@@ -5140,6 +5420,11 @@
   "OregonLive.com": {
     "leaning": "center-left",
     "source": "AI estimate"
+  },
+  "Organisation of Islamic Cooperation — OIC": {
+    "leaning": "unknown",
+    "source": "AI estimate",
+    "v": 2
   },
   "OrilliaMatters.com": {
     "leaning": "unknown",
@@ -5926,6 +6211,11 @@
     "source": "AI estimate",
     "v": 2
   },
+  "Security Info Watch": {
+    "leaning": "unknown",
+    "source": "AI estimate",
+    "v": 2
+  },
   "Security Today": {
     "leaning": "unknown",
     "source": "AI estimate",
@@ -5978,6 +6268,11 @@
     "source": "AI estimate",
     "v": 2
   },
+  "Shoreline Media Group": {
+    "leaning": "unknown",
+    "source": "AI estimate",
+    "v": 2
+  },
   "Shropshire Star": {
     "leaning": "center",
     "source": "AI estimate",
@@ -6020,6 +6315,11 @@
   },
   "SlashFilm": {
     "leaning": "center",
+    "source": "AI estimate",
+    "v": 2
+  },
+  "SlashGear": {
+    "leaning": "unknown",
     "source": "AI estimate",
     "v": 2
   },
@@ -6444,6 +6744,11 @@
     "source": "AI estimate",
     "v": 2
   },
+  "Tehran Times": {
+    "leaning": "right",
+    "source": "AI estimate",
+    "v": 2
+  },
   "Telangana Today": {
     "leaning": "unknown",
     "source": "AI estimate",
@@ -6455,6 +6760,16 @@
     "v": 2
   },
   "TelegraphHerald.com": {
+    "leaning": "unknown",
+    "source": "AI estimate",
+    "v": 2
+  },
+  "Telehealth.org": {
+    "leaning": "unknown",
+    "source": "AI estimate",
+    "v": 2
+  },
+  "Tell MAMA": {
     "leaning": "unknown",
     "source": "AI estimate",
     "v": 2
@@ -6502,6 +6817,11 @@
     "source": "AI estimate",
     "v": 2
   },
+  "The Africa Report": {
+    "leaning": "unknown",
+    "source": "AI estimate",
+    "v": 2
+  },
   "The Age": {
     "leaning": "center-left",
     "source": "AI estimate"
@@ -6533,6 +6853,11 @@
     "source": "AI estimate",
     "v": 2
   },
+  "The Arkansas Democrat-Gazette": {
+    "leaning": "center-right",
+    "source": "AI estimate",
+    "v": 2
+  },
   "The Art Newspaper": {
     "leaning": "unknown",
     "source": "AI estimate",
@@ -6561,6 +6886,11 @@
     "v": 2
   },
   "The Batesville Daily Guard": {
+    "leaning": "unknown",
+    "source": "AI estimate",
+    "v": 2
+  },
+  "The Black Chronicle": {
     "leaning": "unknown",
     "source": "AI estimate",
     "v": 2
@@ -6620,6 +6950,11 @@
   },
   "The Common Sense": {
     "leaning": "unknown",
+    "source": "AI estimate",
+    "v": 2
+  },
+  "The Conference Board": {
+    "leaning": "center",
     "source": "AI estimate",
     "v": 2
   },
@@ -6790,6 +7125,11 @@
     "v": 2
   },
   "The Haitian Times": {
+    "leaning": "unknown",
+    "source": "AI estimate",
+    "v": 2
+  },
+  "The Heartland Post": {
     "leaning": "unknown",
     "source": "AI estimate",
     "v": 2
@@ -6967,6 +7307,11 @@
     "source": "AI estimate",
     "v": 2
   },
+  "The Milwaukee Courier": {
+    "leaning": "unknown",
+    "source": "AI estimate",
+    "v": 2
+  },
   "The Mirror US": {
     "leaning": "left",
     "source": "AI estimate"
@@ -7020,6 +7365,11 @@
   "The National Interest": {
     "leaning": "center-right",
     "source": "AI estimate"
+  },
+  "The National News Desk": {
+    "leaning": "unknown",
+    "source": "AI estimate",
+    "v": 2
   },
   "The National Scot": {
     "leaning": "center-left",
@@ -7104,6 +7454,21 @@
   },
   "The Norfolk Daily News": {
     "leaning": "unknown",
+    "source": "AI estimate",
+    "v": 2
+  },
+  "The Nuclear Threat Initiative": {
+    "leaning": "center",
+    "source": "AI estimate",
+    "v": 2
+  },
+  "The Observer": {
+    "leaning": "center-left",
+    "source": "AI estimate",
+    "v": 2
+  },
+  "The Official Microsoft Blog": {
+    "leaning": "center",
     "source": "AI estimate",
     "v": 2
   },
@@ -7212,6 +7577,11 @@
   "The Seattle Times": {
     "leaning": "center",
     "source": "AI estimate"
+  },
+  "The Singleton Argus": {
+    "leaning": "center",
+    "source": "AI estimate",
+    "v": 2
   },
   "The Sofia Globe": {
     "leaning": "unknown",
@@ -7474,6 +7844,11 @@
     "source": "AI estimate",
     "v": 2
   },
+  "TipRanks": {
+    "leaning": "unknown",
+    "source": "AI estimate",
+    "v": 2
+  },
   "Toda Peace Institute": {
     "leaning": "unknown",
     "source": "AI estimate",
@@ -7575,6 +7950,11 @@
   "Truthout": {
     "leaning": "left",
     "source": "AI estimate"
+  },
+  "Twin States News": {
+    "leaning": "unknown",
+    "source": "AI estimate",
+    "v": 2
   },
   "U.S. Central Command (.mil)": {
     "leaning": "unknown",
@@ -7688,6 +8068,16 @@
     "v": 2
   },
   "Unite.AI": {
+    "leaning": "unknown",
+    "source": "AI estimate",
+    "v": 2
+  },
+  "United Nations Alliance of Civilizations | UNAOC": {
+    "leaning": "unknown",
+    "source": "AI estimate",
+    "v": 2
+  },
+  "United News of Bangladesh": {
     "leaning": "unknown",
     "source": "AI estimate",
     "v": 2
@@ -7928,6 +8318,11 @@
     "source": "AI estimate",
     "v": 2
   },
+  "WDRB": {
+    "leaning": "center",
+    "source": "AI estimate",
+    "v": 2
+  },
   "WESH": {
     "leaning": "center",
     "source": "AI estimate",
@@ -7970,6 +8365,11 @@
     "source": "AI estimate",
     "v": 2
   },
+  "WINNFM 98.9": {
+    "leaning": "unknown",
+    "source": "AI estimate",
+    "v": 2
+  },
   "WION": {
     "leaning": "unknown",
     "source": "AI estimate",
@@ -7980,6 +8380,11 @@
     "source": "AI estimate"
   },
   "WIS News 10": {
+    "leaning": "center",
+    "source": "AI estimate",
+    "v": 2
+  },
+  "WISN": {
     "leaning": "center",
     "source": "AI estimate",
     "v": 2
@@ -8001,6 +8406,11 @@
   "WJTV": {
     "leaning": "center",
     "source": "AI estimate"
+  },
+  "WKEF": {
+    "leaning": "unknown",
+    "source": "AI estimate",
+    "v": 2
   },
   "WKMG": {
     "leaning": "center",
@@ -8137,6 +8547,11 @@
   "WSJ": {
     "leaning": "center-right",
     "source": "AI estimate"
+  },
+  "WSLS": {
+    "leaning": "center",
+    "source": "AI estimate",
+    "v": 2
   },
   "WTAE": {
     "leaning": "center",
@@ -8316,6 +8731,11 @@
   "Working Families Party": {
     "leaning": "left",
     "source": "AI estimate"
+  },
+  "World Central Kitchen": {
+    "leaning": "center",
+    "source": "AI estimate",
+    "v": 2
   },
   "World Politics Review": {
     "leaning": "center",
@@ -8545,6 +8965,11 @@
     "source": "AI estimate",
     "v": 2
   },
+  "citybiz": {
+    "leaning": "unknown",
+    "source": "AI estimate",
+    "v": 2
+  },
   "climate.ec.europa.eu": {
     "leaning": "unknown",
     "source": "AI estimate",
@@ -8629,9 +9054,19 @@
     "source": "AI estimate",
     "v": 2
   },
+  "fox10tv.com": {
+    "leaning": "center",
+    "source": "AI estimate",
+    "v": 2
+  },
   "fox23maine.com": {
     "leaning": "center",
     "source": "AI estimate"
+  },
+  "fox8live.com": {
+    "leaning": "center",
+    "source": "AI estimate",
+    "v": 2
   },
   "gCaptain": {
     "leaning": "unknown",
@@ -8688,6 +9123,11 @@
     "source": "AI estimate",
     "v": 2
   },
+  "https://www.engine.online/": {
+    "leaning": "unknown",
+    "source": "AI estimate",
+    "v": 2
+  },
   "https://www.knlvradio.com/": {
     "leaning": "unknown",
     "source": "AI estimate",
@@ -8703,7 +9143,17 @@
     "source": "AI estimate",
     "v": 2
   },
+  "iPolitics": {
+    "leaning": "center",
+    "source": "AI estimate",
+    "v": 2
+  },
   "iXBT.com": {
+    "leaning": "unknown",
+    "source": "AI estimate",
+    "v": 2
+  },
+  "ice.co.il": {
     "leaning": "unknown",
     "source": "AI estimate",
     "v": 2
@@ -8714,6 +9164,11 @@
     "v": 2
   },
   "inc.in": {
+    "leaning": "unknown",
+    "source": "AI estimate",
+    "v": 2
+  },
+  "infoq.com": {
     "leaning": "unknown",
     "source": "AI estimate",
     "v": 2
@@ -8754,6 +9209,11 @@
   },
   "khorasantimes.com": {
     "leaning": "unknown",
+    "source": "AI estimate",
+    "v": 2
+  },
+  "king5.com": {
+    "leaning": "center",
     "source": "AI estimate",
     "v": 2
   },
@@ -8844,6 +9304,11 @@
     "v": 2
   },
   "shattered.io": {
+    "leaning": "unknown",
+    "source": "AI estimate",
+    "v": 2
+  },
+  "starcitytv.com": {
     "leaning": "unknown",
     "source": "AI estimate",
     "v": 2
@@ -8945,7 +9410,17 @@
     "source": "AI estimate",
     "v": 2
   },
+  "www.lvivherald.com": {
+    "leaning": "unknown",
+    "source": "AI estimate",
+    "v": 2
+  },
   "www.mining-journal.com": {
+    "leaning": "unknown",
+    "source": "AI estimate",
+    "v": 2
+  },
+  "www.motherwell-today.co.uk": {
     "leaning": "unknown",
     "source": "AI estimate",
     "v": 2
@@ -8972,6 +9447,11 @@
   },
   "www.trendingtopics.eu": {
     "leaning": "unknown",
+    "source": "AI estimate",
+    "v": 2
+  },
+  "БНР Новини": {
+    "leaning": "center",
     "source": "AI estimate",
     "v": 2
   },
