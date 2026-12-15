@@ -1,0 +1,41 @@
+{
+  "topic": "Microsoft outage disrupts flights and services",
+  "has_distinct_framings": true,
+  "framings": [
+    {
+      "id": "f1",
+      "label": "Airline disruption and passenger impact",
+      "description": "Reports center on IndiGo's flight cancellations, check-in system failures, stranded passengers and the share of the schedule affected, with varying cancellation counts."
+    },
+    {
+      "id": "f2",
+      "label": "Global multi-service Azure outage",
+      "description": "Frames the event as a worldwide cloud failure spanning continents and sectors such as flights, banking, schools and business apps, often with Microsoft's fix noted."
+    },
+    {
+      "id": "f3",
+      "label": "Microsoft and Meta outages together",
+      "description": "Groups the Microsoft Azure problems with separate Meta outages affecting Instagram, WhatsApp and Facebook as one wave of app and service disruptions."
+    },
+    {
+      "id": "f4",
+      "label": "Recurring failures and cloud resilience",
+      "description": "Treats the outage as part of a pattern of repeated IT failures, such as the Code Red comment, Microsoft 365 repeat outages and prior airline IT breakdowns, raising questions about resilience, cybersecurity and incident response."
+    },
+    {
+      "id": "f5",
+      "label": "Recovery and explanation of the cause",
+      "description": "Focuses on what went wrong, how Microsoft and IndiGo restored systems, and why recovery takes more than bringing software back."
+    }
+  ],
+  "created": "2026-12-15",
+  "history": [
+    {
+      "date": "2026-12-15",
+      "verdict": "strong",
+      "kappa": 0.59,
+      "n_items": 160,
+      "n_framed": 46
+    }
+  ]
+}

@@ -22,4 +22,4 @@ tags:
 
 ## Observed
 
-21 labelled items on 14 topic(s) over 7 day(s). Framings seen: none (5), Straight news: Senate bid replaces Schumer (2), Crypto market impact and dispute (1), Investing legend and capitalism icon (1), Practical lessons for investors (1), Coalition bargaining and obstacles (1), Live military operations and blockade (1), Market reaction and stock losses (1)
+23 labelled items on 16 topic(s) over 8 day(s). Framings seen: none (5), Straight news: Senate bid replaces Schumer (2), Crypto market impact and dispute (1), Investing legend and capitalism icon (1), Practical lessons for investors (1), Coalition bargaining and obstacles (1), Live military operations and blockade (1), Market reaction and stock losses (1)

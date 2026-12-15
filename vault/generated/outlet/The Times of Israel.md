@@ -26,4 +26,4 @@ tags:
 
 ## Observed
 
-20 labelled items on 13 topic(s) over 8 day(s). Framings seen: none (3), Live military operations and blockade (3), Operational rollout and troop logistics (1), Diplomacy and de-escalation tracks (1), Explainer: what happens next (1), Straight appointment announcement (1), Historic first since Nazi era (1), Ripple effects on 2028 presidential field (1)
+23 labelled items on 13 topic(s) over 9 day(s). Framings seen: none (4), Live military operations and blockade (4), Personal grief and victim remembrance (2), Operational rollout and troop logistics (1), Diplomacy and de-escalation tracks (1), Explainer: what happens next (1), Straight appointment announcement (1), Historic first since Nazi era (1)

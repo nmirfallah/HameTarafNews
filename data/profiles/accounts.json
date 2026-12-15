@@ -30,7 +30,7 @@
       },
       "iran-war": {
         "counts": {
-          "f1": 78,
+          "f1": 87,
           "none": 3,
           "f2": 2,
           "f4": 1
@@ -119,7 +119,16 @@
           "7e53adec7f13",
           "c1a9699e346b",
           "526c019e69e7",
-          "3010cc5a424c"
+          "3010cc5a424c",
+          "abc5cf43728c",
+          "141653873419",
+          "fa1e764372b2",
+          "ac42be8f6e46",
+          "3de423bbbd85",
+          "66b5ce94ecbb",
+          "8a1e976b1338",
+          "3c52b6f7f418",
+          "077e7005578e"
         ],
         "evidence": [
           {
@@ -275,7 +284,7 @@
       },
       "iran-war": {
         "counts": {
-          "f1": 33,
+          "f1": 34,
           "f2": 4,
           "none": 12,
           "f3": 3,
@@ -334,7 +343,8 @@
           "f282fea0457c",
           "b9a6f09a6a97",
           "c15f9ec2d491",
-          "a2e064b90596"
+          "a2e064b90596",
+          "3862494cf61c"
         ],
         "evidence": [
           {
@@ -440,6 +450,21 @@
             "framing": "f4",
             "quote": "Stand Up to Putin",
             "url": "https://journa.host/@ScottLucas/117783448409866224"
+          }
+        ]
+      },
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "2771917d7f0a"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Putin immediately disconnected the video link after his speech to",
+            "url": "https://journa.host/@ScottLucas/117790529348356836"
           }
         ]
       }
@@ -557,7 +582,7 @@
         "counts": {
           "f4": 2,
           "f1": 1,
-          "none": 2,
+          "none": 3,
           "f5": 1
         },
         "seen": [
@@ -566,7 +591,8 @@
           "2808e2666ebd",
           "0ca07229a1ee",
           "2ba02a9e4459",
-          "167520d72f56"
+          "167520d72f56",
+          "2aa010d0adb7"
         ],
         "evidence": [
           {
@@ -660,11 +686,13 @@
       "trump-hosts-g20-summit-in-florida": {
         "counts": {
           "f3": 1,
-          "f2": 1
+          "f2": 1,
+          "f5": 1
         },
         "seen": [
           "b3ec68f9cf99",
-          "9a250c2bc287"
+          "9a250c2bc287",
+          "02026f3ca386"
         ],
         "evidence": [
           {
@@ -676,6 +704,11 @@
             "framing": "f2",
             "quote": "Zelensky denounces Washington's delays and calls on its allies to intervene at the G20",
             "url": "https://mastodon.social/@elfolio/117784918788178936"
+          },
+          {
+            "framing": "f5",
+            "quote": "Burnham issues the warning after meeting with heads of tech companies",
+            "url": "https://mastodon.social/@elfolio/117790524958098839"
           }
         ]
       }
@@ -1010,6 +1043,49 @@
             "url": "https://mastodon.social/@Mathrubhumi_English/116697117377386139"
           }
         ]
+      },
+      "ukraine-war-diplomacy": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "b71a0a1db7a9"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Putin says PM Modi raises the Ukraine conflict at every meeting",
+            "url": "https://mastodon.social/@Mathrubhumi_English/117369673626572684"
+          }
+        ]
+      },
+      "microsoft-outage-disrupts-flights-and-services": {
+        "counts": {
+          "f4": 2,
+          "f1": 1
+        },
+        "seen": [
+          "b3780c3276bd",
+          "e139c5f917df",
+          "d337eab7ec65"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "organisations face several practical challenges when using cloud services",
+            "url": "https://mastodon.social/@Mathrubhumi_English/117782943334969340"
+          },
+          {
+            "framing": "f1",
+            "quote": "IndiGo cancels 269 flights amid Microsoft outage",
+            "url": "https://mastodon.social/@Mathrubhumi_English/117782191382240581"
+          },
+          {
+            "framing": "f4",
+            "quote": "Another disruption has hit Microsoft 365 services just hours after an Azure fault",
+            "url": "https://mastodon.social/@Mathrubhumi_English/117785765442710473"
+          }
+        ]
       }
     }
   },
@@ -1166,6 +1242,21 @@
           "e4af8bde5a2b"
         ],
         "evidence": []
+      },
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "249af28299ba"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "New Israeli cabinet unanimously decides on state inquiry into October 7",
+            "url": "https://mastodon.social/@desnips/117786344315372815"
+          }
+        ]
       }
     }
   },
@@ -1798,6 +1889,27 @@
           "af79d7b5e9bc"
         ],
         "evidence": []
+      },
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "f2": 2
+        },
+        "seen": [
+          "5711fb9d2ca3",
+          "dee7a78b82a9"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "claims to want peace are facade to aid Kremlin",
+            "url": "https://mastodon.online/@SocraticEthics/117661135029183134"
+          },
+          {
+            "framing": "f2",
+            "quote": "Ukrainians pushed off into sidelines",
+            "url": "https://mastodon.online/@SocraticEthics/117570194157400287"
+          }
+        ]
       }
     }
   },
@@ -1961,6 +2073,30 @@
             "url": "https://rssfeed.media/@guardianfeeds/117779988909979697"
           }
         ]
+      },
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "43fa82910a1e"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "His comments, criticised by Boris Johnson, echoes those of MI6 head",
+            "url": "https://rssfeed.media/@guardianfeeds/117790880825041571"
+          }
+        ]
+      },
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "1cf37c111d98"
+        ],
+        "evidence": []
       }
     }
   },
@@ -2346,6 +2482,21 @@
             "framing": "f1",
             "quote": "Armistice Day marks the end of WorldWarOne hostilities",
             "url": "https://masto.ai/@iuculano/117598476920025908"
+          }
+        ]
+      },
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "f4a2060a3f80"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "I am not going anywhere, I am not giving up",
+            "url": "https://masto.ai/@iuculano/117780424909999430"
           }
         ]
       }
@@ -2935,7 +3086,7 @@
           "none": 3,
           "f3": 19,
           "f5": 6,
-          "f2": 5
+          "f2": 6
         },
         "seen": [
           "6254abeeaa7e",
@@ -2970,7 +3121,8 @@
           "806bb83d5103",
           "68abcc476b4b",
           "1af4700368ec",
-          "9a17e27662ad"
+          "9a17e27662ad",
+          "ebfea938031f"
         ],
         "evidence": [
           {
@@ -3341,7 +3493,7 @@
           "f4": 11,
           "f1": 1,
           "f5": 4,
-          "none": 2
+          "none": 3
         },
         "seen": [
           "29d80fcb4f5a",
@@ -3361,7 +3513,8 @@
           "eb10c9f82948",
           "883f521567f6",
           "39b725e78791",
-          "877d8e9fc2bf"
+          "877d8e9fc2bf",
+          "76a2ce640723"
         ],
         "evidence": [
           {
@@ -3589,6 +3742,24 @@
             "framing": "f3",
             "quote": "Mosca è in cima alla lista",
             "url": "https://mastodon.ozioso.online/@ItalianNews/117780461918759743"
+          }
+        ]
+      },
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "f3": 1,
+          "none": 2
+        },
+        "seen": [
+          "db9a1d90b569",
+          "251b8f50f862",
+          "72aeddca9b21"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "golf club di proprietà del presidente Usa scelto come sede del G20",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117785896859778586"
           }
         ]
       }
@@ -4273,16 +4444,25 @@
       },
       "jacky-liang-subway-killing": {
         "counts": {
-          "f1": 1
+          "f1": 1,
+          "none": 1,
+          "f2": 1
         },
         "seen": [
-          "54d076d43607"
+          "54d076d43607",
+          "dab0153a54da",
+          "87423cf0cc6a"
         ],
         "evidence": [
           {
             "framing": "f1",
             "quote": "NYPD deploying 100 more officers into subway",
             "url": "https://mastodon.social/@top_news/117752102092334782"
+          },
+          {
+            "framing": "f2",
+            "quote": "denies request for locked detention",
+            "url": "https://mastodon.social/@top_news/117765323544733516"
           }
         ]
       },
@@ -4354,6 +4534,43 @@
             "framing": "f2",
             "quote": "credits Aurora security guard with saving him",
             "url": "https://mastodon.social/@top_news/117783545406009563"
+          }
+        ]
+      },
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "c92d7400f2bd"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Reporters Deliver Profane Verdict on Melania's G20 Photocall",
+            "url": "https://mastodon.social/@top_news/117790493043246848"
+          }
+        ]
+      },
+      "paul-martin-dies": {
+        "counts": {
+          "f2": 1,
+          "f5": 1
+        },
+        "seen": [
+          "0cd5b9bb7a8f",
+          "0933941c105f"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "As finance minister, Paul Martin was the best Canada ever had",
+            "url": "https://mastodon.social/@top_news/117785001715545464"
+          },
+          {
+            "framing": "f5",
+            "quote": "Statement by Prime Minister Carney on the passing",
+            "url": "https://mastodon.social/@top_news/117784861722964688"
           }
         ]
       }
@@ -4829,6 +5046,16 @@
         },
         "seen": [
           "6cae6abb7bf9"
+        ],
+        "evidence": []
+      },
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "none": 2
+        },
+        "seen": [
+          "8d78e944c47f",
+          "3b6c02374012"
         ],
         "evidence": []
       }
@@ -5633,6 +5860,40 @@
             "url": "https://mastodon.social/@akerix/117765448050325549"
           }
         ]
+      },
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "none": 2
+        },
+        "seen": [
+          "d54d3ab14ed5",
+          "fdd79a5d3505"
+        ],
+        "evidence": []
+      },
+      "microsoft-outage-disrupts-flights-and-services": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "c332cbe260e6"
+        ],
+        "evidence": []
+      },
+      "paul-martin-dies": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "f3d315d00e10"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Former Canadian prime minister Paul Martin dies at 88",
+            "url": "https://mastodon.social/@akerix/117788096529795803"
+          }
+        ]
       }
     }
   },
@@ -5665,6 +5926,21 @@
             "framing": "f5",
             "quote": "My town just voted for a 180-day Datacenter moratorium",
             "url": "https://kolektiva.social/@DoomsdaysCW/117765228069897142"
+          }
+        ]
+      },
+      "microsoft-outage-disrupts-flights-and-services": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "6ff0941bc820"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "amid blitz of tech outages",
+            "url": "https://kolektiva.social/@DoomsdaysCW/117639969729116119"
           }
         ]
       }
@@ -5774,6 +6050,15 @@
             "url": "https://www.urbanmind.net/display/f7dd981d-ef47caa7-13bf217c0ac5dbe8"
           }
         ]
+      },
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "c1a85eef2eed"
+        ],
+        "evidence": []
       }
     }
   },
@@ -6040,6 +6325,21 @@
             "framing": "f3",
             "quote": "That could explain why the Iranians launched a cyber attack against France",
             "url": "https://news.ycombinator.com/item?id=50431317"
+          }
+        ]
+      },
+      "ukraine-war-diplomacy": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "6715247337b1"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Russia doesn't want a ceasefire",
+            "url": "https://news.ycombinator.com/item?id=50116853"
           }
         ]
       }
@@ -6850,12 +7150,26 @@
       },
       "ukraine-war-diplomacy": {
         "counts": {
-          "none": 1
+          "none": 1,
+          "f1": 2
         },
         "seen": [
-          "438d1720a12e"
+          "438d1720a12e",
+          "7f128f81d868",
+          "2becd644a7bf"
         ],
-        "evidence": []
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Putin hosts Kushner and US envoy in Kremlin talks",
+            "url": "https://journa.host/@africa/115654882927684224"
+          },
+          {
+            "framing": "f1",
+            "quote": "Putin hosts constructive talks with US envoys as Trump makes new push",
+            "url": "https://journa.host/@africa/115654582434891032"
+          }
+        ]
       }
     }
   },
@@ -7063,6 +7377,15 @@
             "url": "https://mastodon.cl/@emol/117764747783183947"
           }
         ]
+      },
+      "ukraine-war-diplomacy": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "6079a3ad976d"
+        ],
+        "evidence": []
       }
     }
   },
@@ -7112,6 +7435,15 @@
             "url": "https://bots.fedi.cr/@crhoy/117759107118997668"
           }
         ]
+      },
+      "jacky-liang-subway-killing": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "4d06d22498ac"
+        ],
+        "evidence": []
       }
     }
   },
@@ -7330,7 +7662,7 @@
     "topics": {
       "iran-war": {
         "counts": {
-          "f3": 9,
+          "f3": 12,
           "f5": 3,
           "f2": 1
         },
@@ -7347,7 +7679,10 @@
           "91730eb133be",
           "b48959ee4002",
           "82f670299648",
-          "6a6a0cbfab00"
+          "6a6a0cbfab00",
+          "5306cdfd962e",
+          "8a6d4775fc73",
+          "43fe0abe0ff7"
         ],
         "evidence": [
           {
@@ -7498,6 +7833,15 @@
             "url": "https://mastodon.social/@LThinkTank/117766182574431279"
           }
         ]
+      },
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "6cf14871adcf"
+        ],
+        "evidence": []
       }
     }
   },
@@ -7656,6 +8000,24 @@
             "framing": "f1",
             "quote": "first AfD premier elected",
             "url": "https://www.israelhayom.com/2026/12/08/afd-ulrich-siegmund-saxony-anhalt-premier/"
+          }
+        ]
+      },
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "none": 2,
+          "f5": 1
+        },
+        "seen": [
+          "becbe114380e",
+          "1d528fa33bc6",
+          "ce4a87788bfd"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "SNL mocks Netanyahu's exit with a jab at Israel",
+            "url": "https://www.israelhayom.com/2026/12/13/snl-weekend-update-netanyahu-eisenkot-israel/"
           }
         ]
       }
@@ -7841,6 +8203,21 @@
             "framing": "f1",
             "quote": "Fed expected to raise interest rates despite Trump pressure",
             "url": "https://halo.nu/@theguardian_world_news/117756120748636196"
+          }
+        ]
+      },
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "8019652f41a8"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Burnham will be baffled by strategic defeat row about Russia",
+            "url": "https://halo.nu/@theguardian_world_news/117790866641107078"
           }
         ]
       }
@@ -8144,6 +8521,21 @@
             "framing": "f2",
             "quote": "will Democrats really be able to start to reverse this come January",
             "url": "https://mastodon.social/@myrtlewyckoff/117644155174601980"
+          }
+        ]
+      },
+      "jacky-liang-subway-killing": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "45e47af3e979"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "he'll get to go home in a few years",
+            "url": "https://mastodon.social/@myrtlewyckoff/117774415655331887"
           }
         ]
       }
@@ -9484,6 +9876,15 @@
             "url": "https://in.mashable.com/entertainment/116819/michael-caine-and-wife-shakiras-love-story-from-a-coffee-commercial-to-53-years-together"
           }
         ]
+      },
+      "jacky-liang-subway-killing": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "315d53f7e5fe"
+        ],
+        "evidence": []
       }
     }
   },
@@ -10300,6 +10701,21 @@
             "url": "https://mastodon.social/@Lazarou/117746239527959259"
           }
         ]
+      },
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "bc7c7ea1fc0a"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "The Great American Empire there.... Decline",
+            "url": "https://mastodon.social/@Lazarou/117790914750959126"
+          }
+        ]
       }
     }
   },
@@ -10502,11 +10918,12 @@
       "eisenkot-forms-israeli-government": {
         "counts": {
           "f5": 1,
-          "none": 1
+          "none": 2
         },
         "seen": [
           "81336d56f30e",
-          "be5e4399fea6"
+          "be5e4399fea6",
+          "20c5427ca71b"
         ],
         "evidence": [
           {
@@ -10706,6 +11123,21 @@
             "framing": "f1",
             "quote": "The Odyssey met negen nominaties grote favoriet bij Golden Globes",
             "url": "https://mastodon.social/@NieuwsJunkies/117745452151969500"
+          }
+        ]
+      },
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "52bd159d502d"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "EU leaders confront Putin at G20 summit",
+            "url": "https://mastodon.social/@NieuwsJunkies/117790477886871382"
           }
         ]
       }
@@ -10993,6 +11425,21 @@
             "framing": "f3",
             "quote": "2027 Golden Globe Nominations Analysis: 8 Key Takeaways",
             "url": "https://mastodon.social/@hollywoodreporter/117745661045959489"
+          }
+        ]
+      },
+      "jacky-liang-subway-killing": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "2fa619407a47"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "We Have Been Here Before",
+            "url": "https://mastodon.social/@hollywoodreporter/117790960199420192"
           }
         ]
       }
@@ -11677,12 +12124,20 @@
       },
       "trump-hosts-g20-summit-in-florida": {
         "counts": {
-          "none": 1
+          "none": 1,
+          "f2": 1
         },
         "seen": [
-          "e6fd7bb2f709"
+          "e6fd7bb2f709",
+          "7b93ca0f6f6d"
         ],
-        "evidence": []
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Much criticism of Russia's war of aggression",
+            "url": "https://friendicadev.sekretaerbaer.de/display/faccf368-c107c2aa-2f430db8e9422def"
+          }
+        ]
       }
     }
   },
@@ -12201,11 +12656,12 @@
       },
       "ai-policy-and-safeguards-debate": {
         "counts": {
-          "none": 2
+          "none": 3
         },
         "seen": [
           "d1ec9ece11ab",
-          "28481445d859"
+          "28481445d859",
+          "0d71b667fa8d"
         ],
         "evidence": []
       }
@@ -14512,14 +14968,15 @@
     "topics": {
       "iran-war": {
         "counts": {
-          "f1": 3,
+          "f1": 4,
           "none": 1
         },
         "seen": [
           "67d1a2997cf0",
           "08328ded48e1",
           "fedb0ac0b18e",
-          "67e1e2fcfafd"
+          "67e1e2fcfafd",
+          "dd966ea8df15"
         ],
         "evidence": [
           {
@@ -14536,6 +14993,11 @@
             "framing": "f1",
             "quote": "Revolutionary Guard claims it captured a US unmanned vessel",
             "url": "https://mastodon.social/@nomi78/117735476525007431"
+          },
+          {
+            "framing": "f1",
+            "quote": "An LNG tanker was struck by an unidentified projectile in the Strait of Hormuz",
+            "url": "https://mastodon.social/@nomi78/117790211480142344"
           }
         ]
       },
@@ -15128,6 +15590,15 @@
             "url": "https://infosec.exchange/@cloud/117729023900107458"
           }
         ]
+      },
+      "microsoft-outage-disrupts-flights-and-services": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "8dad10097dd9"
+        ],
+        "evidence": []
       }
     }
   },
@@ -15266,6 +15737,30 @@
             "framing": "f1",
             "quote": "'The Odyssey' dominates with 9 nods",
             "url": "https://globalnews.ca/news/12181712/2027-golden-globes-nominations-list/"
+          }
+        ]
+      },
+      "microsoft-outage-disrupts-flights-and-services": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "d19c093f5632"
+        ],
+        "evidence": []
+      },
+      "paul-martin-dies": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "585637a305b2"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Flags and funerals: What is the protocol when a former prime minister dies?",
+            "url": "https://globalnews.ca/news/12192122/paul-martin-funeral-protocol/"
           }
         ]
       }
@@ -15793,6 +16288,15 @@
             "url": "https://news.ycombinator.com/item?id=50726841"
           }
         ]
+      },
+      "ai-policy-and-safeguards-debate": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "751cd6b22392"
+        ],
+        "evidence": []
       }
     }
   },
@@ -16135,6 +16639,21 @@
           "f6724169a4d3"
         ],
         "evidence": []
+      },
+      "paul-martin-dies": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "b3320c16e742"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Former Canadian Prime Minister Paul Martin dies at 88",
+            "url": "https://mastodon.social/@newstrough/117782176433382534"
+          }
+        ]
       }
     }
   },
@@ -16629,6 +17148,21 @@
             "framing": "f5",
             "quote": "He had a sense of shame",
             "url": "https://halo.nu/@theguardian_us_opinion/117727738636243893"
+          }
+        ]
+      },
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "300e2e973185"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "What does Netanyahu's departure mean for the US?",
+            "url": "https://halo.nu/@theguardian_us_opinion/117790017310573729"
           }
         ]
       }
@@ -17344,6 +17878,21 @@
           "42927c2ced49"
         ],
         "evidence": []
+      },
+      "paul-martin-dies": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "ee942e1ddfba"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Former Canadian prime minister Paul Martin has died",
+            "url": "https://zpravobot.news/@novinysk/117783568835480401"
+          }
+        ]
       }
     }
   },
@@ -17831,11 +18380,12 @@
       },
       "iran-war": {
         "counts": {
-          "f1": 2
+          "f1": 3
         },
         "seen": [
           "7794b8a650ea",
-          "9cd0d48c5573"
+          "9cd0d48c5573",
+          "37133233a564"
         ],
         "evidence": [
           {
@@ -17847,6 +18397,11 @@
             "framing": "f1",
             "quote": "Three vessels catch fire in the vital Persian Gulf waterway",
             "url": "https://mastodon.social/@earthdailyrecordnews/117779360692710910"
+          },
+          {
+            "framing": "f1",
+            "quote": "Qatar Gas Carrier Struck by Unidentified Object in Strait of Hormuz",
+            "url": "https://mastodon.social/@earthdailyrecordnews/117789446785081249"
           }
         ]
       },
@@ -17975,6 +18530,16 @@
             "url": "https://mastodon.social/@earthdailyrecordnews/117778715921906264"
           }
         ]
+      },
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "none": 2
+        },
+        "seen": [
+          "0126fdaabdaa",
+          "7dc1ff298829"
+        ],
+        "evidence": []
       }
     }
   },
@@ -18932,6 +19497,15 @@
             "url": "https://mastodon.social/@h4ckernews/117767091770480073"
           }
         ]
+      },
+      "microsoft-outage-disrupts-flights-and-services": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "a515447847ad"
+        ],
+        "evidence": []
       }
     }
   },
@@ -19493,6 +20067,21 @@
             "url": "https://mastodon.social/@Allkinds/117743130666481693"
           }
         ]
+      },
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "23df536058de"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "trying to make money off of everything he does",
+            "url": "https://mastodon.social/@Allkinds/117774189466016531"
+          }
+        ]
       }
     }
   },
@@ -19677,6 +20266,15 @@
         },
         "seen": [
           "83ea91065a34"
+        ],
+        "evidence": []
+      },
+      "jacky-liang-subway-killing": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "c7cfd3d4b5f0"
         ],
         "evidence": []
       }
@@ -21519,6 +22117,21 @@
             "url": "https://mastodon.uno/@giuliocavalli/117760952910356951"
           }
         ]
+      },
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "9197540e9716"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Zelensky is supposedly killing many people and Vladimir Putin wants peace",
+            "url": "https://mastodon.uno/@giuliocavalli/117790680103861884"
+          }
+        ]
       }
     }
   },
@@ -21526,10 +22139,11 @@
     "topics": {
       "eisenkot-forms-israeli-government": {
         "counts": {
-          "none": 1
+          "none": 2
         },
         "seen": [
-          "753ff20163f3"
+          "753ff20163f3",
+          "7effa988c5b4"
         ],
         "evidence": []
       }
@@ -21948,6 +22562,28 @@
             "framing": "f3",
             "quote": "adding to worries about a slowdown in the datacenter buildout",
             "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:5zca2ola2zxpkw37w4f3wxtu/post/3n4fkuukrr22o"
+          }
+        ]
+      },
+      "paul-martin-dies": {
+        "counts": {
+          "f5": 1,
+          "f2": 1
+        },
+        "seen": [
+          "bd8bc0285afb",
+          "bd7387cd89e4"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "remarkable life filled with lasting accomplishment",
+            "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:5zca2ola2zxpkw37w4f3wxtu/post/3n4lfukeibc2r"
+          },
+          {
+            "framing": "f2",
+            "quote": "Martin's failure to protect hard-won public assets and programs",
+            "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:5zca2ola2zxpkw37w4f3wxtu/post/3lvep4l57as2k"
           }
         ]
       }
@@ -23123,6 +23759,21 @@
             "url": "https://mastodon.social/@Dekko_Publishing/117764797259016298"
           }
         ]
+      },
+      "jacky-liang-subway-killing": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "8ce80346fc0c"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "Her racist, unsupported claims about Jacky Liang changed that",
+            "url": "https://mastodon.social/@Dekko_Publishing/117787372878144850"
+          }
+        ]
       }
     }
   },
@@ -23285,12 +23936,20 @@
       },
       "trump-hosts-g20-summit-in-florida": {
         "counts": {
-          "none": 1
+          "none": 1,
+          "f2": 1
         },
         "seen": [
-          "5041176ea2e8"
+          "5041176ea2e8",
+          "553494226a2f"
         ],
-        "evidence": []
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Europe's rebuke of Putin at the G20 sends a message",
+            "url": "https://twitoot.com/@euronews/117790865736479928"
+          }
+        ]
       },
       "serbia-explosives-factory-blasts": {
         "counts": {
@@ -23901,6 +24560,15 @@
             "url": "https://mastodon.social/@hacksgr/117776021172540328"
           }
         ]
+      },
+      "microsoft-outage-disrupts-flights-and-services": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "07969419a6c8"
+        ],
+        "evidence": []
       }
     }
   },
@@ -23944,6 +24612,1003 @@
         },
         "seen": [
           "60c32b22200e"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:bohdan_1": {
+    "topics": {
+      "ukraine-war-diplomacy": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "bd3bfea0e10d"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "Peace often requires strength",
+            "url": "https://mastodon.social/@bohdan_1/114593001853572453"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:streetartutopia@streetartutopia.com": {
+    "topics": {
+      "ukraine-war-diplomacy": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "4dc94a142b95"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:dnnpress": {
+    "topics": {
+      "ukraine-war-diplomacy": {
+        "counts": {
+          "f5": 1,
+          "f1": 1
+        },
+        "seen": [
+          "67d37ec413ba",
+          "dbab71e999ae"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "EU's Kallas backs Ukraine peace plans, but only with Kyiv & Europe's nod",
+            "url": "https://mastodon.social/@dnnpress/115586716698407067"
+          },
+          {
+            "framing": "f1",
+            "quote": "White House confirms quiet push for Ukraine peace",
+            "url": "https://mastodon.social/@dnnpress/115583835576952135"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:vtc_news_bot@mastodon.maobui.com": {
+    "topics": {
+      "ukraine-war-diplomacy": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "1f7f73375a6b"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "gói hỗ trợ tên lửa phòng không Patriot mới cho Ukraine",
+            "url": "https://mastodon.maobui.com/@vtc_news_bot/115574388773241729"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:theurbanherald": {
+    "topics": {
+      "ukraine-war-diplomacy": {
+        "counts": {
+          "f1": 3
+        },
+        "seen": [
+          "dad254e3ffb4",
+          "182ef0491d8d",
+          "ac0f95984650"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Trump and Putin's recent Alaska summit sparks hope",
+            "url": "https://mastodon.social/@theurbanherald/115045201928330767"
+          },
+          {
+            "framing": "f1",
+            "quote": "Trump plans a landmark three-way summit with Putin and Zelensky",
+            "url": "https://mastodon.social/@theurbanherald/115025619831516184"
+          },
+          {
+            "framing": "f1",
+            "quote": "US and Russia set for historic summit as Trump and Putin agree in principle",
+            "url": "https://mastodon.social/@theurbanherald/114988107128421927"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:kokchapress": {
+    "topics": {
+      "ukraine-war-diplomacy": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "7a0505f92d04"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Trump says a second meeting with Putin and Zelensky will be more important",
+            "url": "https://mastodon.social/@kokchapress/115031915494370204"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:ifwinterco": {
+    "topics": {
+      "ukraine-war-diplomacy": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "bc09ab8effbc"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "instead of diplomacy and some solution both sides could live with",
+            "url": "https://news.ycombinator.com/item?id=50706561"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:mahboi": {
+    "topics": {
+      "ukraine-war-diplomacy": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "1d8da167606e"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "hackernews:wolvoleo": {
+    "topics": {
+      "ukraine-war-diplomacy": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "2ff2819b3161"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "hackernews:neelpeel": {
+    "topics": {
+      "ukraine-war-diplomacy": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "1f0e431fbe84"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "territory gain has stopped and casualties are rising",
+            "url": "https://news.ycombinator.com/item?id=50859245"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:z_everson@journa.host": {
+    "topics": {
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "f3": 2
+        },
+        "seen": [
+          "4a11bebfcb53",
+          "bccb81aaf6bb"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Company Behind Jan. 6 Rally Lands $15 Million State Department Contract in Doral",
+            "url": "https://journa.host/@z_everson/117769376688475018"
+          },
+          {
+            "framing": "f3",
+            "quote": "RNC dropped $50K at Trump Doral on March 13.",
+            "url": "https://journa.host/@z_everson/116439717238723201"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:SueInRockville@mstdn.social": {
+    "topics": {
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "f3": 1,
+          "f4": 1
+        },
+        "seen": [
+          "affbe02c6dfa",
+          "5f4bb9435142"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "illegally hosting at his own resorts has been one of the greatest public humiliations",
+            "url": "https://mstdn.social/@SueInRockville/117790911523092487"
+          },
+          {
+            "framing": "f4",
+            "quote": "World Leaders Humiliate Trump at His Own G20",
+            "url": "https://mstdn.social/@SueInRockville/117790899228540077"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:JeremyNewberger@mastodon.world": {
+    "topics": {
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "0687421ff8ad"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Monetizing his presidency. With a wink and a nod",
+            "url": "https://mastodon.world/@JeremyNewberger/117790930520593205"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:theguardian@twitoot.com": {
+    "topics": {
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "0445de0fb57b"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Burnham will be baffled by strategic defeat row about Russia",
+            "url": "https://twitoot.com/@theguardian/117790889164708527"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:milesoryharrisonil": {
+    "topics": {
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "5a827d9ce7e0"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Putin has accepted a Christmas truce in Ukraine while Kyiv not at the table",
+            "url": "https://mastodon.social/@milesoryharrisonil/117790781839456651"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:timesca.com@bsky.brid.gy": {
+    "topics": {
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "ee65666a2434"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Tokayev called for U.S. investment to strengthen Kazakhstan's domestic manufacturing",
+            "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:j5ue6qycryeojqztrkdumz6s/post/3n4pmf3yfyy24"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:wellborn.net@bsky.brid.gy": {
+    "topics": {
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "7f244dacb903"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Nobody has said who paid for the crab",
+            "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:jjheidmljqrsatjic4e6hmm2/post/3n4pkl2gzt22n"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:comunicacioncontinua.com@web.brid.gy": {
+    "topics": {
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "39d8d40e5475"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "propone acuerdos de refinación con China",
+            "url": "https://comunicacioncontinua.com/trump-destaca-en-el-g20-el-potencial-de-sumar-el-petroleo-de-venezuela-al-de-ee-uu-y-propone-acuerdos-de-refinacion-con-china/"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:conandaily.com@conandaily.com": {
+    "topics": {
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "c0f742c69c76"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:zomboof.bsky.social@bsky.brid.gy": {
+    "topics": {
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "276fd77ed517"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "Thinly populated crowds ...big names missing...everything trump touches",
+            "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:4mhuplfvga7vb43cmfdoauci/post/3mkxn3tt4m227"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:telesurenglish.net@web.brid.gy": {
+    "topics": {
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "b8d8668c6f64"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:turkishcouk1": {
+    "topics": {
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "9d4a7630f1f9"
+        ],
+        "evidence": []
+      },
+      "ai-policy-and-safeguards-debate": {
+        "counts": {
+          "none": 2
+        },
+        "seen": [
+          "b1283a564bfd",
+          "548f132cfc70"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "hackernews:rurp": {
+    "topics": {
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "b862c00313b8"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Gadi was able to peel off just enough votes to win a fragile majority",
+            "url": "https://news.ycombinator.com/item?id=50845356"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:chrismarsden.bsky.social@bsky.brid.gy": {
+    "topics": {
+      "ai-policy-and-safeguards-debate": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "f0d010baa3af"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "train the models differently",
+            "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:puow4alllgyfanxkwx7momd5/post/3n4dhxy7zms23"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:karlzt": {
+    "topics": {
+      "ai-policy-and-safeguards-debate": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "86a1a2c85d15"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "I am returning Senate Bill 1047 without my signature",
+            "url": "https://news.ycombinator.com/item?id=41700060"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:bnolan001": {
+    "topics": {
+      "ai-policy-and-safeguards-debate": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "fd3e27ee5ad1"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "It will slow them down, cause them to shift resources",
+            "url": "https://news.ycombinator.com/item?id=50904152"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:varispeed": {
+    "topics": {
+      "ai-policy-and-safeguards-debate": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "aedf2972bfc5"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Perhaps something a regulator should compel them to do.",
+            "url": "https://news.ycombinator.com/item?id=50903354"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:hilbert42": {
+    "topics": {
+      "ai-policy-and-safeguards-debate": {
+        "counts": {
+          "f5": 1,
+          "f2": 1
+        },
+        "seen": [
+          "f595beb1fdd8",
+          "6dd7aa996ea9"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "they have many thousands of pages devoted to standards",
+            "url": "https://news.ycombinator.com/item?id=50901051"
+          },
+          {
+            "framing": "f2",
+            "quote": "This all happened in an unregulated era without bounds",
+            "url": "https://news.ycombinator.com/item?id=50900634"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:bigbadfeline": {
+    "topics": {
+      "ai-policy-and-safeguards-debate": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "1e13eb04272a"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Dario is simply inventing excuses for his regulatory capture efforts",
+            "url": "https://news.ycombinator.com/item?id=50897652"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:mariusx1": {
+    "topics": {
+      "ai-policy-and-safeguards-debate": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "8163eb584738"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "would require coordination on a global scale",
+            "url": "https://news.ycombinator.com/item?id=50897574"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:Arodex": {
+    "topics": {
+      "ai-policy-and-safeguards-debate": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "ee36e1268a9c"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:jchyip@mastodon.online": {
+    "topics": {
+      "jacky-liang-subway-killing": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "c37f571e8751"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:whisperwatch": {
+    "topics": {
+      "jacky-liang-subway-killing": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "de93be9ca913"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "a psyop is afoot",
+            "url": "https://mastodon.social/@whisperwatch/117774754705606339"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:AnarchistBot": {
+    "topics": {
+      "jacky-liang-subway-killing": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "e52f0e89e734"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "I am filled with grief and outrage! StopAsianHate",
+            "url": "https://mastodon.social/@AnarchistBot/117773131755781238"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:earlvitoatreides@beige.party": {
+    "topics": {
+      "milwaukee-mosque-shooting": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "cf3eb44141e1"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "The second case is most dishonorable, only a coward would do this.",
+            "url": "https://beige.party/@earlvitoatreides/117782299796355136"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:TruthMattersww@sueden.social": {
+    "topics": {
+      "microsoft-outage-disrupts-flights-and-services": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "27c2fba50198"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "I fear nothing will change again",
+            "url": "https://sueden.social/@TruthMattersww/117620214145028345"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:beyondthefyp": {
+    "topics": {
+      "microsoft-outage-disrupts-flights-and-services": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "d6444976b430"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "the global outage exposes the risks of digital dependence",
+            "url": "https://mastodon.social/@beyondthefyp/117630135617966961"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:thecybersecguru@mastox.eu": {
+    "topics": {
+      "microsoft-outage-disrupts-flights-and-services": {
+        "counts": {
+          "f4": 1,
+          "none": 3,
+          "f2": 1
+        },
+        "seen": [
+          "55f7c15b2853",
+          "ac084e1a23e2",
+          "eb811417dbd5",
+          "da68fba04470",
+          "97e57de76445"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "Microsoft has confirmed another major Microsoft 365 outage",
+            "url": "https://mastox.eu/@thecybersecguru/117785490527266534"
+          },
+          {
+            "framing": "f2",
+            "quote": "Microsoft's outage disrupts services worldwide, even financial institutions",
+            "url": "https://mastox.eu/@thecybersecguru/117628005871416927"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:dan@marchese.me": {
+    "topics": {
+      "microsoft-outage-disrupts-flights-and-services": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "fb021c3f28a9"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "Why were all the tools for this kind of thing",
+            "url": "https://social.marchese.me/@dan/117628946825294862"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:sergiorojasava": {
+    "topics": {
+      "microsoft-outage-disrupts-flights-and-services": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "a5b7f3b2152a"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:benzogaga33@mamot.fr": {
+    "topics": {
+      "microsoft-outage-disrupts-flights-and-services": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "ea28dd336d21"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:Edelruth@mastodon.online": {
+    "topics": {
+      "microsoft-outage-disrupts-flights-and-services": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "d5bb3005c46a"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "you start to wonder about the 'they do protest too much'",
+            "url": "https://mastodon.online/@Edelruth/117628661207561218"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:team20.news.blog@team20.news.blog": {
+    "topics": {
+      "microsoft-outage-disrupts-flights-and-services": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "61b601ddf891"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:tuxxin@infosec.exchange": {
+    "topics": {
+      "microsoft-outage-disrupts-flights-and-services": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "fa133c36fdab"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:Dellenny": {
+    "topics": {
+      "microsoft-outage-disrupts-flights-and-services": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "b45d11417d35"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:sv1sjp@fosstodon.org": {
+    "topics": {
+      "microsoft-outage-disrupts-flights-and-services": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "383fb5ebc2b8"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "# businesscontinuity # microsoftoutage",
+            "url": "https://fosstodon.org/@sv1sjp/117625128829720885"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:bestebook2030": {
+    "topics": {
+      "microsoft-outage-disrupts-flights-and-services": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "8a6cad30217d"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Global Microsoft Outage: What We Know Right Now",
+            "url": "https://mastodon.social/@bestebook2030/117617786906334610"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:laurentgiret": {
+    "topics": {
+      "microsoft-outage-disrupts-flights-and-services": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "d47878aff640"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:WinFuture": {
+    "topics": {
+      "microsoft-outage-disrupts-flights-and-services": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "9ef7109f25d2"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:mpjgregoire@cosocial.ca": {
+    "topics": {
+      "paul-martin-dies": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "72e42c6c2a8b"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "remembered for balancing federal budget, is dead at 88",
+            "url": "https://cosocial.ca/@mpjgregoire/117781213949358284"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:SonofaGeorge@mstdn.ca": {
+    "topics": {
+      "paul-martin-dies": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "df5c7f5d43a3"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "balanced the budget in part by dumping all federal investment in housing",
+            "url": "https://mstdn.ca/@SonofaGeorge/110962521073808104"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:EpocInfo@epsilon.social": {
+    "topics": {
+      "paul-martin-dies": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "2f3ebd9b5c24"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "the man who erased the Canadian deficit",
+            "url": "https://epsilon.social/@EpocInfo/117783207029020037"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:radford-neal": {
+    "topics": {
+      "paul-martin-dies": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "e9c3bde83873"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:breakthrough_news_archive@tankie.tube": {
+    "topics": {
+      "iran-war": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "b60a2a70183f"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:securityaffairs@infosec.exchange": {
+    "topics": {
+      "iran-war": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "2c4db7ffac16"
         ],
         "evidence": []
       }

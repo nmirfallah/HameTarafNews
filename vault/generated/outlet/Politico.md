@@ -26,4 +26,4 @@ tags:
 
 ## Observed
 
-22 labelled items on 15 topic(s) over 8 day(s). Framings seen: none (6), Domestic politics and midterm fallout (3), Personal affair and human interest (3), Explainer and insider perspective (1), Urgent big-tech and government alarm (1), Legal process and court challenges (1), Straight appointment announcement (1), Collaborative security and NSA pushback (1)
+23 labelled items on 15 topic(s) over 9 day(s). Framings seen: none (6), Domestic politics and midterm fallout (3), Personal affair and human interest (3), Explainer and insider perspective (1), Urgent big-tech and government alarm (1), Legal process and court challenges (1), Straight appointment announcement (1), Collaborative security and NSA pushback (1)

@@ -22,4 +22,4 @@ tags:
 
 ## Observed
 
-3 labelled items on 2 topic(s) over 3 day(s). Framings seen: Explainer: what happens next (2), none (1)
+4 labelled items on 3 topic(s) over 4 day(s). Framings seen: Explainer: what happens next (2), none (1), Straight news death notice (1)

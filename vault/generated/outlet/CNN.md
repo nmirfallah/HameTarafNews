@@ -26,4 +26,4 @@ tags:
 
 ## Observed
 
-40 labelled items on 26 topic(s) over 8 day(s). Framings seen: none (10), End of the Netanyahu era (3), Live military operations and blockade (2), Domestic politics and midterm fallout (2), Market-moves tape reporting (1), Xi and Putin gain; new world order (1), Brexit reversal by stealth (1), Humanitarian need and contested narratives (1)
+45 labelled items on 27 topic(s) over 9 day(s). Framings seen: none (11), End of the Netanyahu era (4), Live military operations and blockade (3), Domestic politics and midterm fallout (2), Market-moves tape reporting (1), Xi and Putin gain; new world order (1), Brexit reversal by stealth (1), Humanitarian need and contested narratives (1)

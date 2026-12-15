@@ -1,0 +1,4478 @@
+{
+  "signals": [
+    {
+      "id": 0,
+      "platform": "google_trends",
+      "name": "us housing market mortgage rates",
+      "source": "",
+      "url": "https://trends.google.com/trending/rss?geo=US"
+    },
+    {
+      "id": 1,
+      "platform": "google_trends",
+      "name": "bucky irving",
+      "source": "",
+      "url": "https://trends.google.com/trending/rss?geo=US"
+    },
+    {
+      "id": 2,
+      "platform": "google_trends",
+      "name": "world chess",
+      "source": "",
+      "url": "https://trends.google.com/trending/rss?geo=US"
+    },
+    {
+      "id": 3,
+      "platform": "google_trends",
+      "name": "devin cochran",
+      "source": "",
+      "url": "https://trends.google.com/trending/rss?geo=US"
+    },
+    {
+      "id": 4,
+      "platform": "google_trends",
+      "name": "al-hazem vs al qadsiah",
+      "source": "",
+      "url": "https://trends.google.com/trending/rss?geo=US"
+    },
+    {
+      "id": 5,
+      "platform": "google_trends",
+      "name": "colin farrell",
+      "source": "",
+      "url": "https://trends.google.com/trending/rss?geo=US"
+    },
+    {
+      "id": 6,
+      "platform": "google_trends",
+      "name": "kodansha",
+      "source": "",
+      "url": "https://trends.google.com/trending/rss?geo=US"
+    },
+    {
+      "id": 7,
+      "platform": "google_trends",
+      "name": "las vegas raiders football",
+      "source": "",
+      "url": "https://trends.google.com/trending/rss?geo=US"
+    },
+    {
+      "id": 8,
+      "platform": "google_trends",
+      "name": "regina king",
+      "source": "",
+      "url": "https://trends.google.com/trending/rss?geo=US"
+    },
+    {
+      "id": 9,
+      "platform": "google_trends",
+      "name": "ppi data",
+      "source": "",
+      "url": "https://trends.google.com/trending/rss?geo=US"
+    },
+    {
+      "id": 10,
+      "platform": "wikipedia",
+      "name": "Lee Majors",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/Lee_Majors"
+    },
+    {
+      "id": 11,
+      "platform": "wikipedia",
+      "name": "Killing of JonBenét Ramsey",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/Killing_of_JonBenét_Ramsey"
+    },
+    {
+      "id": 12,
+      "platform": "wikipedia",
+      "name": "UFC 335",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/UFC_335"
+    },
+    {
+      "id": 13,
+      "platform": "wikipedia",
+      "name": ".xxx",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/.xxx"
+    },
+    {
+      "id": 14,
+      "platform": "wikipedia",
+      "name": "Deen Castronovo",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/Deen_Castronovo"
+    },
+    {
+      "id": 15,
+      "platform": "wikipedia",
+      "name": "Killing of Jacky Jie Cai Liang",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
+    },
+    {
+      "id": 16,
+      "platform": "wikipedia",
+      "name": "Avengers: Doomsday",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+    },
+    {
+      "id": 17,
+      "platform": "wikipedia",
+      "name": "Diego Lopes (fighter)",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/Diego_Lopes_(fighter)"
+    },
+    {
+      "id": 18,
+      "platform": "wikipedia",
+      "name": "Dick Van Dyke",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/Dick_Van_Dyke"
+    },
+    {
+      "id": 19,
+      "platform": "wikipedia",
+      "name": "Farrah Fawcett",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/Farrah_Fawcett"
+    },
+    {
+      "id": 20,
+      "platform": "wikipedia",
+      "name": "Karen Velez",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/Karen_Velez"
+    },
+    {
+      "id": 21,
+      "platform": "wikipedia",
+      "name": "Ansel Adams",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/Ansel_Adams"
+    },
+    {
+      "id": 22,
+      "platform": "wikipedia",
+      "name": "Ramayana (2026 film)",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)"
+    },
+    {
+      "id": 23,
+      "platform": "wikipedia",
+      "name": "Patsy Ramsey",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/Patsy_Ramsey"
+    },
+    {
+      "id": 24,
+      "platform": "wikipedia",
+      "name": "Jake Lang",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/Jake_Lang"
+    },
+    {
+      "id": 25,
+      "platform": "wikipedia",
+      "name": "John Bennett Ramsey",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/John_Bennett_Ramsey"
+    },
+    {
+      "id": 26,
+      "platform": "wikipedia",
+      "name": "Slayyyter",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/Slayyyter"
+    },
+    {
+      "id": 27,
+      "platform": "wikipedia",
+      "name": "XXX",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/XXX"
+    },
+    {
+      "id": 28,
+      "platform": "wikipedia",
+      "name": "Eetha",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/Eetha"
+    },
+    {
+      "id": 29,
+      "platform": "wikipedia",
+      "name": "Alex Pereira",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/Alex_Pereira"
+    },
+    {
+      "id": 30,
+      "platform": "wikipedia",
+      "name": "Jeremiah Smith (American football)",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/Jeremiah_Smith_(American_football)"
+    },
+    {
+      "id": 31,
+      "platform": "wikipedia",
+      "name": "List of highest-grossing Indian films",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films"
+    },
+    {
+      "id": 32,
+      "platform": "wikipedia",
+      "name": "Gadi Eisenkot",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot"
+    },
+    {
+      "id": 33,
+      "platform": "wikipedia",
+      "name": "Virat Kohli",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/Virat_Kohli"
+    },
+    {
+      "id": 34,
+      "platform": "wikipedia",
+      "name": "2026 Milwaukee Islamic Dawa Center shooting",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/2026_Milwaukee_Islamic_Dawa_Center_shooting"
+    },
+    {
+      "id": 35,
+      "platform": "wikipedia",
+      "name": "Charles Oliveira",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/Charles_Oliveira"
+    },
+    {
+      "id": 36,
+      "platform": "wikipedia",
+      "name": "2027 PDC World Darts Championship",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+    },
+    {
+      "id": 37,
+      "platform": "wikipedia",
+      "name": "Anthony Joshua",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/Anthony_Joshua"
+    },
+    {
+      "id": 38,
+      "platform": "wikipedia",
+      "name": "NXT TLC: Tables, Ladders & Chairs (2026)",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/NXT_TLC:_Tables,_Ladders_&_Chairs_(2026)"
+    },
+    {
+      "id": 39,
+      "platform": "wikipedia",
+      "name": "Kelsey Grammer",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/Kelsey_Grammer"
+    },
+    {
+      "id": 40,
+      "platform": "wikipedia",
+      "name": "Elizabeth Holmes",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/Elizabeth_Holmes"
+    },
+    {
+      "id": 41,
+      "platform": "wikipedia",
+      "name": "Sergei Pavlovich",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/Sergei_Pavlovich"
+    },
+    {
+      "id": 42,
+      "platform": "wikipedia",
+      "name": "Cameron Diaz",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/Cameron_Diaz"
+    },
+    {
+      "id": 43,
+      "platform": "wikipedia",
+      "name": "Dune: Part Three",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three"
+    },
+    {
+      "id": 44,
+      "platform": "wikipedia",
+      "name": "Ujjwal Nikam",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/Ujjwal_Nikam"
+    },
+    {
+      "id": 45,
+      "platform": "wikipedia",
+      "name": "Maatrubhumi: May War Rest in Peace",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/Maatrubhumi:_May_War_Rest_in_Peace"
+    },
+    {
+      "id": 46,
+      "platform": "wikipedia",
+      "name": "Tyson Fury",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/Tyson_Fury"
+    },
+    {
+      "id": 47,
+      "platform": "wikipedia",
+      "name": "Don McLean",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/Don_McLean"
+    },
+    {
+      "id": 48,
+      "platform": "wikipedia",
+      "name": "Rick Sanchez",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/Rick_Sanchez"
+    },
+    {
+      "id": 49,
+      "platform": "wikipedia",
+      "name": "Grand Theft Auto VI",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI"
+    },
+    {
+      "id": 50,
+      "platform": "wikipedia",
+      "name": "Robert De Niro",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/Robert_De_Niro"
+    },
+    {
+      "id": 51,
+      "platform": "wikipedia",
+      "name": "List of Heisman Trophy winners",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/List_of_Heisman_Trophy_winners"
+    },
+    {
+      "id": 52,
+      "platform": "wikipedia",
+      "name": "Macaulay Culkin",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/Macaulay_Culkin"
+    },
+    {
+      "id": 53,
+      "platform": "wikipedia",
+      "name": "Anna's Archive",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/Anna's_Archive"
+    },
+    {
+      "id": 54,
+      "platform": "wikipedia",
+      "name": "Justin Timberlake",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/Justin_Timberlake"
+    },
+    {
+      "id": 55,
+      "platform": "wikipedia",
+      "name": "Jessica Lange",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/Jessica_Lange"
+    },
+    {
+      "id": 56,
+      "platform": "wikipedia",
+      "name": "Paul Martin",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/Paul_Martin"
+    },
+    {
+      "id": 57,
+      "platform": "wikipedia",
+      "name": "Benjamin Netanyahu",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu"
+    },
+    {
+      "id": 58,
+      "platform": "wikipedia",
+      "name": "List of Marvel Cinematic Universe films",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films"
+    },
+    {
+      "id": 59,
+      "platform": "wikipedia",
+      "name": "You Can See Everything",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/You_Can_See_Everything"
+    },
+    {
+      "id": 60,
+      "platform": "wikipedia",
+      "name": "Al Leong",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/Al_Leong"
+    },
+    {
+      "id": 61,
+      "platform": "wikipedia",
+      "name": "Bigg Boss (Hindi TV series) season 20",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/Bigg_Boss_(Hindi_TV_series)_season_20"
+    },
+    {
+      "id": 62,
+      "platform": "wikipedia",
+      "name": "George Michael",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/George_Michael"
+    },
+    {
+      "id": 63,
+      "platform": "wikipedia",
+      "name": "Lindsay Wagner",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/Lindsay_Wagner"
+    },
+    {
+      "id": 64,
+      "platform": "wikipedia",
+      "name": "Punch the Monkey",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/Punch_the_Monkey"
+    },
+    {
+      "id": 65,
+      "platform": "wikipedia",
+      "name": "Wrestlepalooza (2026)",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/Wrestlepalooza_(2026)"
+    },
+    {
+      "id": 66,
+      "platform": "wikipedia",
+      "name": "The Hunger Games: Sunrise on the Reaping",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/The_Hunger_Games:_Sunrise_on_the_Reaping"
+    },
+    {
+      "id": 67,
+      "platform": "wikipedia",
+      "name": "Manni L. Perez",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/Manni_L._Perez"
+    },
+    {
+      "id": 68,
+      "platform": "wikipedia",
+      "name": "Chen Le-han",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/Chen_Le-han"
+    },
+    {
+      "id": 69,
+      "platform": "wikipedia",
+      "name": "Bad Day (2026 film)",
+      "source": "",
+      "url": "https://en.wikipedia.org/wiki/Bad_Day_(2026_film)"
+    },
+    {
+      "id": 70,
+      "platform": "hackernews",
+      "name": "DeepSeek-v4.1-Flash-1214",
+      "source": "",
+      "url": "https://news.ycombinator.com/item?id=50889013"
+    },
+    {
+      "id": 71,
+      "platform": "hackernews",
+      "name": "Skydive",
+      "source": "",
+      "url": "https://news.ycombinator.com/item?id=50895017"
+    },
+    {
+      "id": 72,
+      "platform": "hackernews",
+      "name": "Permission received from Arm to keep running this site",
+      "source": "",
+      "url": "https://news.ycombinator.com/item?id=50894458"
+    },
+    {
+      "id": 73,
+      "platform": "hackernews",
+      "name": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "source": "",
+      "url": "https://news.ycombinator.com/item?id=50899404"
+    },
+    {
+      "id": 74,
+      "platform": "hackernews",
+      "name": "HashiCorp HCP Terraform is still down after the weekend",
+      "source": "",
+      "url": "https://news.ycombinator.com/item?id=50889233"
+    },
+    {
+      "id": 75,
+      "platform": "hackernews",
+      "name": "Gemini Agent",
+      "source": "",
+      "url": "https://news.ycombinator.com/item?id=50893169"
+    },
+    {
+      "id": 76,
+      "platform": "hackernews",
+      "name": "No home",
+      "source": "",
+      "url": "https://news.ycombinator.com/item?id=50894248"
+    },
+    {
+      "id": 77,
+      "platform": "hackernews",
+      "name": "Technical Review at Oxide",
+      "source": "",
+      "url": "https://news.ycombinator.com/item?id=50895419"
+    },
+    {
+      "id": 78,
+      "platform": "hackernews",
+      "name": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+      "source": "",
+      "url": "https://news.ycombinator.com/item?id=50896804"
+    },
+    {
+      "id": 79,
+      "platform": "hackernews",
+      "name": "I cut GTA Online loading times by 70% (2021)",
+      "source": "",
+      "url": "https://news.ycombinator.com/item?id=50893962"
+    },
+    {
+      "id": 80,
+      "platform": "hackernews",
+      "name": "I got hacked and now treat local security with more care",
+      "source": "",
+      "url": "https://news.ycombinator.com/item?id=50895210"
+    },
+    {
+      "id": 81,
+      "platform": "hackernews",
+      "name": "Service Degradation on Microsoft 365",
+      "source": "",
+      "url": "https://news.ycombinator.com/item?id=50891222"
+    },
+    {
+      "id": 82,
+      "platform": "hackernews",
+      "name": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+      "source": "",
+      "url": "https://news.ycombinator.com/item?id=50893491"
+    },
+    {
+      "id": 83,
+      "platform": "hackernews",
+      "name": "Unauthorized access to the information system of France's Ministry of Finance",
+      "source": "",
+      "url": "https://news.ycombinator.com/item?id=50897197"
+    },
+    {
+      "id": 84,
+      "platform": "hackernews",
+      "name": "Wait till AI turns its attention to papers in the humanities and social sciences",
+      "source": "",
+      "url": "https://news.ycombinator.com/item?id=50894420"
+    },
+    {
+      "id": 85,
+      "platform": "hackernews",
+      "name": "Principles of Loop Engineering",
+      "source": "",
+      "url": "https://news.ycombinator.com/item?id=50903585"
+    },
+    {
+      "id": 86,
+      "platform": "hackernews",
+      "name": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+      "source": "",
+      "url": "https://news.ycombinator.com/item?id=50892557"
+    },
+    {
+      "id": 87,
+      "platform": "hackernews",
+      "name": "How to get P-384 certificates from Let's Encrypt",
+      "source": "",
+      "url": "https://news.ycombinator.com/item?id=50854178"
+    },
+    {
+      "id": 88,
+      "platform": "hackernews",
+      "name": "Kill Your Darlings: Your Network Edge Needs to Go",
+      "source": "",
+      "url": "https://news.ycombinator.com/item?id=50899866"
+    },
+    {
+      "id": 89,
+      "platform": "hackernews",
+      "name": "LLM Memory Calculator",
+      "source": "",
+      "url": "https://news.ycombinator.com/item?id=50891904"
+    },
+    {
+      "id": 90,
+      "platform": "hackernews",
+      "name": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+      "source": "",
+      "url": "https://news.ycombinator.com/item?id=50899093"
+    },
+    {
+      "id": 91,
+      "platform": "hackernews",
+      "name": "Haiku Activity and Contract Report, November 2026",
+      "source": "",
+      "url": "https://news.ycombinator.com/item?id=50899849"
+    },
+    {
+      "id": 92,
+      "platform": "hackernews",
+      "name": "Mecari – Japanese pronunciation and pitch accent predictor",
+      "source": "",
+      "url": "https://news.ycombinator.com/item?id=50865952"
+    },
+    {
+      "id": 93,
+      "platform": "hackernews",
+      "name": "Qualcomm builds its next flagship phone chip like a laptop processor",
+      "source": "",
+      "url": "https://news.ycombinator.com/item?id=50872804"
+    },
+    {
+      "id": 94,
+      "platform": "hackernews",
+      "name": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
+      "source": "",
+      "url": "https://news.ycombinator.com/item?id=50870037"
+    },
+    {
+      "id": 95,
+      "platform": "hackernews",
+      "name": "The Xserve Raid Battery Module Has an iBook G3 Battery Inside",
+      "source": "",
+      "url": "https://news.ycombinator.com/item?id=50903429"
+    },
+    {
+      "id": 96,
+      "platform": "hackernews",
+      "name": "Polish Diacritics: How To?",
+      "source": "",
+      "url": "https://news.ycombinator.com/item?id=50887502"
+    },
+    {
+      "id": 97,
+      "platform": "hackernews",
+      "name": "Relativistic Ringworlds (2019)",
+      "source": "",
+      "url": "https://news.ycombinator.com/item?id=50867084"
+    },
+    {
+      "id": 98,
+      "platform": "hackernews",
+      "name": "Show HN: Polyhedron nets, rearrange and fold in SVG+JS",
+      "source": "",
+      "url": "https://news.ycombinator.com/item?id=50888309"
+    },
+    {
+      "id": 99,
+      "platform": "hackernews",
+      "name": "\"Christmascene\": A Christmas tree illuminated by quantum physics",
+      "source": "",
+      "url": "https://news.ycombinator.com/item?id=50866753"
+    },
+    {
+      "id": 100,
+      "platform": "mastodon",
+      "name": "#MakeASongMinuscule",
+      "source": "",
+      "url": "https://mastodon.social/tags/makeasongminuscule"
+    },
+    {
+      "id": 101,
+      "platform": "mastodon",
+      "name": "ChatGPT’s Advice to Cut Her Seizure Drug Led to Devastating Consequences",
+      "source": "",
+      "url": "https://www.nytimes.com/2026/10/27/well/ai-chatgpt-medication-epilepsy-death.html"
+    },
+    {
+      "id": 102,
+      "platform": "mastodon",
+      "name": "#tunetuesdayxmas",
+      "source": "",
+      "url": "https://mastodon.social/tags/tunetuesdayxmas"
+    },
+    {
+      "id": 103,
+      "platform": "mastodon",
+      "name": "#TuneTuesday",
+      "source": "",
+      "url": "https://mastodon.social/tags/tunetuesday"
+    },
+    {
+      "id": 104,
+      "platform": "mastodon",
+      "name": "Equality watchdog clears Greens over ‘Zionism is racism’ motion",
+      "source": "",
+      "url": "https://www.theguardian.com/politics/2026/dec/15/equality-watchdog-ehrc-to-take-no-action-against-greens-over-zionism-is-racism-policy"
+    },
+    {
+      "id": 105,
+      "platform": "mastodon",
+      "name": "Microsoft outages cancel flights in India and disrupt range of services in Europe",
+      "source": "",
+      "url": "https://www.theguardian.com/technology/2026/dec/14/microsoft-outages-cancel-india-flights-disrupt-europe-services"
+    },
+    {
+      "id": 106,
+      "platform": "mastodon",
+      "name": "#MakeASongMiniscule",
+      "source": "",
+      "url": "https://mastodon.social/tags/makeasongminiscule"
+    },
+    {
+      "id": 107,
+      "platform": "mastodon",
+      "name": "Burnham plans to embed AI across UK public services and economy",
+      "source": "",
+      "url": "https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology"
+    },
+    {
+      "id": 108,
+      "platform": "mastodon",
+      "name": "This Is How Meta Planned to Buy and Destroy Millions of Books to Train AI",
+      "source": "",
+      "url": "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/"
+    },
+    {
+      "id": 109,
+      "platform": "mastodon",
+      "name": "#tercinema",
+      "source": "",
+      "url": "https://mastodon.social/tags/tercinema"
+    },
+    {
+      "id": 110,
+      "platform": "mastodon",
+      "name": "#TextureTuesday",
+      "source": "",
+      "url": "https://mastodon.social/tags/texturetuesday"
+    },
+    {
+      "id": 111,
+      "platform": "mastodon",
+      "name": "#virtualbox",
+      "source": "",
+      "url": "https://mastodon.social/tags/virtualbox"
+    },
+    {
+      "id": 112,
+      "platform": "mastodon",
+      "name": "#schaufenster",
+      "source": "",
+      "url": "https://mastodon.social/tags/schaufenster"
+    },
+    {
+      "id": 113,
+      "platform": "mastodon",
+      "name": "#最初に描いた自キャラの絵と最新の自キャラの絵を並べてみる",
+      "source": "",
+      "url": "https://mastodon.social/tags/%E6%9C%80%E5%88%9D%E3%81%AB%E6%8F%8F%E3%81%84%E3%81%9F%E8%87%AA%E3%82%AD%E3%83%A3%E3%83%A9%E3%81%AE%E7%B5%B5%E3%81%A8%E6%9C%80%E6%96%B0%E3%81%AE%E8%87%AA%E3%82%AD%E3%83%A3%E3%83%A9%E3%81%AE%E7%B5%B5%E3%82%92%E4%B8%A6%E3%81%B9%E3%81%A6%E3%81%BF%E3%82%8B"
+    },
+    {
+      "id": 114,
+      "platform": "mastodon",
+      "name": "“My Sin Was Saying No”: The Women Who Made It Out of Doug Wilson’s Biblical Patriarchy",
+      "source": "",
+      "url": "https://www.propublica.org/article/doug-wilson-crec-church-abuse"
+    },
+    {
+      "id": 115,
+      "platform": "mastodon",
+      "name": "#MonochromeMonday",
+      "source": "",
+      "url": "https://mastodon.social/tags/monochromemonday"
+    },
+    {
+      "id": 116,
+      "platform": "mastodon",
+      "name": "Apple is delaying Siri Recap and Live Rewind",
+      "source": "",
+      "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind"
+    },
+    {
+      "id": 117,
+      "platform": "mastodon",
+      "name": "Anthropic boss says 'we don't know how' AI models work",
+      "source": "",
+      "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo"
+    },
+    {
+      "id": 118,
+      "platform": "mastodon",
+      "name": "Germany: AfD government in Saxony-Anhalt moves to cancel regional public broadcaster contract",
+      "source": "",
+      "url": "https://www.dw.com/en/far-right-afd-moves-to-cancel-regional-broadcaster-contract/a-80192804"
+    },
+    {
+      "id": 119,
+      "platform": "mastodon",
+      "name": "Deportees Stage Standoff After Being Trapped on ICE Plane for Second Time - The American Prospect",
+      "source": "",
+      "url": "https://prospect.org/2026/12/13/deportees-stage-standoff-trapped-ice-plane-second-time-chile-argentina/"
+    },
+    {
+      "id": 120,
+      "platform": "bluesky",
+      "name": "Trump appears to fall asleep at events",
+      "source": "",
+      "url": ""
+    },
+    {
+      "id": 121,
+      "platform": "bluesky",
+      "name": "Justice Department defends Trump's arch",
+      "source": "",
+      "url": ""
+    },
+    {
+      "id": 122,
+      "platform": "bluesky",
+      "name": "FEMA halts disaster aid to Minnesota",
+      "source": "",
+      "url": ""
+    },
+    {
+      "id": 123,
+      "platform": "bluesky",
+      "name": "BBC apologizes for trans toilet debate",
+      "source": "",
+      "url": ""
+    },
+    {
+      "id": 124,
+      "platform": "bluesky",
+      "name": "NYT's favorite children's bedrooms",
+      "source": "",
+      "url": ""
+    },
+    {
+      "id": 125,
+      "platform": "bluesky",
+      "name": "Avengers: Doomsday world premiere",
+      "source": "",
+      "url": ""
+    },
+    {
+      "id": 126,
+      "platform": "bluesky",
+      "name": "Unseasonably warm December weather",
+      "source": "",
+      "url": ""
+    },
+    {
+      "id": 127,
+      "platform": "bluesky",
+      "name": "Vaseline \"goon cave\" in dorm",
+      "source": "",
+      "url": ""
+    },
+    {
+      "id": 128,
+      "platform": "bluesky",
+      "name": "Tiffani Amber Thiessen's viral TikTok",
+      "source": "",
+      "url": ""
+    },
+    {
+      "id": 129,
+      "platform": "bluesky",
+      "name": "Clare Balding to host Desert Island Discs",
+      "source": "",
+      "url": ""
+    },
+    {
+      "id": 130,
+      "platform": "bluesky",
+      "name": "Burnham and Johnson clash over Ukraine",
+      "source": "",
+      "url": ""
+    },
+    {
+      "id": 131,
+      "platform": "bluesky",
+      "name": "Trump urges respect for Putin",
+      "source": "",
+      "url": ""
+    },
+    {
+      "id": 132,
+      "platform": "bluesky",
+      "name": "Trump sells branded water at G20",
+      "source": "",
+      "url": ""
+    },
+    {
+      "id": 133,
+      "platform": "bluesky",
+      "name": "Carney cites UN Charter to Putin",
+      "source": "",
+      "url": ""
+    },
+    {
+      "id": 134,
+      "platform": "bluesky",
+      "name": "Rick Scott criticizes Canadian healthcare",
+      "source": "",
+      "url": ""
+    },
+    {
+      "id": 135,
+      "platform": "bluesky",
+      "name": "Trump says he dislikes some world leaders",
+      "source": "",
+      "url": ""
+    },
+    {
+      "id": 136,
+      "platform": "bluesky",
+      "name": "ChatGPT ad about child's allergy",
+      "source": "",
+      "url": ""
+    },
+    {
+      "id": 137,
+      "platform": "bluesky",
+      "name": "Russian drone attacks on Ukraine",
+      "source": "",
+      "url": ""
+    },
+    {
+      "id": 138,
+      "platform": "bluesky",
+      "name": "Vance's kitchen staff Miller joke",
+      "source": "",
+      "url": ""
+    },
+    {
+      "id": 139,
+      "platform": "bluesky",
+      "name": "Melania standing in the middle of nowhere",
+      "source": "",
+      "url": ""
+    },
+    {
+      "id": 140,
+      "platform": "bluesky",
+      "name": "Paul Martin dies at 88",
+      "source": "",
+      "url": ""
+    },
+    {
+      "id": 141,
+      "platform": "bluesky",
+      "name": "James Talarico's Christmas sermon",
+      "source": "",
+      "url": ""
+    },
+    {
+      "id": 142,
+      "platform": "bluesky",
+      "name": "Andy Burnham recounts AI boss warning",
+      "source": "",
+      "url": ""
+    },
+    {
+      "id": 143,
+      "platform": "bluesky",
+      "name": "Gun groups reject Muslim gun rights",
+      "source": "",
+      "url": ""
+    },
+    {
+      "id": 144,
+      "platform": "bluesky",
+      "name": "Casey review exposes social care failings",
+      "source": "",
+      "url": ""
+    },
+    {
+      "id": 145,
+      "platform": "news",
+      "name": "Rescuers in India race to reach dozens trapped underground after mine blast [NPR]",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast"
+    },
+    {
+      "id": 146,
+      "platform": "news",
+      "name": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing [NPR]",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai"
+    },
+    {
+      "id": 147,
+      "platform": "news",
+      "name": "What creates a successful entrepreneur? Early work experience may matter more than startup money [NPR]",
+      "source": "NPR",
+      "url": "https://www.npr.org/sections/planet-money/2026/12/15/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money"
+    },
+    {
+      "id": 148,
+      "platform": "news",
+      "name": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny [NPR]",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny"
+    },
+    {
+      "id": 149,
+      "platform": "news",
+      "name": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine [NPR]",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine"
+    },
+    {
+      "id": 150,
+      "platform": "news",
+      "name": "How Indiana businesses got Republicans and Democrats to tackle hospital prices [NPR]",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6068285/health-care-cost-control-indiana"
+    },
+    {
+      "id": 151,
+      "platform": "news",
+      "name": "'Very random': Trump's Truth Social venture is merging with a nuclear fusion company [NPR]",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6078608/truth-social-trump-media-tmtg-merger-tae-technologies-nuclear-fusion"
+    },
+    {
+      "id": 152,
+      "platform": "news",
+      "name": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores [NPR]",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store"
+    },
+    {
+      "id": 153,
+      "platform": "news",
+      "name": "Morning news brief [NPR]",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6075964/morning-news-brief"
+    },
+    {
+      "id": 154,
+      "platform": "news",
+      "name": "Judge dismisses classified leak case against ex-FBI director James Comey [NPR]",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6079609/judge-dismisses-case-james-comey"
+    },
+    {
+      "id": 155,
+      "platform": "news",
+      "name": "G20 summit opens at Trump's golf resort with AI, energy and trade on agenda [PBS NewsHour]",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/show/g20-summit-opens-at-trumps-golf-resort-with-ai-energy-and-trade-on-agenda"
+    },
+    {
+      "id": 156,
+      "platform": "news",
+      "name": "News Wrap: Supreme Court allows states to require Ten Commandments in classrooms [PBS NewsHour]",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/show/news-wrap-supreme-court-allows-states-to-require-ten-commandments-in-classrooms"
+    },
+    {
+      "id": 157,
+      "platform": "news",
+      "name": "Israel launches Oct. 7 inquiry after years of Netanyahu resistance [PBS NewsHour]",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/show/israel-launches-oct-7-inquiry-after-years-of-netanyahu-resistance"
+    },
+    {
+      "id": 158,
+      "platform": "news",
+      "name": "Milwaukee attack highlights dangers of anti-Muslim rhetoric and extremism [PBS NewsHour]",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/show/milwaukee-attack-highlights-dangers-of-anti-muslim-rhetoric-and-extremism"
+    },
+    {
+      "id": 159,
+      "platform": "news",
+      "name": "Namibia's century-long fight for justice after Germany's genocide [PBS NewsHour]",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/show/namibias-long-fight-for-justice-over-germanys-genocide"
+    },
+    {
+      "id": 160,
+      "platform": "news",
+      "name": "How FEMA's outdated flood maps leave homeowners exposed to hidden risks [PBS NewsHour]",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/show/how-femas-outdated-flood-maps-leave-homeowners-exposed-to-hidden-risks"
+    },
+    {
+      "id": 161,
+      "platform": "news",
+      "name": "Tamara Keith and Amy Walter on what the Republican-led Congress accomplished [PBS NewsHour]",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/show/tamara-keith-and-amy-walter-on-what-the-republican-led-congress-accomplished"
+    },
+    {
+      "id": 162,
+      "platform": "news",
+      "name": "What to know about Israel's newly launched commission of inquiry into the Oct. 7 attack [PBS NewsHour]",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/world/what-to-know-about-israels-newly-launched-commission-of-inquiry-into-the-oct-7-attack"
+    },
+    {
+      "id": 163,
+      "platform": "news",
+      "name": "WATCH: U.S. and India sign trade deal at G20 summit, but details are scarce [PBS NewsHour]",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/politics/watch-u-s-and-india-sign-trade-deal-at-g20-summit-but-details-are-scarce"
+    },
+    {
+      "id": 164,
+      "platform": "news",
+      "name": "Measles cases in Kosovo hit record high as officials blame misinformation for vaccine hesitancy [PBS NewsHour]",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/world/measles-cases-in-kosovo-hit-record-high-as-officials-blame-misinformation-for-vaccine-hesitancy"
+    },
+    {
+      "id": 165,
+      "platform": "news",
+      "name": "Candy canes and eggnog get kosher certified as consumers put faith in Jewish dietary rules [PBS NewsHour]",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/health/candy-canes-and-eggnog-get-kosher-certified-as-consumers-put-faith-in-jewish-dietary-rules"
+    },
+    {
+      "id": 166,
+      "platform": "news",
+      "name": "Ohio reports first measles death in decades in Wayne County [PBS NewsHour]",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/health/ohio-reports-first-measles-death-in-decades-in-wayne-county"
+    },
+    {
+      "id": 167,
+      "platform": "news",
+      "name": "Putin tells the G20 that Russia is open to peace with Ukraine. But European leaders hit back hard [PBS NewsHour]",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/politics/putin-tells-the-g20-that-russia-is-open-to-peace-with-ukraine-but-european-leaders-hit-back-hard"
+    },
+    {
+      "id": 168,
+      "platform": "news",
+      "name": "WATCH: U.S. and Vietnam sign trade deal that ends nearly all tariffs on American goods [PBS NewsHour]",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/politics/watch-u-s-and-vietnam-sign-trade-deal-that-ends-nearly-all-tariffs-on-american-goods"
+    },
+    {
+      "id": 169,
+      "platform": "news",
+      "name": "Judge dismisses classified leak case against former FBI director James Comey [PBS NewsHour]",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/politics/judge-dismisses-classified-leak-case-against-former-fbi-director-james-comey"
+    },
+    {
+      "id": 170,
+      "platform": "news",
+      "name": "Colombia seeks to extradite suspects to U.S. over alleged plot to kill president [PBS NewsHour]",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/world/colombia-seeks-to-extradite-suspects-to-u-s-over-alleged-plot-to-kill-president"
+    },
+    {
+      "id": 171,
+      "platform": "news",
+      "name": "Amazonian leader Raoni Metuktire, a fierce defender of Indigenous lands, dies at 94 [PBS NewsHour]",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/world/amazonian-leader-raoni-metuktire-a-fierce-defender-of-indigenous-lands-dies-at-94"
+    },
+    {
+      "id": 172,
+      "platform": "news",
+      "name": "Despite Trump's move, law schools predict American Bar Association will keep accrediting [PBS NewsHour]",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/politics/despite-trumps-move-law-schools-predict-american-bar-association-will-keep-accrediting"
+    },
+    {
+      "id": 173,
+      "platform": "news",
+      "name": "Residents venture into homes near Serbia factory blast site [PBS NewsHour]",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/world/residents-venture-into-homes-near-serbia-factory-blast-site"
+    },
+    {
+      "id": 174,
+      "platform": "news",
+      "name": "Russia announces 3 holiday ceasefires in Ukraine, urges Kyiv to reciprocate [PBS NewsHour]",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/world/russia-announces-3-holiday-ceasefires-in-ukraine-urges-kyiv-to-reciprocate"
+    },
+    {
+      "id": 175,
+      "platform": "news",
+      "name": "G20 Live Updates: World Leaders to Focus on Energy Security and A.I. [The New York Times]",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit"
+    },
+    {
+      "id": 176,
+      "platform": "news",
+      "name": "Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms [The New York Times]",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html"
+    },
+    {
+      "id": 177,
+      "platform": "news",
+      "name": "How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister [The New York Times]",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html"
+    },
+    {
+      "id": 178,
+      "platform": "news",
+      "name": "‘Calling Hospital After Hospital’: South Korea’s E.R. Fix Yet to Reach Patients [The New York Times]",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/15/world/asia/south-korea-er-ambulance-hospital-care.html"
+    },
+    {
+      "id": 179,
+      "platform": "news",
+      "name": "Venezuela Pardons More Than 1,000 People, Including Political Prisoners [The New York Times]",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html"
+    },
+    {
+      "id": 180,
+      "platform": "news",
+      "name": "Honor, Shields and Swagger: The Legend of Zulu Stick Fighting in South Africa [The New York Times]",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/14/world/africa/stick-fighting-zulu-kwazulu-natal.html"
+    },
+    {
+      "id": 181,
+      "platform": "news",
+      "name": "Earthquake in Northwest China Kills at Least 62 [The New York Times]",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html"
+    },
+    {
+      "id": 182,
+      "platform": "news",
+      "name": "Dozens of Miners Missing After Deadly Blast in India [The New York Times]",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/14/world/asia/india-coal-mine-explosion.html"
+    },
+    {
+      "id": 183,
+      "platform": "news",
+      "name": "Fries, Coffins, Cars: A Second ‘China Shock’ Alarms Europe [The New York Times]",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html"
+    },
+    {
+      "id": 184,
+      "platform": "news",
+      "name": "Israel Starts Oct. 7 Inquiry, Including Into Netanyahu’s Actions Before [The New York Times]",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html"
+    },
+    {
+      "id": 185,
+      "platform": "news",
+      "name": "Xi Warns Europe Not to Try to Cut China Out [The New York Times]",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/14/world/asia/china-europe-g20-trade-tensions-tariffs.html"
+    },
+    {
+      "id": 186,
+      "platform": "news",
+      "name": "How Eisenkot Could Break With Netanyahu on Israel’s Approach to Iran [The New York Times]",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html"
+    },
+    {
+      "id": 187,
+      "platform": "news",
+      "name": "How Ukrainians Seized Professor Molchanov, a Russian Research Vessel [The New York Times]",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html"
+    },
+    {
+      "id": 188,
+      "platform": "news",
+      "name": "Eisenkot Gets to Work in Israel Even as Protests Erupt [The New York Times]",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html"
+    },
+    {
+      "id": 189,
+      "platform": "news",
+      "name": "A.I. Booked Every Aspect of My Trip to Puerto Rico. Here’s How It Went. [The New York Times]",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/15/travel/ai-booking.html"
+    },
+    {
+      "id": 190,
+      "platform": "news",
+      "name": "Hunger (and Opportunity) in Cuba as U.S. Squeezes Economy [The New York Times]",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/video/world/americas/100000011294935/cuba-food-trump-oil-blockade.html"
+    },
+    {
+      "id": 191,
+      "platform": "news",
+      "name": "South Korea’s Plan to Keep Up in the A.I. Race: Free Access for Everyone [The New York Times]",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/15/world/asia/south-korea-ai-service.html"
+    },
+    {
+      "id": 192,
+      "platform": "news",
+      "name": "From Perfume to Meth: How Traffickers Are Using Chemicals Too Common to Ban [The New York Times]",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/14/world/asia/thailand-drugs-precursors.html"
+    },
+    {
+      "id": 193,
+      "platform": "news",
+      "name": "Egypt’s Journalists on Trial [The New York Times]",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/14/world/egypt-journalists-g20.html"
+    },
+    {
+      "id": 194,
+      "platform": "news",
+      "name": "Raoni Metuktire, Amazonian Chief Who Defended Indigenous Rights, Has Died [The New York Times]",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html"
+    },
+    {
+      "id": 195,
+      "platform": "news",
+      "name": "Japan’s Leader Seeks to Talk Defense With Trump [The New York Times]",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/14/world/asia/japans-leader-seeks-to-talk-defense-with-trump.html"
+    },
+    {
+      "id": 196,
+      "platform": "news",
+      "name": "Vietnam’s Leader Courts Trump to Try to Head Off Steep Tariffs [The New York Times]",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/14/world/asia/vietnams-leader-courts-trump-to-try-to-head-off-steep-tariffs.html"
+    },
+    {
+      "id": 197,
+      "platform": "news",
+      "name": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption [The New York Times]",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html"
+    },
+    {
+      "id": 198,
+      "platform": "news",
+      "name": "Why Did We Evolve to Dream? Scientists Want to Know. [The New York Times]",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/14/science/brain-evolution-dreams.html"
+    },
+    {
+      "id": 199,
+      "platform": "news",
+      "name": "Born Into Yemen’s War [The New York Times]",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/video/world/middleeast/100000011301234/yemen-war-aden-mother-saudi-arabia-houthis.html"
+    },
+    {
+      "id": 200,
+      "platform": "news",
+      "name": "‘Everything Had to Be Montessori’: The Rise of a Hot Toy Trend [The New York Times]",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/14/us/montessori-toys-playroom.html"
+    },
+    {
+      "id": 201,
+      "platform": "news",
+      "name": "Paul Martin, Canadian Prime Minister in the 2000s, Dies at 88 [The New York Times]",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/13/obituaries/paul-martin-dead.html"
+    },
+    {
+      "id": 202,
+      "platform": "news",
+      "name": "U.K. Leader Blames Russia for Cyber Attack on Energy Sector [The New York Times]",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html"
+    },
+    {
+      "id": 203,
+      "platform": "news",
+      "name": "Rare-Earth Shortages Raise the Stakes for Trump’s Meeting With Xi [The New York Times]",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html"
+    },
+    {
+      "id": 204,
+      "platform": "news",
+      "name": "A Chance for a U.S.-Israel Reset [The New York Times]",
+      "source": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/13/world/us-israel-netanyahu-us.html"
+    },
+    {
+      "id": 205,
+      "platform": "news",
+      "name": "This country is the deadliest in the world after Ukraine [The Washington Post]",
+      "source": "The Washington Post",
+      "url": "https://www.washingtonpost.com/world/2026/12/15/nigeria-has-most-conflict-deaths-world-after-ukraine-says-report/"
+    },
+    {
+      "id": 206,
+      "platform": "news",
+      "name": "Military buildup edges toward Hiroshima, Japan’s living monument to peace [The Washington Post]",
+      "source": "The Washington Post",
+      "url": "https://www.washingtonpost.com/world/2026/12/15/planned-military-base-near-hiroshima-city-peace-has-some-uneasy/"
+    },
+    {
+      "id": 207,
+      "platform": "news",
+      "name": "Venezuela’s acting president announces sweeping pardon of more than 1,000 people [The Washington Post]",
+      "source": "The Washington Post",
+      "url": "https://www.washingtonpost.com/world/2026/12/14/venezuelas-acting-president-announces-sweeping-pardon-more-than-1000-people/"
+    },
+    {
+      "id": 208,
+      "platform": "news",
+      "name": "Raoni Metuktire, Indigenous leader who campaigned to save the Amazon, dies [The Washington Post]",
+      "source": "The Washington Post",
+      "url": "https://www.washingtonpost.com/world/2026/12/14/raoni-metuktire-indigenous-leader-who-campaigned-save-amazon-dies/"
+    },
+    {
+      "id": 209,
+      "platform": "news",
+      "name": "Pilot who dropped pro-democracy leaflets over Cuba arrested while walking dog [The Washington Post]",
+      "source": "The Washington Post",
+      "url": "https://www.washingtonpost.com/nation/2026/12/14/pilot-who-dropped-pro-democracy-leaflets-over-cuba-arrested-while-walking-dog/"
+    },
+    {
+      "id": 210,
+      "platform": "news",
+      "name": "Israel’s new government moves quickly to repair its image abroad [The Washington Post]",
+      "source": "The Washington Post",
+      "url": "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/"
+    },
+    {
+      "id": 211,
+      "platform": "news",
+      "name": "Blast at Serbian TNT plant feeds Europe’s fears of Russian attacks [The Washington Post]",
+      "source": "The Washington Post",
+      "url": "https://www.washingtonpost.com/world/2026/12/14/blast-serbian-tnt-plant-feeds-europes-fears-russian-attacks/"
+    },
+    {
+      "id": 212,
+      "platform": "news",
+      "name": "U.K. lawmakers urge review of Prince Harry’s security, British media report [The Washington Post]",
+      "source": "The Washington Post",
+      "url": "https://www.washingtonpost.com/world/2026/12/14/uk-lawmakers-urge-review-prince-harrys-security-british-media-report/"
+    },
+    {
+      "id": 213,
+      "platform": "news",
+      "name": "Microsoft outage sparks hundreds of flight cancellations [The Washington Post]",
+      "source": "The Washington Post",
+      "url": "https://www.washingtonpost.com/business/2026/12/14/microsoft-outage-affects-flights-india/"
+    },
+    {
+      "id": 214,
+      "platform": "news",
+      "name": "In show of force, Hezbollah supporters paralyze parts of Beirut [The Washington Post]",
+      "source": "The Washington Post",
+      "url": "https://www.washingtonpost.com/world/2026/12/14/show-force-hezbollah-supporters-paralyze-parts-beirut/"
+    },
+    {
+      "id": 215,
+      "platform": "news",
+      "name": "Earthquake kills at least 61 in northwest China [The Washington Post]",
+      "source": "The Washington Post",
+      "url": "https://www.washingtonpost.com/world/2026/12/14/deadly-earthquake-kills-least-61-northwest-china/"
+    },
+    {
+      "id": 216,
+      "platform": "news",
+      "name": "Elephants help capture escaped tiger in India [The Washington Post]",
+      "source": "The Washington Post",
+      "url": "https://www.washingtonpost.com/world/2026/12/13/elephants-help-capture-escaped-tiger-india/"
+    },
+    {
+      "id": 217,
+      "platform": "news",
+      "name": "New Israeli leader Gadi Eisenkot set to meet Trump at Mar-a-Lago next week [The Washington Post]",
+      "source": "The Washington Post",
+      "url": "https://www.washingtonpost.com/world/2026/12/13/new-israeli-leader-gadi-eisenkot-set-meet-trump-mar-a-lago-next-week/"
+    },
+    {
+      "id": 218,
+      "platform": "news",
+      "name": "Netanyahu, now ex-prime minister, rallies supporters against Israel’s new leader [The Washington Post]",
+      "source": "The Washington Post",
+      "url": "https://www.washingtonpost.com/world/2026/12/13/netanyahu-now-ex-prime-minister-rallies-supporters-against-israels-new-leader/"
+    },
+    {
+      "id": 219,
+      "platform": "news",
+      "name": "Mayor of Cannes emerges as wild card in polarized French presidential race [The Washington Post]",
+      "source": "The Washington Post",
+      "url": "https://www.washingtonpost.com/world/2026/12/13/mayor-cannes-emerges-wild-card-polarized-french-presidential-race/"
+    },
+    {
+      "id": 220,
+      "platform": "news",
+      "name": "Pope Leo announces first new cardinals, including one in New York [The Washington Post]",
+      "source": "The Washington Post",
+      "url": "https://www.washingtonpost.com/world/2026/12/13/pope-leo-announces-first-new-cardinals-including-ronald-hicks-new-york/"
+    },
+    {
+      "id": 221,
+      "platform": "news",
+      "name": "Death toll from Serbia factory explosion rises to 13; more than 1,700 injured [The Washington Post]",
+      "source": "The Washington Post",
+      "url": "https://www.washingtonpost.com/world/2026/12/13/death-toll-rises-serbia-explosives-factory-blast/"
+    },
+    {
+      "id": 222,
+      "platform": "news",
+      "name": "Canada and India reach trade deal to eliminate almost all tariffs [The Washington Post]",
+      "source": "The Washington Post",
+      "url": "https://www.washingtonpost.com/world/2026/12/13/canada-carney-hails-historic-trade-deal-with-india/"
+    },
+    {
+      "id": 223,
+      "platform": "news",
+      "name": "Markets digest bank earnings after recent turmoil [CNN]",
+      "source": "CNN",
+      "url": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html"
+    },
+    {
+      "id": 224,
+      "platform": "news",
+      "name": "Still haven't filed your taxes? Here's what you need to know [CNN]",
+      "source": "CNN",
+      "url": "https://www.cnn.com/2023/04/13/success/tax-filing-tips/index.html"
+    },
+    {
+      "id": 225,
+      "platform": "news",
+      "name": "Retail spending fell in March as consumers pull back [CNN]",
+      "source": "CNN",
+      "url": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html"
+    },
+    {
+      "id": 226,
+      "platform": "news",
+      "name": "Analysis: Fox News is about to enter the true No Spin Zone [CNN]",
+      "source": "CNN",
+      "url": "https://www.cnn.com/2023/04/14/media/fox-news-dominion-hnk-intl/index.html"
+    },
+    {
+      "id": 227,
+      "platform": "news",
+      "name": "Silicon Valley Bank collapse renews calls to address disparities impacting entrepreneurs of color [CNN]",
+      "source": "CNN",
+      "url": "https://www.cnn.com/2023/04/13/business/silicon-valley-bank-entrepreneurs-of-color-reaj/index.html"
+    },
+    {
+      "id": 228,
+      "platform": "news",
+      "name": "Not only is Lake Powell's water level plummeting because of drought, its total capacity is shrinking, too [CNN]",
+      "source": "CNN",
+      "url": "https://www.cnn.com/2022/03/21/us/lake-powell-capacity-shrinking-drought-climate/index.html"
+    },
+    {
+      "id": 229,
+      "platform": "news",
+      "name": "These were the best and worst places for air quality in 2021, new report shows [CNN]",
+      "source": "CNN",
+      "url": "https://www.cnn.com/2022/03/22/world/air-pollution-2021-iqair-report-climate/index.html"
+    },
+    {
+      "id": 230,
+      "platform": "news",
+      "name": "Big-box stores could help slash emissions and save millions by putting solar panels on roofs. Why aren't more of them doing it? [CNN]",
+      "source": "CNN",
+      "url": "https://www.cnn.com/2022/03/20/us/solar-power-on-big-box-store-rooftops-climate/index.html"
+    },
+    {
+      "id": 231,
+      "platform": "news",
+      "name": "Look of the Week: Blackpink headline Coachella in Korean hanboks [CNN]",
+      "source": "CNN",
+      "url": "https://www.cnn.com/style/article/blackpink-coachella-2023-hanboks-lotw/index.html"
+    },
+    {
+      "id": 232,
+      "platform": "news",
+      "name": "Scientists identify secret ingredient in Leonardo da Vinci paintings [CNN]",
+      "source": "CNN",
+      "url": "https://www.cnn.com/style/article/old-masters-da-vinci-egg-yolk-painting-scn/index.html"
+    },
+    {
+      "id": 233,
+      "platform": "news",
+      "name": "How Playboy cut ties with Hugh Hefner to create a post-MeToo brand [CNN]",
+      "source": "CNN",
+      "url": "https://www.cnn.com/style/article/playboy-the-conversation/index.html"
+    },
+    {
+      "id": 234,
+      "platform": "news",
+      "name": "'A definitive backslide.' Inside fashion's worrying runway trend [CNN]",
+      "source": "CNN",
+      "url": "https://www.cnn.com/style/article/fashion-week-fall-winter-2023-size-diversity-skinny-wegovy/index.html"
+    },
+    {
+      "id": 235,
+      "platform": "news",
+      "name": "Michael Jordan's 1998 NBA Finals sneakers sell for a record $2.2 million [CNN]",
+      "source": "CNN",
+      "url": "https://www.cnn.com/style/article/michael-jordan-sneakers-1998-finals-sothebys-auction-record/index.html"
+    },
+    {
+      "id": 236,
+      "platform": "news",
+      "name": "The surreal facades of America's strip clubs [CNN]",
+      "source": "CNN",
+      "url": "https://www.cnn.com/style/article/francois-prost-gentlemens-club/index.html"
+    },
+    {
+      "id": 237,
+      "platform": "news",
+      "name": "Here's the real reason to turn on airplane mode when you fly [CNN]",
+      "source": "CNN",
+      "url": "https://www.cnn.com/travel/article/airplane-mode-reasons-why/index.html"
+    },
+    {
+      "id": 238,
+      "platform": "news",
+      "name": "'I was up to my waist down a hippo's throat.' He survived, and here's his advice [CNN]",
+      "source": "CNN",
+      "url": "https://www.cnn.com/travel/article/hippo-attack-avoid-survive-paul-templer/index.html"
+    },
+    {
+      "id": 239,
+      "platform": "news",
+      "name": "They bought an abandoned 'ghost house' in the Japanese countryside [CNN]",
+      "source": "CNN",
+      "url": "https://www.cnn.com/travel/article/couple-turned-abandoned-japanese-home-into-guest-house/index.html"
+    },
+    {
+      "id": 240,
+      "platform": "news",
+      "name": "Relaxed entry rules make it easier than ever to visit this stunning Asian nation [CNN]",
+      "source": "CNN",
+      "url": "https://www.cnn.com/travel/article/mongolia-reasons-to-visit-2023/index.html"
+    },
+    {
+      "id": 241,
+      "platform": "news",
+      "name": "The most beautiful sections of China's Great Wall [CNN]",
+      "source": "CNN",
+      "url": "https://www.cnn.com/travel/article/china-beautiful-great-wall-sections-cmd/index.html"
+    },
+    {
+      "id": 242,
+      "platform": "news",
+      "name": "Sign up to our newsletter for a weekly roundup of travel news [CNN]",
+      "source": "CNN",
+      "url": "https://www.cnn.com/specials/travel-newsletter"
+    },
+    {
+      "id": 243,
+      "platform": "news",
+      "name": "Nelly Cheboi, who creates computer labs for Kenyan schoolchildren, is CNN's Hero of the Year [CNN]",
+      "source": "CNN",
+      "url": "https://www.cnn.com/2022/12/11/us/cnn-heroes-all-star-tribute-hero-of-the-year/index.html"
+    },
+    {
+      "id": 244,
+      "platform": "news",
+      "name": "CNN Heroes: Sharing the Spotlight [CNN]",
+      "source": "CNN",
+      "url": "https://www.cnn.com/specials/cnn-heroes-salutes-special"
+    },
+    {
+      "id": 245,
+      "platform": "news",
+      "name": "Donate now to a Top 10 CNN Hero [CNN]",
+      "source": "CNN",
+      "url": "https://www.cnn.com/videos/tv/2021/11/26/how-to-donate-matching-cnnheroes.cnn"
+    },
+    {
+      "id": 246,
+      "platform": "news",
+      "name": "0% intro APR until 2024 is 100% insane [CNN]",
+      "source": "CNN",
+      "url": "https://www.fool.com/the-ascent/credit-cards/landing/wells-fargo-reflect-review/?utm_site=theascent&utm_campaign=ta-cc-co-cnn-welref2-ron-5-hp-sfpb&utm_medium=cpc&utm_source=cnn"
+    },
+    {
+      "id": 247,
+      "platform": "news",
+      "name": "It's official: now avoid credit card interest into 2024 [CNN]",
+      "source": "CNN",
+      "url": "https://www.fool.com/the-ascent/credit-cards/landing/citi-simplicity-review/?utm_site=theascent&utm_campaign=ta-cc-co-cnn-citisimp2-ron-5-hp-sfpb&utm_medium=cpc&utm_source=cnn"
+    },
+    {
+      "id": 248,
+      "platform": "news",
+      "name": "Experts: this is the best cash back card of 2022 [CNN]",
+      "source": "CNN",
+      "url": "https://www.fool.com/the-ascent/credit-cards/landing/wells-fargo-active-cash-card-review/?utm_site=theascent&utm_campaign=ta-cc-co-cnn-welac2-ron-5-hp-sfpb&utm_medium=cpc&utm_source=cnn"
+    },
+    {
+      "id": 249,
+      "platform": "news",
+      "name": "Turn Your Rising Home Equity Into Cash You Can Use [CNN]",
+      "source": "CNN",
+      "url": "https://www.lendingtree.com/?splitterid=home-equity&cproduct=he&cchannel=content&csource=cnn&cmethod=heform&ccreative=risingequitycash_housemoneystack&placement_name=sectionfronts&ad_headline=risingequitycash&ad_image_name=housemoneystack&ctype=sectionfronts&bdst=revshare&mtaid=AC53E&esourceid=6348616"
+    },
+    {
+      "id": 250,
+      "platform": "news",
+      "name": "Dream Big with a Home Equity Loan [CNN]",
+      "source": "CNN",
+      "url": "https://www.lendingtree.com/?splitterid=home-equity&cproduct=he&cchannel=content&csource=cnn&cmethod=heform&ccreative=dreambighomeequity_housemoneystack&placement_name=sectionfronts&ad_headline=dreambighomeequity&ad_image_name=housemoneystack&ctype=sectionfronts&bdst=revshare&mtaid=AC53E&esourceid=6348616"
+    },
+    {
+      "id": 251,
+      "platform": "news",
+      "name": "Want Cash Out of Your Home? Here Are Your Best Options [CNN]",
+      "source": "CNN",
+      "url": "https://www.lendingtree.com/?splitterid=home-equity&cproduct=he&cchannel=content&csource=cnn&cmethod=heform&ccreative=cashoutoptions_housemoneystack&placement_name=sectionfronts&ad_headline=cashoutoptions&ad_image_name=housemoneystack&ctype=sectionfronts&bdst=revshare&mtaid=AC53E&esourceid=6348616"
+    },
+    {
+      "id": 252,
+      "platform": "news",
+      "name": "Five Takeaways From the First Day of the G-20 Summit [The Wall Street Journal]",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/politics/policy/five-takeaways-from-the-first-day-of-the-g-20-summit-f9bd59e0?mod=rss_worldnews"
+    },
+    {
+      "id": 253,
+      "platform": "news",
+      "name": "Behind the Nvidia Affair: How Beijing’s Spies Find and Exploit Access [The Wall Street Journal]",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/world/china/behind-the-nvidia-affair-how-beijings-spies-find-and-exploit-access-d3261c50?mod=rss_worldnews"
+    },
+    {
+      "id": 254,
+      "platform": "news",
+      "name": "Colombia Severs Diplomatic Ties With Cuba and Nicaragua [The Wall Street Journal]",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/world/americas/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua-caa1f09a?mod=rss_worldnews"
+    },
+    {
+      "id": 255,
+      "platform": "news",
+      "name": "China’s Economy Sputters Further, Leaving Exports as the Only Plus [The Wall Street Journal]",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/world/china/chinas-economy-sputters-further-leaving-exports-as-the-only-plus-eeb3710f?mod=rss_worldnews"
+    },
+    {
+      "id": 256,
+      "platform": "news",
+      "name": "On the Edge of a Remote Desert, China Expands a Laboratory for Drone Warfare [The Wall Street Journal]",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/world/china/on-the-edge-of-a-remote-desert-china-expands-a-laboratory-for-drone-warfare-5c62871c?mod=rss_worldnews"
+    },
+    {
+      "id": 257,
+      "platform": "news",
+      "name": "The 12 Hours of Terror Aboard a Tanker Attacked Twice by Iran [The Wall Street Journal]",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/world/middle-east/the-12-hours-of-terror-aboard-a-tanker-attacked-twice-by-iran-ee44d9a3?mod=rss_worldnews"
+    },
+    {
+      "id": 258,
+      "platform": "news",
+      "name": "Israel’s New Government Moves Quickly to Break With Netanyahu [The Wall Street Journal]",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/world/middle-east/israels-new-government-moves-quickly-to-break-with-netanyahu-9b05576c?mod=rss_worldnews"
+    },
+    {
+      "id": 259,
+      "platform": "news",
+      "name": "How a Bungled Attack on a U.K. Air Base Signaled a New Phase in Iran’s Covert War [The Wall Street Journal]",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/world/iran-uk-airbase-attack-plan-872c1b6c?mod=rss_worldnews"
+    },
+    {
+      "id": 260,
+      "platform": "news",
+      "name": "Trump Is Preparing to Host New Israeli Leader at Mar-a-Lago Next Week [The Wall Street Journal]",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/world/middle-east/trump-is-preparing-to-host-new-israeli-leader-at-mar-a-lago-next-week-7fddd9f1?mod=rss_worldnews"
+    },
+    {
+      "id": 261,
+      "platform": "news",
+      "name": "Violent Protest in Israel Signals Coming Challenge for New Government [The Wall Street Journal]",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/world/middle-east/violent-protest-in-israel-signals-coming-challenge-for-new-government-7a184a68?mod=rss_worldnews"
+    },
+    {
+      "id": 262,
+      "platform": "news",
+      "name": "See How the Gulf’s Shimmering Skyscrapers Became a Big Point of Vulnerability [The Wall Street Journal]",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/world/middle-east/see-how-the-gulfs-shimmering-skyscrapers-became-a-big-point-of-vulnerability-6150a4cf?mod=rss_worldnews"
+    },
+    {
+      "id": 263,
+      "platform": "news",
+      "name": "U.S. and India Sign Trade Deal, With Tariff Details Still Unclear [The Wall Street Journal]",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/economy/trade/u-s-and-india-sign-trade-deal-with-tariff-details-still-unclear-6c647b45?mod=rss_worldnews"
+    },
+    {
+      "id": 264,
+      "platform": "news",
+      "name": "Kim Jong Un Wants North Koreans to Use an App to Send Him ‘Donations’ [The Wall Street Journal]",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/world/asia/kim-jong-un-wants-north-koreans-to-use-an-app-to-send-him-donations-ad5747c4?mod=rss_worldnews"
+    },
+    {
+      "id": 265,
+      "platform": "news",
+      "name": "It Found Shackleton’s Lost Ship. Now It’s Hunting for Flight MH370. [The Wall Street Journal]",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/world/asia/it-found-shackletons-lost-ship-now-its-hunting-for-flight-mh370-c3f6ba7b?mod=rss_worldnews"
+    },
+    {
+      "id": 266,
+      "platform": "news",
+      "name": "Caught Between Trump and China, Japan Sets Big Uplift in Defense Spending [The Wall Street Journal]",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/world/asia/caught-between-trump-and-china-japan-to-boost-defense-spending-c2fc09c6?mod=rss_worldnews"
+    },
+    {
+      "id": 267,
+      "platform": "news",
+      "name": "Kim Jong Un’s Deeply Held State Secret: A Potential Male Heir [The Wall Street Journal]",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/world/asia/kim-jong-uns-deeply-held-state-secret-a-potential-male-heir-3fc09a29?mod=rss_worldnews"
+    },
+    {
+      "id": 268,
+      "platform": "news",
+      "name": "Indian Prime Minister’s Feted Canada Trip Represents a Dizzying Diplomatic Reset [The Wall Street Journal]",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/world/americas/indian-prime-ministers-feted-canada-trip-represents-a-dizzying-diplomatic-reset-a5bee5f5?mod=rss_worldnews"
+    },
+    {
+      "id": 269,
+      "platform": "news",
+      "name": "Stellantis Scraps Sale of Canada Plant After Striking Deal With Government [The Wall Street Journal]",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/world/americas/stellantis-scraps-sale-of-canada-plant-after-reaching-deal-with-government-7d5796ba?mod=rss_worldnews"
+    },
+    {
+      "id": 270,
+      "platform": "news",
+      "name": "Canada Plans a New Foreign-Spy Unit, Seeking More Autonomy [The Wall Street Journal]",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/world/americas/canada-plans-a-new-foreign-spy-unit-seeking-more-autonomy-8a51ef7e?mod=rss_worldnews"
+    },
+    {
+      "id": 271,
+      "platform": "news",
+      "name": "Colombia Hunts for Suspects in Drone Attack on President [The Wall Street Journal]",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/world/americas/colombia-hunts-for-suspects-in-drone-attack-on-president-35804c02?mod=rss_worldnews"
+    },
+    {
+      "id": 272,
+      "platform": "news",
+      "name": "Canada’s Antitrust Watchdog Eyes GFL Deal for Secure Waste [The Wall Street Journal]",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/world/americas/canadas-antitrust-watchdog-eyes-gfl-deal-for-secure-waste-2de467d1?mod=rss_worldnews"
+    },
+    {
+      "id": 273,
+      "platform": "news",
+      "name": "ECB And BOE Expected to Match Fed’s Hike, But Not Its Guidance [The Wall Street Journal]",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/pro/central-banking/ecb-and-boe-expected-to-match-feds-hike-but-not-its-guidance-d0a2c83e?mod=rss_worldnews"
+    },
+    {
+      "id": 274,
+      "platform": "news",
+      "name": "BOE, U.K. Watchdog Set out Plans for Regulating Blockchain-Based Assets [The Wall Street Journal]",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/world/uk/boe-u-k-watchdog-set-out-plans-for-regulating-blockchain-based-assets-4163606a?mod=rss_worldnews"
+    },
+    {
+      "id": 275,
+      "platform": "news",
+      "name": "Brits Confront a Future Without Their Beloved Guide to Society’s Elite [The Wall Street Journal]",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/world/uk/brits-confront-a-future-without-their-beloved-guide-to-societys-elite-3d1853cc?mod=rss_worldnews"
+    },
+    {
+      "id": 276,
+      "platform": "news",
+      "name": "BOE’s Breeden Says Another Rate Rise Isn’t Guaranteed [The Wall Street Journal]",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/world/uk/boes-breeden-says-another-rate-rise-isnt-assured-7b75ea4c?mod=rss_worldnews"
+    },
+    {
+      "id": 277,
+      "platform": "news",
+      "name": "New Zealand Election Ends in Deadlock, Turns Outsider Into Kingmaker [The Wall Street Journal]",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/politics/elections/new-zealand-election-ends-in-deadlock-turns-outsider-into-kingmaker-b1708432?mod=rss_worldnews"
+    },
+    {
+      "id": 278,
+      "platform": "news",
+      "name": "Opinion | The Man Who Saved Canada [The Wall Street Journal]",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/opinion/paul-martin-jr-dies-age-88-canada-finance-minister-24d30ecf?mod=rss_worldnews"
+    },
+    {
+      "id": 279,
+      "platform": "news",
+      "name": "Opinion | Let Jensen Huang Win the AI Race [The Wall Street Journal]",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/opinion/let-jensen-huang-win-the-ai-race-2cecf997?mod=rss_worldnews"
+    },
+    {
+      "id": 280,
+      "platform": "news",
+      "name": "Opinion | This Man May Have the World’s Hardest Job [The Wall Street Journal]",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/opinion/this-man-may-have-the-worlds-hardest-job-b38b7662?mod=rss_worldnews"
+    },
+    {
+      "id": 281,
+      "platform": "news",
+      "name": "Opinion | U.N. Out of Lebanon [The Wall Street Journal]",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/opinion/u-n-out-of-lebanon-7e7975a5?mod=rss_worldnews"
+    },
+    {
+      "id": 282,
+      "platform": "news",
+      "name": "Jacky Liang's killing: I won't blame all Black people, and I won't excuse the system [Fox News]",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/opinion/jacky-liang-killing-wont-blame-all-black-people-wont-excuse-system"
+    },
+    {
+      "id": 283,
+      "platform": "news",
+      "name": "'Painter' preview goes viral as Walton Goggins takes on ex-Green Beret role in new action movie [Fox News]",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/outkick-culture/painter-preview-goes-viral-walton-goggins-takes-ex-green-beret-role-new-action-movie"
+    },
+    {
+      "id": 284,
+      "platform": "news",
+      "name": "Giants QB Jaxson Dart's girlfriend Marissa Ayers details his wild years-long effort to win her over [Fox News]",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/outkick-sports/giants-qb-jaxson-dart-girlfriend-marissa-ayers-details-wild-years-long-effort-win-her-over"
+    },
+    {
+      "id": 285,
+      "platform": "news",
+      "name": "WWE legend Torrie Wilson still No 1 in fans' hearts as she makes appearance at John Cena Classic [Fox News]",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/outkick-sports/wwe-legend-torrie-wilson-no-1-fans-hearts-appearance-john-cena-classic"
+    },
+    {
+      "id": 286,
+      "platform": "news",
+      "name": "EXCLUSIVE: Hawley invokes America's founding with push for national day of prayer and fasting [Fox News]",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/media/exclusive-hawley-invokes-americas-founding-push-national-day-prayer-fasting"
+    },
+    {
+      "id": 287,
+      "platform": "news",
+      "name": "Isabel May shares how she got Tim McGraw to shatter during emotional '1883' death scene [Fox News]",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/outkick-culture/isabel-may-shares-how-she-got-tim-mcgraw-shatter-emotional-1883-death-scene"
+    },
+    {
+      "id": 288,
+      "platform": "news",
+      "name": "WHAT DO YOU THINK? George W Bush praises Nancy Pelosi [Fox News]",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/politics/what-do-you-think-george-w-bush-praises-nancy-pelosi"
+    },
+    {
+      "id": 289,
+      "platform": "news",
+      "name": "Man arrested after 2 strangers hit in head with hammer by Midtown Manhattan subway station [Fox News]",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/us/man-arrested-after-2-strangers-hit-head-hammer-midtown-manhattan-subway-station"
+    },
+    {
+      "id": 290,
+      "platform": "news",
+      "name": "Columbia University protesters confront former Obama Cabinet member, accuse him of profiting from 'genocide' [Fox News]",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/media/columbia-university-protesters-confront-former-obama-cabinet-member-accuse-him-profiting-from-genocide"
+    },
+    {
+      "id": 291,
+      "platform": "news",
+      "name": "Travis Hunter gets last laugh with DK Metcalf after heated exchange in Jaguars' beatdown of Steelers [Fox News]",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/outkick-sports/travis-hunter-last-laugh-dk-metcalf-heated-exchange-jaguars-beatdown-steelers"
+    },
+    {
+      "id": 292,
+      "platform": "news",
+      "name": "The Killers guitarist shares chilling footage of intruders after wife leaps from window with baby to escape [Fox News]",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/entertainment/killers-guitarist-shares-chilling-footage-intruders-after-wife-leaps-from-window-baby-escape"
+    },
+    {
+      "id": 293,
+      "platform": "news",
+      "name": "Brave New York City subway riders form human shield around teen being yelled at by unstable man [Fox News]",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/us/brave-new-york-city-subway-riders-form-human-shield-around-teen-being-yelled-unstable-man"
+    },
+    {
+      "id": 294,
+      "platform": "news",
+      "name": "Former WWE prospect charged in deadly Florida crash, officials say [Fox News]",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/outkick-sports/former-wwe-prospect-charged-deadly-florida-crash-officials-say"
+    },
+    {
+      "id": 295,
+      "platform": "news",
+      "name": "Trump admin cuts off federal aid to Minnesota amid 'rampant' fraud [Fox News]",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/politics/trump-admin-cuts-federal-aid-minnesota-amid-rampant-fraud"
+    },
+    {
+      "id": 296,
+      "platform": "news",
+      "name": "Locals crowded out in their own city push back as fees jump 80% for outsiders [Fox News]",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/travel/locals-crowded-out-own-city-push-back-fees-jump-80-outsiders"
+    },
+    {
+      "id": 297,
+      "platform": "news",
+      "name": "EXCLUSIVE: Trump’s nationwide crime crackdown gains momentum as governors rally behind White House [Fox News]",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/politics/exclusive-trumps-nationwide-crime-crackdown-gains-momentum-governors-rally-white-house"
+    },
+    {
+      "id": 298,
+      "platform": "news",
+      "name": "Lawyer for 15-year-old suspect claims Jacky Liang escalated deadly subway clash before beating death [Fox News]",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/us/lawyer-15-year-old-suspect-claims-jacky-liang-escalated-deadly-subway-clash-before-beating-death"
+    },
+    {
+      "id": 299,
+      "platform": "news",
+      "name": "Newly released video appears to show teens harass Jacky Liang before fatal beating and more top headlines [Fox News]",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/us/newly-released-video-appears-show-teens-harass-jacky-liang-before-fatal-beating-more-top-headlines"
+    },
+    {
+      "id": 300,
+      "platform": "news",
+      "name": "Packers fans are fed up with Matt LaFleur after coaching gaffe helps Bills erase a 17-point deficit [Fox News]",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/outkick-sports/packers-fans-fed-up-matt-lafleur-coaching-gaffe-helps-bills-erase-17-point-deficit"
+    },
+    {
+      "id": 301,
+      "platform": "news",
+      "name": "John Cena Classic winners, match rankings and more [Fox News]",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/outkick-sports/john-cena-classic-winners-match-rankings"
+    },
+    {
+      "id": 302,
+      "platform": "news",
+      "name": "Former President George W Bush credits Pelosi with 'patriotism,' 'faith' and 'compassion' [Fox News]",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/politics/former-president-george-w-bush-credits-pelosi-patriotism-faith-compassion"
+    },
+    {
+      "id": 303,
+      "platform": "news",
+      "name": "Eagles doc coincidentally takes leave amid Hurts investigation; Bills' Superman returns; Browns' big chance [Fox News]",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/outkick-sports/eagles-doc-coincidentally-takes-leave-amid-hurts-investigation-bills-superman-returns-browns-big-chance"
+    },
+    {
+      "id": 304,
+      "platform": "news",
+      "name": "From high school track to the Trail Blazers, transgender activism grips Portland's sports scene [Fox News]",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/outkick-sports/high-school-track-trail-blazers-transgender-activism-grips-portlands-sports-scene"
+    },
+    {
+      "id": 305,
+      "platform": "news",
+      "name": "Terrence Howard regrets blaming parents in Jacky Liang killing while Azealia Banks doubles down on racist rant [Fox News]",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/entertainment/terrence-howard-regrets-blaming-parents-jacky-liang-killing-azealia-banks-doubles-down-racist-rant"
+    },
+    {
+      "id": 306,
+      "platform": "news",
+      "name": "New blood test could catch a deadly cancer before it’s too late, researchers say [Fox News]",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/health/new-blood-test-catch-deadly-cancer-before-too-late-researchers-say"
+    },
+    {
+      "id": 307,
+      "platform": "news",
+      "name": "Andy Serkis often revisits his six favorite books [New York Post]",
+      "source": "New York Post",
+      "url": "https://pagesix.com/2026/12/15/lifestyle/andy-serkis-shares-his-six-favorite-books/"
+    },
+    {
+      "id": 308,
+      "platform": "news",
+      "name": "Andy Serkis often revisits his six favorite books [New York Post]",
+      "source": "New York Post",
+      "url": "https://pagesix.com/2026/12/15/lifestyle/andy-serkis-shares-his-six-favorite-books/"
+    },
+    {
+      "id": 309,
+      "platform": "news",
+      "name": "Why Martin Freeman says his ‘Only Murders in the Building’ role is ‘stupid’ [New York Post]",
+      "source": "New York Post",
+      "url": "https://decider.com/2026/12/15/why-martin-freeman-says-his-only-murders-in-the-building-role-is-stupid/"
+    },
+    {
+      "id": 310,
+      "platform": "news",
+      "name": "Rob Lowe breaks his silence on 13-year-old niece Fiona’s tragic death: ‘We face that tragedy as a family’ [New York Post]",
+      "source": "New York Post",
+      "url": "https://pagesix.com/2026/12/15/celebrity-news/rob-lowe-breaks-his-silence-on-13-year-old-niece-fionas-tragic-death-we-face-that-tragedy-as-a-family/"
+    },
+    {
+      "id": 311,
+      "platform": "news",
+      "name": "Rob Lowe breaks his silence on 13-year-old niece Fiona’s tragic death: ‘We face that tragedy as a family’ [New York Post]",
+      "source": "New York Post",
+      "url": "https://pagesix.com/2026/12/15/celebrity-news/rob-lowe-breaks-his-silence-on-13-year-old-niece-fionas-tragic-death-we-face-that-tragedy-as-a-family/"
+    },
+    {
+      "id": 312,
+      "platform": "news",
+      "name": "CAA signs a pair of NFL on-air talent including top sideline reporter amid Aikman benching [New York Post]",
+      "source": "New York Post",
+      "url": "https://pagesix.com/2026/12/15/hollywood/caa-signs-a-pair-of-nfl-on-air-talent-including-top-sideline-reporter-amid-aikman-benching/"
+    },
+    {
+      "id": 313,
+      "platform": "news",
+      "name": "Malibu community in uproar after disturbing videos surface of resident whipping horses [New York Post]",
+      "source": "New York Post",
+      "url": "https://pagesix.com/2026/12/15/hollywood/malibu-community-in-uproar-after-disturbing-videos-surface-of-resident-whipping-horses/"
+    },
+    {
+      "id": 314,
+      "platform": "news",
+      "name": "Conan O’Brien skips A-list holiday party, hosts intimate affair 1 year after Rob and Michele Reiner’s shocking death [New York Post]",
+      "source": "New York Post",
+      "url": "https://pagesix.com/2026/12/15/hollywood/conan-obrien-skips-a-list-holiday-party-hosts-intimate-affair-1-year-after-rob-and-michele-reiners-shocking-death/"
+    },
+    {
+      "id": 315,
+      "platform": "news",
+      "name": "Trump tells world leaders there are some at G20 ‘I don’t respect, even in the slightest’ [New York Post]",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/15/us-news/trump-tells-world-leaders-there-are-some-at-g20-i-dont-respect-even-in-the-slightest/"
+    },
+    {
+      "id": 316,
+      "platform": "news",
+      "name": "Passenger fighting for her life after speeding Mercedes crashes while she’s ‘standing up out of the sunroof’: cops [New York Post]",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/15/world-news/toronto-mercedes-passenger-fighting-for-life-after-crashing-while-standing-out-sunroof/"
+    },
+    {
+      "id": 317,
+      "platform": "news",
+      "name": "Hochul to install $350M modern fare gates at over 50 NYC subway stations in wake of Jacky Liang murder [New York Post]",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/15/us-news/hochul-plans-to-install-350m-modern-fare-gates-at-over-50-nyc-subway-stations/"
+    },
+    {
+      "id": 318,
+      "platform": "news",
+      "name": "Buccaneers star Bucky Irving posts cryptic Instagram messages: ‘If I leave’ [New York Post]",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/15/sports/buccaneers-bucky-irving-posts-cryptic-instagram-messages/"
+    },
+    {
+      "id": 319,
+      "platform": "news",
+      "name": "Ho-ho-hidden gems: NYC’s most underrated holiday bars and restaurants [New York Post]",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/15/lifestyle/nycs-best-underrated-christmas-bars-for-avoiding-crowds/"
+    },
+    {
+      "id": 320,
+      "platform": "news",
+      "name": "Tired of starting over? Turn your weight-loss goals into results with Arbor [New York Post]",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/15/shopping/arbor-glp-1-weight-loss-plans/"
+    },
+    {
+      "id": 321,
+      "platform": "news",
+      "name": "Kourtney Kardashian primed for billionaire status after selling wellness brand Lemme for staggering sum [New York Post]",
+      "source": "New York Post",
+      "url": "https://pagesix.com/2026/12/15/style/kourtney-kardashian-primed-for-billionaire-status-after-selling-lemme-for-staggering-sum/"
+    },
+    {
+      "id": 322,
+      "platform": "news",
+      "name": "Kourtney Kardashian primed for billionaire status after selling wellness brand Lemme for staggering sum [New York Post]",
+      "source": "New York Post",
+      "url": "https://pagesix.com/2026/12/15/style/kourtney-kardashian-primed-for-billionaire-status-after-selling-lemme-for-staggering-sum/"
+    },
+    {
+      "id": 323,
+      "platform": "news",
+      "name": "NASCAR driver Natalie Decker flaunts flag bikini look in raunchy new ad [New York Post]",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/15/sports/nascar-driver-natalie-decker-flaunts-flag-bikini-look-in-raunchy-new-ad/"
+    },
+    {
+      "id": 324,
+      "platform": "news",
+      "name": "The surprising reason Busy Philipps hasn’t filed for divorce from Marc Silverstein despite separating 5 years ago [New York Post]",
+      "source": "New York Post",
+      "url": "https://pagesix.com/2026/12/15/celebrity-news/why-busy-philipps-hasnt-filed-for-divorce-from-marc-silverstein-despite-separating-5-years-ago/"
+    },
+    {
+      "id": 325,
+      "platform": "news",
+      "name": "The surprising reason Busy Philipps hasn’t filed for divorce from Marc Silverstein despite separating 5 years ago [New York Post]",
+      "source": "New York Post",
+      "url": "https://pagesix.com/2026/12/15/celebrity-news/why-busy-philipps-hasnt-filed-for-divorce-from-marc-silverstein-despite-separating-5-years-ago/"
+    },
+    {
+      "id": 326,
+      "platform": "news",
+      "name": "The Korean toner pads women are using to get smoother-looking skin are back on sale [New York Post]",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/15/shopping/medicube-zero-pore-pads-are-back-on-sale-at-amazon/"
+    },
+    {
+      "id": 327,
+      "platform": "news",
+      "name": "George Kittle’s improbable comeback has 49ers flirting with NFL history [New York Post]",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/15/sports/how-george-kittle-overcame-achilles-tear-to-fuel-49ers-dominant-red-zone-offense/"
+    },
+    {
+      "id": 328,
+      "platform": "news",
+      "name": "What Michael Porter Jr. was thinking with outrageous ‘sabotage’ comments [New York Post]",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/15/sports/what-michael-porter-jr-was-thinking-with-outrageous-sabotage-comments/"
+    },
+    {
+      "id": 329,
+      "platform": "news",
+      "name": "The concealer women in their 40s are buying to hide dark circles without looking cakey, now half off [New York Post]",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/15/shopping/the-14-concealer-women-in-their-40s-are-buying-for-dark-circles/"
+    },
+    {
+      "id": 330,
+      "platform": "news",
+      "name": "Trevor Lawrence gets shocking injury news after win over Steelers [New York Post]",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/15/sports/trevor-lawrence-gets-shocking-injury-news-after-win-over-steelers/"
+    },
+    {
+      "id": 331,
+      "platform": "news",
+      "name": "EXCLUSIVE: Anti-Prediction Market Protesters At Mamdani’s ‘Tax The Rich’ Rally Were Paid Actors [The Daily Wire]",
+      "source": "The Daily Wire",
+      "url": "https://www.dailywire.com/news/exclusive-anti-prediction-market-protesters-at-mamdanis-tax-the-rich-rally-were-paid-actors"
+    },
+    {
+      "id": 332,
+      "platform": "news",
+      "name": "Video Blows Hole In Lawyer’s Claim That Slain Chef Jacky Liang ‘Escalated’ Subway Clash [The Daily Wire]",
+      "source": "The Daily Wire",
+      "url": "https://www.dailywire.com/news/video-blows-hole-in-lawyers-claim-that-slain-chef-jacky-liang-escalated-subway-clash"
+    },
+    {
+      "id": 333,
+      "platform": "news",
+      "name": "Two Planes Packed With Over 300 Passengers Crash At One Of America’s Busiest Airports [The Daily Wire]",
+      "source": "The Daily Wire",
+      "url": "https://www.dailywire.com/news/two-planes-packed-with-over-300-passengers-crash-at-one-of-americas-busiest-airports"
+    },
+    {
+      "id": 334,
+      "platform": "news",
+      "name": "Feds Found An Al Qaeda Leader In America, But They Can’t Deport Him Yet [The Daily Wire]",
+      "source": "The Daily Wire",
+      "url": "https://www.dailywire.com/news/feds-move-to-deport-al-qaeda-leader-who-entered-u-s-as-refugee"
+    },
+    {
+      "id": 335,
+      "platform": "news",
+      "name": "Medical Evidence Appears To Contradict Defense Attorney On Cause Of Death For Jacky Liang [The Daily Wire]",
+      "source": "The Daily Wire",
+      "url": "https://www.dailywire.com/news/medical-evidence-appears-to-contradict-defense-attorney-on-cause-of-death-for-jacky-liang"
+    },
+    {
+      "id": 336,
+      "platform": "news",
+      "name": "Teen Girl’s Lawyer Pushes New Defense In Chef’s Sickening Subway Murder [The Daily Wire]",
+      "source": "The Daily Wire",
+      "url": "https://www.dailywire.com/news/teen-girls-lawyer-pushes-twisted-defense-in-chefs-sickening-subway-murder"
+    },
+    {
+      "id": 337,
+      "platform": "news",
+      "name": "Illegal Immigrant Made Midair Bomb Threat To Delay Deportation [The Daily Wire]",
+      "source": "The Daily Wire",
+      "url": "https://www.dailywire.com/news/illegal-immigrant-made-midair-bomb-threat-to-delay-deportation"
+    },
+    {
+      "id": 338,
+      "platform": "news",
+      "name": "Trump Closes G20 Opener With Trade Deal Doubleheader [The Daily Wire]",
+      "source": "The Daily Wire",
+      "url": "https://www.dailywire.com/news/trump-announces-massive-trade-deal-with-india"
+    },
+    {
+      "id": 339,
+      "platform": "news",
+      "name": "‘Jacky’s Death Should Not Be In Vain’: Liang Family’s Lawyer Speaks Out After Subway Killing [The Daily Wire]",
+      "source": "The Daily Wire",
+      "url": "https://www.dailywire.com/news/jackys-death-should-not-be-in-vain-liang-familys-lawyer-speaks-out-after-subway-killing"
+    },
+    {
+      "id": 340,
+      "platform": "news",
+      "name": "Lunatic Judge Praises Teen Accused In Jacky Liang Killing As ‘Model Resident’ [The Daily Wire]",
+      "source": "The Daily Wire",
+      "url": "https://www.dailywire.com/news/lunatic-judge-praises-teen-accused-in-jacky-liang-killing-as-model-resident"
+    },
+    {
+      "id": 341,
+      "platform": "news",
+      "name": "EXCLUSIVE: Trump Admin Opens Probe Into Liberal City’s Treatment Of White Homeless People [The Daily Wire]",
+      "source": "The Daily Wire",
+      "url": "https://www.dailywire.com/news/exclusive-trump-admin-opens-probe-into-liberal-citys-treatment-of-white-homeless-people"
+    },
+    {
+      "id": 342,
+      "platform": "news",
+      "name": "Washington Female Athletes Take Girls’ Sports Fight To State Supreme Court [The Daily Wire]",
+      "source": "The Daily Wire",
+      "url": "https://www.dailywire.com/news/washington-female-athletes-take-girls-sports-fight-to-state-supreme-court"
+    },
+    {
+      "id": 343,
+      "platform": "news",
+      "name": "The Free Speech Line They Want To Erase [The Daily Wire]",
+      "source": "The Daily Wire",
+      "url": "https://www.dailywire.com/news/the-free-speech-line-they-want-to-erase"
+    },
+    {
+      "id": 344,
+      "platform": "news",
+      "name": "Anthropic CEO On His Company’s AI Models: ‘We Don’t Know How They Work’ [The Daily Wire]",
+      "source": "The Daily Wire",
+      "url": "https://www.dailywire.com/news/anthropic-ceo-on-his-companys-ai-models-we-dont-know-how-they-work"
+    },
+    {
+      "id": 345,
+      "platform": "news",
+      "name": "‘SNL’ Accidentally Made The Case For Motherhood [The Daily Wire]",
+      "source": "The Daily Wire",
+      "url": "https://www.dailywire.com/news/snl-accidentally-made-the-case-for-motherhood"
+    },
+    {
+      "id": 346,
+      "platform": "news",
+      "name": "EXCLUSIVE: ICE Deports Mexican Illegal Who Killed Great-Grandmother [The Daily Wire]",
+      "source": "The Daily Wire",
+      "url": "https://www.dailywire.com/news/exclusive-ice-deports-mexican-illegal-who-killed-great-grandmother"
+    },
+    {
+      "id": 347,
+      "platform": "news",
+      "name": "What Warren Buffett’s Children Will Get From His $157 Billion Fortune [The Daily Wire]",
+      "source": "The Daily Wire",
+      "url": "https://www.dailywire.com/news/what-warren-buffetts-children-will-get-from-his-157-billion-fortune"
+    },
+    {
+      "id": 348,
+      "platform": "news",
+      "name": "Teen Thug Blames 12-Year-Old Friend For Jacky Liang Killing [The Daily Wire]",
+      "source": "The Daily Wire",
+      "url": "https://www.dailywire.com/news/teen-thug-blames-12-year-old-friend-for-jacky-liang-killing"
+    },
+    {
+      "id": 349,
+      "platform": "news",
+      "name": "Barack Obama Gaslights America: You Only Imagined Communities Getting Along [The Daily Wire]",
+      "source": "The Daily Wire",
+      "url": "https://www.dailywire.com/news/barack-obama-gaslights-america-you-only-imagined-communities-getting-along"
+    },
+    {
+      "id": 350,
+      "platform": "news",
+      "name": "Why Economic Populism Won’t Deliver American Prosperity [The Daily Wire]",
+      "source": "The Daily Wire",
+      "url": "https://www.dailywire.com/news/why-economic-populism-wont-deliver-american-prosperity"
+    },
+    {
+      "id": 351,
+      "platform": "news",
+      "name": "SEE IT: Trump Admin Spells Out Its Latest Border Win In The Sand [The Daily Wire]",
+      "source": "The Daily Wire",
+      "url": "https://www.dailywire.com/news/see-it-trump-admin-spells-out-its-latest-border-win-in-the-sand"
+    },
+    {
+      "id": 352,
+      "platform": "news",
+      "name": "G20 Summit Brings Russia Clash — And A Traffic Nightmare To South Florida [The Daily Wire]",
+      "source": "The Daily Wire",
+      "url": "https://www.dailywire.com/news/g20-summit-brings-russia-clash-and-a-traffic-nightmare-to-south-florida"
+    },
+    {
+      "id": 353,
+      "platform": "news",
+      "name": "New James Bond Had A ‘Masculinity Crisis’ After His Fiancée Told Him To ‘Be A Man’ [The Daily Wire]",
+      "source": "The Daily Wire",
+      "url": "https://www.dailywire.com/news/new-james-bond-had-a-masculinity-crisis-after-his-fiancee-told-him-to-be-a-man"
+    },
+    {
+      "id": 354,
+      "platform": "news",
+      "name": "Don’t Fall for James Talarico’s Worst Lie Yet [The Daily Wire]",
+      "source": "The Daily Wire",
+      "url": "https://www.dailywire.com/news/dont-fall-for-james-talaricos-worst-lie-yet"
+    },
+    {
+      "id": 355,
+      "platform": "news",
+      "name": "Trump Warns U.S. Will Only Lose War In Iran If Dems Get In The Way [The Daily Wire]",
+      "source": "The Daily Wire",
+      "url": "https://www.dailywire.com/news/trump-warns-u-s-will-only-lose-war-in-iran-if-dems-get-in-the-way"
+    },
+    {
+      "id": 356,
+      "platform": "news",
+      "name": "Azealia Banks Gets Concert Canceled Over Jacky Liang Comments, Blames ‘Psyop’ [The Daily Wire]",
+      "source": "The Daily Wire",
+      "url": "https://www.dailywire.com/news/azealia-banks-gets-concert-canceled-over-jacky-liang-comments-blames-psyop"
+    },
+    {
+      "id": 357,
+      "platform": "news",
+      "name": "U.S. Hits Back At Iranian Claims After Tehran’s Drone Attack On U.S. Forces [The Daily Wire]",
+      "source": "The Daily Wire",
+      "url": "https://www.dailywire.com/news/u-s-hits-back-at-iranian-claims-after-tehrans-drone-attack-on-u-s-forces"
+    },
+    {
+      "id": 358,
+      "platform": "news",
+      "name": "SCOTUS Hands States Major Win On Ten Commandments In Schools [The Daily Wire]",
+      "source": "The Daily Wire",
+      "url": "https://www.dailywire.com/news/scotus-hands-states-major-win-on-ten-commandments-in-schools"
+    },
+    {
+      "id": 359,
+      "platform": "news",
+      "name": "He Went Viral For Harassing ICE Agents — Now He’s Facing Down Felony Charges And An Ankle Monitor [The Daily Wire]",
+      "source": "The Daily Wire",
+      "url": "https://www.dailywire.com/news/he-went-viral-for-harassing-ice-agents-now-hes-facing-down-felony-charges-and-an-ankle-monitor"
+    },
+    {
+      "id": 360,
+      "platform": "news",
+      "name": "The Myth Of The ‘Palestinian’ Jesus — And The Real Persecution It Hides [The Daily Wire]",
+      "source": "The Daily Wire",
+      "url": "https://www.dailywire.com/news/the-myth-of-the-palestinian-jesus-and-the-real-persecution-it-hides"
+    },
+    {
+      "id": 361,
+      "platform": "news",
+      "name": "Female Climate Activists Address Rape Threats, Physical Abuse, and Misogyny [Mother Jones]",
+      "source": "Mother Jones",
+      "url": "https://www.motherjones.com/politics/2026/12/female-women-climate-activists-rape-threats-physical-abuse-misogyny-harassment-intimidation-greta-thunberg-instagram-video/"
+    },
+    {
+      "id": 362,
+      "platform": "news",
+      "name": "Knives Out for JD Vance [Mother Jones]",
+      "source": "Mother Jones",
+      "url": "https://www.motherjones.com/politics/2026/12/jd-vance-marco-rubio-tucker-carlson-laura-loomer-maga-fighting/"
+    },
+    {
+      "id": 363,
+      "platform": "news",
+      "name": "Kelvin Wave Promises New Round of Coastal Devastation in California [Mother Jones]",
+      "source": "Mother Jones",
+      "url": "https://www.motherjones.com/environment/2026/12/kelvin-wave-promises-new-round-of-coastal-devastation-in-california/"
+    },
+    {
+      "id": 364,
+      "platform": "news",
+      "name": "Trump Loves Giving Event Contracts to a January 6–Associated Firm [Mother Jones]",
+      "source": "Mother Jones",
+      "url": "https://www.motherjones.com/politics/2026/12/trump-loves-giving-event-contracts-to-a-jan-6-associated-firm/"
+    },
+    {
+      "id": 365,
+      "platform": "news",
+      "name": "Environmentalists Are Warming Up to Geoengineering [Mother Jones]",
+      "source": "Mother Jones",
+      "url": "https://www.motherjones.com/environment/2026/12/geoengineering-climate-change-fossil-fuels-environmentalists/"
+    },
+    {
+      "id": 366,
+      "platform": "news",
+      "name": "A US Cybersecurity Firm Sold the Secret to Hacking Your Phone to a Notorious Spyware Empire [Mother Jones]",
+      "source": "Mother Jones",
+      "url": "https://www.motherjones.com/politics/2026/12/kryptos-logic-intellexa-predator-spyware-zero-day-exploits-surveillance/"
+    },
+    {
+      "id": 367,
+      "platform": "news",
+      "name": "Speaker Mike Johnson Has “No Regrets” [Mother Jones]",
+      "source": "Mother Jones",
+      "url": "https://www.motherjones.com/politics/2026/12/speaker-mike-johnson-has-no-regrets/"
+    },
+    {
+      "id": 368,
+      "platform": "news",
+      "name": "Judge Sends Trump’s DC Golf Plans Out of Bounds [Mother Jones]",
+      "source": "Mother Jones",
+      "url": "https://www.motherjones.com/politics/2026/12/judge-sends-trumps-dc-golf-plans-out-of-bounds/"
+    },
+    {
+      "id": 369,
+      "platform": "news",
+      "name": "What a 25-Pound Mystery Box of Rejected Stuff Taught Me About Gift Giving [Mother Jones]",
+      "source": "Mother Jones",
+      "url": "https://www.motherjones.com/environment/2026/12/christmas-hannukah-holiday-gifts-happiness-returns-trash-waste-fundelivered-environment-consumerism-ecommerce/"
+    },
+    {
+      "id": 370,
+      "platform": "news",
+      "name": "Milwaukee Mosque Shooting Follows a Year of Islamophobia by Public Officials [Mother Jones]",
+      "source": "Mother Jones",
+      "url": "https://www.motherjones.com/politics/2026/12/milwaukee-islamic-dawah-center-mosque-shooting-islamophobia-trump-cruz-reitz-loomer-lang-dangerous-rhetoric/"
+    },
+    {
+      "id": 371,
+      "platform": "news",
+      "name": "What Democrats are planning next on the Epstein files [Axios]",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/15/democrats-epstein-files-trump-roadmap"
+    },
+    {
+      "id": 372,
+      "platform": "news",
+      "name": "Judge tosses charges against James Comey [Axios]",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/14/james-comey-charges-tossed-judge"
+    },
+    {
+      "id": 373,
+      "platform": "news",
+      "name": "Exclusive: OpenAI pitches new federal, global AI agencies [Axios]",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies"
+    },
+    {
+      "id": 374,
+      "platform": "news",
+      "name": "The Affordable Care Act exchanges are shrinking [Axios]",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/15/affordable-care-act-exchanges-shrinking"
+    },
+    {
+      "id": 375,
+      "platform": "news",
+      "name": "The deputy UN ambassador giving Trump a \"headache\" [Axios]",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/15/un-deputy-ambassador-trump"
+    },
+    {
+      "id": 376,
+      "platform": "news",
+      "name": "My first day with Skydive — and the future of computing [Axios]",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/15/openai-skydive-review-future-computing"
+    },
+    {
+      "id": 377,
+      "platform": "news",
+      "name": "Scoop: House Democrats lobby Jeffries for Slotkin's proposed AI select committee [Axios]",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/15/jeffries-letter-ai-select-committee-slotkin-house"
+    },
+    {
+      "id": 378,
+      "platform": "news",
+      "name": "AI anxiety defines 2026's words of the year [Axios]",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/14/ai-human-words-of-the-year"
+    },
+    {
+      "id": 379,
+      "platform": "news",
+      "name": "Trump: Putin agrees to extend holiday ceasefire with Ukraine [Axios]",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/14/ukraine-war-ceasefire-putin-zelensky-trump"
+    },
+    {
+      "id": 380,
+      "platform": "news",
+      "name": "Fed governor Cook's lawyer calls White House hearing \"an ambush\" [Axios]",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/14/lisa-cook-hearing-ambush-mortgage-fraud"
+    },
+    {
+      "id": 381,
+      "platform": "news",
+      "name": "Supreme Court lets Louisiana, Texas mandate Ten Commandments in public schools [Axios]",
+      "source": "Axios",
+      "url": "https://www.axios.com/local/new-orleans/2026/12/14/supreme-court-ten-commandments-schools-texas-louisiana"
+    },
+    {
+      "id": 382,
+      "platform": "news",
+      "name": "Exclusive: Trump influencer Alex Bruesewitz warns GOP: You flunked social media during midterms [Axios]",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/14/exclusive-trump-influencer-alex-bruesewitz-warns-gop-you-flunked-social-media-during-midterms"
+    },
+    {
+      "id": 383,
+      "platform": "news",
+      "name": "Vance's holiday charm offensive has an eye on 2028 [Axios]",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/14/vances-holiday-charm-offensive-has-an-eye-on-2028"
+    },
+    {
+      "id": 384,
+      "platform": "news",
+      "name": "Scoop: House Dems hit with early pressure for AI crackdown [Axios]",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/14/ai-democrats-congress-guardrails-ad-safety-freeze"
+    },
+    {
+      "id": 385,
+      "platform": "news",
+      "name": "NSA coordination delayed OpenAI and Anthropic's encryption warnings by up to seven weeks [Axios]",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/14/cryptographers-open-letter-openai-anthropic"
+    },
+    {
+      "id": 386,
+      "platform": "news",
+      "name": "White House counsel clears Grenell of wrongdoing in pay-for-play Kennedy Center case [Axios]",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/14/grenell-habba-kennedy-center-case"
+    },
+    {
+      "id": 387,
+      "platform": "news",
+      "name": "Scoop: Saudi defense minister lobbies Trump for deescalation in Iran [Axios]",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/13/saudi-defense-minister-meet-trump-deescalation-iran"
+    },
+    {
+      "id": 388,
+      "platform": "news",
+      "name": "Inside Rubio's presidential tease as 2028 looms [Axios]",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/13/marco-rubio-president-tease-20289"
+    },
+    {
+      "id": 389,
+      "platform": "news",
+      "name": "Unions warn Dems weighing 2028 campaigns: Don't ban data centers [Axios]",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/13/unions-democrats-data-centers"
+    },
+    {
+      "id": 390,
+      "platform": "news",
+      "name": "Scoop: Beshear starts hiring for expected '28 campaign [Axios]",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/13/beshear-hiring-staff-2028-campaign"
+    },
+    {
+      "id": 391,
+      "platform": "news",
+      "name": "Trump to meet Israel's Eisenkot at Mar-a-Lago as he weighs Iran strikes [Axios]",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/13/trump-eisenkot-israel-mar-a-lago-iran"
+    },
+    {
+      "id": 392,
+      "platform": "news",
+      "name": "Congress poised to abandon hundreds of civil rights cold cases [Axios]",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/13/civil-rights-cold-cases-shutdown-congress"
+    },
+    {
+      "id": 393,
+      "platform": "news",
+      "name": "Exclusive: Visa CEO Ryan McInerney elected Business Roundtable chair [Axios]",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/13/visa-ceo-ryan-mcinerney-business-roundtable-chair"
+    },
+    {
+      "id": 394,
+      "platform": "news",
+      "name": "The AI race's ultimate endgame: One company [Axios]",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/13/anthropic-monopoly-ai-race-superintelligence"
+    },
+    {
+      "id": 395,
+      "platform": "news",
+      "name": "The left wants AI to reshape America's national security agenda [Axios]",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/13/progressives-ai-arms-race-china-warren"
+    },
+    {
+      "id": 396,
+      "platform": "news",
+      "name": "This Christmas, AI could spoil Santa's magic [Axios]",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/13/christmas-2026-ai-santa-chatgpt"
+    },
+    {
+      "id": 397,
+      "platform": "news",
+      "name": "Eisenkot appoints Ron Prosor as Israel's new U.S. ambassador [Axios]",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/12/eisenkot-ron-prosor-israel-ambassador-us"
+    },
+    {
+      "id": 398,
+      "platform": "news",
+      "name": "Why Congress keeps flirting with government shutdowns [Axios]",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/12/why-government-shutdowns-keep-happening"
+    },
+    {
+      "id": 399,
+      "platform": "news",
+      "name": "Exclusive: Vance warns of anti-AI revolution, prods CEOs to share gains [Axios]",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/12/vance-anti-ai-revolution-ceos-share-gains"
+    },
+    {
+      "id": 400,
+      "platform": "news",
+      "name": "AI-fueled chaos marches into everyday life [Axios]",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/12/ai-cyberattacks-daily-life"
+    },
+    {
+      "id": 401,
+      "platform": "news",
+      "name": "Diplomacy by day, glitz by night [Politico]",
+      "source": "Politico",
+      "url": "https://www.politico.com/video/2026/12/15/diplomacy-by-day-glitz-by-night-2254342"
+    },
+    {
+      "id": 402,
+      "platform": "news",
+      "name": "Poll: Americans want a 2028 nominee they agree with — rather than someone they think can win [Politico]",
+      "source": "Politico",
+      "url": "https://www.politico.com/news/2026/12/15/poll-2028-electability-voters-01210221"
+    },
+    {
+      "id": 403,
+      "platform": "news",
+      "name": "Josh Hawley is praying about America. And maybe his political future. [Politico]",
+      "source": "Politico",
+      "url": "https://www.politico.com/news/2026/12/15/josh-hawley-fast-prayer-2028-future-01210892"
+    },
+    {
+      "id": 404,
+      "platform": "news",
+      "name": "Trump takes the G20 stage [Politico]",
+      "source": "Politico",
+      "url": "https://www.politico.com/video/2026/12/14/trump-takes-the-g20-stage-2253957"
+    },
+    {
+      "id": 405,
+      "platform": "news",
+      "name": "Khanna, Pritzker, Newsom? The left looks for a 2028 standard-bearer. [Politico]",
+      "source": "Politico",
+      "url": "https://www.politico.com/news/2026/12/14/progressive-democrats-2028-presidential-primary-01208305"
+    },
+    {
+      "id": 406,
+      "platform": "news",
+      "name": "DNC picks Philadelphia for 2028 convention [Politico]",
+      "source": "Politico",
+      "url": "https://www.politico.com/news/2026/12/13/democratic-2028-convention-philadelphia-dnc-01209114"
+    },
+    {
+      "id": 407,
+      "platform": "news",
+      "name": "Inside Democrats’ race to go viral in 2028 [Politico]",
+      "source": "Politico",
+      "url": "https://www.politico.com/news/2026/12/13/2028-democrats-digital-clip-social-media-01208173"
+    },
+    {
+      "id": 408,
+      "platform": "news",
+      "name": "The nation’s cartoonists on the week in politics [Politico]",
+      "source": "Politico",
+      "url": "https://www.politico.com/gallery/2026/12/11/the-nations-cartoonists-on-the-week-in-politics-01206157"
+    },
+    {
+      "id": 409,
+      "platform": "news",
+      "name": "Vance and Rubio’s Cold War? [Politico]",
+      "source": "Politico",
+      "url": "https://www.politico.com/video/2026/12/11/vance-and-rubios-cold-war-2252652"
+    },
+    {
+      "id": 410,
+      "platform": "news",
+      "name": "Why Volodymyr Zelenskyy is 'more frustrated than ever | Full Interview [Politico]",
+      "source": "Politico",
+      "url": "https://www.politico.com/video/2026/12/11/why-volodymyr-zelenskyy-is-more-frustrated-than-ever-full-interview-2252251"
+    },
+    {
+      "id": 411,
+      "platform": "news",
+      "name": "Rep. Chris Deluzio privately says he plans to run for Fetterman’s Senate seat [Politico]",
+      "source": "Politico",
+      "url": "https://www.politico.com/news/2026/12/10/chris-deluzio-fetterman-senate-seat-01205164"
+    },
+    {
+      "id": 412,
+      "platform": "news",
+      "name": "Democratic advisers to 2028 hopefuls meet Labour officials in London [Politico]",
+      "source": "Politico",
+      "url": "https://www.politico.com/news/2026/12/10/democrats-labour-presidential-2028-01202405"
+    },
+    {
+      "id": 413,
+      "platform": "news",
+      "name": "Dems descend on Downing Street [Politico]",
+      "source": "Politico",
+      "url": "https://www.politico.com/video/2026/12/10/dems-descend-on-downing-street-2252167"
+    },
+    {
+      "id": 414,
+      "platform": "news",
+      "name": "Republicans say ‘no amnesty.’ We asked them what that means. [Politico]",
+      "source": "Politico",
+      "url": "https://www.politico.com/news/2026/12/10/gop-amnesty-immigration-fight-01198863"
+    },
+    {
+      "id": 415,
+      "platform": "news",
+      "name": "Vance praises Joe Gruters amid RNC chair fight [Politico]",
+      "source": "Politico",
+      "url": "https://www.politico.com/news/2026/12/09/vance-gruters-rnc-chair-fight-01203573"
+    },
+    {
+      "id": 416,
+      "platform": "news",
+      "name": "Marco Rubio leaves door open for White House bid [Politico]",
+      "source": "Politico",
+      "url": "https://www.politico.com/news/2026/12/09/marco-rubio-door-open-2028-01202151"
+    },
+    {
+      "id": 417,
+      "platform": "news",
+      "name": "Why Zelenskyy doesn’t think Trump wants Ukraine to win [Politico]",
+      "source": "Politico",
+      "url": "https://www.politico.com/video/2026/12/09/why-zelenskyy-doesnt-think-trump-wants-ukraine-to-win-2251490"
+    },
+    {
+      "id": 418,
+      "platform": "news",
+      "name": "AOC’s Senate bid has the progressive left scrambling [Politico]",
+      "source": "Politico",
+      "url": "https://www.politico.com/news/2026/12/08/alexandria-ocasio-cortez-progressive-scramble-01199440"
+    },
+    {
+      "id": 419,
+      "platform": "news",
+      "name": "‘I think she cruises’: AOC starts to clear the New York Senate field [Politico]",
+      "source": "Politico",
+      "url": "https://www.politico.com/news/2026/12/08/alexandria-ocasio-cortez-senate-new-york-field-01198479"
+    },
+    {
+      "id": 420,
+      "platform": "news",
+      "name": "AOC announces run for the Senate [Politico]",
+      "source": "Politico",
+      "url": "https://www.politico.com/news/2026/12/08/aoc-2028-senate-new-york-01197823"
+    },
+    {
+      "id": 421,
+      "platform": "news",
+      "name": "Nancy Pelosi’s farewell [Politico]",
+      "source": "Politico",
+      "url": "https://www.politico.com/video/2026/12/08/nancy-pelosis-farewell-2250206"
+    },
+    {
+      "id": 422,
+      "platform": "news",
+      "name": "Progressives are waiting on AOC [Politico]",
+      "source": "Politico",
+      "url": "https://www.politico.com/video/2026/12/07/progressives-are-waiting-on-aoc-2249070"
+    },
+    {
+      "id": 423,
+      "platform": "news",
+      "name": "‘Senator AOC’: Chuck Schumer's retirement avoids a brewing 2028 challenge [Politico]",
+      "source": "Politico",
+      "url": "https://www.politico.com/news/2026/12/06/aoc-senate-2028-01195068"
+    },
+    {
+      "id": 424,
+      "platform": "news",
+      "name": "Poll: Democrats are ending the year with no clear leader [Politico]",
+      "source": "Politico",
+      "url": "https://www.politico.com/news/2026/12/05/poll-democrat-republican-party-leader-00963946"
+    },
+    {
+      "id": 425,
+      "platform": "news",
+      "name": "State GOP chairs facing calls for removal nationwide [Politico]",
+      "source": "Politico",
+      "url": "https://www.politico.com/news/2026/12/05/state-gop-chair-elections-01194212"
+    },
+    {
+      "id": 426,
+      "platform": "news",
+      "name": "New campaign finance reports show how Dems eyeing 2028 set themselves up in 2026 [Politico]",
+      "source": "Politico",
+      "url": "https://www.politico.com/news/2026/12/04/new-campaign-finance-reports-show-how-dems-eyeing-2028-set-themselves-up-in-2026-01193796"
+    },
+    {
+      "id": 427,
+      "platform": "news",
+      "name": "Inside the leadership turmoil at a top LGBTQ+ political group [Politico]",
+      "source": "Politico",
+      "url": "https://www.politico.com/news/2026/12/04/lgbtq-victory-fund-staff-leadership-01192892"
+    },
+    {
+      "id": 428,
+      "platform": "news",
+      "name": "Huang’s shadow falls on Vance [Politico]",
+      "source": "Politico",
+      "url": "https://www.politico.com/video/2026/12/04/huangs-shadow-falls-on-vance-2247134"
+    },
+    {
+      "id": 429,
+      "platform": "news",
+      "name": "The nation’s cartoonists on the week in politics [Politico]",
+      "source": "Politico",
+      "url": "https://www.politico.com/gallery/2026/12/04/the-nations-cartoonists-on-the-week-in-politics-01192390"
+    },
+    {
+      "id": 430,
+      "platform": "news",
+      "name": "Gavin Newsom wants ‘speed limits’ on AI. Can California set them? [Politico]",
+      "source": "Politico",
+      "url": "https://www.politico.com/video/2026/12/04/gavin-newsom-wants-speed-limits-on-ai-can-california-set-them-2246560"
+    },
+    {
+      "id": 431,
+      "platform": "news",
+      "name": "Canada-India trade deal terms remain unclear for Canada's biggest export [CBC News]",
+      "source": "CBC News",
+      "url": "https://www.cbc.ca/news/politics/modi-carney-trade-deal-details-9.7461395?cmp=rss"
+    },
+    {
+      "id": 432,
+      "platform": "news",
+      "name": "Canadians have lost $14.3B to private online gambling sites — mostly on casino games [CBC News]",
+      "source": "CBC News",
+      "url": "https://www.cbc.ca/news/investigates/online-gambling-igaming-business-9.7460937?cmp=rss"
+    },
+    {
+      "id": 433,
+      "platform": "news",
+      "name": "Ukraine prisoners en route to Belarus for what could be largest POW exchange of the war [CBC News]",
+      "source": "CBC News",
+      "url": "https://www.cbc.ca/news/world/russia-ukraine-2-day-prisoner-exchange-9.7461961?cmp=rss"
+    },
+    {
+      "id": 434,
+      "platform": "news",
+      "name": "Porter Airlines pilots issue 72-hour strike notice ahead of peak holiday travel season [CBC News]",
+      "source": "CBC News",
+      "url": "https://www.cbc.ca/news/canada/porter-airlines-strike-notice-9.7461805?cmp=rss"
+    },
+    {
+      "id": 435,
+      "platform": "news",
+      "name": "Incident reports reveal horrific accounts of youth in crisis at N.B. facility [CBC News]",
+      "source": "CBC News",
+      "url": "https://www.cbc.ca/news/canada/new-brunswick/incident-reports-youth-crisis-9.7454856?cmp=rss"
+    },
+    {
+      "id": 436,
+      "platform": "news",
+      "name": "Canadian home sales slid in November as interest rate hikes hit already slow market, association says [CBC News]",
+      "source": "CBC News",
+      "url": "https://www.cbc.ca/news/business/crea-november-2026-sales-slide-9.7461618?cmp=rss"
+    },
+    {
+      "id": 437,
+      "platform": "news",
+      "name": "N.L. photographer meets emperor penguins on 'totally magical' Antarctic expedition [CBC News]",
+      "source": "CBC News",
+      "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/michael-winsor-antarctica-9.7461252?cmp=rss"
+    },
+    {
+      "id": 438,
+      "platform": "news",
+      "name": "El Al, Delta Endeavor planes clip tails on the ground at New York's JFK airport [CBC News]",
+      "source": "CBC News",
+      "url": "https://www.cbc.ca/news/world/us-nyc-jfk-airport-collision-9.7461946?cmp=rss"
+    },
+    {
+      "id": 439,
+      "platform": "news",
+      "name": "Weston family pledges $122M to help Canadian athletes win more medals [CBC News]",
+      "source": "CBC News",
+      "url": "https://www.cbc.ca/sports/a-new-game-plan/sport-funding-weston-family-donation-9.7462015?cmp=rss"
+    },
+    {
+      "id": 440,
+      "platform": "news",
+      "name": "Canada says it will apologize to Innu in Labrador, as recommended by public inquiry [CBC News]",
+      "source": "CBC News",
+      "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/canada-labrador-innu-9.7461938?cmp=rss"
+    },
+    {
+      "id": 441,
+      "platform": "news",
+      "name": "Yukon premier among those calling for better screening at northern airports [CBC News]",
+      "source": "CBC News",
+      "url": "https://www.cbc.ca/news/canada/north/old-crow-airport-security-screening-9.7458044?cmp=rss"
+    },
+    {
+      "id": 442,
+      "platform": "news",
+      "name": "​Schoolchildren exposed to tear gas during Saskatoon police training exercise [CBC News]",
+      "source": "CBC News",
+      "url": "https://www.cbc.ca/news/canada/saskatoon/police-gas-children-school-exposure-training-exercise-tear-9.7460904?cmp=rss"
+    },
+    {
+      "id": 443,
+      "platform": "news",
+      "name": "Should fossil fuels be cited in every CBC report on extreme weather? [CBC News]",
+      "source": "CBC News",
+      "url": "https://www.cbc.ca/news/editorsblog/cbc-editors-blog-climate-change-fossil-fuels-9.7461269?cmp=rss"
+    },
+    {
+      "id": 444,
+      "platform": "news",
+      "name": "Cinemas are 'Dunesday' prepping for what could be the biggest box office weekend ever [CBC News]",
+      "source": "CBC News",
+      "url": "https://www.cbc.ca/news/entertainment/avengers-doomsday-dune-prep-9.7461292?cmp=rss"
+    },
+    {
+      "id": 445,
+      "platform": "news",
+      "name": "Carney tells Trump about all the trade deals he's signed with other partners [CBC News]",
+      "source": "CBC News",
+      "url": "https://www.cbc.ca/news/politics/carney-trump-trade-deals-9.7461619?cmp=rss"
+    },
+    {
+      "id": 446,
+      "platform": "news",
+      "name": "Delays, backlogs mark 1st anniversary of citizenship law changes [CBC News]",
+      "source": "CBC News",
+      "url": "https://www.cbc.ca/news/politics/c3-citizenship-descent-first-year-9.7461522?cmp=rss"
+    },
+    {
+      "id": 447,
+      "platform": "news",
+      "name": "Halifax man's seaweed-based plastic lands him on Forbes 30 Under 30 [CBC News]",
+      "source": "CBC News",
+      "url": "https://www.cbc.ca/radio/asithappens/alaagi-forbes-30-under-30-9.7461427?cmp=rss"
+    },
+    {
+      "id": 448,
+      "platform": "news",
+      "name": "Newborn survives airstrike after being pierced by shrapnel in mother's womb [CBC News]",
+      "source": "CBC News",
+      "url": "https://www.cbc.ca/news/world/gaza-baby-survives-strike-in-mother-womb-9.7461380?cmp=rss"
+    },
+    {
+      "id": 449,
+      "platform": "news",
+      "name": "The MultiPail runneth over: How a blue bucket became an internet sensation [CBC News]",
+      "source": "CBC News",
+      "url": "https://www.cbc.ca/news/world/multipail-viral-memes-9.7461658?cmp=rss"
+    },
+    {
+      "id": 450,
+      "platform": "news",
+      "name": "Canadian bird declared extinct for 1st time in 100 years [CBC News]",
+      "source": "CBC News",
+      "url": "https://www.cbc.ca/news/science/eskimo-curlew-extinct-9.7460446?cmp=rss"
+    },
+    {
+      "id": 451,
+      "platform": "news",
+      "name": "Russian ‘indoctrination’ of Ukrainian children violates international law, UN probe says [The Globe and Mail]",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-russian-indoctrination-ukrainian-children-violates-international-law/"
+    },
+    {
+      "id": 452,
+      "platform": "news",
+      "name": "‘Agency’ is Merriam-Webster’s word of the year [The Globe and Mail]",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-agency-merriam-webster-word-of-the-year/"
+    },
+    {
+      "id": 453,
+      "platform": "news",
+      "name": "TikTok settlement money from children’s privacy case being used for Trump’s construction projects [The Globe and Mail]",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/us-politics/article-tiktok-settlement-money-childrens-privacy-trump-construction-projects/"
+    },
+    {
+      "id": 454,
+      "platform": "news",
+      "name": "Tails of two planes collide on the ground at New York’s JFK Airport [The Globe and Mail]",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-new-york-jfk-airport-planes-clip-tails/"
+    },
+    {
+      "id": 455,
+      "platform": "news",
+      "name": "El Niño brings a new season of woe to Brazilian farmers beset by debts and suicides [The Globe and Mail]",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-el-nino-brings-new-season-of-woe-to-brazilian-farmers/"
+    },
+    {
+      "id": 456,
+      "platform": "news",
+      "name": "Trump to host China’s Xi for trade talks as G20 summit enters final day [The Globe and Mail]",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-trump-xi-g20-summit-trade-talks/"
+    },
+    {
+      "id": 457,
+      "platform": "news",
+      "name": "European leaders call on Putin to end war in Ukraine [The Globe and Mail]",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/video-european-leaders-call-on-putin-to-end-war-in-ukraine/"
+    },
+    {
+      "id": 458,
+      "platform": "news",
+      "name": "Speaking of world leaders, Trump says there are ‘a few’ he doesn’t like at G20 dinner [The Globe and Mail]",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/video-speaking-of-world-leaders-trump-says-there-are-a-few-he-doesnt-like-at/"
+    },
+    {
+      "id": 459,
+      "platform": "news",
+      "name": "Warren Buffett’s will leaves money for all long-time employees at Omaha headquarters [The Globe and Mail]",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-warren-buffett-will/"
+    },
+    {
+      "id": 460,
+      "platform": "news",
+      "name": "U.S. signs trade deal with India at G20 [The Globe and Mail]",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-us-india-trade-g20-trump-modi/"
+    },
+    {
+      "id": 461,
+      "platform": "news",
+      "name": "Judge rules that 17-year-old charged in NYC subway killing should be tried in adult court [The Globe and Mail]",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-judge-rules-17-year-old-charged-new-york-subway-killing-to-be-tried-in/"
+    },
+    {
+      "id": 462,
+      "platform": "news",
+      "name": "G20 summit opens with leaders split on AI governance, trade and Ukraine [The Globe and Mail]",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-g20-summit-florida-trump-world-leaders/"
+    },
+    {
+      "id": 463,
+      "platform": "news",
+      "name": "Teenager charged in NYC subway killing should be tried in adult court, judge rules [The Globe and Mail]",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/video-teenager-charged-in-nyc-subway-killing-should-be-tried-in-adult-court/"
+    },
+    {
+      "id": 464,
+      "platform": "news",
+      "name": "Trump heads to Florida G20 in weakened state after series of setbacks [The Globe and Mail]",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-trump-florida-g20-trade/"
+    },
+    {
+      "id": 465,
+      "platform": "news",
+      "name": "What to know about Israel’s commission of inquiry into Oct. 7 attack [The Globe and Mail]",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-israel-inquiry-oct-7-attack-netanyahu/"
+    },
+    {
+      "id": 466,
+      "platform": "news",
+      "name": "U.S. judge dismisses Trump administration’s latest prosecution of ex-FBI chief Comey [The Globe and Mail]",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-trump-fbi-comey-judge/"
+    },
+    {
+      "id": 467,
+      "platform": "news",
+      "name": "South Africa pushes back against Trump for excluding it from G20 summit [The Globe and Mail]",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-south-africa-pushes-back-against-trump-g20-exclusion/"
+    },
+    {
+      "id": 468,
+      "platform": "news",
+      "name": "EU targets Russian sports teams and tightens visa rules with sweeping new sanctions package [The Globe and Mail]",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-eu-targets-russian-sports-teams-and-tightens-visa-rules-with-sweeping/"
+    },
+    {
+      "id": 469,
+      "platform": "news",
+      "name": "Fatal blast at Serbian explosives plant could strain European TNT supply [The Globe and Mail]",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-serbia-explosives-europe-tnt/"
+    },
+    {
+      "id": 470,
+      "platform": "news",
+      "name": "China earthquake death toll rises to 62 as rescuers search in freezing temperatures [The Globe and Mail]",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-china-earthquake-death-toll-gansu-province/"
+    },
+    {
+      "id": 471,
+      "platform": "news",
+      "name": "Israel’s new government launches inquiry into security failures around Oct. 7 attacks [The Globe and Mail]",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-israel-new-government-inquiry-oct-7-attacks/"
+    },
+    {
+      "id": 472,
+      "platform": "news",
+      "name": "White House says there is no active criminal investigation of Federal Reserve’s Lisa Cook [The Globe and Mail]",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-white-house-says-no-active-criminal-investigation-fed-lisa-cook/"
+    },
+    {
+      "id": 473,
+      "platform": "news",
+      "name": "Russia announces three holiday ceasefires in Ukraine [The Globe and Mail]",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-russia-holiday-ceasefires-ukraine/"
+    },
+    {
+      "id": 474,
+      "platform": "news",
+      "name": "From trade deals to AI risks, here’s what to expect from this week’s G20 summit [The Globe and Mail]",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-what-to-expect-from-g20-summit-florida/"
+    },
+    {
+      "id": 475,
+      "platform": "news",
+      "name": "Everything you can expect from the G20 Summit in Florida [The Globe and Mail]",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/video-everything-you-can-expect-from-the-g20-summit-in-florida/"
+    },
+    {
+      "id": 476,
+      "platform": "news",
+      "name": "Gen Z rallied across the world in 2026. A rocky road lies ahead [The Globe and Mail]",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/video-gen-z-rallied-across-the-world-in-2026-a-rocky-road-lies-ahead/"
+    },
+    {
+      "id": 477,
+      "platform": "news",
+      "name": "Trade deal and Toronto rally seen as a double-barrelled win for Modi in India [The Globe and Mail]",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-trade-deal-and-toronto-rally-double-barrelled-win-for-modi-in-india/"
+    },
+    {
+      "id": 478,
+      "platform": "news",
+      "name": "At least 39 dead, 88 injured after strong earthquake in northwest China [The Globe and Mail]",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-northwest-china-strong-earthquake/"
+    },
+    {
+      "id": 479,
+      "platform": "news",
+      "name": "Fatal shooting at Indiana mall leaves one dead, prompts university lockdown [The Globe and Mail]",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-fatal-mall-shooting-indiana-university-lockdown/"
+    },
+    {
+      "id": 480,
+      "platform": "news",
+      "name": "Judge blocks Trump’s DC golf course redo [The Globe and Mail]",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/sports/article-judge-blocks-trumps-dc-golf-course-redo/"
+    },
+    {
+      "id": 481,
+      "platform": "news",
+      "name": "Three injured after two planes collide at JFK airport: ‘A LARGE JOLT’ [Toronto Sun]",
+      "source": "Toronto Sun",
+      "url": "https://torontosun.com/news/world/three-injured-two-planes-collide-jfk-airport"
+    },
+    {
+      "id": 482,
+      "platform": "news",
+      "name": "Dionne Warwick, 86, announces emotional retirement: ‘Over and out’ [Toronto Sun]",
+      "source": "Toronto Sun",
+      "url": "https://torontosun.com/entertainment/music/dionne-warwick-announces-retirement"
+    },
+    {
+      "id": 483,
+      "platform": "news",
+      "name": "OnlyFans star Adva Lavie caged for bilking sugar daddies [Toronto Sun]",
+      "source": "Toronto Sun",
+      "url": "https://torontosun.com/news/world/onlyfans-star-adva-lavie-caged"
+    },
+    {
+      "id": 484,
+      "platform": "news",
+      "name": "G20 summit puts Putin on defensive over Ukraine war [Toronto Sun]",
+      "source": "Toronto Sun",
+      "url": "https://torontosun.com/news/world/g20-summit-puts-putin-on-defensive-over-ukraine-war"
+    },
+    {
+      "id": 485,
+      "platform": "news",
+      "name": "New euro banknotes to feature birds and rivers in major revamp [Toronto Sun]",
+      "source": "Toronto Sun",
+      "url": "https://torontosun.com/news/world/new-euro-banknotes-to-feature-birds-and-rivers-in-major-revamp"
+    },
+    {
+      "id": 486,
+      "platform": "news",
+      "name": "Father-in-law appeals against conviction in Hong Kong model’s murder case [Toronto Sun]",
+      "source": "Toronto Sun",
+      "url": "https://torontosun.com/news/world/father-in-law-appeals-against-conviction-in-hong-kong-models-murder-case"
+    },
+    {
+      "id": 487,
+      "platform": "news",
+      "name": "Colombia cuts diplomatic ties with Cuba and Nicaragua [Toronto Sun]",
+      "source": "Toronto Sun",
+      "url": "https://torontosun.com/news/world/colombia-cuts-diplomatic-ties-with-cuba-and-nicaragua"
+    },
+    {
+      "id": 488,
+      "platform": "news",
+      "name": "California Supreme Court split over Newsom’s death row commutations [Toronto Sun]",
+      "source": "Toronto Sun",
+      "url": "https://torontosun.com/news/world/california-supreme-court-split-over-newsoms-death-row-commutations"
+    },
+    {
+      "id": 489,
+      "platform": "news",
+      "name": "La Leyenda brand cheese recalled in Ontario, two other provinces, over Listeria concerns [Toronto Sun]",
+      "source": "Toronto Sun",
+      "url": "https://torontosun.com/news/provincial/la-leyenda-brand-cheese-recalled-canada-listeria-concerns"
+    },
+    {
+      "id": 490,
+      "platform": "news",
+      "name": "Porter pilots set stage for strike after issuing 72-hour warning [Toronto Sun]",
+      "source": "Toronto Sun",
+      "url": "https://torontosun.com/news/national/porter-pilots-issue-72-hour-strike-warning"
+    },
+    {
+      "id": 491,
+      "platform": "news",
+      "name": "Araghchi calls for inclusive Persian Gulf security architecture free from foreign interference [IRNA]",
+      "source": "IRNA",
+      "url": "https://en.irna.ir/news/86350950/Araghchi-calls-for-inclusive-Persian-Gulf-security-architecture"
+    },
+    {
+      "id": 492,
+      "platform": "news",
+      "name": "US claim of sending medicine to Iran a sheer lie: Deputy FM [IRNA]",
+      "source": "IRNA",
+      "url": "https://en.irna.ir/news/86350936/US-claim-of-sending-medicine-to-Iran-a-sheer-lie-Deputy-FM"
+    },
+    {
+      "id": 493,
+      "platform": "news",
+      "name": "Iran vows continued support for Palestine’s liberation [IRNA]",
+      "source": "IRNA",
+      "url": "https://en.irna.ir/news/86350848/Iran-vows-continued-support-for-Palestine-s-liberation"
+    },
+    {
+      "id": 494,
+      "platform": "news",
+      "name": "Ghalibaf ridicules US plans for Iranian surrender ceremony [IRNA]",
+      "source": "IRNA",
+      "url": "https://en.irna.ir/news/86350846/Ghalibaf-ridicules-US-plans-for-Iranian-surrender-ceremony"
+    },
+    {
+      "id": 495,
+      "platform": "news",
+      "name": "Ghana FM urges end to war on Iran, calls for diplomatic efforts [IRNA]",
+      "source": "IRNA",
+      "url": "https://en.irna.ir/news/86350692/Ghana-FM-urges-end-to-war-on-Iran-calls-for-diplomatic-efforts"
+    },
+    {
+      "id": 496,
+      "platform": "news",
+      "name": "IRGC: Enemy’s operational capacity largely disrupted [IRNA]",
+      "source": "IRNA",
+      "url": "https://en.irna.ir/news/86350786/IRGC-Enemy-s-operational-capacity-largely-disrupted"
+    },
+    {
+      "id": 497,
+      "platform": "news",
+      "name": "Mine blasts set two violating tankers ablaze in north of Khasab, east of Strait of Hormuz [IRNA]",
+      "source": "IRNA",
+      "url": "https://en.irna.ir/news/86350651/Mine-blasts-set-two-violating-tankers-ablaze-in-north-of-Khasab"
+    },
+    {
+      "id": 498,
+      "platform": "news",
+      "name": "Ghana is Iran’s top trading partner in West Africa, says Araghchi [IRNA]",
+      "source": "IRNA",
+      "url": "https://en.irna.ir/news/86350605/Ghana-is-Iran-s-top-trading-partner-in-West-Africa-says-Araghchi"
+    },
+    {
+      "id": 499,
+      "platform": "news",
+      "name": "Iran displays belongings of martyred Leader’s granddaughter killed in 40-day war [IRNA]",
+      "source": "IRNA",
+      "url": "https://en.irna.ir/news/86350534/Iran-displays-belongings-of-martyred-Leader-s-granddaughter-killed"
+    },
+    {
+      "id": 500,
+      "platform": "news",
+      "name": "Araghchi urges leveraging shared potential to deepen ties between Iran, Alliance of Sahel States [IRNA]",
+      "source": "IRNA",
+      "url": "https://en.irna.ir/news/86350202/Araghchi-urges-leveraging-shared-potential-to-deepen-ties-between"
+    },
+    {
+      "id": 501,
+      "platform": "news",
+      "name": "Ghalibaf: Israeli regime nearing collapse [IRNA]",
+      "source": "IRNA",
+      "url": "https://en.irna.ir/news/86350435/Ghalibaf-Israeli-regime-nearing-collapse"
+    },
+    {
+      "id": 502,
+      "platform": "news",
+      "name": "Iran, Niger stress formation of joint energy working group [IRNA]",
+      "source": "IRNA",
+      "url": "https://en.irna.ir/news/86350255/Iran-Niger-stress-formation-of-joint-energy-working-group"
+    },
+    {
+      "id": 503,
+      "platform": "news",
+      "name": "Iran to target any US base used to launch attacks, regardless of location: SNSC secretary [IRNA]",
+      "source": "IRNA",
+      "url": "https://en.irna.ir/news/86350267/Iran-to-target-any-US-base-used-to-launch-attacks-regardless"
+    },
+    {
+      "id": 504,
+      "platform": "news",
+      "name": "Army Spokesperson: US intervention and dominance no longer viable [IRNA]",
+      "source": "IRNA",
+      "url": "https://en.irna.ir/news/86350278/Army-Spokesperson-US-intervention-and-dominance-no-longer-viable"
+    },
+    {
+      "id": 505,
+      "platform": "news",
+      "name": "Pezeshkian thanks Pope for opposing war, condemning US crimes in Iran [IRNA]",
+      "source": "IRNA",
+      "url": "https://en.irna.ir/news/86350293/Pezeshkian-thanks-Pope-for-opposing-war-condemning-US-crimes"
+    },
+    {
+      "id": 506,
+      "platform": "news",
+      "name": "Envoy: Financial restrictions, unjustifiable unilateral coercive measures amounts to crimes against humanity [IRNA]",
+      "source": "IRNA",
+      "url": "https://en.irna.ir/news/86350189/Envoy-Financial-restrictions-unjustifiable-unilateral-coercive"
+    },
+    {
+      "id": 507,
+      "platform": "news",
+      "name": "Two tankers hit sea mines in Strait of Hormuz: IRGC Navy [IRNA]",
+      "source": "IRNA",
+      "url": "https://en.irna.ir/news/86350152/Two-tankers-hit-sea-mines-in-Strait-of-Hormuz-IRGC-Navy"
+    },
+    {
+      "id": 508,
+      "platform": "news",
+      "name": "Araghchi in Ghana as part of Africa tour [IRNA]",
+      "source": "IRNA",
+      "url": "https://en.irna.ir/news/86350144/Araghchi-in-Ghana-as-part-of-Africa-tour"
+    },
+    {
+      "id": 509,
+      "platform": "news",
+      "name": "Fifth violating tanker catches fire in Strait of Hormuz: Iranian Navy [IRNA]",
+      "source": "IRNA",
+      "url": "https://en.irna.ir/news/86349946/Fifth-violating-tanker-catches-fire-in-Strait-of-Hormuz-Iranian"
+    },
+    {
+      "id": 510,
+      "platform": "news",
+      "name": "Yemeni forces shoot down fourth Saudi Bayraktar Akinci drone [IRNA]",
+      "source": "IRNA",
+      "url": "https://en.irna.ir/news/86349938/Yemeni-forces-shoot-down-fourth-Saudi-Bayraktar-Akinci-drone"
+    },
+    {
+      "id": 511,
+      "platform": "news",
+      "name": "Iran, three Sahel states agree to expand strategic cooperation [IRNA]",
+      "source": "IRNA",
+      "url": "https://en.irna.ir/news/86349910/Iran-three-Sahel-states-agree-to-expand-strategic-cooperation"
+    },
+    {
+      "id": 512,
+      "platform": "news",
+      "name": "Araghchi meets Malian counterpart in Niamey [IRNA]",
+      "source": "IRNA",
+      "url": "https://en.irna.ir/news/86349903/Araghchi-meets-Malian-counterpart-in-Niamey"
+    },
+    {
+      "id": 513,
+      "platform": "news",
+      "name": "Iran expresses sympathy with Serbia over deadly explosion [IRNA]",
+      "source": "IRNA",
+      "url": "https://en.irna.ir/news/86349872/Iran-expresses-sympathy-with-Serbia-over-deadly-explosion"
+    },
+    {
+      "id": 514,
+      "platform": "news",
+      "name": "Iran FM holds talks with Niger counterpart in Niamey [IRNA]",
+      "source": "IRNA",
+      "url": "https://en.irna.ir/news/86349899/Iran-FM-holds-talks-with-Niger-counterpart-in-Niamey"
+    },
+    {
+      "id": 515,
+      "platform": "news",
+      "name": "Repeating past security illusions will not bring regional stability: Baqaei [IRNA]",
+      "source": "IRNA",
+      "url": "https://en.irna.ir/news/86349764/Repeating-past-security-illusions-will-not-bring-regional-stability"
+    },
+    {
+      "id": 516,
+      "platform": "news",
+      "name": "Iran, Sahel states share anti-colonial positions, Araghchi says [IRNA]",
+      "source": "IRNA",
+      "url": "https://en.irna.ir/news/86349812/Iran-Sahel-states-share-anti-colonial-positions-Araghchi-says"
+    },
+    {
+      "id": 517,
+      "platform": "news",
+      "name": "Araghchi calls for summit with three AES member states to boost strategic ties [IRNA]",
+      "source": "IRNA",
+      "url": "https://en.irna.ir/news/86349784/Araghchi-calls-for-summit-with-three-AES-member-states-to-boost"
+    },
+    {
+      "id": 518,
+      "platform": "news",
+      "name": "Iran opens 3+1 consultative meeting in Niger [IRNA]",
+      "source": "IRNA",
+      "url": "https://en.irna.ir/news/86349659/Iran-opens-3-1-consultative-meeting-in-Niger"
+    },
+    {
+      "id": 519,
+      "platform": "news",
+      "name": "Iran takes pride in friendship with Africa: Foreign Ministry spox [IRNA]",
+      "source": "IRNA",
+      "url": "https://en.irna.ir/news/86349653/Iran-takes-pride-in-friendship-with-Africa-Foreign-Ministry"
+    },
+    {
+      "id": 520,
+      "platform": "news",
+      "name": "Another offending tanker catches fire in Strait of Hormuz: Iranian Navy [IRNA]",
+      "source": "IRNA",
+      "url": "https://en.irna.ir/news/86349646/Another-offending-tanker-catches-fire-in-Strait-of-Hormuz-Iranian"
+    },
+    {
+      "id": 521,
+      "platform": "news",
+      "name": "همسایه ایران در آستانه خرید ۴۸ جنگنده اف‌۳۵ [Hamshahri Online]",
+      "source": "Hamshahri Online",
+      "url": "https://www.hamshahrionline.ir/news/1094978/%D9%87%D9%85%D8%B3%D8%A7%DB%8C%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%D8%A2%D8%B3%D8%AA%D8%A7%D9%86%D9%87-%D8%AE%D8%B1%DB%8C%D8%AF-%DB%B4%DB%B8-%D8%AC%D9%86%DA%AF%D9%86%D8%AF%D9%87-%D8%A7%D9%81-%DB%B3%DB%B5"
+    },
+    {
+      "id": 522,
+      "platform": "news",
+      "name": "تسویه‌حساب در رأس قدرت؛ آیزنکوت سراغ کابوس نتانیاهو رفت | بزرگ‌ترین شکست اطلاعاتی تاریخ اسرائیل روی میز! [Hamshahri Online]",
+      "source": "Hamshahri Online",
+      "url": "https://www.hamshahrionline.ir/news/1094977/%D8%AA%D8%B3%D9%88%DB%8C%D9%87-%D8%AD%D8%B3%D8%A7%D8%A8-%D8%AF%D8%B1-%D8%B1%D8%A3%D8%B3-%D9%82%D8%AF%D8%B1%D8%AA-%D8%A2%DB%8C%D8%B2%D9%86%DA%A9%D9%88%D8%AA-%D8%B3%D8%B1%D8%A7%D8%BA-%DA%A9%D8%A7%D8%A8%D9%88%D8%B3-%D9%86%D8%AA%D8%A7%D9%86%DB%8C%D8%A7%D9%87%D9%88-%D8%B1%D9%81%D8%AA-%D8%A8%D8%B2%D8%B1%DA%AF-%D8%AA%D8%B1%DB%8C%D9%86"
+    },
+    {
+      "id": 523,
+      "platform": "news",
+      "name": "با کابوس هواگردهای دشمن آشنا شوید [Hamshahri Online]",
+      "source": "Hamshahri Online",
+      "url": "https://www.hamshahrionline.ir/news/1094922/%D8%A8%D8%A7-%DA%A9%D8%A7%D8%A8%D9%88%D8%B3-%D9%87%D9%88%D8%A7%DA%AF%D8%B1%D8%AF%D9%87%D8%A7%DB%8C-%D8%AF%D8%B4%D9%85%D9%86-%D8%A2%D8%B4%D9%86%D8%A7-%D8%B4%D9%88%DB%8C%D8%AF"
+    },
+    {
+      "id": 524,
+      "platform": "news",
+      "name": "اتاق فرمان هوشمند برای مدیریت انرژی شهرها [Hamshahri Online]",
+      "source": "Hamshahri Online",
+      "url": "https://www.hamshahrionline.ir/news/1094943/%D8%A7%D8%AA%D8%A7%D9%82-%D9%81%D8%B1%D9%85%D8%A7%D9%86-%D9%87%D9%88%D8%B4%D9%85%D9%86%D8%AF-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D8%AF%DB%8C%D8%B1%DB%8C%D8%AA-%D8%A7%D9%86%D8%B1%DA%98%DB%8C-%D8%B4%D9%87%D8%B1%D9%87%D8%A7"
+    },
+    {
+      "id": 525,
+      "platform": "news",
+      "name": "تصویب افزایش ۶۰ درصدی حقوق در جلسه هیئت دولت | گام مهم دولت پزشکیان برای ترمیم حقوق کارمندان [Hamshahri Online]",
+      "source": "Hamshahri Online",
+      "url": "https://www.hamshahrionline.ir/news/1094972/%D8%AA%D8%B5%D9%88%DB%8C%D8%A8-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%DB%B6%DB%B0-%D8%AF%D8%B1%D8%B5%D8%AF%DB%8C-%D8%AD%D9%82%D9%88%D9%82-%D8%AF%D8%B1-%D8%AC%D9%84%D8%B3%D9%87-%D9%87%DB%8C%D8%A6%D8%AA-%D8%AF%D9%88%D9%84%D8%AA-%DA%AF%D8%A7%D9%85-%D9%85%D9%87%D9%85-%D8%AF%D9%88%D9%84%D8%AA-%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C%D8%A7%D9%86"
+    },
+    {
+      "id": 526,
+      "platform": "news",
+      "name": "بالا گرفتن آتش شکاف سیاسی در سرزمین‌های اشغالی [Hamshahri Online]",
+      "source": "Hamshahri Online",
+      "url": "https://www.hamshahrionline.ir/news/1094926/%D8%A8%D8%A7%D9%84%D8%A7-%DA%AF%D8%B1%D9%81%D8%AA%D9%86-%D8%A2%D8%AA%D8%B4-%D8%B4%DA%A9%D8%A7%D9%81-%D8%B3%DB%8C%D8%A7%D8%B3%DB%8C-%D8%AF%D8%B1-%D8%B3%D8%B1%D8%B2%D9%85%DB%8C%D9%86-%D9%87%D8%A7%DB%8C-%D8%A7%D8%B4%D8%BA%D8%A7%D9%84%DB%8C"
+    },
+    {
+      "id": 527,
+      "platform": "news",
+      "name": "ادارات تهران چهارشنبه ۲۵ و شنبه ۲۸ آذرماه تعطیل می‌شوند؟ | اظهارات یک منبع آگاه درباره سناریوهای تعطیلی پایتخت [Hamshahri Online]",
+      "source": "Hamshahri Online",
+      "url": "https://www.hamshahrionline.ir/news/1094969/%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%DA%86%D9%87%D8%A7%D8%B1%D8%B4%D9%86%D8%A8%D9%87-%DB%B2%DB%B5-%D9%88-%D8%B4%D9%86%D8%A8%D9%87-%DB%B2%DB%B8-%D8%A2%D8%B0%D8%B1%D9%85%D8%A7%D9%87-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84-%D9%85%DB%8C-%D8%B4%D9%88%D9%86%D8%AF-%D8%A7%D8%B8%D9%87%D8%A7%D8%B1%D8%A7%D8%AA"
+    },
+    {
+      "id": 528,
+      "platform": "news",
+      "name": "بشقاب غذایی در روزهای شیوع آنفلوانزا [Hamshahri Online]",
+      "source": "Hamshahri Online",
+      "url": "https://www.hamshahrionline.ir/news/1094546/%D8%A8%D8%B4%D9%82%D8%A7%D8%A8-%D8%BA%D8%B0%D8%A7%DB%8C%DB%8C-%D8%AF%D8%B1-%D8%B1%D9%88%D8%B2%D9%87%D8%A7%DB%8C-%D8%B4%DB%8C%D9%88%D8%B9-%D8%A2%D9%86%D9%81%D9%84%D9%88%D8%A7%D9%86%D8%B2%D8%A7"
+    },
+    {
+      "id": 529,
+      "platform": "news",
+      "name": "لاتزیو؛ صدرنشین با جیب خالی [Hamshahri Online]",
+      "source": "Hamshahri Online",
+      "url": "https://www.hamshahrionline.ir/news/1094956/%D9%84%D8%A7%D8%AA%D8%B2%DB%8C%D9%88-%D8%B5%D8%AF%D8%B1%D9%86%D8%B4%DB%8C%D9%86-%D8%A8%D8%A7-%D8%AC%DB%8C%D8%A8-%D8%AE%D8%A7%D9%84%DB%8C"
+    },
+    {
+      "id": 530,
+      "platform": "news",
+      "name": "محمدجواد احمدی: مجموعه تاریخ سینمای پنج قاره اثر مهدی تهرانی یک سفر پژوهشی است [Hamshahri Online]",
+      "source": "Hamshahri Online",
+      "url": "https://www.hamshahrionline.ir/news/1094958/%D9%85%D8%AD%D9%85%D8%AF%D8%AC%D9%88%D8%A7%D8%AF-%D8%A7%D8%AD%D9%85%D8%AF%DB%8C-%D9%85%D8%AC%D9%85%D9%88%D8%B9%D9%87-%D8%AA%D8%A7%D8%B1%DB%8C%D8%AE-%D8%B3%DB%8C%D9%86%D9%85%D8%A7%DB%8C-%D9%BE%D9%86%D8%AC-%D9%82%D8%A7%D8%B1%D9%87-%D8%A7%D8%AB%D8%B1-%D9%85%D9%87%D8%AF%DB%8C-%D8%AA%D9%87%D8%B1%D8%A7%D9%86%DB%8C"
+    },
+    {
+      "id": 531,
+      "platform": "news",
+      "name": "تشدید نظارت بر قیمت‌های بازار شب یلدا | کمبود کالا در استان‌ها گزارش نشده است [Hamshahri Online]",
+      "source": "Hamshahri Online",
+      "url": "https://www.hamshahrionline.ir/news/1094961/%D8%AA%D8%B4%D8%AF%DB%8C%D8%AF-%D9%86%D8%B8%D8%A7%D8%B1%D8%AA-%D8%A8%D8%B1-%D9%82%DB%8C%D9%85%D8%AA-%D9%87%D8%A7%DB%8C-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%B4%D8%A8-%DB%8C%D9%84%D8%AF%D8%A7-%DA%A9%D9%85%D8%A8%D9%88%D8%AF-%DA%A9%D8%A7%D9%84%D8%A7-%D8%AF%D8%B1-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D9%87%D8%A7"
+    },
+    {
+      "id": 532,
+      "platform": "news",
+      "name": "مقام متهم به تغییر زمان ثبت‌شده یک تماس تلفنی در دفتر نخست‌وزیری برکنار شد [Hamshahri Online]",
+      "source": "Hamshahri Online",
+      "url": "https://www.hamshahrionline.ir/news/1094965/%D9%85%D9%82%D8%A7%D9%85-%D9%85%D8%AA%D9%87%D9%85-%D8%A8%D9%87-%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1-%D8%B2%D9%85%D8%A7%D9%86-%D8%AB%D8%A8%D8%AA-%D8%B4%D8%AF%D9%87-%DB%8C%DA%A9-%D8%AA%D9%85%D8%A7%D8%B3-%D8%AA%D9%84%D9%81%D9%86%DB%8C-%D8%AF%D8%B1-%D8%AF%D9%81%D8%AA%D8%B1-%D9%86%D8%AE%D8%B3%D8%AA-%D9%88%D8%B2%DB%8C%D8%B1%DB%8C"
+    },
+    {
+      "id": 533,
+      "platform": "news",
+      "name": "دو ایرانی در میان ۱۰۰ زن برتر علمی جهان [Hamshahri Online]",
+      "source": "Hamshahri Online",
+      "url": "https://www.hamshahrionline.ir/news/1094964/%D8%AF%D9%88-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C-%D8%AF%D8%B1-%D9%85%DB%8C%D8%A7%D9%86-%DB%B1%DB%B0%DB%B0-%D8%B2%D9%86-%D8%A8%D8%B1%D8%AA%D8%B1-%D8%B9%D9%84%D9%85%DB%8C-%D8%AC%D9%87%D8%A7%D9%86"
+    },
+    {
+      "id": 534,
+      "platform": "news",
+      "name": "شهرداری بدون اتکا به منابع دولتی پای کار نوسازی ناوگان ایستاد [Hamshahri Online]",
+      "source": "Hamshahri Online",
+      "url": "https://www.hamshahrionline.ir/news/1094949/%D8%B4%D9%87%D8%B1%D8%AF%D8%A7%D8%B1%DB%8C-%D8%A8%D8%AF%D9%88%D9%86-%D8%A7%D8%AA%DA%A9%D8%A7-%D8%A8%D9%87-%D9%85%D9%86%D8%A7%D8%A8%D8%B9-%D8%AF%D9%88%D9%84%D8%AA%DB%8C-%D9%BE%D8%A7%DB%8C-%DA%A9%D8%A7%D8%B1-%D9%86%D9%88%D8%B3%D8%A7%D8%B2%DB%8C-%D9%86%D8%A7%D9%88%DA%AF%D8%A7%D9%86-%D8%A7%DB%8C%D8%B3%D8%AA%D8%A7%D8%AF"
+    },
+    {
+      "id": 535,
+      "platform": "news",
+      "name": "قالیباف: کارکنان در شرایط جنگی صرفا وظیفه اداری ندارند ، وظیفه ملی نیز دارند [Hamshahri Online]",
+      "source": "Hamshahri Online",
+      "url": "https://www.hamshahrionline.ir/news/1094960/%D9%82%D8%A7%D9%84%DB%8C%D8%A8%D8%A7%D9%81-%DA%A9%D8%A7%D8%B1%DA%A9%D9%86%D8%A7%D9%86-%D8%AF%D8%B1-%D8%B4%D8%B1%D8%A7%DB%8C%D8%B7-%D8%AC%D9%86%DA%AF%DB%8C-%D8%B5%D8%B1%D9%81%D8%A7-%D9%88%D8%B8%DB%8C%D9%81%D9%87-%D8%A7%D8%AF%D8%A7%D8%B1%DB%8C-%D9%86%D8%AF%D8%A7%D8%B1%D9%86%D8%AF-%D9%88%D8%B8%DB%8C%D9%81%D9%87"
+    },
+    {
+      "id": 536,
+      "platform": "news",
+      "name": "۸ میلیون سید در ایران [Hamshahri Online]",
+      "source": "Hamshahri Online",
+      "url": "https://www.hamshahrionline.ir/photo/1094951/%DB%B8-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D8%B3%DB%8C%D8%AF-%D8%AF%D8%B1-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86"
+    },
+    {
+      "id": 537,
+      "platform": "news",
+      "name": "پاوه؛ آتش ایران بر اهداف دشمن [Hamshahri Online]",
+      "source": "Hamshahri Online",
+      "url": "https://www.hamshahrionline.ir/photo/1094955/%D9%BE%D8%A7%D9%88%D9%87-%D8%A2%D8%AA%D8%B4-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A8%D8%B1-%D8%A7%D9%87%D8%AF%D8%A7%D9%81-%D8%AF%D8%B4%D9%85%D9%86"
+    },
+    {
+      "id": 538,
+      "platform": "news",
+      "name": "سیاره پنهان منظومه شمسی [Hamshahri Online]",
+      "source": "Hamshahri Online",
+      "url": "https://www.hamshahrionline.ir/photo/1094957/%D8%B3%DB%8C%D8%A7%D8%B1%D9%87-%D9%BE%D9%86%D9%87%D8%A7%D9%86-%D9%85%D9%86%D8%B8%D9%88%D9%85%D9%87-%D8%B4%D9%85%D8%B3%DB%8C"
+    },
+    {
+      "id": 539,
+      "platform": "news",
+      "name": "معمای غیبت بن سلمان [Hamshahri Online]",
+      "source": "Hamshahri Online",
+      "url": "https://www.hamshahrionline.ir/photo/1094959/%D9%85%D8%B9%D9%85%D8%A7%DB%8C-%D8%BA%DB%8C%D8%A8%D8%AA-%D8%A8%D9%86-%D8%B3%D9%84%D9%85%D8%A7%D9%86"
+    },
+    {
+      "id": 540,
+      "platform": "news",
+      "name": "دو سیاه‌چاله غول‌پیکر فقط با ۵۷۰ سال نوری فاصله! [Hamshahri Online]",
+      "source": "Hamshahri Online",
+      "url": "https://www.hamshahrionline.ir/news/1094870/%D8%AF%D9%88-%D8%B3%DB%8C%D8%A7%D9%87-%DA%86%D8%A7%D9%84%D9%87-%D8%BA%D9%88%D9%84-%D9%BE%DB%8C%DA%A9%D8%B1-%D9%81%D9%82%D8%B7-%D8%A8%D8%A7-%DB%B5%DB%B7%DB%B0-%D8%B3%D8%A7%D9%84-%D9%86%D9%88%D8%B1%DB%8C-%D9%81%D8%A7%D8%B5%D9%84%D9%87"
+    },
+    {
+      "id": 541,
+      "platform": "news",
+      "name": "هشدار صنعت برق درباره فرسایش زیرساخت‌های انرژی | یارانه مصرف برق چقدر است؟ [Hamshahri Online]",
+      "source": "Hamshahri Online",
+      "url": "https://www.hamshahrionline.ir/news/1094954/%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D8%B5%D9%86%D8%B9%D8%AA-%D8%A8%D8%B1%D9%82-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D9%81%D8%B1%D8%B3%D8%A7%DB%8C%D8%B4-%D8%B2%DB%8C%D8%B1%D8%B3%D8%A7%D8%AE%D8%AA-%D9%87%D8%A7%DB%8C-%D8%A7%D9%86%D8%B1%DA%98%DB%8C-%DB%8C%D8%A7%D8%B1%D8%A7%D9%86%D9%87-%D9%85%D8%B5%D8%B1%D9%81"
+    },
+    {
+      "id": 542,
+      "platform": "news",
+      "name": "پتروفن؛ عبور از تفاهم‌نامه‌ها به دستاوردهای فناورانه در صنعت پتروشیمی [Hamshahri Online]",
+      "source": "Hamshahri Online",
+      "url": "https://www.hamshahrionline.ir/news/1094920/%D9%BE%D8%AA%D8%B1%D9%88%D9%81%D9%86-%D8%B9%D8%A8%D9%88%D8%B1-%D8%A7%D8%B2-%D8%AA%D9%81%D8%A7%D9%87%D9%85-%D9%86%D8%A7%D9%85%D9%87-%D9%87%D8%A7-%D8%A8%D9%87-%D8%AF%D8%B3%D8%AA%D8%A7%D9%88%D8%B1%D8%AF%D9%87%D8%A7%DB%8C-%D9%81%D9%86%D8%A7%D9%88%D8%B1%D8%A7%D9%86%D9%87-%D8%AF%D8%B1-%D8%B5%D9%86%D8%B9%D8%AA"
+    },
+    {
+      "id": 543,
+      "platform": "news",
+      "name": "متن کامل بیانیه جامعه مدرسین حوزه علمیه قم درباره مرجعیت آیت‌الله سید مجتبی خامنه‌ای [Hamshahri Online]",
+      "source": "Hamshahri Online",
+      "url": "https://www.hamshahrionline.ir/news/1094953/%D9%85%D8%AA%D9%86-%DA%A9%D8%A7%D9%85%D9%84-%D8%A8%DB%8C%D8%A7%D9%86%DB%8C%D9%87-%D8%AC%D8%A7%D9%85%D8%B9%D9%87-%D9%85%D8%AF%D8%B1%D8%B3%DB%8C%D9%86-%D8%AD%D9%88%D8%B2%D9%87-%D8%B9%D9%84%D9%85%DB%8C%D9%87-%D9%82%D9%85-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D9%85%D8%B1%D8%AC%D8%B9%DB%8C%D8%AA-%D8%A2%DB%8C%D8%AA-%D8%A7%D9%84%D9%84%D9%87"
+    },
+    {
+      "id": 544,
+      "platform": "news",
+      "name": "قطع گاز ۱۹۸۹ باغ ویلا در گیلان [Hamshahri Online]",
+      "source": "Hamshahri Online",
+      "url": "https://www.hamshahrionline.ir/photo/1094938/%D9%82%D8%B7%D8%B9-%DA%AF%D8%A7%D8%B2-%DB%B1%DB%B9%DB%B8%DB%B9-%D8%A8%D8%A7%D8%BA-%D9%88%DB%8C%D9%84%D8%A7-%D8%AF%D8%B1-%DA%AF%DB%8C%D9%84%D8%A7%D9%86"
+    }
+  ],
+  "clusters": [
+    {
+      "topic": "Iran war",
+      "rank": 10,
+      "trend_score": 2.58,
+      "platforms": [
+        "news"
+      ],
+      "n_outlets": 5,
+      "watchlist": true,
+      "signal_ids": [
+        257,
+        259,
+        262,
+        355,
+        357,
+        387,
+        491,
+        492,
+        494,
+        495,
+        496,
+        497,
+        499,
+        501,
+        503,
+        504,
+        505,
+        507,
+        509,
+        510,
+        515,
+        520,
+        521,
+        535,
+        537,
+        543,
+        391
+      ],
+      "qualified": true,
+      "status": "analysed"
+    },
+    {
+      "topic": "Trump hosts G20 summit in Florida",
+      "rank": 2,
+      "trend_score": 4.91,
+      "platforms": [
+        "bluesky",
+        "news"
+      ],
+      "n_outlets": 9,
+      "watchlist": false,
+      "signal_ids": [
+        146,
+        155,
+        175,
+        252,
+        315,
+        338,
+        352,
+        404,
+        458,
+        462,
+        464,
+        467,
+        474,
+        475,
+        484,
+        132,
+        135,
+        401
+      ],
+      "qualified": true,
+      "status": "analysed"
+    },
+    {
+      "topic": "US trade deals at G20",
+      "rank": null,
+      "trend_score": 2.32,
+      "platforms": [
+        "news"
+      ],
+      "n_outlets": 4,
+      "watchlist": false,
+      "signal_ids": [
+        163,
+        168,
+        263,
+        460,
+        196,
+        477,
+        268
+      ],
+      "qualified": false,
+      "status": "below threshold"
+    },
+    {
+      "topic": "Trump-Xi-Putin Shenzhen summit",
+      "rank": null,
+      "trend_score": 1.58,
+      "platforms": [
+        "news"
+      ],
+      "n_outlets": 2,
+      "watchlist": false,
+      "signal_ids": [
+        456,
+        203,
+        185
+      ],
+      "qualified": false,
+      "status": "below threshold"
+    },
+    {
+      "topic": "Ukraine war diplomacy",
+      "rank": 1,
+      "trend_score": 5.32,
+      "platforms": [
+        "bluesky",
+        "news"
+      ],
+      "n_outlets": 7,
+      "watchlist": false,
+      "signal_ids": [
+        149,
+        167,
+        174,
+        379,
+        473,
+        457,
+        131,
+        133,
+        130,
+        410,
+        417,
+        433,
+        137,
+        187,
+        451
+      ],
+      "qualified": true,
+      "status": "analysed"
+    },
+    {
+      "topic": "Eisenkot forms Israeli government",
+      "rank": 3,
+      "trend_score": 4.17,
+      "platforms": [
+        "news",
+        "wikipedia"
+      ],
+      "n_outlets": 5,
+      "watchlist": false,
+      "signal_ids": [
+        32,
+        177,
+        186,
+        188,
+        210,
+        217,
+        218,
+        258,
+        260,
+        261,
+        397,
+        204,
+        522,
+        526,
+        57
+      ],
+      "qualified": true,
+      "status": "analysed"
+    },
+    {
+      "topic": "Israel Oct. 7 inquiry",
+      "rank": null,
+      "trend_score": 2.0,
+      "platforms": [
+        "news"
+      ],
+      "n_outlets": 3,
+      "watchlist": false,
+      "signal_ids": [
+        157,
+        162,
+        184,
+        465,
+        471
+      ],
+      "qualified": false,
+      "status": "below threshold"
+    },
+    {
+      "topic": "Jacky Liang subway killing",
+      "rank": 5,
+      "trend_score": 3.58,
+      "platforms": [
+        "news",
+        "wikipedia"
+      ],
+      "n_outlets": 5,
+      "watchlist": false,
+      "signal_ids": [
+        15,
+        146,
+        282,
+        298,
+        299,
+        305,
+        317,
+        332,
+        335,
+        336,
+        339,
+        340,
+        348,
+        356,
+        461,
+        463
+      ],
+      "qualified": true,
+      "status": "analysed"
+    },
+    {
+      "topic": "Milwaukee mosque shooting",
+      "rank": 6,
+      "trend_score": 3.58,
+      "platforms": [
+        "bluesky",
+        "news",
+        "wikipedia"
+      ],
+      "n_outlets": 2,
+      "watchlist": false,
+      "signal_ids": [
+        34,
+        158,
+        370,
+        143
+      ],
+      "qualified": true,
+      "status": "analysed"
+    },
+    {
+      "topic": "Serbia explosives factory blasts",
+      "rank": null,
+      "trend_score": 2.32,
+      "platforms": [
+        "news"
+      ],
+      "n_outlets": 4,
+      "watchlist": false,
+      "signal_ids": [
+        173,
+        211,
+        221,
+        469,
+        513
+      ],
+      "qualified": false,
+      "status": "below threshold"
+    },
+    {
+      "topic": "Microsoft outage disrupts flights and services",
+      "rank": 7,
+      "trend_score": 3.58,
+      "platforms": [
+        "hackernews",
+        "mastodon",
+        "news"
+      ],
+      "n_outlets": 2,
+      "watchlist": false,
+      "signal_ids": [
+        81,
+        105,
+        197,
+        213
+      ],
+      "qualified": true,
+      "status": "analysed"
+    },
+    {
+      "topic": "Comey leak case dismissed",
+      "rank": null,
+      "trend_score": 2.32,
+      "platforms": [
+        "news"
+      ],
+      "n_outlets": 4,
+      "watchlist": false,
+      "signal_ids": [
+        154,
+        169,
+        372,
+        466
+      ],
+      "qualified": false,
+      "status": "below threshold"
+    },
+    {
+      "topic": "AOC announces 2028 Senate run",
+      "rank": null,
+      "trend_score": 1.0,
+      "platforms": [
+        "news"
+      ],
+      "n_outlets": 1,
+      "watchlist": false,
+      "signal_ids": [
+        418,
+        419,
+        420,
+        422,
+        423
+      ],
+      "qualified": false,
+      "status": "below threshold"
+    },
+    {
+      "topic": "Democratic 2028 field",
+      "rank": null,
+      "trend_score": 1.58,
+      "platforms": [
+        "news"
+      ],
+      "n_outlets": 2,
+      "watchlist": false,
+      "signal_ids": [
+        390,
+        402,
+        405,
+        406,
+        407,
+        412,
+        413,
+        424,
+        426
+      ],
+      "qualified": false,
+      "status": "below threshold"
+    },
+    {
+      "topic": "Rubio 2028 and Cuba",
+      "rank": null,
+      "trend_score": 2.32,
+      "platforms": [
+        "news"
+      ],
+      "n_outlets": 4,
+      "watchlist": false,
+      "signal_ids": [
+        388,
+        409,
+        416,
+        176,
+        190,
+        209,
+        383
+      ],
+      "qualified": false,
+      "status": "below threshold"
+    },
+    {
+      "topic": "Anthropic CEO says AI workings not understood",
+      "rank": 9,
+      "trend_score": 3.0,
+      "platforms": [
+        "bluesky",
+        "mastodon",
+        "news"
+      ],
+      "n_outlets": 1,
+      "watchlist": false,
+      "signal_ids": [
+        117,
+        142,
+        344
+      ],
+      "qualified": true,
+      "status": "listed only"
+    },
+    {
+      "topic": "AI policy and safeguards debate",
+      "rank": 4,
+      "trend_score": 4.17,
+      "platforms": [
+        "bluesky",
+        "mastodon",
+        "news"
+      ],
+      "n_outlets": 2,
+      "watchlist": false,
+      "signal_ids": [
+        107,
+        373,
+        377,
+        384,
+        395,
+        399,
+        430,
+        428,
+        101,
+        136
+      ],
+      "qualified": true,
+      "status": "analysed"
+    },
+    {
+      "topic": "AI cryptanalysis restrictions and NSA",
+      "rank": null,
+      "trend_score": 1.0,
+      "platforms": [
+        "news"
+      ],
+      "n_outlets": 1,
+      "watchlist": false,
+      "signal_ids": [
+        385
+      ],
+      "qualified": false,
+      "status": "below threshold"
+    },
+    {
+      "topic": "Nvidia investigates Jensen Huang",
+      "rank": null,
+      "trend_score": 1.58,
+      "platforms": [
+        "news"
+      ],
+      "n_outlets": 2,
+      "watchlist": false,
+      "signal_ids": [
+        253,
+        279,
+        148
+      ],
+      "qualified": false,
+      "status": "below threshold"
+    },
+    {
+      "topic": "UK blames Russia for energy cyberattack",
+      "rank": null,
+      "trend_score": 1.0,
+      "platforms": [
+        "news"
+      ],
+      "n_outlets": 1,
+      "watchlist": false,
+      "signal_ids": [
+        202
+      ],
+      "qualified": false,
+      "status": "below threshold"
+    },
+    {
+      "topic": "Paul Martin dies",
+      "rank": 8,
+      "trend_score": 3.58,
+      "platforms": [
+        "bluesky",
+        "news",
+        "wikipedia"
+      ],
+      "n_outlets": 2,
+      "watchlist": false,
+      "signal_ids": [
+        56,
+        140,
+        201,
+        278
+      ],
+      "qualified": true,
+      "status": "analysed"
+    },
+    {
+      "topic": "Raoni Metuktire dies",
+      "rank": null,
+      "trend_score": 2.0,
+      "platforms": [
+        "news"
+      ],
+      "n_outlets": 3,
+      "watchlist": false,
+      "signal_ids": [
+        171,
+        194,
+        208
+      ],
+      "qualified": false,
+      "status": "below threshold"
+    },
+    {
+      "topic": "Canada-India trade deal",
+      "rank": null,
+      "trend_score": 2.32,
+      "platforms": [
+        "news"
+      ],
+      "n_outlets": 4,
+      "watchlist": false,
+      "signal_ids": [
+        222,
+        431,
+        268,
+        477
+      ],
+      "qualified": false,
+      "status": "below threshold"
+    },
+    {
+      "topic": "Northwest China earthquake",
+      "rank": null,
+      "trend_score": 2.0,
+      "platforms": [
+        "news"
+      ],
+      "n_outlets": 3,
+      "watchlist": false,
+      "signal_ids": [
+        181,
+        215,
+        470,
+        478
+      ],
+      "qualified": false,
+      "status": "below threshold"
+    },
+    {
+      "topic": "India mine blast",
+      "rank": null,
+      "trend_score": 1.58,
+      "platforms": [
+        "news"
+      ],
+      "n_outlets": 2,
+      "watchlist": false,
+      "signal_ids": [
+        145,
+        182
+      ],
+      "qualified": false,
+      "status": "below threshold"
+    },
+    {
+      "topic": "JFK airport planes collide",
+      "rank": null,
+      "trend_score": 2.32,
+      "platforms": [
+        "news"
+      ],
+      "n_outlets": 4,
+      "watchlist": false,
+      "signal_ids": [
+        333,
+        438,
+        454,
+        481
+      ],
+      "qualified": false,
+      "status": "below threshold"
+    },
+    {
+      "topic": "Supreme Court Ten Commandments ruling",
+      "rank": null,
+      "trend_score": 2.0,
+      "platforms": [
+        "news"
+      ],
+      "n_outlets": 3,
+      "watchlist": false,
+      "signal_ids": [
+        156,
+        358,
+        381
+      ],
+      "qualified": false,
+      "status": "below threshold"
+    },
+    {
+      "topic": "Fed rate hike and central banks",
+      "rank": null,
+      "trend_score": 2.32,
+      "platforms": [
+        "news"
+      ],
+      "n_outlets": 4,
+      "watchlist": false,
+      "signal_ids": [
+        273,
+        276,
+        380,
+        472,
+        436
+      ],
+      "qualified": false,
+      "status": "below threshold"
+    },
+    {
+      "topic": "Colombia ties and president attack plot",
+      "rank": null,
+      "trend_score": 2.0,
+      "platforms": [
+        "news"
+      ],
+      "n_outlets": 3,
+      "watchlist": false,
+      "signal_ids": [
+        170,
+        254,
+        271,
+        487
+      ],
+      "qualified": false,
+      "status": "below threshold"
+    },
+    {
+      "topic": "Predator spyware code supplier",
+      "rank": 11,
+      "trend_score": 2.0,
+      "platforms": [
+        "hackernews",
+        "news"
+      ],
+      "n_outlets": 1,
+      "watchlist": false,
+      "signal_ids": [
+        82,
+        366
+      ],
+      "qualified": true,
+      "status": "listed only"
+    },
+    {
+      "topic": "Don McLean dies",
+      "rank": null,
+      "trend_score": 1.0,
+      "platforms": [
+        "wikipedia"
+      ],
+      "n_outlets": 0,
+      "watchlist": false,
+      "signal_ids": [
+        47
+      ],
+      "qualified": false,
+      "status": "below threshold"
+    }
+  ],
+  "date": "2026-12-15",
+  "settings": {
+    "topics_per_day": 8,
+    "min_platforms": 2,
+    "min_news_outlets": 5,
+    "candidate_topics": 30,
+    "watchlist": [
+      "Iran war"
+    ]
+  }
+}

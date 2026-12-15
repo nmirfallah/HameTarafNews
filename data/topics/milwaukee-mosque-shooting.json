@@ -36,6 +36,13 @@
       "kappa": 0.66,
       "n_items": 153,
       "n_framed": 68
+    },
+    {
+      "date": "2026-12-15",
+      "verdict": "one-sided",
+      "kappa": 0.7,
+      "n_items": 86,
+      "n_framed": 61
     }
   ]
 }

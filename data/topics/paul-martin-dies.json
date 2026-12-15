@@ -1,0 +1,41 @@
+{
+  "topic": "Paul Martin dies",
+  "has_distinct_framings": true,
+  "framings": [
+    {
+      "id": "f1",
+      "label": "Straight news death notice",
+      "description": "Reports the death in neutral wire-style headlines, stating his age, former prime minister title and often the family as the source."
+    },
+    {
+      "id": "f2",
+      "label": "Fiscal legacy and deficit-ending",
+      "description": "Frames Martin through his record as finance minister and prime minister, including ending deficits, Canada's fiscal strength and his dealings with banks and Bay Street."
+    },
+    {
+      "id": "f3",
+      "label": "International and G20 role",
+      "description": "Highlights his part in creating the G20 and his global influence, including the angle of bringing India into the group."
+    },
+    {
+      "id": "f4",
+      "label": "Social and regional policy achievements",
+      "description": "Remembers him for specific policy outcomes such as legalizing same-sex marriage and signing the Atlantic Accord."
+    },
+    {
+      "id": "f5",
+      "label": "Personal and political tributes",
+      "description": "Presents reactions and reminiscences from Carney, Liberals and colleagues praising his character and leadership, with some attention to funeral and mourning arrangements."
+    }
+  ],
+  "created": "2026-12-15",
+  "history": [
+    {
+      "date": "2026-12-15",
+      "verdict": "strong",
+      "kappa": 0.83,
+      "n_items": 160,
+      "n_framed": 67
+    }
+  ]
+}
