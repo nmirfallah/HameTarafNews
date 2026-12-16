@@ -1,0 +1,41 @@
+{
+  "topic": "Russia-Ukraine prisoner swap",
+  "has_distinct_framings": true,
+  "framings": [
+    {
+      "id": "f1",
+      "label": "US-brokered diplomatic achievement",
+      "description": "Coverage centers on Trump's envoys Kushner and Witkoff attending, overseeing, or praising the swap, presenting it as a result of US (and UAE) mediation."
+    },
+    {
+      "id": "f2",
+      "label": "Record-scale humanitarian exchange",
+      "description": "Posts emphasize the numbers and the 'largest of the war' status, such as 500 or 502 POWs per side in stages and a planned total of 3,404, in a factual, logistical tone."
+    },
+    {
+      "id": "f3",
+      "label": "Swap alongside continuing Russian strikes",
+      "description": "Headlines pair the exchange with deadly Russian attacks on Kyiv and other areas, framing the swap against ongoing violence."
+    },
+    {
+      "id": "f4",
+      "label": "Returning soldiers and human-interest moments",
+      "description": "Items focus on freed troops returning home or being transferred, using video and on-the-ground scenes of the people exchanged."
+    },
+    {
+      "id": "f5",
+      "label": "Ukrainian government announcement framing",
+      "description": "Some items present the swap through Ukrainian officials' statements, such as Zelenskyy saying Ukraine secured the release of its troops."
+    }
+  ],
+  "created": "2026-12-16",
+  "history": [
+    {
+      "date": "2026-12-16",
+      "verdict": "strong",
+      "kappa": 0.85,
+      "n_items": 150,
+      "n_framed": 58
+    }
+  ]
+}

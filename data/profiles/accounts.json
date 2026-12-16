@@ -30,7 +30,7 @@
       },
       "iran-war": {
         "counts": {
-          "f1": 87,
+          "f1": 89,
           "none": 3,
           "f2": 2,
           "f4": 1
@@ -128,7 +128,9 @@
           "66b5ce94ecbb",
           "8a1e976b1338",
           "3c52b6f7f418",
-          "077e7005578e"
+          "077e7005578e",
+          "70132b87c66e",
+          "082f2878ecb4"
         ],
         "evidence": [
           {
@@ -284,9 +286,9 @@
       },
       "iran-war": {
         "counts": {
-          "f1": 34,
+          "f1": 35,
           "f2": 4,
-          "none": 12,
+          "none": 14,
           "f3": 3,
           "f5": 1
         },
@@ -344,7 +346,10 @@
           "b9a6f09a6a97",
           "c15f9ec2d491",
           "a2e064b90596",
-          "3862494cf61c"
+          "3862494cf61c",
+          "21a586723382",
+          "14f9fad6c774",
+          "74a965d4d142"
         ],
         "evidence": [
           {
@@ -465,6 +470,21 @@
             "framing": "f2",
             "quote": "Putin immediately disconnected the video link after his speech to",
             "url": "https://journa.host/@ScottLucas/117790529348356836"
+          }
+        ]
+      },
+      "ukraine-peace-talks-and-putin-s-terms": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "b976fcf407f9"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "I am ready to resign and withdraw from future Presidential elections",
+            "url": "https://journa.host/@ScottLucas/117795732808584633"
           }
         ]
       }
@@ -686,13 +706,15 @@
       "trump-hosts-g20-summit-in-florida": {
         "counts": {
           "f3": 1,
-          "f2": 1,
-          "f5": 1
+          "f2": 2,
+          "f5": 2
         },
         "seen": [
           "b3ec68f9cf99",
           "9a250c2bc287",
-          "02026f3ca386"
+          "02026f3ca386",
+          "ba987eadd57e",
+          "77833e241b11"
         ],
         "evidence": [
           {
@@ -709,6 +731,40 @@
             "framing": "f5",
             "quote": "Burnham issues the warning after meeting with heads of tech companies",
             "url": "https://mastodon.social/@elfolio/117790524958098839"
+          },
+          {
+            "framing": "f2",
+            "quote": "Zelensky is left out and the final declaration omits the war",
+            "url": "https://mastodon.social/@elfolio/117795817367702923"
+          },
+          {
+            "framing": "f5",
+            "quote": "Claudia Sheinbaum responds ironically to Donald Trump",
+            "url": "https://mastodon.social/@elfolio/117795552310028705"
+          }
+        ]
+      },
+      "ukraine-peace-talks-and-putin-s-terms": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "7b325df18a86"
+        ],
+        "evidence": []
+      },
+      "avengers-doomsday-reviews": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "97d39038732e"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Disney reserves its post-credits scene for certain theatres",
+            "url": "https://mastodon.social/@elfolio/117795744128201805"
           }
         ]
       }
@@ -902,11 +958,12 @@
       },
       "iran-war": {
         "counts": {
-          "none": 2
+          "none": 3
         },
         "seen": [
           "1706c36f3b32",
-          "5c32ee13b31e"
+          "5c32ee13b31e",
+          "adc729692f1a"
         ],
         "evidence": []
       },
@@ -1086,6 +1143,48 @@
             "url": "https://mastodon.social/@Mathrubhumi_English/117785765442710473"
           }
         ]
+      },
+      "ai-policy-and-safeguards-debate": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "9749218dcc70"
+        ],
+        "evidence": []
+      },
+      "ukraine-peace-talks-and-putin-s-terms": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "b71a0a1db7a9"
+        ],
+        "evidence": []
+      },
+      "avengers-doomsday-reviews": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "b1824646fc35"
+        ],
+        "evidence": []
+      },
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "fa8ec723cedb"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "10 reported Likud demands and Naftali Bennett's opposition",
+            "url": "https://mastodon.social/@Mathrubhumi_English/117657429857483176"
+          }
+        ]
       }
     }
   },
@@ -1108,18 +1207,32 @@
       },
       "iran-war": {
         "counts": {
-          "f1": 1,
-          "none": 1
+          "f1": 2,
+          "none": 2,
+          "f4": 1
         },
         "seen": [
           "21e873a3ce5e",
-          "7c46598d77a0"
+          "7c46598d77a0",
+          "f50978c05703",
+          "5e607bdfda97",
+          "2038544a8d23"
         ],
         "evidence": [
           {
             "framing": "f1",
             "quote": "Iran's IRGC claims it destroyed a U.S. early-warning radar in Bahrain",
             "url": "https://mastodon.social/@GeoWire/117617345388405170"
+          },
+          {
+            "framing": "f1",
+            "quote": "Iran's top security official has ordered armed forces to challenge the US naval blockade",
+            "url": "https://mastodon.social/@GeoWire/117796143919355979"
+          },
+          {
+            "framing": "f4",
+            "quote": "sometimes you have to go to war to end a war as is the case with Iran",
+            "url": "https://mastodon.social/@GeoWire/117796083081461640"
           }
         ]
       }
@@ -1841,6 +1954,15 @@
             "url": "https://www.urbanmind.net/display/f7dd981d-fd5087f3-9803b8d042edd1a3"
           }
         ]
+      },
+      "border-patrol-agent-charged-in-alex-pretti-killing": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "05b1f63ceb46"
+        ],
+        "evidence": []
       }
     }
   },
@@ -2097,6 +2219,21 @@
           "1cf37c111d98"
         ],
         "evidence": []
+      },
+      "bbc-licence-fee-household-levy": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "ffa46ad213a4"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Will the upsides of the new £150 universal BBC licence fee outweigh",
+            "url": "https://rssfeed.media/@guardianfeeds/117796503899829324"
+          }
+        ]
       }
     }
   },
@@ -2422,16 +2559,38 @@
       },
       "trump-hosts-g20-summit-in-florida": {
         "counts": {
-          "f3": 1
+          "f3": 1,
+          "f2": 1
         },
         "seen": [
-          "d07404299328"
+          "d07404299328",
+          "5e271c5cfbb0"
         ],
         "evidence": [
           {
             "framing": "f3",
             "quote": "Vietnam pays Trump a big chunk of cash via a new Trump Tower Vietnam",
             "url": "https://toad.social/@KimPerales/117785296791052864"
+          },
+          {
+            "framing": "f2",
+            "quote": "Every European leader told Pres Trump he was wrong on Putin",
+            "url": "https://toad.social/@KimPerales/117796349913382666"
+          }
+        ]
+      },
+      "ukraine-peace-talks-and-putin-s-terms": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "5e271c5cfbb0"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "It all backfired on Trump badly.",
+            "url": "https://toad.social/@KimPerales/117796349913382666"
           }
         ]
       }
@@ -2651,6 +2810,41 @@
             "url": "https://mastodon.social/@deadline/117745483971642967"
           }
         ]
+      },
+      "avengers-doomsday-reviews": {
+        "counts": {
+          "f4": 1,
+          "f5": 1
+        },
+        "seen": [
+          "c938dd8d2aef",
+          "e7088b58e8ad"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "Robert Downey Jr's New Masked Villain Steals Marvel's All-Star Fan Service Epic",
+            "url": "https://mastodon.social/@deadline/117792829225616015"
+          },
+          {
+            "framing": "f5",
+            "quote": "What The Critics Are Saying About Marvel's Multiverse Return",
+            "url": "https://mastodon.social/@deadline/117795344254450966"
+          }
+        ]
+      },
+      "bbc-licence-fee-household-levy": {
+        "counts": {
+          "none": 5
+        },
+        "seen": [
+          "6112295d7886",
+          "ad6061ddc955",
+          "b8fce6c7f0c6",
+          "ff919d2e8cb7",
+          "f95436dc101e"
+        ],
+        "evidence": []
       }
     }
   },
@@ -3086,7 +3280,8 @@
           "none": 3,
           "f3": 19,
           "f5": 6,
-          "f2": 6
+          "f2": 6,
+          "f1": 1
         },
         "seen": [
           "6254abeeaa7e",
@@ -3122,7 +3317,8 @@
           "68abcc476b4b",
           "1af4700368ec",
           "9a17e27662ad",
-          "ebfea938031f"
+          "ebfea938031f",
+          "0053adf319c3"
         ],
         "evidence": [
           {
@@ -3186,16 +3382,23 @@
       },
       "eisenkot-forms-israeli-government": {
         "counts": {
-          "f1": 1
+          "f1": 1,
+          "f5": 1
         },
         "seen": [
-          "7f864017630a"
+          "7f864017630a",
+          "4fd8e32c3a22"
         ],
         "evidence": [
           {
             "framing": "f1",
             "quote": "Eisenkot Says He Has Formed a Government, Setting Up a Vote to Oust Netanyahu",
             "url": "https://mastodon.social/@DrALJONES/117750281528253079"
+          },
+          {
+            "framing": "f5",
+            "quote": "Netanyahu Down, Not Out: How He Could Blow Up Israel's New Government",
+            "url": "https://mastodon.social/@DrALJONES/117788100487029458"
           }
         ]
       }
@@ -3493,7 +3696,7 @@
           "f4": 11,
           "f1": 1,
           "f5": 4,
-          "none": 3
+          "none": 4
         },
         "seen": [
           "29d80fcb4f5a",
@@ -3514,7 +3717,8 @@
           "883f521567f6",
           "39b725e78791",
           "877d8e9fc2bf",
-          "76a2ce640723"
+          "76a2ce640723",
+          "8754667a08d1"
         ],
         "evidence": [
           {
@@ -3748,18 +3952,81 @@
       "trump-hosts-g20-summit-in-florida": {
         "counts": {
           "f3": 1,
-          "none": 2
+          "none": 5,
+          "f1": 3,
+          "f5": 2,
+          "f2": 2
         },
         "seen": [
           "db9a1d90b569",
           "251b8f50f862",
-          "72aeddca9b21"
+          "72aeddca9b21",
+          "7a8c6fe378a1",
+          "d793c5eb384c",
+          "e633f60cc037",
+          "a9acc7a46bc9",
+          "558e4fd59bfa",
+          "21f247b8fc00",
+          "41845c3f89de",
+          "d47cc4c55379",
+          "251d893d371b",
+          "1da24ff286c7"
         ],
         "evidence": [
           {
             "framing": "f3",
             "quote": "golf club di proprietà del presidente Usa scelto come sede del G20",
             "url": "https://mastodon.ozioso.online/@ItalianNews/117785896859778586"
+          },
+          {
+            "framing": "f1",
+            "quote": "La Cina annuncia l'accordo con Trump sui chip. Non ci sono progressi su dazi e terre rare",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117796587405696572"
+          },
+          {
+            "framing": "f5",
+            "quote": "Meloni al G20 cita Alice Nel Paese delle Meraviglie",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117796033291750520"
+          },
+          {
+            "framing": "f2",
+            "quote": "Salvini si mette di traverso sul decreto Ucraina e sul sostegno militare a Kiev",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117795723063744510"
+          },
+          {
+            "framing": "f2",
+            "quote": "Ucraina, raid russo su Kiev durante il G20: 7 morti",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117794852877687002"
+          }
+        ]
+      },
+      "border-patrol-agent-charged-in-alex-pretti-killing": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "e338010d5e54"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Agent indicted for killing nurse Alex Pretti",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117795137649370812"
+          }
+        ]
+      },
+      "ukraine-peace-talks-and-putin-s-terms": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "c654369ac205"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Putin isn't stopping: he aims to take Donetsk by June 2027",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117796196755723883"
           }
         ]
       }
@@ -4399,9 +4666,9 @@
       },
       "eisenkot-forms-israeli-government": {
         "counts": {
-          "f5": 3,
+          "f5": 5,
           "f4": 2,
-          "f3": 1,
+          "f3": 2,
           "none": 2
         },
         "seen": [
@@ -4412,7 +4679,10 @@
           "04fd98bcd737",
           "a915e1800202",
           "52d9824c5584",
-          "2ce4b52f83a2"
+          "2ce4b52f83a2",
+          "e2d68e1f8c6a",
+          "40f2ca4fe03b",
+          "2a7762ab72e7"
         ],
         "evidence": [
           {
@@ -4571,6 +4841,21 @@
             "framing": "f5",
             "quote": "Statement by Prime Minister Carney on the passing",
             "url": "https://mastodon.social/@top_news/117784861722964688"
+          }
+        ]
+      },
+      "border-patrol-agent-charged-in-alex-pretti-killing": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "df9876b1f84a"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
+            "url": "https://mastodon.social/@top_news/117793081674420623"
           }
         ]
       }
@@ -4868,6 +5153,21 @@
             "url": "https://thedemocracyadvocate.com/us-news/milwaukee-islamic-center/"
           }
         ]
+      },
+      "border-patrol-agent-charged-in-alex-pretti-killing": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "49e2103ad800"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "47 can pardon federal crimes, but he can't touch this one",
+            "url": "https://thedemocracyadvocate.com/i-c-e/pretti-murder-charge/"
+          }
+        ]
       }
     }
   },
@@ -4982,6 +5282,21 @@
             "framing": "f3",
             "quote": "Huang testified Thursday to the House Intelligence Committee in a closed",
             "url": "https://mastodon.social/@astigdotph/117762886668954805"
+          }
+        ]
+      },
+      "ai-policy-and-safeguards-debate": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "015b8c2aa93d"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Dario Amodei wants a 60 to 90 day legal speed limit on AI",
+            "url": "https://mastodon.social/@astigdotph/117707673398222041"
           }
         ]
       }
@@ -5270,6 +5585,21 @@
           "fc94b23fc744"
         ],
         "evidence": []
+      },
+      "border-patrol-agent-charged-in-alex-pretti-killing": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "2be511a3041c"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Prosecutors in Minneapolis have charged a 44-year-old agent",
+            "url": "https://mastodon.online/@sjar/117792596822931690"
+          }
+        ]
       }
     }
   },
@@ -5977,7 +6307,7 @@
           "f3": 2,
           "f2": 1,
           "f1": 2,
-          "none": 7,
+          "none": 8,
           "f5": 1
         },
         "seen": [
@@ -5993,7 +6323,8 @@
           "61f72b30174a",
           "33213df06c03",
           "3589b35792e5",
-          "0ab113b43ad4"
+          "0ab113b43ad4",
+          "71a288ca598d"
         ],
         "evidence": [
           {
@@ -6208,6 +6539,28 @@
             "framing": "f4",
             "quote": "John Leguizamo Emotional After First Nod in Three Decades",
             "url": "https://mastodon.social/@variety_feed/117746250903740021"
+          }
+        ]
+      },
+      "avengers-doomsday-reviews": {
+        "counts": {
+          "f4": 1,
+          "f5": 1
+        },
+        "seen": [
+          "b84a89fa338b",
+          "3d3aa3c4fca0"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "Messy but Diverting Piece of Dystopian Fan Service",
+            "url": "https://mastodon.social/@variety_feed/117792828797439557"
+          },
+          {
+            "framing": "f5",
+            "quote": "fans flying cross country for double features as fear of spoilers",
+            "url": "https://mastodon.social/@variety_feed/117796642546895362"
           }
         ]
       }
@@ -6972,6 +7325,21 @@
             "url": "https://mastodon.social/@touaregtweet/117741669691989566"
           }
         ]
+      },
+      "border-patrol-agent-charged-in-alex-pretti-killing": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "b975a68fefed"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "facing second-degree murder charges for his role in the fatal shooting",
+            "url": "https://mastodon.social/@touaregtweet/117793014268615257"
+          }
+        ]
       }
     }
   },
@@ -7057,6 +7425,21 @@
             "framing": "f5",
             "quote": "Netanyahu's neo-Nazi turn: Why Eisenkot had to announce his government now",
             "url": "https://masto.ai/@Miro_Collas/117747472024599221"
+          }
+        ]
+      },
+      "iran-war": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "d9505b27c540"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Iran moves to break blockade as forces get their orders",
+            "url": "https://masto.ai/@Miro_Collas/117794626323650011"
           }
         ]
       }
@@ -7170,6 +7553,39 @@
             "url": "https://journa.host/@africa/115654582434891032"
           }
         ]
+      },
+      "ai-policy-and-safeguards-debate": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "d4c766e90ecd"
+        ],
+        "evidence": []
+      },
+      "ukraine-peace-talks-and-putin-s-terms": {
+        "counts": {
+          "none": 2
+        },
+        "seen": [
+          "30c4c3002914",
+          "17c38e2e5102"
+        ],
+        "evidence": []
+      },
+      "russia-ukraine-prisoner-swap": {
+        "counts": {
+          "none": 6
+        },
+        "seen": [
+          "309e8fbae69b",
+          "e86466244c40",
+          "0f452629cc3b",
+          "837cdcf4260e",
+          "02bbf16a1d4f",
+          "195b09f160e5"
+        ],
+        "evidence": []
       }
     }
   },
@@ -7386,6 +7802,21 @@
           "6079a3ad976d"
         ],
         "evidence": []
+      },
+      "bbc-licence-fee-household-levy": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "c2c94a602cf6"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Even if they don't watch television",
+            "url": "https://mastodon.cl/@emol/117796720892764526"
+          }
+        ]
       }
     }
   },
@@ -7637,11 +8068,13 @@
       "eisenkot-forms-israeli-government": {
         "counts": {
           "f5": 1,
-          "f4": 1
+          "f4": 1,
+          "none": 1
         },
         "seen": [
           "e186c7622727",
-          "e5b5d902b0a7"
+          "e5b5d902b0a7",
+          "6fe65425ff93"
         ],
         "evidence": [
           {
@@ -7750,6 +8183,15 @@
             "url": "https://mastodon.social/@RonSupportsYou/117764552624051527"
           }
         ]
+      },
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "7bfd20191f8a"
+        ],
+        "evidence": []
       }
     }
   },
@@ -7757,13 +8199,14 @@
     "topics": {
       "iran-war": {
         "counts": {
-          "f1": 4
+          "f1": 5
         },
         "seen": [
           "735cc5bd7e1c",
           "526434a96217",
           "fd5bcf092caa",
-          "8d6e93d5af27"
+          "8d6e93d5af27",
+          "fa2eb382e991"
         ],
         "evidence": [
           {
@@ -7785,6 +8228,11 @@
             "framing": "f1",
             "quote": "Iran announces tanker blown up under US military escort",
             "url": "https://bsky.brid.gy/r/https://bsky.app/profile/did:plc:xyb7mhgqqxwsz6if4jmtfext/post/3n43hdo2snj2l"
+          },
+          {
+            "framing": "f1",
+            "quote": "Qatari LNG Tanker Damaged as Fresh Attacks Hit Hormuz Shipping",
+            "url": "https://bsky.brid.gy/r/https://bsky.app/profile/did:plc:xyb7mhgqqxwsz6if4jmtfext/post/3n4q5lt35sg2e"
           }
         ]
       }
@@ -7836,12 +8284,41 @@
       },
       "trump-hosts-g20-summit-in-florida": {
         "counts": {
-          "none": 1
+          "none": 1,
+          "f2": 2
         },
         "seen": [
-          "6cf14871adcf"
+          "6cf14871adcf",
+          "65d12c15f047",
+          "6b7c345ec164"
         ],
-        "evidence": []
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "our leaders rejected both Putin's lies and the denialism of his friends",
+            "url": "https://mastodon.social/@LThinkTank/117796073473524150"
+          },
+          {
+            "framing": "f2",
+            "quote": "Claiming that the Russian Federation did not invade Ukraine",
+            "url": "https://mastodon.social/@LThinkTank/117795993623969004"
+          }
+        ]
+      },
+      "ukraine-peace-talks-and-putin-s-terms": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "ebfede5b3491"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "absolutely cynical role chosen by Vladimir Putin in this war",
+            "url": "https://mastodon.social/@LThinkTank/117796314706935911"
+          }
+        ]
       }
     }
   },
@@ -8124,6 +8601,30 @@
           "0d84334525c7"
         ],
         "evidence": []
+      },
+      "ukraine-peace-talks-and-putin-s-terms": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "b55fce8fa1a4"
+        ],
+        "evidence": []
+      },
+      "russia-ukraine-prisoner-swap": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "684a632ad09a"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Trump announces two holiday ceasefires and major prisoner swap",
+            "url": "https://dailytimes.com.pk/1594990/trump-announces-two-holiday-ceasefires-in-ukraine-and-major-prisoner-swap-with-putin/"
+          }
+        ]
       }
     }
   },
@@ -8220,6 +8721,21 @@
             "url": "https://halo.nu/@theguardian_world_news/117790866641107078"
           }
         ]
+      },
+      "bbc-licence-fee-household-levy": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "de576f37dce9"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Will the upsides of the new £150 universal BBC licence fee outweigh",
+            "url": "https://halo.nu/@theguardian_world_news/117796465449030535"
+          }
+        ]
       }
     }
   },
@@ -8252,12 +8768,13 @@
     "topics": {
       "iran-war": {
         "counts": {
-          "none": 3
+          "none": 4
         },
         "seen": [
           "7e2b7ec4be80",
           "576e074919c3",
-          "c6b678617a8e"
+          "c6b678617a8e",
+          "13255c5d44a9"
         ],
         "evidence": []
       }
@@ -8333,6 +8850,21 @@
           "685b23094876"
         ],
         "evidence": []
+      },
+      "border-patrol-agent-charged-in-alex-pretti-killing": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "8ab70bfa67fe"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Ochoa has now been charged with second-degree intentional murder and assault",
+            "url": "https://newsie.social/@ProPublica/117792241283773607"
+          }
+        ]
       }
     }
   },
@@ -10716,6 +11248,33 @@
             "url": "https://mastodon.social/@Lazarou/117790914750959126"
           }
         ]
+      },
+      "bbc-licence-fee-household-levy": {
+        "counts": {
+          "f3": 3
+        },
+        "seen": [
+          "75e70e4f4e1d",
+          "c08c3703a189",
+          "3d8ba40a27a6"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Still a Poll Tax, still the worst of every world",
+            "url": "https://mastodon.social/@Lazarou/117796427158628840"
+          },
+          {
+            "framing": "f3",
+            "quote": "we'll be forced to pay for their climate lies",
+            "url": "https://mastodon.social/@Lazarou/117796537156845497"
+          },
+          {
+            "framing": "f3",
+            "quote": "BBCPollTax",
+            "url": "https://mastodon.social/@Lazarou/117796614549459400"
+          }
+        ]
       }
     }
   },
@@ -11010,16 +11569,23 @@
     "topics": {
       "iran-war": {
         "counts": {
-          "f2": 1
+          "f2": 1,
+          "f5": 1
         },
         "seen": [
-          "5f54c4b14cbe"
+          "5f54c4b14cbe",
+          "dedcd49a2f0e"
         ],
         "evidence": [
           {
             "framing": "f2",
             "quote": "Iran's two-day proposal to reopen the Strait of Hormuz remained on the table",
             "url": "https://expressional.social/@GrumpyOldFart/117585177407454765"
+          },
+          {
+            "framing": "f5",
+            "quote": "Trump's renewed attacks on Iran following the US / Israel surrender",
+            "url": "https://expressional.social/@GrumpyOldFart/117794665024291043"
           }
         ]
       }
@@ -11440,6 +12006,21 @@
             "framing": "f3",
             "quote": "We Have Been Here Before",
             "url": "https://mastodon.social/@hollywoodreporter/117790960199420192"
+          }
+        ]
+      },
+      "avengers-doomsday-reviews": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "3cd03f23095f"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Wall Street Analyst to Ring Alarm Bell: This Much Money and Talent Should Have Yielded Better Reviews",
+            "url": "https://mastodon.social/@hollywoodreporter/117796195567032707"
           }
         ]
       }
@@ -12001,6 +12582,21 @@
             "url": "https://mastodon.scot/@AGT/117751859512772426"
           }
         ]
+      },
+      "ukraine-peace-talks-and-putin-s-terms": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "97dbf54e8421"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Trump's ludicrous obsession with trade speak",
+            "url": "https://mastodon.scot/@AGT/117795381725940104"
+          }
+        ]
       }
     }
   },
@@ -12454,6 +13050,21 @@
             "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:epi5fsta2mfja2jqbua4dl2f/post/3n45ybvu5m22g"
           }
         ]
+      },
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "c31c0e5fc3a0"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Trump displays his closeness to Vladimir Putin",
+            "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:epi5fsta2mfja2jqbua4dl2f/post/3n4s7bhu4ks2p"
+          }
+        ]
       }
     }
   },
@@ -12502,6 +13113,21 @@
           "7abf17459c7f"
         ],
         "evidence": []
+      },
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "e8112fdc500e"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Trump displays his closeness to Vladimir Putin",
+            "url": "https://mastodon.social/@rod2ik/117796519616167106"
+          }
+        ]
       }
     }
   },
@@ -13200,6 +13826,21 @@
             "url": "https://mastodon.social/@spaziogames/117650168998560348"
           }
         ]
+      },
+      "avengers-doomsday-reviews": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "0b8efe9cb35a"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "post-credits scene only with Infinity Vision: a detail that sparks the curiosity",
+            "url": "https://mastodon.social/@spaziogames/117795879238183553"
+          }
+        ]
       }
     }
   },
@@ -13236,6 +13877,21 @@
             "framing": "f5",
             "quote": "PEGI rating is now online: violence, sex, drugs",
             "url": "https://mastodon.social/@actualtplus/117650160750310533"
+          }
+        ]
+      },
+      "avengers-doomsday-reviews": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "934fe0cfdc9d"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "the post-credits scene only plays in Infinity Vision theatres",
+            "url": "https://mastodon.social/@actualtplus/117795583102408104"
           }
         ]
       }
@@ -14968,7 +15624,7 @@
     "topics": {
       "iran-war": {
         "counts": {
-          "f1": 4,
+          "f1": 5,
           "none": 1
         },
         "seen": [
@@ -14976,7 +15632,8 @@
           "08328ded48e1",
           "fedb0ac0b18e",
           "67e1e2fcfafd",
-          "dd966ea8df15"
+          "dd966ea8df15",
+          "c27b952bbad2"
         ],
         "evidence": [
           {
@@ -14998,6 +15655,11 @@
             "framing": "f1",
             "quote": "An LNG tanker was struck by an unidentified projectile in the Strait of Hormuz",
             "url": "https://mastodon.social/@nomi78/117790211480142344"
+          },
+          {
+            "framing": "f1",
+            "quote": "IRAN SAYS IT SEIZED A THIRD US DRONE BOAT IN HORMUZ",
+            "url": "https://mastodon.social/@nomi78/117796489757444776"
           }
         ]
       },
@@ -15218,6 +15880,21 @@
             "framing": "f2",
             "quote": "HERO: David Alston, 21, was on his FIRST DAY guarding his Milwaukee mosque",
             "url": "https://mastodon.social/@cbarbermd/117780390862435417"
+          }
+        ]
+      },
+      "border-patrol-agent-charged-in-alex-pretti-killing": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "98cc9c9d0d66"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Border arrests are down more than 95% under Trump",
+            "url": "https://mastodon.social/@cbarbermd/117439604514672726"
           }
         ]
       }
@@ -16654,6 +17331,21 @@
             "url": "https://mastodon.social/@newstrough/117782176433382534"
           }
         ]
+      },
+      "avengers-doomsday-reviews": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "bf4953858572"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "post-credits scene limited to specific theaters",
+            "url": "https://mastodon.social/@newstrough/117796269582419847"
+          }
+        ]
       }
     }
   },
@@ -16743,14 +17435,15 @@
       "eisenkot-forms-israeli-government": {
         "counts": {
           "f5": 3,
-          "none": 2
+          "none": 3
         },
         "seen": [
           "b5c9811f0593",
           "3714b7575d00",
           "681c155ae781",
           "b2375d56337e",
-          "a2e2b7322764"
+          "a2e2b7322764",
+          "d77d074c4ff5"
         ],
         "evidence": [
           {
@@ -17042,6 +17735,15 @@
             "url": "https://ard.social/@tagesschau/117754362786353129"
           }
         ]
+      },
+      "ukraine-peace-talks-and-putin-s-terms": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "80b0243d5e50"
+        ],
+        "evidence": []
       }
     }
   },
@@ -17346,6 +18048,21 @@
             "framing": "f3",
             "quote": "why reps from both parties are pouncing on the NVIDIA CEO",
             "url": "https://hear-me.social/@alt50501/117728324356760394"
+          }
+        ]
+      },
+      "border-patrol-agent-charged-in-alex-pretti-killing": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "15ab782b2e69"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Demand justice for Pretti, Renée Nicole Good, and the other victims",
+            "url": "https://hear-me.social/@alt50501/117792942099694766"
           }
         ]
       }
@@ -17841,6 +18558,21 @@
             "framing": "f1",
             "quote": "authorities assure there is no radiological or environmental danger",
             "url": "https://mastodon.social/@soyarmernio/117728991900946407"
+          }
+        ]
+      },
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "96355a37433e"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "TRIPP, Armenia seeks to turn three decades of isolation into strategic connection",
+            "url": "https://mastodon.social/@soyarmernio/117796369560408702"
           }
         ]
       }
@@ -18343,6 +19075,21 @@
           "8e4d473591da"
         ],
         "evidence": []
+      },
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "be590fb608ec"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "tremendous success",
+            "url": "https://mastox.eu/@canal_televen/117796374083717257"
+          }
+        ]
       }
     }
   },
@@ -18733,6 +19480,21 @@
           "a511fc5d16b5"
         ],
         "evidence": []
+      },
+      "border-patrol-agent-charged-in-alex-pretti-killing": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "a6678b935c79"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Minnesota prosecutors charge an immigration agent over the Alex Pretti shooting",
+            "url": "https://tardigram.com/m/Actualidad/t/150614"
+          }
+        ]
       }
     }
   },
@@ -19814,6 +20576,21 @@
             "url": "https://www.indiewire.com/awards/results/behemoth-collective-golden-globes-nomination-best-score-1235233660/"
           }
         ]
+      },
+      "avengers-doomsday-reviews": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "0757c295e7d7"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "in a Movie So Bad You'll Wish the Superheroes Let Him",
+            "url": "https://www.indiewire.com/criticism/movies/avengers-doomsday-movie-review-1235236613/"
+          }
+        ]
       }
     }
   },
@@ -19846,6 +20623,21 @@
           "ea739007c342"
         ],
         "evidence": []
+      },
+      "avengers-doomsday-reviews": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "1110f2d99872"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "RottenTomatoes Score is Rotten?! 49%",
+            "url": "https://mastodon.social/@phantastiknews/117794508989454861"
+          }
+        ]
       }
     }
   },
@@ -19870,6 +20662,21 @@
             "framing": "f1",
             "quote": "The Odyssey Dominates with Nine, Dune: Part Three Scores One",
             "url": "https://mastodon.social/@indiewire/117745837912462456"
+          }
+        ]
+      },
+      "avengers-doomsday-reviews": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "7e46af20dbb6"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "in a Movie So Bad You'll Wish the Superheroes Let Him",
+            "url": "https://mastodon.social/@indiewire/117792827245768809"
           }
         ]
       }
@@ -20126,6 +20933,21 @@
             "url": "https://mastodon.social/@donhawkins/117744976639238655"
           }
         ]
+      },
+      "ukraine-peace-talks-and-putin-s-terms": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "693ec7ad18ce"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "tRump is a Russian asset & a traitor",
+            "url": "https://mastodon.social/@donhawkins/117796273778731842"
+          }
+        ]
       }
     }
   },
@@ -20345,6 +21167,21 @@
             "framing": "f2",
             "quote": "BSW has a lot to answer for, allowing the AfD into power",
             "url": "https://mastodon.social/@rmblaber1956/117752006312273192"
+          }
+        ]
+      },
+      "bbc-licence-fee-household-levy": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "627a7b83e900"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "The idea of making people pay the licencefee for watching",
+            "url": "https://mastodon.social/@rmblaber1956/117779175606092713"
           }
         ]
       }
@@ -21690,6 +22527,21 @@
             "url": "https://mastodon.social/@thelevantfiles/117756382997874857"
           }
         ]
+      },
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "e8b40f75c041"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Trump Says Deal, Ankara Says Talks: What Miami Really Produced On The F-35",
+            "url": "https://mastodon.social/@thelevantfiles/117794857322177977"
+          }
+        ]
       }
     }
   },
@@ -21868,6 +22720,21 @@
             "url": "https://mastodon.social/@meduza_bot/117756592261331345"
           }
         ]
+      },
+      "ukraine-peace-talks-and-putin-s-terms": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "2f8ea66af124"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Zelensky says he's ready to resign if Putin ends the war",
+            "url": "https://mastodon.social/@meduza_bot/117795048831171428"
+          }
+        ]
       }
     }
   },
@@ -21968,6 +22835,40 @@
             "url": "https://mastodon.social/@BombshellDAILY/117757784987978013"
           }
         ]
+      },
+      "border-patrol-agent-charged-in-alex-pretti-killing": {
+        "counts": {
+          "f4": 2,
+          "f3": 2
+        },
+        "seen": [
+          "8f75c77a6d5b",
+          "c772d65d9c1f",
+          "8fdbc2caad24",
+          "6d8bc0723d86"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "Will it stand by Ochoa again?",
+            "url": "https://mastodon.social/@BombshellDAILY/117794866507829397"
+          },
+          {
+            "framing": "f4",
+            "quote": "Will he pardon Ochoa?",
+            "url": "https://mastodon.social/@BombshellDAILY/117794881931817627"
+          },
+          {
+            "framing": "f3",
+            "quote": "Accountability starts here.",
+            "url": "https://mastodon.social/@BombshellDAILY/117794829598188620"
+          },
+          {
+            "framing": "f3",
+            "quote": "Accountability starts here. JusticeForAlexPretti",
+            "url": "https://mastodon.social/@BombshellDAILY/117793265344578558"
+          }
+        ]
       }
     }
   },
@@ -22026,6 +22927,15 @@
         },
         "seen": [
           "d42cfa12f743"
+        ],
+        "evidence": []
+      },
+      "russia-ukraine-prisoner-swap": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "2b912d1bad47"
         ],
         "evidence": []
       }
@@ -22146,6 +23056,21 @@
           "7effa988c5b4"
         ],
         "evidence": []
+      },
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "8cb8b30273b5"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Burnham warns that AI-driven Cyberattacks could target BankAccounts",
+            "url": "https://mastodon.social/@newsbotes/117795809687149830"
+          }
+        ]
       }
     }
   },
@@ -22208,6 +23133,15 @@
         },
         "seen": [
           "64f03ea87be4"
+        ],
+        "evidence": []
+      },
+      "russia-ukraine-prisoner-swap": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "28f28fc7bfe3"
         ],
         "evidence": []
       }
@@ -22763,6 +23697,28 @@
           "8c18a0ecbf71"
         ],
         "evidence": []
+      },
+      "russia-ukraine-prisoner-swap": {
+        "counts": {
+          "f3": 1,
+          "f2": 1
+        },
+        "seen": [
+          "b3afe7491f89",
+          "b6904d64d4fc"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "came hours after a massive Russian missile-and-drone attack",
+            "url": "https://mastodon.mediafaro.org/@mf_newsdigest/114568402064268207"
+          },
+          {
+            "framing": "f2",
+            "quote": "carry out the biggest-ever prisoner swap",
+            "url": "https://mastodon.mediafaro.org/@mf_newsdigest/114557942532886875"
+          }
+        ]
       }
     }
   },
@@ -23183,10 +24139,11 @@
     "topics": {
       "eisenkot-forms-israeli-government": {
         "counts": {
-          "none": 1
+          "none": 2
         },
         "seen": [
-          "59b108039761"
+          "59b108039761",
+          "b62eb1b66082"
         ],
         "evidence": []
       }
@@ -23740,6 +24697,15 @@
             "url": "https://mastodon.social/@jnthnprez/117765263282965147"
           }
         ]
+      },
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "4e1f65964228"
+        ],
+        "evidence": []
       }
     }
   },
@@ -23965,6 +24931,15 @@
             "url": "https://twitoot.com/@euronews/117784841624966270"
           }
         ]
+      },
+      "ukraine-peace-talks-and-putin-s-terms": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "f7f4aeada4f4"
+        ],
+        "evidence": []
       }
     }
   },
@@ -24139,16 +25114,29 @@
     "topics": {
       "trump-hosts-g20-summit-in-florida": {
         "counts": {
-          "f5": 1
+          "f5": 2,
+          "f1": 1
         },
         "seen": [
-          "138d00cc8458"
+          "138d00cc8458",
+          "af55a6fcd6f6",
+          "df7a04dcd430"
         ],
         "evidence": [
           {
             "framing": "f5",
             "quote": "Redistribuite i ricavi con i lavoratori o si rischia una rivoluzione socialista",
             "url": "https://www.ilfattoquotidiano.it/2026/12/14/vance-imprenditori-usa-rivoluzione-socialista-notizie/8602255/"
+          },
+          {
+            "framing": "f5",
+            "quote": "La presidente messicana Sheinbaum replica a Trump",
+            "url": "https://www.ilfattoquotidiano.it/2026/12/16/sheinbaum-trump-g20-miami-notizie/8604660/"
+          },
+          {
+            "framing": "f1",
+            "quote": "Gli Usa pronti a venderci più chip e non sosterranno Taiwan",
+            "url": "https://www.ilfattoquotidiano.it/2026/12/16/g20-trump-xi-jinping-chip-taiwan-notizie/8604341/"
           }
         ]
       }
@@ -24539,6 +25527,21 @@
             "url": "https://mastodon.uno/@marcocc/117758637463593395"
           }
         ]
+      },
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "e4e9a14bc944"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "G20, AI and energy on the same day",
+            "url": "https://mastodon.uno/@marcocc/117795889867747028"
+          }
+        ]
       }
     }
   },
@@ -24691,6 +25694,15 @@
             "url": "https://mastodon.maobui.com/@vtc_news_bot/115574388773241729"
           }
         ]
+      },
+      "ukraine-peace-talks-and-putin-s-terms": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "1f7f73375a6b"
+        ],
+        "evidence": []
       }
     }
   },
@@ -24722,6 +25734,15 @@
             "url": "https://mastodon.social/@theurbanherald/114988107128421927"
           }
         ]
+      },
+      "ukraine-peace-talks-and-putin-s-terms": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "182ef0491d8d"
+        ],
+        "evidence": []
       }
     }
   },
@@ -24741,6 +25762,24 @@
             "url": "https://mastodon.social/@kokchapress/115031915494370204"
           }
         ]
+      },
+      "ukraine-peace-talks-and-putin-s-terms": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "7a0505f92d04"
+        ],
+        "evidence": []
+      },
+      "russia-ukraine-prisoner-swap": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "2f3d6d51ef6f"
+        ],
+        "evidence": []
       }
     }
   },
@@ -25611,6 +26650,1063 @@
           "2c4db7ffac16"
         ],
         "evidence": []
+      }
+    }
+  },
+  "mastodon:jmaris@eupolicy.social": {
+    "topics": {
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "87e3f935aeb5"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "The US has never been so submissive to # Russia",
+            "url": "https://eupolicy.social/@jmaris/117795788505369317"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:loaf@g0v.social": {
+    "topics": {
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "749a34cfc712"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "The G20 statement does not mention the Russia-Ukraine war",
+            "url": "https://g0v.social/@loaf/117795970355426127"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:pelicanvivaldi26@vivaldi.net": {
+    "topics": {
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "02838846f3e8"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "war criminals laughing it up",
+            "url": "https://social.vivaldi.net/@pelicanvivaldi26/117796553193494808"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:cnnchile@mastodon.cl": {
+    "topics": {
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "c5769b5506d4"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "people-centered artificial intelligence and confirms open dialogue with the United States",
+            "url": "https://mastodon.cl/@cnnchile/117796353223142560"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:leaderscartel": {
+    "topics": {
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "31932abaaa46"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Trump and Xi's private Miami dinner signals potential US-China alignment on AI governance",
+            "url": "https://mastodon.social/@leaderscartel/117796346320199489"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:CanalRedAmLat@mastox.eu": {
+    "topics": {
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "4e0ff103372e"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "The Mexican president defended her academic training and her career",
+            "url": "https://mastox.eu/@CanalRedAmLat/117796124418013703"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:fraulange.bsky.social@bsky.brid.gy": {
+    "topics": {
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "fc8be1283f93"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "#G20 this time took place at #Trump houses",
+            "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:lch6nj53h3jgse3hdylrhbed/post/3n4rzh2dozc2h"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:Doctor_Bacterio": {
+    "topics": {
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "89608e4af57d"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "guest list for the G20 dinner at Mar-a-Lago",
+            "url": "https://mastodon.social/@Doctor_Bacterio/117796106987770550"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:jonchevreau.bsky.social@bsky.brid.gy": {
+    "topics": {
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "a37adccba1e5"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Trump defends positive relationship with Putin",
+            "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:xyzlbocbcny36mjw53wuzxh4/post/3n4ryf4dqjc2e"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:periodismodeizquierda.com@web.brid.gy": {
+    "topics": {
+      "trump-hosts-g20-summit-in-florida": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "853d9a2e8971"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Un acuerdo que compromete sectores estratégicos",
+            "url": "https://periodismodeizquierda.com/milei-entrega-la-agenda-tecnologica-a-trump/"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:mimarek@universeodon.com": {
+    "topics": {
+      "border-patrol-agent-charged-in-alex-pretti-killing": {
+        "counts": {
+          "f1": 2
+        },
+        "seen": [
+          "5a9aca3c7158",
+          "e6ebec691e39"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Murder charge filed against the agent; nationwide warrant has been issued for his arrest",
+            "url": "https://universeodon.com/@mimarek/117792373905671258"
+          },
+          {
+            "framing": "f1",
+            "quote": "Murder charge filed against the agent who (allegedly) shot and killes Alex Pretti",
+            "url": "https://universeodon.com/@mimarek/117792370036550486"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:advocate.com@web.brid.gy": {
+    "topics": {
+      "border-patrol-agent-charged-in-alex-pretti-killing": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "83b8fe573b27"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Border Patrol agent charged with murdering Alex Pretti",
+            "url": "https://www.advocate.com/news/crime/alex-pretti-killer-agent-charged"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:ElizabethEiler@universeodon.com": {
+    "topics": {
+      "border-patrol-agent-charged-in-alex-pretti-killing": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "f5420dcb4f21"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "It's past time for criminal charges - but it should be 1st degree murder",
+            "url": "https://universeodon.com/@ElizabethEiler/117792300678121257"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:electrafish@social.electrafish.tech": {
+    "topics": {
+      "border-patrol-agent-charged-in-alex-pretti-killing": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "b9f906c0ec51"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "Trump officials accusing Renee Good, Alex Pretti of domestic terrorism is the 2026 Lie of the Year",
+            "url": "https://social.electrafish.tech/@electrafish/117794115484303324"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:nitroglycol": {
+    "topics": {
+      "border-patrol-agent-charged-in-alex-pretti-killing": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "681ede8ffdcd"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:strangetown@toot.wales": {
+    "topics": {
+      "border-patrol-agent-charged-in-alex-pretti-killing": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "690f5170964e"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:BethGMS@newsie.social": {
+    "topics": {
+      "border-patrol-agent-charged-in-alex-pretti-killing": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "66c637d56599"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Its not that AlexPretti doesn't deserve justice",
+            "url": "https://newsie.social/@BethGMS/117792717286585705"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:dragontamer": {
+    "topics": {
+      "border-patrol-agent-charged-in-alex-pretti-killing": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "2a0464ef1fa2"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "administration with an unprecedented amount of lawless thuggery",
+            "url": "https://news.ycombinator.com/item?id=50788545"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:CamperBob2": {
+    "topics": {
+      "border-patrol-agent-charged-in-alex-pretti-killing": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "b78a317a9c73"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "the complete lack of accountability. That part is new.",
+            "url": "https://news.ycombinator.com/item?id=50724225"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:frankel@mastodon.top": {
+    "topics": {
+      "ai-policy-and-safeguards-debate": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "e40327d51e87"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "guardrails I set to keep AI from going wild",
+            "url": "https://mastodon.top/@frankel/117780218623116756"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:hackaday@www.urbanmind.net": {
+    "topics": {
+      "ai-policy-and-safeguards-debate": {
+        "counts": {
+          "f5": 1,
+          "none": 4
+        },
+        "seen": [
+          "08e62cca3300",
+          "534ef65ece30",
+          "91d8f8aa0d7a",
+          "6e4659394167",
+          "f691d2758863"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "public, immutable (WORM 7 years) and stamped on Bitcoin",
+            "url": "https://www.urbanmind.net/display/f7dd981d-1d80b8fd-5043973c9bd12534"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:habr@zhub.link": {
+    "topics": {
+      "ai-policy-and-safeguards-debate": {
+        "counts": {
+          "f5": 5,
+          "none": 1
+        },
+        "seen": [
+          "77c780923905",
+          "2912d6aca91f",
+          "946d43d41bf5",
+          "95752cd0f1e4",
+          "8b30b953b5ff",
+          "05b758075cc2"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "a prompt injection can come in from an ordinary document",
+            "url": "https://zhub.link/@habr/117745866307692691"
+          },
+          {
+            "framing": "f5",
+            "quote": "I set up my own PII filter in front of cloud models",
+            "url": "https://zhub.link/@habr/117394960383341614"
+          },
+          {
+            "framing": "f5",
+            "quote": "how to limit the powers of an AI agent at different levels",
+            "url": "https://zhub.link/@habr/117660381068910213"
+          },
+          {
+            "framing": "f5",
+            "quote": "PII does not reach the LLM: we mask tax IDs, cards",
+            "url": "https://zhub.link/@habr/117636198424838308"
+          },
+          {
+            "framing": "f5",
+            "quote": "how an AI Gateway reduces the risk of leaks and prompt injection",
+            "url": "https://zhub.link/@habr/117522912751507106"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:Bsstahl@fosstodon.org": {
+    "topics": {
+      "ai-policy-and-safeguards-debate": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "46f27c053e09"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:chemaalonso@ioc.exchange": {
+    "topics": {
+      "ai-policy-and-safeguards-debate": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "d4deceed6c72"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:hndigest_best10@welley.social": {
+    "topics": {
+      "ai-policy-and-safeguards-debate": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "6dd28a6ad105"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "protect open source and open-weight A.I.",
+            "url": "https://welley.social/g/hndigest/@best10/posts/pt_01m9yrq1jmekhbsvtpz311vhfw"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:flaberenne": {
+    "topics": {
+      "ai-policy-and-safeguards-debate": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "1ed66ebf6168"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "calls for AI safety legislation with 5 key features",
+            "url": "https://mastodon.social/@flaberenne/117741375679922062"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:iPoss@berlin.social": {
+    "topics": {
+      "ai-policy-and-safeguards-debate": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "ca636898779c"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "it needs boundaries outside the prompt, because prompt injection defeats prompt rules",
+            "url": "https://berlin.social/@iPoss/117772053193648581"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:bluewillowai": {
+    "topics": {
+      "ai-policy-and-safeguards-debate": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "b7d2a9274e64"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "shifting agent security from prompt-level heuristics to infrastructure-level containment",
+            "url": "https://mastodon.social/@bluewillowai/117753412917348853"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:opinion@eicker.news": {
+    "topics": {
+      "ai-policy-and-safeguards-debate": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "6f1f4479a983"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "letting a new agency redefine advanced AI whenever it likes",
+            "url": "https://eicker.news/@opinion/117599112804981538"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:bot@ruby-news.dev": {
+    "topics": {
+      "ai-policy-and-safeguards-debate": {
+        "counts": {
+          "none": 2
+        },
+        "seen": [
+          "bf93c731116a",
+          "27b7f3f14c2e"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:G4Media@mastodon.world": {
+    "topics": {
+      "ukraine-peace-talks-and-putin-s-terms": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "9c675f643bd7"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:Flummi1970@mastodon.online": {
+    "topics": {
+      "ukraine-peace-talks-and-putin-s-terms": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "5a4213c86676"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Putin has # Trump by the balls",
+            "url": "https://mastodon.online/@Flummi1970/117795163176432386"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:GBSMedia": {
+    "topics": {
+      "ukraine-peace-talks-and-putin-s-terms": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "01d81dbe604a"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "hackernews:aguaviva": {
+    "topics": {
+      "ukraine-peace-talks-and-putin-s-terms": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "55afc191dc23"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "hackernews:saiya-jin": {
+    "topics": {
+      "ukraine-peace-talks-and-putin-s-terms": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "478d3728a51c"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "just empty words, full of lies, deceit and lack of anything meaningful",
+            "url": "https://news.ycombinator.com/item?id=30869728"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:pastelexuvia@cathode.church": {
+    "topics": {
+      "avengers-doomsday-reviews": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "842f47cc32f0"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "you could practically hear the director fighting with the studio",
+            "url": "https://cathode.church/@pastelexuvia/117794754981870952"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:camilo@neopaquita.es": {
+    "topics": {
+      "avengers-doomsday-reviews": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "d99cbae1a1f3"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "maybe the only salvageable thing about Avengers Doomsday",
+            "url": "https://neopaquita.es/@camilo/117795810096976504"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:pages_et_pellicules": {
+    "topics": {
+      "avengers-doomsday-reviews": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "35c3ed7e2f1f"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "two highly anticipated releases arrive in cinemas",
+            "url": "https://mastodon.social/@pages_et_pellicules/117795229450497814"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:inpector@social.saarland": {
+    "topics": {
+      "avengers-doomsday-reviews": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "10295379cefe"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "everything is sold out",
+            "url": "https://social.saarland/@inpector/117794625448425460"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:indiegenius": {
+    "topics": {
+      "avengers-doomsday-reviews": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "933afa4200e1"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:feminegra@feminegra.com": {
+    "topics": {
+      "avengers-doomsday-reviews": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "3025821425ae"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "Avengers: Doomsday Is an Entertaining Marvel Spectacle Despite What the Critics Want",
+            "url": "https://feminegra.com/avengers-doomsday-is-an-entertaining-marvel-spectacle-despite-what-the-critics-want-you-to-believe/"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:abysim@whitelion.me": {
+    "topics": {
+      "avengers-doomsday-reviews": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "7e6cd1a89c01"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "has a good first act, held up by the elevated expectations",
+            "url": "https://whitelion.me/display/8417e586-626b-2298-6344-152425787721"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:formuchdeliberation@mastodon.world": {
+    "topics": {
+      "russia-ukraine-prisoner-swap": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "4db6a53c76b8"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:DrEdBridges@toot.wales": {
+    "topics": {
+      "bbc-licence-fee-household-levy": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "3189af42872c"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:simon_lucy": {
+    "topics": {
+      "bbc-licence-fee-household-levy": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "f7c8075348cc"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "The current Board and DG has no problem with any of this",
+            "url": "https://mastodon.social/@simon_lucy/111509990952027965"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:Nina_cried@mastodonapp.uk": {
+    "topics": {
+      "bbc-licence-fee-household-levy": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "1c2628447b02"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:CLondoner92@mastodonapp.uk": {
+    "topics": {
+      "bbc-licence-fee-household-levy": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "b5393aace4ab"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "replace the TV licence with a £150-a-year National Media Licence",
+            "url": "https://mastodonapp.uk/@CLondoner92/117796590392540484"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:elpais@twitoot.com": {
+    "topics": {
+      "bbc-licence-fee-household-levy": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "1c4f80fbbde1"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "UK sets a universal fee of 180 euros a year",
+            "url": "https://twitoot.com/@elpais/117796488709656340"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:hiroji_puppy@rubber.social": {
+    "topics": {
+      "bbc-licence-fee-household-levy": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "b70ed41c1513"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Extremely unhappy about being made to pay £150 a year",
+            "url": "https://rubber.social/@hiroji_puppy/117796481999020791"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:dick_turpin@castlecannon.house": {
+    "topics": {
+      "bbc-licence-fee-household-levy": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "ce75195a5629"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "That's compulsory patronage.",
+            "url": "https://castlecannon.house/display/3c038ccc-146b-229a-b558-7d5702112028"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:ghawkins@mastodon.garyhawkins.uk": {
+    "topics": {
+      "bbc-licence-fee-household-levy": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "2ae482c0fade"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:fediboard-culture.bsky.social@bsky.brid.gy": {
+    "topics": {
+      "bbc-licence-fee-household-levy": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "7162a577ca7e"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "The prime minister plans the first cut in the licence fee's history",
+            "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:zaiavwutgmtiwuivn534witd/post/3n4rtvge5hn2h"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:fediboard_culture@flipboard.social": {
+    "topics": {
+      "bbc-licence-fee-household-levy": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "38046cebbf3c"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Burnham confirms a lower BBC fee for every UK household",
+            "url": "https://flipboard.social/@fediboard_culture/117795719424231681"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:alecmuffett.bsky.social@bsky.brid.gy": {
+    "topics": {
+      "bbc-licence-fee-household-levy": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "ed19b603f327"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "stop pretending that it's anything other than that",
+            "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:pqu2e7tcsysxrlkarhfm3z5u/post/3n3fplkoh7l25"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:bizasialive": {
+    "topics": {
+      "bbc-licence-fee-household-levy": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "064d3e5f84b3"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:howrandom": {
+    "topics": {
+      "bbc-licence-fee-household-levy": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "632bb2cc35d7"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:emsquared": {
+    "topics": {
+      "bbc-licence-fee-household-levy": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "48825b429655"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:patrickhadfield@mastodon.scot": {
+    "topics": {
+      "bbc-licence-fee-household-levy": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "a1316c50d6a5"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:alexlac51@mastodon.scot": {
+    "topics": {
+      "iran-war": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "58cb76998663"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "will continue the war with Iran to try to have another term as POTUS",
+            "url": "https://mastodon.scot/@alexlac51/117796431443100196"
+          }
+        ]
       }
     }
   }

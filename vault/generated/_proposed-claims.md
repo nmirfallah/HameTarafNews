@@ -4,7 +4,18 @@ Found in the day's articles by the AI, each with the exact words that state it (
 
 Approve with `python kb.py approve <id>` (or `--all`), reject with `python kb.py reject <id>`, or paste the lines below into `inbox/claims.md`. Generated; do not edit.
 
-3 waiting
+4 waiting
+
+## BBC funded_by all households (alleged)
+
+> Andy Burnham to propose £150 fee on all households to fund BBC
+
+[BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pUFlpZ3lNZEd1b21tOW9lS2lRbVhfSlNyZ1RDaW1wNy16TDNOWTVHZEFsTVhuM1pjM2ZEcVB2RWpGOUdCMC1HcGRzWnN3WHhBeURXd3E2NnM3Z1U?oc=5), 2026-12-16 · id `p_1ddabc253477`
+
+```
+- entity | other | all households
+- BBC | funded_by | all households | alleged | BBC | source=https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pUFlpZ3lNZEd1b21tOW9lS2lRbVhfSlNyZ1RDaW1wNy16TDNOWTVHZEFsTVhuM1pjM2ZEcVB2RWpGOUdCMC1HcGRzWnN3WHhBeURXd3E2NnM3Z1U?oc=5 | published=2026-12-16 | note=Quote: "Andy Burnham to propose £150 fee on all households to fund BBC"
+```
 
 ## FSB hackers affiliated_with FSB (alleged)
 

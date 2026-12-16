@@ -1,0 +1,41 @@
+{
+  "topic": "Ukraine peace talks and Putin's terms",
+  "has_distinct_framings": true,
+  "framings": [
+    {
+      "id": "f1",
+      "label": "Trump blamed for tilting toward Putin",
+      "description": "Coverage presents Trump's statements and friendliness toward Putin as an obstacle to peace and a wake-up call for allies, citing the G20 episode, a leaked British memo and critics' remarks."
+    },
+    {
+      "id": "f2",
+      "label": "Ukraine as the party seeking peace",
+      "description": "Pieces centered on Zelensky and Macron stress Ukraine's willingness to make concessions, including stepping down, and reject the claim that Kyiv is the one resisting a deal."
+    },
+    {
+      "id": "f3",
+      "label": "Putin's terms as insincere or maximalist",
+      "description": "Articles describe Russia's demands, its Donbas timetable and its talk of talks as tactics or barriers rather than a genuine search for peace, often with analysis of escalation risks."
+    },
+    {
+      "id": "f4",
+      "label": "US diplomacy and security guarantees",
+      "description": "Reports track the mechanics of negotiation, including envoys meeting Putin, differing views among US officials, Kushner's remarks on NATO-like guarantees and the Kremlin's reaction to EU funding."
+    },
+    {
+      "id": "f5",
+      "label": "Europe's role and strategic autonomy",
+      "description": "Pieces focus on European leaders' moves, such as air-defense pledges, an energy ceasefire proposal and readiness to engage Putin on a security architecture, presenting Europe as needing to act independently."
+    }
+  ],
+  "created": "2026-12-16",
+  "history": [
+    {
+      "date": "2026-12-16",
+      "verdict": "unreliable",
+      "kappa": 0.46,
+      "n_items": 160,
+      "n_framed": 35
+    }
+  ]
+}

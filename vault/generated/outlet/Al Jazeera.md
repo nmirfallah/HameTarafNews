@@ -41,4 +41,4 @@ tags:
 
 ## Observed
 
-41 labelled items on 27 topic(s) over 9 day(s). Framings seen: none (13), End of the Netanyahu era (3), Live military operations and blockade (2), Straight news: Senate bid replaces Schumer (2), Market-moves tape reporting (1), Record-breaking commercial and economic phenomenon (1), Historic spectacle but few breakthroughs (1), Official 'decade of drift' ending (1)
+45 labelled items on 30 topic(s) over 10 day(s). Framings seen: none (14), Live military operations and blockade (3), End of the Netanyahu era (3), Straight news: Senate bid replaces Schumer (2), Market-moves tape reporting (1), Record-breaking commercial and economic phenomenon (1), Historic spectacle but few breakthroughs (1), Official 'decade of drift' ending (1)

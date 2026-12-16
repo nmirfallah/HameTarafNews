@@ -26,4 +26,4 @@ tags:
 
 ## Observed
 
-41 labelled items on 27 topic(s) over 9 day(s). Framings seen: none (8), Explainer: what happens next (3), Accountability and legal limits (2), Breaking death announcements (2), Guest list, absences and waning clout (2), Voter blocs and long-term political shifts (1), Company rivalry and backstory (1), Straight casting announcement news (1)
+43 labelled items on 28 topic(s) over 10 day(s). Framings seen: none (9), Explainer: what happens next (3), Accountability and legal limits (2), Breaking death announcements (2), Guest list, absences and waning clout (2), Voter blocs and long-term political shifts (1), Company rivalry and backstory (1), Straight casting announcement news (1)

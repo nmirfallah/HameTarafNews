@@ -1,0 +1,41 @@
+{
+  "topic": "Border Patrol agent charged in Alex Pretti killing",
+  "has_distinct_framings": true,
+  "framings": [
+    {
+      "id": "f1",
+      "label": "Neutral breaking-news charge reporting",
+      "description": "Most items report in a straightforward wire style that a Border Patrol or immigration agent was charged with murder in Pretti's killing, often adding the arrest warrant, the agent's Texas origin or the second-degree charge."
+    },
+    {
+      "id": "f2",
+      "label": "State-versus-federal jurisdiction conflict",
+      "description": "Some items frame the case as Minnesota prosecuting a federal agent, highlighting the nationwide warrant, the push for arrest and disputes over federal evidence."
+    },
+    {
+      "id": "f3",
+      "label": "Accountability and justice for victim",
+      "description": "Statements from the family, a lawyer and a human rights group present the charge as a step toward accountability, centering Pretti, his parents and a rebuttal of the agent's claim to heroism."
+    },
+    {
+      "id": "f4",
+      "label": "Political critique of Trump administration",
+      "description": "An opinion-style piece frames the charge through allegations that Trump lied to shield the agent and is continuing to do so."
+    },
+    {
+      "id": "f5",
+      "label": "Agents as threatened or enforcement success",
+      "description": "Unrelated or adjacent items portray Border Patrol personnel as facing threats or fearing for their lives, or tout enforcement achievements, which shifts the focus from the Pretti prosecution to agent safety and border-security results."
+    }
+  ],
+  "created": "2026-12-16",
+  "history": [
+    {
+      "date": "2026-12-16",
+      "verdict": "one-sided",
+      "kappa": 0.65,
+      "n_items": 160,
+      "n_framed": 76
+    }
+  ]
+}

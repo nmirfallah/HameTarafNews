@@ -27,4 +27,4 @@ tags:
 
 ## Observed
 
-8 labelled items on 3 topic(s) over 7 day(s). Framings seen: Live military operations and blockade (4), none (3), Operational rollout and troop logistics (1)
+11 labelled items on 5 topic(s) over 8 day(s). Framings seen: Live military operations and blockade (5), none (3), Operational rollout and troop logistics (1), Swap alongside continuing Russian strikes (1), Europe's role and strategic autonomy (1)

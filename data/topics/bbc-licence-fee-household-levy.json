@@ -1,0 +1,41 @@
+{
+  "topic": "BBC licence fee household levy",
+  "has_distinct_framings": true,
+  "framings": [
+    {
+      "id": "f1",
+      "label": "Neutral policy announcement",
+      "description": "Wire-style reports that state the headline facts of the plan: a £150 annual levy on every household replacing the licence fee from 2028, announced by Andy Burnham."
+    },
+    {
+      "id": "f2",
+      "label": "Government cut and reform pitch",
+      "description": "Presents the plan as a reform and a first-ever cut in the fee, with the 'Netflix tax' dropped and a minister warning the BBC cannot survive without change."
+    },
+    {
+      "id": "f3",
+      "label": "Compulsory tax and backlash",
+      "description": "Frames the levy as a tax on everyone, including people who do not watch the BBC, stressing backlash, sanctions for non-payment, and the threat of court."
+    },
+    {
+      "id": "f4",
+      "label": "Practical explainer for households",
+      "description": "Service-style pieces explaining the cost, who might be exempt or pay less, and what households need to know, noting that no exemption list exists yet."
+    },
+    {
+      "id": "f5",
+      "label": "Streaming era and BBC turmoil",
+      "description": "Places the plan in the context of audiences shifting to YouTube and Netflix, internal BBC turmoil and a row over the fee, and asks whether the pros outweigh the cons."
+    }
+  ],
+  "created": "2026-12-16",
+  "history": [
+    {
+      "date": "2026-12-16",
+      "verdict": "strong",
+      "kappa": 0.55,
+      "n_items": 160,
+      "n_framed": 51
+    }
+  ]
+}

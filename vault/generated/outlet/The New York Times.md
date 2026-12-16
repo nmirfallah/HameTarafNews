@@ -26,4 +26,4 @@ tags:
 
 ## Observed
 
-49 labelled items on 30 topic(s) over 9 day(s). Framings seen: none (11), Domestic politics and midterm fallout (5), Neutral breaking-news announcement (3), Political and congressional fallout (3), Wider international and European roles (2), Live results and vote tracking (1), Market-moves tape reporting (1), Record-breaking commercial and economic phenomenon (1)
+54 labelled items on 33 topic(s) over 10 day(s). Framings seen: none (11), Domestic politics and midterm fallout (6), Neutral breaking-news announcement (4), Political and congressional fallout (3), Wider international and European roles (2), Live results and vote tracking (1), Market-moves tape reporting (1), Record-breaking commercial and economic phenomenon (1)

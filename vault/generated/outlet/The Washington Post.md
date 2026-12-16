@@ -26,4 +26,4 @@ tags:
 
 ## Observed
 
-31 labelled items on 22 topic(s) over 9 day(s). Framings seen: none (6), Domestic politics and midterm fallout (3), Explainer: how worried to be (2), Juvenile justice and legal process (2), Conflict of interest and scrutiny (2), Practical guides, tips and game content (1), Xi and Putin gain; new world order (1), Live military operations and blockade (1)
+34 labelled items on 23 topic(s) over 10 day(s). Framings seen: none (7), Domestic politics and midterm fallout (3), Conflict of interest and scrutiny (3), Explainer: how worried to be (2), Juvenile justice and legal process (2), Practical guides, tips and game content (1), Xi and Putin gain; new world order (1), Live military operations and blockade (1)
