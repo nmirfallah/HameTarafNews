@@ -27,4 +27,4 @@ tags:
 
 ## Observed
 
-10 labelled items on 4 topic(s) over 7 day(s). Framings seen: none (4), Live military operations and blockade (3), Neutral breaking-news announcement (2), Operational rollout and troop logistics (1)
+12 labelled items on 5 topic(s) over 8 day(s). Framings seen: none (5), Live military operations and blockade (3), Neutral breaking-news announcement (2), Operational rollout and troop logistics (1), Veto as last-minute defiance (1)

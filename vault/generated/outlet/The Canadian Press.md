@@ -22,3 +22,7 @@ tags:
 
 - based_in [[generated/state/Canada|Canada]] (said by HameTarafNews agency list)
 - based_in [[generated/state/Canada|Canada]] (said by HameTarafNews agency list)
+
+### inferred
+
+- leaning **center** (said by HameTarafNews AI estimate)

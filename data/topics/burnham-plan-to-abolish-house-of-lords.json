@@ -1,0 +1,41 @@
+{
+  "topic": "Burnham plan to abolish House of Lords",
+  "has_distinct_framings": true,
+  "framings": [
+    {
+      "id": "f1",
+      "label": "Straightforward announcement of reform",
+      "description": "Wire-style headlines report the pledge to abolish the Lords and replace it with an elected Senate as a factual policy announcement, often with a timeline such as before 2030."
+    },
+    {
+      "id": "f2",
+      "label": "Ending a historic institution",
+      "description": "Posts stress the 700-year age of the House of Lords and call the plan dramatic, casting it as the end of a long-standing tradition."
+    },
+    {
+      "id": "f3",
+      "label": "Democratic legitimacy: unelected vs elected",
+      "description": "Coverage highlights that the chamber is unelected and presents the elected Senate as a fix for that democratic gap."
+    },
+    {
+      "id": "f4",
+      "label": "Feasibility and obstacles to passage",
+      "description": "Pieces ask whether the plan is achievable and whether peers can block it, treating it as a practical and procedural question."
+    },
+    {
+      "id": "f5",
+      "label": "Critical assessment of design and delivery",
+      "description": "Commentary questions the plan's merits, warning of US-style gridlock, calling the wider ten-year plan a damp squib, or noting booing and backlash over parts of the package."
+    }
+  ],
+  "created": "2026-12-17",
+  "history": [
+    {
+      "date": "2026-12-17",
+      "verdict": "one-sided",
+      "kappa": 0.57,
+      "n_items": 160,
+      "n_framed": 62
+    }
+  ]
+}

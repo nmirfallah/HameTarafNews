@@ -4,7 +4,51 @@ Found in the day's articles by the AI, each with the exact words that state it (
 
 Approve with `python kb.py approve <id>` (or `--all`), reject with `python kb.py reject <id>`, or paste the lines below into `inbox/claims.md`. Generated; do not edit.
 
-4 waiting
+8 waiting
+
+## IRGC part_of Iran (reported)
+
+> Four oil tankers on fire in Strait of Hormuz, Iran’s IRGC says
+
+[The Times of Israel](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS2l2eUh0Mkt0NFdzbHkzSElhUUJhOUhoYU9pNVJpZE4ybTdaZURtbHBDcE5LTUZFOTR0WS14QWY4SHYwNENoT2NBNmNRLXU4YTVweGFnNHA1LTVFSjVtQTYzMmk3N2VJNUJ3bW9IT2RlQkpaVFZCak1RdTdkOXJueUlTei1tRGpkWk1sbkZEWGVoMTMyU3E1RXR1T1ZfZkFySVhocU10WDdGQQ?oc=5), 2026-12-16 · id `p_6c58b4ebab8f`
+
+```
+- entity | institution | IRGC
+- IRGC | part_of | Iran | reported | The Times of Israel | source=https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS2l2eUh0Mkt0NFdzbHkzSElhUUJhOUhoYU9pNVJpZE4ybTdaZURtbHBDcE5LTUZFOTR0WS14QWY4SHYwNENoT2NBNmNRLXU4YTVweGFnNHA1LTVFSjVtQTYzMmk3N2VJNUJ3bW9IT2RlQkpaVFZCak1RdTdkOXJueUlTei1tRGpkWk1sbkZEWGVoMTMyU3E1RXR1T1ZfZkFySVhocU10WDdGQQ?oc=5 | published=2026-12-16 | note=Quote: "Four oil tankers on fire in Strait of Hormuz, Iran’s IRGC says"
+```
+
+## BBC publicly_funded_by UK (reported)
+
+> The UK plans to charge every household to fund the BBC
+
+[AP News](https://news.google.com/rss/articles/CBMilgFBVV95cUxNUnZFWlNwcWxzY0VrOXBST2YyUDEzSW1MQV9QdXpMQjBHd000WV9OVXRTRjlNNGRHODg4bjVPb1hRRFZib1RPRTQtbXpCckZZbjI4NmRyZTFCb2xWYTdYQkowLXFVRU5SX3g1aUJGbjl0TjBsVTdrcjNpZllfNzh6TG03RlJRd1hCR2FfOEVCLU44QXNFMXc?oc=5), 2026-12-16 · id `p_4398020f1acc`
+
+```
+- BBC | publicly_funded_by | UK | reported | AP News | source=https://news.google.com/rss/articles/CBMilgFBVV95cUxNUnZFWlNwcWxzY0VrOXBST2YyUDEzSW1MQV9QdXpMQjBHd000WV9OVXRTRjlNNGRHODg4bjVPb1hRRFZib1RPRTQtbXpCckZZbjI4NmRyZTFCb2xWYTdYQkowLXFVRU5SX3g1aUJGbjl0TjBsVTdrcjNpZllfNzh6TG03RlJRd1hCR2FfOEVCLU44QXNFMXc?oc=5 | published=2026-12-16 | note=Quote: "The UK plans to charge every household to fund the BBC"
+```
+
+## Tasa Coffee Roasters affiliated_with ICE (alleged)
+
+> Tasa Coffee Roasters confirms permanent closure amid controversy over possible ICE ties
+
+[CBS News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQR3FDeWd4XzJMaWpCb29Sc1A0TlNLR21CVGdsajdEeDZBTFoyXzFDd2x1WWZSel9SQjA1Z2RxdlJBZUk3UENVbXF1bUJGdnFfTEJHb0tWVGo5cFhJLXV0RmsxbEprc29HdVJQUDFIMWt4RW9JM2YweTdqNXUydFlHOFZpcmMyQm5TWWZCSGV0TEtpUTZ1U0k1SlpfNlNBWk9RREY3aEFEVmk1eXM?oc=5), 2026-11-25 · id `p_291bc518d667`
+
+```
+- entity | company | Tasa Coffee Roasters
+- entity | government_body | ICE
+- Tasa Coffee Roasters | affiliated_with | ICE | alleged | CBS News | source=https://news.google.com/rss/articles/CBMiqwFBVV95cUxQR3FDeWd4XzJMaWpCb29Sc1A0TlNLR21CVGdsajdEeDZBTFoyXzFDd2x1WWZSel9SQjA1Z2RxdlJBZUk3UENVbXF1bUJGdnFfTEJHb0tWVGo5cFhJLXV0RmsxbEprc29HdVJQUDFIMWt4RW9JM2YweTdqNXUydFlHOFZpcmMyQm5TWWZCSGV0TEtpUTZ1U0k1SlpfNlNBWk9RREY3aEFEVmk1eXM?oc=5 | published=2026-11-25 | note=Quote: "Tasa Coffee Roasters confirms permanent closure amid controversy over possible ICE ties"
+```
+
+## Hamas funded_by Iran (alleged)
+
+> Hamas continues to receive financial support from Iran despite war: Senior official
+
+[Al Arabiya English](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTG1UdkFpZXRJNHg2eWR4b2hJTXREYm5jY1BTbWJDV3BaSkZ0SVBydThZUVA2MXpwVk84OTN5ejEyMTM3Z291OWFmMHlWSG1nUWF5TENHUENIMm9DakhrWnVQWDhVVHdIMWZxdWQ0UlJQTXJoZWQzNFVTNmFGRG1vUEtHZUpWS05mY3hObkF1dW85UHVUM1ZJcmZ2R3VJcENZc0syby1uRXF4bXFXdnpQZTExNXFjd1RFX1Bva2NmbDJZWmFqbkpEek15Qk5MR056TFFfNEt4RdIB3AFBVV95cUxOWGRtd0FEU2V2dkN1MDJxb3FXSDBydlRtZFV5NlJ3WDU2SjE1UzR5X0ZLLUIzaE5iT1FkbVRrT19JNGV3cnJyR21sSlRla1UxMkdja0ZQWmkyXzlFZkEtcXBPWERkcHZIVW9ub0xXWjZXY250eVFHN3YtcHdSd0lpLWRzR1hYZ2JaTHlYSzVuRDlJTDlNeF85ODhwV2c1Y2o3SlVVRm1yek1YcVdoeUpWR3A3cUFjcU9EcVY0VnZTTnFZUy0zN2I0SENIcGFIZFJoY1RhbGRWejd1NjVi?oc=5), 2026-12-17 · id `p_1a6a7b8210a4`
+
+```
+- entity | movement | Hamas
+- Hamas | funded_by | Iran | alleged | Al Arabiya English | source=https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTG1UdkFpZXRJNHg2eWR4b2hJTXREYm5jY1BTbWJDV3BaSkZ0SVBydThZUVA2MXpwVk84OTN5ejEyMTM3Z291OWFmMHlWSG1nUWF5TENHUENIMm9DakhrWnVQWDhVVHdIMWZxdWQ0UlJQTXJoZWQzNFVTNmFGRG1vUEtHZUpWS05mY3hObkF1dW85UHVUM1ZJcmZ2R3VJcENZc0syby1uRXF4bXFXdnpQZTExNXFjd1RFX1Bva2NmbDJZWmFqbkpEek15Qk5MR056TFFfNEt4RdIB3AFBVV95cUxOWGRtd0FEU2V2dkN1MDJxb3FXSDBydlRtZFV5NlJ3WDU2SjE1UzR5X0ZLLUIzaE5iT1FkbVRrT19JNGV3cnJyR21sSlRla1UxMkdja0ZQWmkyXzlFZkEtcXBPWERkcHZIVW9ub0xXWjZXY250eVFHN3YtcHdSd0lpLWRzR1hYZ2JaTHlYSzVuRDlJTDlNeF85ODhwV2c1Y2o3SlVVRm1yek1YcVdoeUpWR3A3cUFjcU9EcVY0VnZTTnFZUy0zN2I0SENIcGFIZFJoY1RhbGRWejd1NjVi?oc=5 | published=2026-12-17 | note=Quote: "Hamas continues to receive financial support from Iran despite war: Senior official"
+```
 
 ## BBC funded_by all households (alleged)
 

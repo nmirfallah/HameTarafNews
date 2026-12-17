@@ -1,0 +1,41 @@
+{
+  "topic": "Epstein files bill veto",
+  "has_distinct_framings": true,
+  "framings": [
+    {
+      "id": "f1",
+      "label": "Veto as last-minute defiance",
+      "description": "Reports the veto as a dramatic deadline-driven act, stressing the minutes-before-midnight timing and Trump daring Congress to override him."
+    },
+    {
+      "id": "f2",
+      "label": "Congressional showdown and override mechanics",
+      "description": "Treats the veto as the start of a procedural contest, explaining how an override vote works, what happens next, and the rarity of such a move."
+    },
+    {
+      "id": "f3",
+      "label": "Transparency and bipartisan support",
+      "description": "Frames the veto as a rejection of transparency and of overwhelming bipartisan backing, with some pieces raising the question of what Trump has to hide."
+    },
+    {
+      "id": "f4",
+      "label": "Survivors and legal access",
+      "description": "Focuses on the bill's content and consequences for survivors and states, noting it would have created a new path to sue and force release of more files."
+    },
+    {
+      "id": "f5",
+      "label": "Trump's own justification",
+      "description": "Centers on Trump's veto message and statements, including his description of the bill as unneeded and unnecessary and his vow to veto again and again."
+    }
+  ],
+  "created": "2026-12-17",
+  "history": [
+    {
+      "date": "2026-12-17",
+      "verdict": "strong",
+      "kappa": 0.59,
+      "n_items": 150,
+      "n_framed": 40
+    }
+  ]
+}

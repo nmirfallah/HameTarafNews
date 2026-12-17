@@ -1,0 +1,41 @@
+{
+  "topic": "Lutnick Senate hearing on Nvidia chip smuggling",
+  "has_distinct_framings": true,
+  "framings": [
+    {
+      "id": "f1",
+      "label": "Live event coverage and explainers",
+      "description": "Neutral, play-by-play framing of the hearing as a scheduled news event, with watch-live links, live updates and what-to-know previews."
+    },
+    {
+      "id": "f2",
+      "label": "Hostile grilling of embattled official",
+      "description": "Frames the hearing as an adversarial, bipartisan confrontation in which senators press Lutnick over chip smuggling and demand action such as an export freeze."
+    },
+    {
+      "id": "f3",
+      "label": "Lutnick defending his record",
+      "description": "Centers Lutnick's own account, in which he rejects claims of weak China controls, touts 'much, much stronger' rules and says a suspect will be indicted soon."
+    },
+    {
+      "id": "f4",
+      "label": "Conflicts of interest and personal scandal",
+      "description": "Frames the story around Lutnick's ties to his family firm Cantor Fitzgerald, its Nvidia trades, leaked messages and alleged shielding, casting it as an ethics and political-vulnerability story."
+    },
+    {
+      "id": "f5",
+      "label": "Smuggling enforcement and criminal case",
+      "description": "Treats the issue as a law-enforcement matter, covering the Alice Huang and Megaspeed indictment expectations and seizures of stolen Nvidia chips."
+    }
+  ],
+  "created": "2026-12-17",
+  "history": [
+    {
+      "date": "2026-12-17",
+      "verdict": "unreliable",
+      "kappa": 0.37,
+      "n_items": 160,
+      "n_framed": 41
+    }
+  ]
+}

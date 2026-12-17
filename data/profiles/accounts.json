@@ -30,7 +30,7 @@
       },
       "iran-war": {
         "counts": {
-          "f1": 89,
+          "f1": 90,
           "none": 3,
           "f2": 2,
           "f4": 1
@@ -130,7 +130,8 @@
           "3c52b6f7f418",
           "077e7005578e",
           "70132b87c66e",
-          "082f2878ecb4"
+          "082f2878ecb4",
+          "01e0aa75df26"
         ],
         "evidence": [
           {
@@ -286,7 +287,7 @@
       },
       "iran-war": {
         "counts": {
-          "f1": 35,
+          "f1": 39,
           "f2": 4,
           "none": 14,
           "f3": 3,
@@ -349,7 +350,11 @@
           "3862494cf61c",
           "21a586723382",
           "14f9fad6c774",
-          "74a965d4d142"
+          "74a965d4d142",
+          "2870841fbe7e",
+          "c1ed89dee088",
+          "aa83f83e9cff",
+          "2723d7dc78e8"
         ],
         "evidence": [
           {
@@ -485,6 +490,21 @@
             "framing": "f2",
             "quote": "I am ready to resign and withdraw from future Presidential elections",
             "url": "https://journa.host/@ScottLucas/117795732808584633"
+          }
+        ]
+      },
+      "g20-summit-in-miami": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "19a8c2d848f7"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Trump support of Putin and Russia invasion at G20",
+            "url": "https://journa.host/@ScottLucas/117800679081457062"
           }
         ]
       }
@@ -765,6 +785,21 @@
             "framing": "f5",
             "quote": "Disney reserves its post-credits scene for certain theatres",
             "url": "https://mastodon.social/@elfolio/117795744128201805"
+          }
+        ]
+      },
+      "burnham-plan-to-abolish-house-of-lords": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "645893450ce5"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "end seven centuries of parliamentary tradition",
+            "url": "https://mastodon.social/@elfolio/117801855055245118"
           }
         ]
       }
@@ -1233,6 +1268,23 @@
             "framing": "f4",
             "quote": "sometimes you have to go to war to end a war as is the case with Iran",
             "url": "https://mastodon.social/@GeoWire/117796083081461640"
+          }
+        ]
+      },
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "none": 1,
+          "f5": 1
+        },
+        "seen": [
+          "97dd4424ef99",
+          "d50e7d1be2fa"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Netanyahu specifically urged masses to rally against Eisenkot's government",
+            "url": "https://mastodon.social/@GeoWire/117801982579180983"
           }
         ]
       }
@@ -2234,6 +2286,15 @@
             "url": "https://rssfeed.media/@guardianfeeds/117796503899829324"
           }
         ]
+      },
+      "burnham-plan-to-abolish-house-of-lords": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "ba23f35afac8"
+        ],
+        "evidence": []
       }
     }
   },
@@ -2306,6 +2367,21 @@
             "framing": "f3",
             "quote": "Mamdani calls out normalization of bigotry in wake of",
             "url": "https://halo.nu/@theguardian_us_news/117779976246872288"
+          }
+        ]
+      },
+      "lutnick-senate-hearing-on-nvidia-chip-smuggling": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "e7f7ba5b100c"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "could be indicted soon, Trump's commerce secretary says – live",
+            "url": "https://halo.nu/@theguardian_us_news/117802313682423052"
           }
         ]
       }
@@ -2396,7 +2472,8 @@
         "counts": {
           "f2": 15,
           "f1": 2,
-          "f3": 1
+          "f3": 1,
+          "f4": 1
         },
         "seen": [
           "19a39a79a304",
@@ -2416,7 +2493,8 @@
           "b7c1ef09abb1",
           "52d823c6806a",
           "ac3e52fc85e7",
-          "5533aafe260c"
+          "5533aafe260c",
+          "56dbbe8a9420"
         ],
         "evidence": [
           {
@@ -2591,6 +2669,21 @@
             "framing": "f1",
             "quote": "It all backfired on Trump badly.",
             "url": "https://toad.social/@KimPerales/117796349913382666"
+          }
+        ]
+      },
+      "border-patrol-agent-charged-in-alex-pretti-killing": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "4f324441f28e"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "should absolutely be charged. He shoved & pepper sprayed at least 3 women",
+            "url": "https://toad.social/@KimPerales/117796750322511284"
           }
         ]
       }
@@ -3696,7 +3789,7 @@
           "f4": 11,
           "f1": 1,
           "f5": 4,
-          "none": 4
+          "none": 9
         },
         "seen": [
           "29d80fcb4f5a",
@@ -3718,7 +3811,12 @@
           "39b725e78791",
           "877d8e9fc2bf",
           "76a2ce640723",
-          "8754667a08d1"
+          "8754667a08d1",
+          "31e77da73055",
+          "9a7a2b1fd564",
+          "53dda0bd09c0",
+          "e9817f5b1c36",
+          "595200e70853"
         ],
         "evidence": [
           {
@@ -4027,6 +4125,49 @@
             "framing": "f3",
             "quote": "Putin isn't stopping: he aims to take Donetsk by June 2027",
             "url": "https://mastodon.ozioso.online/@ItalianNews/117796196755723883"
+          }
+        ]
+      },
+      "g20-summit-in-miami": {
+        "counts": {
+          "f3": 2,
+          "none": 4
+        },
+        "seen": [
+          "97112100437c",
+          "7c926e26bafd",
+          "7c8c940b25fc",
+          "32e35163b933",
+          "d793c5eb384c",
+          "b1e3cb54cb83"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Trump, Xi, and the digital sovereignty of others",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117796391988851932"
+          },
+          {
+            "framing": "f3",
+            "quote": "It's just a trap",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117798745884676765"
+          }
+        ]
+      },
+      "burnham-plan-to-abolish-house-of-lords": {
+        "counts": {
+          "none": 1,
+          "f1": 1
+        },
+        "seen": [
+          "5a73cda1e8ff",
+          "dc0767862a78"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Burnham lancia il piano decennale, 'Abolirò la Camera dei Lord'",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117801900659051012"
           }
         ]
       }
@@ -4669,7 +4810,7 @@
           "f5": 5,
           "f4": 2,
           "f3": 2,
-          "none": 2
+          "none": 3
         },
         "seen": [
           "a385003230e5",
@@ -4682,7 +4823,8 @@
           "2ce4b52f83a2",
           "e2d68e1f8c6a",
           "40f2ca4fe03b",
-          "2a7762ab72e7"
+          "2a7762ab72e7",
+          "f551cd2d16ac"
         ],
         "evidence": [
           {
@@ -4856,6 +4998,64 @@
             "framing": "f1",
             "quote": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
             "url": "https://mastodon.social/@top_news/117793081674420623"
+          }
+        ]
+      },
+      "g20-summit-in-miami": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "11bc7105a6a9"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Melania Arrives With Another Man",
+            "url": "https://mastodon.social/@top_news/117801990184756394"
+          }
+        ]
+      },
+      "burnham-plan-to-abolish-house-of-lords": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "04004cdede27"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "replace Parliament's 700-year-old upper chamber by 2030",
+            "url": "https://mastodon.social/@top_news/117802077536035242"
+          }
+        ]
+      },
+      "lutnick-senate-hearing-on-nvidia-chip-smuggling": {
+        "counts": {
+          "f4": 2,
+          "f1": 1
+        },
+        "seen": [
+          "f777a4efa1e8",
+          "b8acea00bbde",
+          "cdd40ed1a536"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "Firm tied to Lutnick has secretive, Pentagon-funded customer",
+            "url": "https://mastodon.social/@top_news/117795719280532890"
+          },
+          {
+            "framing": "f4",
+            "quote": "Received Anonymous Message With Opposition Research on Trump Cabinet Secretary",
+            "url": "https://mastodon.social/@top_news/117793945862603050"
+          },
+          {
+            "framing": "f1",
+            "quote": "Lutnick to testify before Senate over Nvidia",
+            "url": "https://mastodon.social/@top_news/117801805139680262"
           }
         ]
       }
@@ -5366,11 +5566,12 @@
       },
       "eisenkot-forms-israeli-government": {
         "counts": {
-          "none": 2
+          "none": 3
         },
         "seen": [
           "8d78e944c47f",
-          "3b6c02374012"
+          "3b6c02374012",
+          "5d46715ad758"
         ],
         "evidence": []
       }
@@ -5873,6 +6074,21 @@
             "url": "https://convo.casa/@b/117576368617435864"
           }
         ]
+      },
+      "ice-enforcement-controversies": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "667ab5c6e201"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Stephen Miller got served yesterday in the Renee Good family lawsuit accusing him of violating the Klan Act",
+            "url": "https://convo.casa/@b/117802175460157439"
+          }
+        ]
       }
     }
   },
@@ -6224,6 +6440,21 @@
             "url": "https://mastodon.social/@akerix/117788096529795803"
           }
         ]
+      },
+      "border-patrol-agent-charged-in-alex-pretti-killing": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "e2ba9e190337"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Minnesota charges a federal agent with murder over the shooting of Alex Pretti",
+            "url": "https://mastodon.social/@akerix/117798711494926434"
+          }
+        ]
       }
     }
   },
@@ -6307,7 +6538,7 @@
           "f3": 2,
           "f2": 1,
           "f1": 2,
-          "none": 8,
+          "none": 12,
           "f5": 1
         },
         "seen": [
@@ -6324,7 +6555,11 @@
           "33213df06c03",
           "3589b35792e5",
           "0ab113b43ad4",
-          "71a288ca598d"
+          "71a288ca598d",
+          "af02aac55d30",
+          "fc691eacd15b",
+          "6bad86ee2cee",
+          "7079940d994e"
         ],
         "evidence": [
           {
@@ -7277,16 +7512,22 @@
       },
       "ice-enforcement-controversies": {
         "counts": {
-          "f2": 1
+          "f2": 2
         },
         "seen": [
-          "efbbb083d468"
+          "efbbb083d468",
+          "268b879319f9"
         ],
         "evidence": [
           {
             "framing": "f2",
             "quote": "this lack of awareness around the FN303's potential for severe",
             "url": "https://mastodon.social/@touaregtweet/117577247017089261"
+          },
+          {
+            "framing": "f2",
+            "quote": "AbolishICE gestapo shutdown Dilley racism detentioncenters",
+            "url": "https://mastodon.social/@touaregtweet/117800884446268058"
           }
         ]
       },
@@ -7338,6 +7579,21 @@
             "framing": "f1",
             "quote": "facing second-degree murder charges for his role in the fatal shooting",
             "url": "https://mastodon.social/@touaregtweet/117793014268615257"
+          }
+        ]
+      },
+      "g20-summit-in-miami": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "9a882a120690"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Trump's team sold out the US at egofest G20",
+            "url": "https://mastodon.social/@touaregtweet/117801116344157717"
           }
         ]
       }
@@ -7494,16 +7750,29 @@
       },
       "iran-war": {
         "counts": {
-          "f1": 1
+          "f1": 1,
+          "f2": 2
         },
         "seen": [
-          "72da3dcca118"
+          "72da3dcca118",
+          "052eeac52017",
+          "752f5c40bec5"
         ],
         "evidence": [
           {
             "framing": "f1",
             "quote": "U.S. F-16 fighter jet goes down over the Strait of Hormuz",
             "url": "https://journa.host/@africa/117734916301910920"
+          },
+          {
+            "framing": "f2",
+            "quote": "Ghana urges end to Strait of Hormuz stand off",
+            "url": "https://journa.host/@africa/117792374663512203"
+          },
+          {
+            "framing": "f2",
+            "quote": "Strait of Hormuz could reopen if US abides by Pakistan-brokered deal",
+            "url": "https://journa.host/@africa/117792126602151149"
           }
         ]
       },
@@ -7659,7 +7928,7 @@
     "topics": {
       "ice-enforcement-controversies": {
         "counts": {
-          "none": 57
+          "none": 74
         },
         "seen": [
           "e0fe65cf22ca",
@@ -7718,7 +7987,24 @@
           "f61747d719b0",
           "f606f975e322",
           "d5a3fc573b4e",
-          "1b1513db19b9"
+          "1b1513db19b9",
+          "1e4f7d3afc97",
+          "01dca7c1fe88",
+          "f21a2c64add5",
+          "0540ea280547",
+          "6ae428a7a85b",
+          "3f929441d4e9",
+          "2ad938a97efe",
+          "ae52ba8d0fff",
+          "49c025b31bd1",
+          "4c80a2b0ff58",
+          "57996e42db53",
+          "6675ffd2efd2",
+          "f30dbb61e2cb",
+          "0e912d7d91b8",
+          "6e278b538d2f",
+          "1167bd2ff7f6",
+          "578a479330ae"
         ],
         "evidence": []
       }
@@ -7919,6 +8205,15 @@
             "url": "https://lapatilla.com/2026/12/05/mike-waltz-enfrento-al-chavismo-y-al-regimen-cubano-antes-de-ser-la-nueva-voz-de-donald-trump/"
           }
         ]
+      },
+      "ice-enforcement-controversies": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "8c5e75315f78"
+        ],
+        "evidence": []
       }
     }
   },
@@ -8088,6 +8383,15 @@
             "url": "https://todon.eu/@faab64/117752511849782831"
           }
         ]
+      },
+      "g20-summit-in-miami": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "30bb6b9ec998"
+        ],
+        "evidence": []
       }
     }
   },
@@ -8190,6 +8494,54 @@
         },
         "seen": [
           "7bfd20191f8a"
+        ],
+        "evidence": []
+      },
+      "epstein-files-bill-veto": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "c0ae766d277d"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Trump's Veto of EpsteinFiles Bill Draws Immediate Bipartisan Condemnation",
+            "url": "https://mastodon.social/@RonSupportsYou/117801940332441674"
+          }
+        ]
+      },
+      "g20-summit-in-miami": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "eacff051e18f"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "He lost a degree of deference, the previous reluctance of most foreign leaders",
+            "url": "https://mastodon.social/@RonSupportsYou/117801851977831568"
+          }
+        ]
+      },
+      "ice-enforcement-controversies": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "1e0399e4b6c7"
+        ],
+        "evidence": []
+      },
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "1b59149d063b"
         ],
         "evidence": []
       }
@@ -8317,6 +8669,21 @@
             "framing": "f3",
             "quote": "absolutely cynical role chosen by Vladimir Putin in this war",
             "url": "https://mastodon.social/@LThinkTank/117796314706935911"
+          }
+        ]
+      },
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "0746747378ac"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "I will return, says former Israeli Prime Minister Benjamin Netanyahu",
+            "url": "https://mastodon.social/@LThinkTank/117801946347412980"
           }
         ]
       }
@@ -8504,9 +8871,9 @@
     "topics": {
       "iran-war": {
         "counts": {
-          "f1": 3,
-          "f2": 1,
-          "none": 3
+          "f1": 4,
+          "f2": 2,
+          "none": 4
         },
         "seen": [
           "99ee9e474fb2",
@@ -8515,7 +8882,10 @@
           "cf60673ba029",
           "d869f9fcc479",
           "34579e98c897",
-          "912c2792c82a"
+          "912c2792c82a",
+          "f25646f58565",
+          "9abfcffc697f",
+          "223a882ef8e8"
         ],
         "evidence": [
           {
@@ -8537,6 +8907,11 @@
             "framing": "f1",
             "quote": "US strikes Iran IRGC targets after missile attack",
             "url": "https://fed.brid.gy/r/https://dailytimes.com.pk/1530907/us-strikes-iran-irgc-targets-after-missile-attack/"
+          },
+          {
+            "framing": "f2",
+            "quote": "Iran offers to reopen Strait of Hormuz within hours",
+            "url": "https://dailytimes.com.pk/1585765/iran-offers-to-reopen-strait-of-hormuz-within-hours/"
           }
         ]
       },
@@ -8736,6 +9111,15 @@
             "url": "https://halo.nu/@theguardian_world_news/117796465449030535"
           }
         ]
+      },
+      "burnham-plan-to-abolish-house-of-lords": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "e951b5b2697a"
+        ],
+        "evidence": []
       }
     }
   },
@@ -10659,6 +11043,21 @@
             "url": "https://universeodon.com/@digyoursoul/117752087299234329"
           }
         ]
+      },
+      "lutnick-senate-hearing-on-nvidia-chip-smuggling": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "3f4e9ca26def"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "NutLick committed Treason by destroying all of the National Security laws",
+            "url": "https://universeodon.com/@digyoursoul/117799339145716737"
+          }
+        ]
       }
     }
   },
@@ -10727,6 +11126,21 @@
             "framing": "f5",
             "quote": "Netanyahu will be replaced as Prime Minister of Israel",
             "url": "https://mastodon.ie/@2legged/117756192758786346"
+          }
+        ]
+      },
+      "burnham-plan-to-abolish-house-of-lords": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "2390bf34ccf3"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Few things illustrate the brokenness of #UKpolitics",
+            "url": "https://mastodon.ie/@2legged/117801712253201805"
           }
         ]
       }
@@ -10982,6 +11396,15 @@
             "url": "https://mastodon.uno/@valigiablu/117755361124831681"
           }
         ]
+      },
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "dac79498f368"
+        ],
+        "evidence": []
       }
     }
   },
@@ -11378,6 +11801,21 @@
             "url": "https://www.telesurtv.net/fallecidos-heridos-explosion-serbia/"
           }
         ]
+      },
+      "g20-summit-in-miami": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "0e5a40d2b30a"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Visita de presidente Xi a Estados Unidos promueve vínculos y estabilidad mundial",
+            "url": "https://www.telesurtv.net/visita-presidente-xi-estados-unidos-vinculos-estabilidad-mundial/"
+          }
+        ]
       }
     }
   },
@@ -11509,6 +11947,21 @@
           "17cbd414563d"
         ],
         "evidence": []
+      },
+      "burnham-plan-to-abolish-house-of-lords": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "b8855caa384a"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Burnham wants to eliminate the House of Lords and turn it into a Senate",
+            "url": "https://mastodon.cl/@biobiochile/117801894333284626"
+          }
+        ]
       }
     }
   },
@@ -12734,6 +13187,16 @@
             "url": "https://friendicadev.sekretaerbaer.de/display/faccf368-c107c2aa-2f430db8e9422def"
           }
         ]
+      },
+      "g20-summit-in-miami": {
+        "counts": {
+          "none": 2
+        },
+        "seen": [
+          "0e4f7738891b",
+          "8233160351f1"
+        ],
+        "evidence": []
       }
     }
   },
@@ -12775,13 +13238,15 @@
         "counts": {
           "f5": 2,
           "f4": 1,
-          "f1": 1
+          "f1": 1,
+          "none": 1
         },
         "seen": [
           "b664f4a2b3de",
           "3abbb98eef3e",
           "04bff7597c78",
-          "6e08cf0713f9"
+          "6e08cf0713f9",
+          "33a20be11304"
         ],
         "evidence": [
           {
@@ -14322,6 +14787,21 @@
             "url": "https://mastodon.social/@WernerBeinhart/117648835728385909"
           }
         ]
+      },
+      "g20-summit-in-miami": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "e96485bf6de2"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "G20 really has lost its creditability under US governance",
+            "url": "https://mastodon.social/@WernerBeinhart/117802230744103668"
+          }
+        ]
       }
     }
   },
@@ -14434,6 +14914,21 @@
             "framing": "f2",
             "quote": "The Democratic Tsunami Is a Sea Change for Reproductive Rights",
             "url": "https://www.motherjones.com/politics/2026/11/the-democratic-tsunami-is-a-sea-change-for-reproductive-rights/"
+          }
+        ]
+      },
+      "ice-enforcement-controversies": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "f5239373176f"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Spending a Fortune to Keep Immigrant Kids Locked Up Longer",
+            "url": "https://www.motherjones.com/politics/2026/12/trump-detainment-orr-hhs-dhs-unaccompanied-minors-immigrant-children-kids-cost-mental-health-trauma-family-separation/"
           }
         ]
       }
@@ -15624,7 +16119,7 @@
     "topics": {
       "iran-war": {
         "counts": {
-          "f1": 5,
+          "f1": 7,
           "none": 1
         },
         "seen": [
@@ -15633,7 +16128,9 @@
           "fedb0ac0b18e",
           "67e1e2fcfafd",
           "dd966ea8df15",
-          "c27b952bbad2"
+          "c27b952bbad2",
+          "93c2adbe6510",
+          "af782c9b99fc"
         ],
         "evidence": [
           {
@@ -15895,6 +16392,21 @@
             "framing": "f5",
             "quote": "Border arrests are down more than 95% under Trump",
             "url": "https://mastodon.social/@cbarbermd/117439604514672726"
+          }
+        ]
+      },
+      "lutnick-senate-hearing-on-nvidia-chip-smuggling": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "9ae742f78701"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "accuses DOJ and FBI of shielding Trump ally Jensen Huang",
+            "url": "https://mastodon.social/@cbarbermd/117802033238526525"
           }
         ]
       }
@@ -16608,10 +17120,12 @@
     "topics": {
       "ice-enforcement-controversies": {
         "counts": {
-          "f2": 1
+          "f2": 1,
+          "none": 1
         },
         "seen": [
-          "2eaf13091893"
+          "2eaf13091893",
+          "6e22ac65163f"
         ],
         "evidence": [
           {
@@ -17346,6 +17860,21 @@
             "url": "https://mastodon.social/@newstrough/117796269582419847"
           }
         ]
+      },
+      "border-patrol-agent-charged-in-alex-pretti-killing": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "8cfa1affd05e"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "U.S. immigration officer charged with murder in Alex Pretti shooting",
+            "url": "https://mastodon.social/@newstrough/117799258103162599"
+          }
+        ]
       }
     }
   },
@@ -17435,7 +17964,7 @@
       "eisenkot-forms-israeli-government": {
         "counts": {
           "f5": 3,
-          "none": 3
+          "none": 5
         },
         "seen": [
           "b5c9811f0593",
@@ -17443,7 +17972,9 @@
           "681c155ae781",
           "b2375d56337e",
           "a2e2b7322764",
-          "d77d074c4ff5"
+          "d77d074c4ff5",
+          "308001603f68",
+          "ccac353ad7e3"
         ],
         "evidence": [
           {
@@ -17480,6 +18011,21 @@
           "6e305dbb3549"
         ],
         "evidence": []
+      },
+      "burnham-plan-to-abolish-house-of-lords": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "84fa322fd5b1"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Burnham proposes replacing the House of Lords with a Senate voted on by citizens",
+            "url": "https://mastodon.cl/@latercera/117802157743379145"
+          }
+        ]
       }
     }
   },
@@ -18031,6 +18577,21 @@
             "url": "https://mastodon.social/@killer_rabbit90/117752295881312562"
           }
         ]
+      },
+      "border-patrol-agent-charged-in-alex-pretti-killing": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "91ce1663fd22"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Feds Refused to Hand Over Docs to Minnesota",
+            "url": "https://mastodon.social/@killer_rabbit90/117801568048059367"
+          }
+        ]
       }
     }
   },
@@ -18575,6 +19136,21 @@
             "url": "https://mastodon.social/@soyarmernio/117796369560408702"
           }
         ]
+      },
+      "g20-summit-in-miami": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "cb8f7fac139c"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "Pashinyan and Macron highlight in Miami the TRIPP agreement, connectivity, trade",
+            "url": "https://mastodon.social/@soyarmernio/117796176779214620"
+          }
+        ]
       }
     }
   },
@@ -19090,6 +19666,16 @@
             "url": "https://mastox.eu/@canal_televen/117796374083717257"
           }
         ]
+      },
+      "g20-summit-in-miami": {
+        "counts": {
+          "none": 2
+        },
+        "seen": [
+          "fb91e81fa9ab",
+          "be590fb608ec"
+        ],
+        "evidence": []
       }
     }
   },
@@ -19127,12 +19713,13 @@
       },
       "iran-war": {
         "counts": {
-          "f1": 3
+          "f1": 4
         },
         "seen": [
           "7794b8a650ea",
           "9cd0d48c5573",
-          "37133233a564"
+          "37133233a564",
+          "82811f46b2ac"
         ],
         "evidence": [
           {
@@ -19149,6 +19736,11 @@
             "framing": "f1",
             "quote": "Qatar Gas Carrier Struck by Unidentified Object in Strait of Hormuz",
             "url": "https://mastodon.social/@earthdailyrecordnews/117789446785081249"
+          },
+          {
+            "framing": "f1",
+            "quote": "Iran Orders Military to Neutralize U.S. Naval Blockade",
+            "url": "https://mastodon.social/@earthdailyrecordnews/117794441576311660"
           }
         ]
       },
@@ -19285,6 +19877,15 @@
         "seen": [
           "0126fdaabdaa",
           "7dc1ff298829"
+        ],
+        "evidence": []
+      },
+      "ice-enforcement-controversies": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "0973e26196b0"
         ],
         "evidence": []
       }
@@ -19722,6 +20323,21 @@
           "2232787505f6"
         ],
         "evidence": []
+      },
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "5d491b80ad8f"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "The king is dead. Long live the king.",
+            "url": "https://mastodon.social/@classwario/117798758539597333"
+          }
+        ]
       }
     }
   },
@@ -19824,6 +20440,21 @@
             "framing": "f1",
             "quote": "ΗΠΑ: Σχέδια για αναστολή βοήθειας στην Ουκρανία και απόσυρση στρατευμάτων",
             "url": "https://mastodon.social/@pieria24/117748869741389178"
+          }
+        ]
+      },
+      "g20-summit-in-miami": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "4023aec287ef"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "Greece's absence from the G20 Summit",
+            "url": "https://mastodon.social/@pieria24/117801842360511490"
           }
         ]
       }
@@ -20921,16 +21552,22 @@
     "topics": {
       "ice-enforcement-controversies": {
         "counts": {
-          "f2": 1
+          "f2": 2
         },
         "seen": [
-          "b01cdbb1b392"
+          "b01cdbb1b392",
+          "10e0061d0cc6"
         ],
         "evidence": [
           {
             "framing": "f2",
             "quote": "# ConcentrationCamps # Slavery # Accountability",
             "url": "https://mastodon.social/@donhawkins/117744976639238655"
+          },
+          {
+            "framing": "f2",
+            "quote": "ICE = Murderers . ICE = Guilty AF.",
+            "url": "https://mastodon.social/@donhawkins/117799775915709363"
           }
         ]
       },
@@ -21182,6 +21819,21 @@
             "framing": "f3",
             "quote": "The idea of making people pay the licencefee for watching",
             "url": "https://mastodon.social/@rmblaber1956/117779175606092713"
+          }
+        ]
+      },
+      "burnham-plan-to-abolish-house-of-lords": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "53145a5f6469"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "robbing Peter to pay Paul",
+            "url": "https://mastodon.social/@rmblaber1956/117797550357285026"
           }
         ]
       }
@@ -21524,6 +22176,15 @@
             "url": "https://mastodon.social/@sipirtu/117761603141264275"
           }
         ]
+      },
+      "lutnick-senate-hearing-on-nvidia-chip-smuggling": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "8f7263b704fe"
+        ],
+        "evidence": []
       }
     }
   },
@@ -22697,6 +23358,21 @@
           "852f78036d40"
         ],
         "evidence": []
+      },
+      "g20-summit-in-miami": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "759d8f246706"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "UKRAINE'S VOICE WAS HEARD AT THE G20",
+            "url": "https://masto.ai/@ukraine/117801705921055272"
+          }
+        ]
       }
     }
   },
@@ -22867,6 +23543,36 @@
             "framing": "f3",
             "quote": "Accountability starts here. JusticeForAlexPretti",
             "url": "https://mastodon.social/@BombshellDAILY/117793265344578558"
+          }
+        ]
+      },
+      "g20-summit-in-miami": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "171adfce600e"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Trump shut Ukraine out as US officials cozied up to Lavrov",
+            "url": "https://mastodon.social/@BombshellDAILY/117800679570001721"
+          }
+        ]
+      },
+      "ice-enforcement-controversies": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "ff3e481b4266"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "ICE could not reliably document or account for misconduct allegations",
+            "url": "https://mastodon.social/@BombshellDAILY/117800663151763689"
           }
         ]
       }
@@ -23518,6 +24224,21 @@
             "framing": "f2",
             "quote": "Martin's failure to protect hard-won public assets and programs",
             "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:5zca2ola2zxpkw37w4f3wxtu/post/3lvep4l57as2k"
+          }
+        ]
+      },
+      "lutnick-senate-hearing-on-nvidia-chip-smuggling": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "558b3e015845"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "He was so blatant in his suppression of investigations",
+            "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:5zca2ola2zxpkw37w4f3wxtu/post/3n4ukxixpw22d"
           }
         ]
       }
@@ -24940,6 +25661,23 @@
           "f7f4aeada4f4"
         ],
         "evidence": []
+      },
+      "g20-summit-in-miami": {
+        "counts": {
+          "f4": 1,
+          "none": 1
+        },
+        "seen": [
+          "bf89411ef41d",
+          "0da36719434c"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "Kazakhstan pledges reliable energy supplies to G20 countries",
+            "url": "https://twitoot.com/@euronews/117801576820218991"
+          }
+        ]
       }
     }
   },
@@ -25335,6 +26073,21 @@
             "url": "https://mastodon.social/@thefactwire/117781283971595765"
           }
         ]
+      },
+      "lutnick-senate-hearing-on-nvidia-chip-smuggling": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "78de5ce27104"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Senators are expected to press Commerce Secretary Lutnick on Nvidia's sales to Megaspeed",
+            "url": "https://mastodon.social/@thefactwire/117797087315852290"
+          }
+        ]
       }
     }
   },
@@ -25604,6 +26357,21 @@
           "cc5e76715d0b"
         ],
         "evidence": []
+      },
+      "g20-summit-in-miami": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "ff058979a34b"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "Tokayev Makes the Case for More American Manufacturing in Kazakhstan",
+            "url": "https://timesca.com/at-the-g20-tokayev-makes-the-case-for-more-american-manufacturing-in-kazakhstan/"
+          }
+        ]
       }
     }
   },
@@ -25931,6 +26699,21 @@
             "framing": "f5",
             "quote": "Burnham will be baffled by strategic defeat row about Russia",
             "url": "https://twitoot.com/@theguardian/117790889164708527"
+          }
+        ]
+      },
+      "burnham-plan-to-abolish-house-of-lords": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "93911f42f643"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Senate of the nations to replace House of Lords under Burnham's 10-year plan",
+            "url": "https://twitoot.com/@theguardian/117801608320687191"
           }
         ]
       }
@@ -27707,6 +28490,887 @@
             "url": "https://mastodon.scot/@alexlac51/117796431443100196"
           }
         ]
+      },
+      "burnham-plan-to-abolish-house-of-lords": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "15252d8777f7"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "same sh*t different day",
+            "url": "https://mastodon.scot/@alexlac51/117800974552329073"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:citizensimpeachment.com@bsky.brid.gy": {
+    "topics": {
+      "epstein-files-bill-veto": {
+        "counts": {
+          "f3": 2
+        },
+        "seen": [
+          "b85c403d2149",
+          "2571fb27e3de"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "#CoverUp #DemandMore #RaiseTheBar",
+            "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:752zlwm3om3f34xlwvp3n3ql/post/3n4udpjjtac2t"
+          },
+          {
+            "framing": "f3",
+            "quote": "quit fooling around and impeach him",
+            "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:752zlwm3om3f34xlwvp3n3ql/post/3n4uocisln22t"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:gottalaff.bsky.social@bsky.brid.gy": {
+    "topics": {
+      "epstein-files-bill-veto": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "4ced60cea700"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "What a cowardly little pedophile he is",
+            "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:xvr6x3yam5mq4a6q2suxbt5u/post/3n4ukxz7xes2h"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:hstone519": {
+    "topics": {
+      "epstein-files-bill-veto": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "f1ee489ef6a3"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Nothing says DonaldTrump is in the EpsteinFiles",
+            "url": "https://mastodon.social/@hstone519/117801798605451357"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:HardTurn": {
+    "topics": {
+      "epstein-files-bill-veto": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "a46ddb910596"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "The bill Trump vetoed would let her sue for her own FBI records",
+            "url": "https://mastodon.social/@HardTurn/117801773989102274"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:jackhutton@mstdn.social": {
+    "topics": {
+      "epstein-files-bill-veto": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "19a472fd3bee"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Nothing quite says 'guilty' as Trump's veto of the Epstein transparency act",
+            "url": "https://mstdn.social/@jackhutton/117801583493580570"
+          }
+        ]
+      },
+      "lutnick-senate-hearing-on-nvidia-chip-smuggling": {
+        "counts": {
+          "f5": 1,
+          "f2": 2
+        },
+        "seen": [
+          "3a82bd606176",
+          "3846f725c32d",
+          "1e272be28d2f"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Lutnick announces pending indictments of Alice Huang",
+            "url": "https://mstdn.social/@jackhutton/117802114287926664"
+          },
+          {
+            "framing": "f2",
+            "quote": "Jack Reed calls out Lutnick on fake news",
+            "url": "https://mstdn.social/@jackhutton/117802198596920352"
+          },
+          {
+            "framing": "f2",
+            "quote": "Lutnick is slippery steam rolling",
+            "url": "https://mstdn.social/@jackhutton/117802171500123053"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:marcosdumay": {
+    "topics": {
+      "epstein-files-bill-veto": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "df31897b277f"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "How are those same people voting on releasing the Epstein files",
+            "url": "https://news.ycombinator.com/item?id=50860017"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:SaucyWrong": {
+    "topics": {
+      "epstein-files-bill-veto": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "f341f87207bd"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "the administration won't release the Epstein files",
+            "url": "https://news.ycombinator.com/item?id=50858617"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:ToucanLoucan": {
+    "topics": {
+      "epstein-files-bill-veto": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "3a00a47eaeaa"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "voted to block the release of the Epstein files",
+            "url": "https://news.ycombinator.com/item?id=50855295"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:0c3ca83": {
+    "topics": {
+      "epstein-files-bill-veto": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "b149e9236e02"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "they would have released the Epstein files",
+            "url": "https://news.ycombinator.com/item?id=50776933"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:m10@101010.pl": {
+    "topics": {
+      "g20-summit-in-miami": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "a2cfc86b2bce"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Trump-Xi talks. Both sides praise the stability of their mutual relations",
+            "url": "https://101010.pl/@m10/117801478998597514"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:yamuis@mastodon.nl": {
+    "topics": {
+      "g20-summit-in-miami": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "e13b0b0fb35b"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Trump's betrayal has become clearer; TrumpRegime; tough on Putin claim",
+            "url": "https://mastodon.nl/@yamuis/117801633824826252"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:NEOFELISLABS": {
+    "topics": {
+      "g20-summit-in-miami": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "0c39fb002a51"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:dugondor": {
+    "topics": {
+      "g20-summit-in-miami": {
+        "counts": {
+          "none": 1,
+          "f3": 1
+        },
+        "seen": [
+          "0c7a00b7a054",
+          "22fc1eaa92a6"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Trump and Xi, the two buddies at the G20",
+            "url": "https://mastodon.social/@dugondor/117801717937430668"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:rogue_corq@mas.corq.co": {
+    "topics": {
+      "g20-summit-in-miami": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "a6a873d35142"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "UKRAINE'S VOICE WAS HEARD AT THE G20! Costa stressed the unity of partners",
+            "url": "https://mas.corq.co/@rogue_corq/117800920599139738"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:dalfen@mstdn.social": {
+    "topics": {
+      "border-patrol-agent-charged-in-alex-pretti-killing": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "3ef4a6f17235"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Border Patrol agent charged with murder in Alex Pretti's death",
+            "url": "https://mstdn.social/@dalfen/117793185678690990"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:rationaldoge@hachyderm.io": {
+    "topics": {
+      "border-patrol-agent-charged-in-alex-pretti-killing": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "a4e3e0b0103a"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "truth and reconciliation, rather than simply moving on",
+            "url": "https://hachyderm.io/@rationaldoge/117796278794225530"
+          }
+        ]
+      },
+      "ice-enforcement-controversies": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "01332d6ed8fc"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "scale of deception was unprecedented and undermined the credibility of ICE officers",
+            "url": "https://hachyderm.io/@rationaldoge/117801652323851310"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:vicfroh": {
+    "topics": {
+      "border-patrol-agent-charged-in-alex-pretti-killing": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "5b83acf046e2"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Justice for # Alexpretti and # Reneegood",
+            "url": "https://mastodon.social/@vicfroh/117797163167928520"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:peterjriley2024": {
+    "topics": {
+      "border-patrol-agent-charged-in-alex-pretti-killing": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "d1c1d65da00d"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "To truly bring justice for Alex Pretti we must abolish ICE",
+            "url": "https://mastodon.social/@peterjriley2024/117798853639483494"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:strike@libranet.de": {
+    "topics": {
+      "border-patrol-agent-charged-in-alex-pretti-killing": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "305d212d2567"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Minnesota prosecutors charge federal agent with murder of Alex Pretti",
+            "url": "https://libranet.de/display/0b6b25a8-0300edbb-20d87c0f2c1e0c0f"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:grubbydiff": {
+    "topics": {
+      "border-patrol-agent-charged-in-alex-pretti-killing": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "3047189fb78e"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "the administration's actions have absolutely nothing to do with protecting American workers",
+            "url": "https://news.ycombinator.com/item?id=50542655"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:mjburgess": {
+    "topics": {
+      "border-patrol-agent-charged-in-alex-pretti-killing": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "c85cc41e9805"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "ICE have guns because the people they are aiming to deport",
+            "url": "https://news.ycombinator.com/item?id=50106647"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:FediThing@chinwag.org": {
+    "topics": {
+      "burnham-plan-to-abolish-house-of-lords": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "896cdf9342f9"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "No one's vote would be wasted any more",
+            "url": "https://social.chinwag.org/@FediThing/117802056279812176"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:PoliceStateUK@mastodon.me.uk": {
+    "topics": {
+      "burnham-plan-to-abolish-house-of-lords": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "e2ef6f58035a"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:Macnutzer94@sueden.social": {
+    "topics": {
+      "burnham-plan-to-abolish-house-of-lords": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "d312a706c15d"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "can the plan actually be implemented",
+            "url": "https://sueden.social/@Macnutzer94/117801660756857390"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:OccasionalDucks@c.im": {
+    "topics": {
+      "burnham-plan-to-abolish-house-of-lords": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "fa4ee1d50a03"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "I’ll believe it when I see it",
+            "url": "https://c.im/@OccasionalDucks/117802144119846834"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:hndigest_best@welley.social": {
+    "topics": {
+      "burnham-plan-to-abolish-house-of-lords": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "3c9929ff5b8e"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "replacing the House of Lords with an elected senate at the next general election",
+            "url": "https://welley.social/g/hndigest/@best/posts/pt_01ma260pagea8ayv4mj4npkm3v"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:michaelmagras@mstdn.social": {
+    "topics": {
+      "burnham-plan-to-abolish-house-of-lords": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "737ad8a4f3f8"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "replace it with a democratically elected Senate",
+            "url": "https://mstdn.social/@michaelmagras/117801817704922588"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:ChristieElanCane@mstdn.social": {
+    "topics": {
+      "burnham-plan-to-abolish-house-of-lords": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "f85e03780342"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:rotsinn": {
+    "topics": {
+      "burnham-plan-to-abolish-house-of-lords": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "201f9db0c596"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "don't like the sound of it unless the term",
+            "url": "https://mastodon.social/@rotsinn/117801728934051039"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:in-sightpublishing.com@in-sightpublishing.com": {
+    "topics": {
+      "burnham-plan-to-abolish-house-of-lords": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "509aa88be2ae"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "hackernews:foldr": {
+    "topics": {
+      "burnham-plan-to-abolish-house-of-lords": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "dfcf44ce3fe8"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "This is a 10 year plan, so it's not obvious that Burnham",
+            "url": "https://news.ycombinator.com/item?id=50935901"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:urbanwronski.com@urbanwronski.com": {
+    "topics": {
+      "iran-war": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "982845d077f4"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Theatre of Broken Promises seizure was never about a ship",
+            "url": "https://urbanwronski.com/2026/04/21/the-touska-gambit-piracy-power-and-the-theatre-of-broken-promises/"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:sourcedcollective": {
+    "topics": {
+      "iran-war": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "936d8028a007"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "We assess Tehran is more likely to endure and raise costs",
+            "url": "https://mastodon.social/@sourcedcollective/117784500417877462"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:cbctop_mirror@mastodon.hongkongers.net": {
+    "topics": {
+      "iran-war": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "a21f6a3d5fc9"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:azcoigreach@stranger.social": {
+    "topics": {
+      "ice-enforcement-controversies": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "ee34e35c13bc"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "ICE Agent Jesus Ochoa arrested for Murder of Alex Pretti",
+            "url": "https://stranger.social/@azcoigreach/117801930822155603"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:osservatoriorepressione@mastodon.bida.im": {
+    "topics": {
+      "ice-enforcement-controversies": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "f5bd89cf05de"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "the deportation machine: torture, emptied courts and state violence",
+            "url": "https://mastodon.bida.im/@osservatoriorepressione/117801032028862996"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:newstik@social.heise.de": {
+    "topics": {
+      "ice-enforcement-controversies": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "3e77a46181b7"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Immigration enforcement officers claimed they had warrants that did not exist.",
+            "url": "https://social.heise.de/@newstik/117799921601656771"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:Sojourner00": {
+    "topics": {
+      "lutnick-senate-hearing-on-nvidia-chip-smuggling": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "fa1aef351e44"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "how Nvidia and the Trump administration built China's illicit chip pipeline and cashed in",
+            "url": "https://mastodon.social/@Sojourner00/117789611081995980"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:bagacrap": {
+    "topics": {
+      "lutnick-senate-hearing-on-nvidia-chip-smuggling": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "db29d21d9327"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "hackernews:marc_g": {
+    "topics": {
+      "lutnick-senate-hearing-on-nvidia-chip-smuggling": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "ba28f73e4f2c"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "townhouse next door to Jeffrey Epstein",
+            "url": "https://news.ycombinator.com/item?id=50925427"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:zug_zug": {
+    "topics": {
+      "lutnick-senate-hearing-on-nvidia-chip-smuggling": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "e48eda1054e5"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "Lutnick already being caught doing corruption several times already",
+            "url": "https://news.ycombinator.com/item?id=50923873"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:bix6": {
+    "topics": {
+      "lutnick-senate-hearing-on-nvidia-chip-smuggling": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "563476c24efb"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "Coincidence? I think not!",
+            "url": "https://news.ycombinator.com/item?id=50922940"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:Peter_Link@expressional.social": {
+    "topics": {
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "9cb8cf3f36e8"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:Mau_or_@mastodon.bida.im": {
+    "topics": {
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "1a130e4281e8"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:c_th1@digitalcourage.social": {
+    "topics": {
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "c0173316a33f"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:thenewsink": {
+    "topics": {
+      "eisenkot-forms-israeli-government": {
+        "counts": {
+          "none": 2
+        },
+        "seen": [
+          "5618e441996a",
+          "2409cbcfbf66"
+        ],
+        "evidence": []
       }
     }
   }

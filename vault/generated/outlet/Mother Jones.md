@@ -29,4 +29,4 @@ tags:
 
 ## Observed
 
-9 labelled items on 6 topic(s) over 7 day(s). Framings seen: none (3), Waste and harm critique (1), Critical and policy-angled takes (1), Signalgate baggage and controversy (1), Straight news: Senate bid replaces Schumer (1), Anti-Muslim hate and rhetoric (1), Neutral breaking-news charge reporting (1)
+12 labelled items on 8 topic(s) over 8 day(s). Framings seen: none (3), Neutral breaking-news charge reporting (2), Waste and harm critique (1), Critical and policy-angled takes (1), Signalgate baggage and controversy (1), Straight news: Senate bid replaces Schumer (1), Anti-Muslim hate and rhetoric (1), Veto as last-minute defiance (1)

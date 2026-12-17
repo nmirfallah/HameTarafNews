@@ -22,4 +22,4 @@ tags:
 
 ## Observed
 
-2 labelled items on 2 topic(s) over 2 day(s). Framings seen: none (1), Straight news: Senate bid replaces Schumer (1)
+4 labelled items on 4 topic(s) over 3 day(s). Framings seen: none (1), Straight news: Senate bid replaces Schumer (1), Neutral breaking-news charge reporting (1), Straightforward announcement of reform (1)

@@ -26,4 +26,4 @@ tags:
 
 ## Observed
 
-10 labelled items on 9 topic(s) over 7 day(s). Framings seen: Skeptical assessments of war outcomes (1), International legitimacy and diplomacy (1), Career retrospectives and best-of rankings (1), Straight appointment announcement (1), Resistance, protest and reactions (1), Coalition bargaining and obstacles (1), Straight incident report (1), Straight news: Senate bid replaces Schumer (1)
+11 labelled items on 9 topic(s) over 8 day(s). Framings seen: Skeptical assessments of war outcomes (1), International legitimacy and diplomacy (1), Career retrospectives and best-of rankings (1), Straight appointment announcement (1), Resistance, protest and reactions (1), Coalition bargaining and obstacles (1), Straight incident report (1), Straight news: Senate bid replaces Schumer (1)

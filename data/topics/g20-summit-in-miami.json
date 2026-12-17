@@ -1,0 +1,41 @@
+{
+  "topic": "G20 summit in Miami",
+  "has_distinct_framings": true,
+  "framings": [
+    {
+      "id": "f1",
+      "label": "Trump-administration victory narrative",
+      "description": "Presents the summit as a blockbuster success delivering historic trade and security wins for America under Trump's leadership."
+    },
+    {
+      "id": "f2",
+      "label": "Trump's leadership tested or waning",
+      "description": "Frames the summit as a test of Trump's global standing, noting his waning power, misleading claims, and defiant responses from allies like Canada."
+    },
+    {
+      "id": "f3",
+      "label": "Great-power diplomacy: Russia, Ukraine, China",
+      "description": "Focuses on the geopolitical bargaining between Trump, Putin, Xi and Zelensky, including who was invited, who got a win, and the Russia-Ukraine deal question."
+    },
+    {
+      "id": "f4",
+      "label": "Middle and smaller powers' stakes",
+      "description": "Looks at what the summit means for individual countries such as Poland, Kazakhstan, Pakistan, Vietnam and Slovenia, covering participation, exclusion and gains."
+    },
+    {
+      "id": "f5",
+      "label": "Miami spectacle and lifestyle coverage",
+      "description": "Treats the summit as a glamorous local and cultural event, highlighting celebrities, billionaires, branding, fashion and the city's global spotlight."
+    }
+  ],
+  "created": "2026-12-17",
+  "history": [
+    {
+      "date": "2026-12-17",
+      "verdict": "weak",
+      "kappa": 0.59,
+      "n_items": 160,
+      "n_framed": 33
+    }
+  ]
+}
