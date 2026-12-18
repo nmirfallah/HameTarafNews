@@ -21,6 +21,10 @@ tags:
 
 - funded_by [[generated/state/Saudi Arabia|Saudi Arabia]] (said by me; added by hand) - Added by the maintainer; source not recorded in this repo.
 
+### inferred
+
+- leaning **center-right** (said by HameTarafNews AI estimate)
+
 ## Observed
 
 2 labelled items on 2 topic(s) over 1 day(s). Framings seen: none (1), Subway safety and policing response (1)

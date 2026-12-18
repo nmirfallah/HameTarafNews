@@ -1,0 +1,41 @@
+{
+  "topic": "Dune: Part Three release",
+  "has_distinct_framings": true,
+  "framings": [
+    {
+      "id": "f1",
+      "label": "Critical verdict on the finale",
+      "description": "Reviews and first reactions assess the film as a trilogy capper, with some praising it as a spectacular, perfect conclusion and others calling it flawed, hard to love, lost, or lacking something crucial."
+    },
+    {
+      "id": "f2",
+      "label": "Fidelity to Herbert's source novel",
+      "description": "Pieces compare the film with Dune Messiah, discussing changes, omitted characters, and arguments that it either departs from or betrays the book."
+    },
+    {
+      "id": "f3",
+      "label": "Dunesday box office showdown",
+      "description": "Coverage frames the release as a head-to-head clash with Avengers: Doomsday, focusing on release-date scheduling, opening-weekend forecasts, and fan excitement at theaters."
+    },
+    {
+      "id": "f4",
+      "label": "Premiere and star-driven publicity",
+      "description": "Content centers on red carpets, press tour fashion, cast introductions, musical performances, and first-reaction roundups as part of the promotional buildup."
+    },
+    {
+      "id": "f5",
+      "label": "Merchandise, tie-ins and moviegoing experience",
+      "description": "Posts treat the release as a consumer and event experience, covering brand partnerships, popcorn buckets, a sandworm train, museum tie-ins, 70mm screening hunts, and sandworm physics explainers."
+    }
+  ],
+  "created": "2026-12-18",
+  "history": [
+    {
+      "date": "2026-12-18",
+      "verdict": "strong",
+      "kappa": 0.7,
+      "n_items": 160,
+      "n_framed": 85
+    }
+  ]
+}

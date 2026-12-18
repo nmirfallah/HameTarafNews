@@ -26,4 +26,4 @@ tags:
 
 ## Observed
 
-24 labelled items on 15 topic(s) over 9 day(s). Framings seen: none (8), Breaking news and incident facts (2), Live military operations and blockade (2), Social concerns and industry costs (1), Breaking death announcements (1), Straight news: Senate bid replaces Schumer (1), Allied reassurance and downplaying (1), Domestic politics and midterm fallout (1)
+27 labelled items on 17 topic(s) over 10 day(s). Framings seen: none (9), Breaking news and incident facts (2), Live military operations and blockade (2), Social concerns and industry costs (1), Breaking death announcements (1), Straight news: Senate bid replaces Schumer (1), Allied reassurance and downplaying (1), Domestic politics and midterm fallout (1)

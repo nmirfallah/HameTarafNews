@@ -33,4 +33,4 @@ tags:
 
 ## Observed
 
-13 labelled items on 4 topic(s) over 9 day(s). Framings seen: Live military operations and blockade (4), End of the Netanyahu era (4), none (3), Coalition bargaining and obstacles (1), Breaking news and incident facts (1)
+15 labelled items on 4 topic(s) over 10 day(s). Framings seen: Live military operations and blockade (5), End of the Netanyahu era (4), none (3), Coalition bargaining and obstacles (1), Breaking news and incident facts (1), Survivors and legal access (1)

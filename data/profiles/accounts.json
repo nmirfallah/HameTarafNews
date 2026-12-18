@@ -30,9 +30,9 @@
       },
       "iran-war": {
         "counts": {
-          "f1": 90,
+          "f1": 95,
           "none": 3,
-          "f2": 2,
+          "f2": 3,
           "f4": 1
         },
         "seen": [
@@ -131,7 +131,13 @@
           "077e7005578e",
           "70132b87c66e",
           "082f2878ecb4",
-          "01e0aa75df26"
+          "01e0aa75df26",
+          "fb501a9a6cd2",
+          "e679b46981f5",
+          "07bb615e5876",
+          "3451e7cd536c",
+          "3e78eb5c4b55",
+          "25e26ff9f692"
         ],
         "evidence": [
           {
@@ -287,10 +293,10 @@
       },
       "iran-war": {
         "counts": {
-          "f1": 39,
+          "f1": 42,
           "f2": 4,
           "none": 14,
-          "f3": 3,
+          "f3": 4,
           "f5": 1
         },
         "seen": [
@@ -354,7 +360,11 @@
           "2870841fbe7e",
           "c1ed89dee088",
           "aa83f83e9cff",
-          "2723d7dc78e8"
+          "2723d7dc78e8",
+          "63007b69b38f",
+          "f67b8e176f40",
+          "a5ed1c0170a5",
+          "b4a99a654098"
         ],
         "evidence": [
           {
@@ -505,6 +515,64 @@
             "framing": "f3",
             "quote": "Trump support of Putin and Russia invasion at G20",
             "url": "https://journa.host/@ScottLucas/117800679081457062"
+          }
+        ]
+      },
+      "epstein-files-bill-veto": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "9cb8c08a153c"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Trump Can No Longer Hide",
+            "url": "https://journa.host/@ScottLucas/117806361304389366"
+          }
+        ]
+      },
+      "zelensky-and-trump-tensions": {
+        "counts": {
+          "f5": 2,
+          "f4": 1,
+          "f2": 2,
+          "none": 1
+        },
+        "seen": [
+          "7aea82b340d3",
+          "19a8c2d848f7",
+          "86810524f578",
+          "9c930cf8bc83",
+          "52f0faf708fd",
+          "eb5d71d929f8"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Calling out Trump begging of Putin to attend G20",
+            "url": "https://journa.host/@ScottLucas/117800926889380995"
+          },
+          {
+            "framing": "f4",
+            "quote": "Zelensky meets Macron in Paris and European Council in Brussels",
+            "url": "https://journa.host/@ScottLucas/117800679081457062"
+          },
+          {
+            "framing": "f2",
+            "quote": "Trump camp steps away from support of Ukraine defense",
+            "url": "https://journa.host/@ScottLucas/117807773683048790"
+          },
+          {
+            "framing": "f5",
+            "quote": "At G20, Trump Camp Supports Russia Invasion of Ukraine",
+            "url": "https://journa.host/@ScottLucas/117800847859287649"
+          },
+          {
+            "framing": "f2",
+            "quote": "We urgently need additional missiles for Patriot systems",
+            "url": "https://journa.host/@ScottLucas/117802194150615066"
           }
         ]
       }
@@ -775,10 +843,12 @@
       },
       "avengers-doomsday-reviews": {
         "counts": {
-          "f5": 1
+          "f5": 1,
+          "none": 1
         },
         "seen": [
-          "97d39038732e"
+          "97d39038732e",
+          "bc28fa5d3926"
         ],
         "evidence": [
           {
@@ -800,6 +870,30 @@
             "framing": "f2",
             "quote": "end seven centuries of parliamentary tradition",
             "url": "https://mastodon.social/@elfolio/117801855055245118"
+          }
+        ]
+      },
+      "dune-part-three-release": {
+        "counts": {
+          "f3": 1,
+          "f4": 1,
+          "none": 1
+        },
+        "seen": [
+          "bc28fa5d3926",
+          "39127b6451a3",
+          "8d8dc293596a"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "a cinematic battle that could surpass 1,000 million dollars",
+            "url": "https://mastodon.social/@elfolio/117807582116701785"
+          },
+          {
+            "framing": "f4",
+            "quote": "Anya Taylor-Joy plays Alia Atreides, one of the most unsettling characters",
+            "url": "https://mastodon.social/@elfolio/117800870413936151"
           }
         ]
       }
@@ -993,14 +1087,22 @@
       },
       "iran-war": {
         "counts": {
-          "none": 3
+          "none": 3,
+          "f1": 1
         },
         "seen": [
           "1706c36f3b32",
           "5c32ee13b31e",
-          "adc729692f1a"
+          "adc729692f1a",
+          "1dbb0de1952a"
         ],
-        "evidence": []
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "3 oil tankers hit mines in Strait of Hormuz",
+            "url": "https://mastodon.social/@Mathrubhumi_English/117804626991564826"
+          }
+        ]
       },
       "india-parliament-expansion-and-delimitation-bill": {
         "counts": {
@@ -1199,12 +1301,20 @@
       },
       "avengers-doomsday-reviews": {
         "counts": {
-          "none": 1
+          "none": 1,
+          "f3": 1
         },
         "seen": [
-          "b1824646fc35"
+          "b1824646fc35",
+          "d70b754cca20"
         ],
-        "evidence": []
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Over one million refunds reported as Avengers Doomsday faces scrutiny in China",
+            "url": "https://mastodon.social/@Mathrubhumi_English/117807095787494196"
+          }
+        ]
       },
       "eisenkot-forms-israeli-government": {
         "counts": {
@@ -1420,6 +1530,21 @@
             "framing": "f1",
             "quote": "New Israeli cabinet unanimously decides on state inquiry into October 7",
             "url": "https://mastodon.social/@desnips/117786344315372815"
+          }
+        ]
+      },
+      "zelensky-and-trump-tensions": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "8e4bb0f570bb"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "Zelensky asks EU for air defence and support",
+            "url": "https://mastodon.social/@desnips/117800854046446523"
           }
         ]
       }
@@ -2289,12 +2414,61 @@
       },
       "burnham-plan-to-abolish-house-of-lords": {
         "counts": {
+          "none": 2,
+          "f1": 2
+        },
+        "seen": [
+          "ba23f35afac8",
+          "40e566bce8c9",
+          "b658cf8b304b",
+          "e1cbae0894ec"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "The prime minister wants to replace the House of Lords with an indirectly elected senate",
+            "url": "https://rssfeed.media/@guardianfeeds/117806452375955460"
+          },
+          {
+            "framing": "f1",
+            "quote": "Burnham proposes 400-member UK Senate and vows to consult with King Charles",
+            "url": "https://rssfeed.media/@guardianfeeds/117806452300617562"
+          }
+        ]
+      },
+      "avengers-doomsday-reviews": {
+        "counts": {
+          "f5": 1,
           "none": 1
         },
         "seen": [
-          "ba23f35afac8"
+          "9fccef6d12c6",
+          "25f15c35548b"
         ],
-        "evidence": []
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "I made a Letterboxd account to give it the lowest score",
+            "url": "https://rssfeed.media/@guardianfeeds/117807592742812109"
+          }
+        ]
+      },
+      "g20-summit-in-miami": {
+        "counts": {
+          "f3": 1,
+          "none": 1
+        },
+        "seen": [
+          "64c17b78383f",
+          "7b79b7f5962d"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Zelenskyy not even getting an invite, critics suggest Russia was the real winner",
+            "url": "https://rssfeed.media/@guardianfeeds/117807278532050234"
+          }
+        ]
       }
     }
   },
@@ -2938,6 +3112,30 @@
           "f95436dc101e"
         ],
         "evidence": []
+      },
+      "dune-part-three-release": {
+        "counts": {
+          "f4": 1,
+          "none": 1,
+          "f3": 1
+        },
+        "seen": [
+          "2dc4bd8229e3",
+          "ff5b368562c2",
+          "97d1fe5d21db"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "Stars Anya Taylor-Joy, Timothée Chalamet & Zendaya Celebrate Theater Staff",
+            "url": "https://mastodon.social/@deadline/117794242918423542"
+          },
+          {
+            "framing": "f3",
+            "quote": "Avengers: Doomsday Conquers All-Time Preview Record",
+            "url": "https://mastodon.social/@deadline/117805508543642226"
+          }
+        ]
       }
     }
   },
@@ -3492,6 +3690,21 @@
             "framing": "f5",
             "quote": "Netanyahu Down, Not Out: How He Could Blow Up Israel's New Government",
             "url": "https://mastodon.social/@DrALJONES/117788100487029458"
+          }
+        ]
+      },
+      "epstein-files-bill-veto": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "020b7c5e8cad"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "becomes law without the president's signature, meaning the Epstein Files Transparency Act II will take effect",
+            "url": "https://mastodon.social/@DrALJONES/117807357723275105"
           }
         ]
       }
@@ -4157,19 +4370,76 @@
       "burnham-plan-to-abolish-house-of-lords": {
         "counts": {
           "none": 1,
-          "f1": 1
+          "f1": 3
         },
         "seen": [
           "5a73cda1e8ff",
-          "dc0767862a78"
+          "dc0767862a78",
+          "4d8046dee38e",
+          "67733e457ddb"
         ],
         "evidence": [
           {
             "framing": "f1",
             "quote": "Burnham lancia il piano decennale, 'Abolirò la Camera dei Lord'",
             "url": "https://mastodon.ozioso.online/@ItalianNews/117801900659051012"
+          },
+          {
+            "framing": "f1",
+            "quote": "Burnham annuncia un piano per abolire la Camera dei Lord",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117802835130920409"
+          },
+          {
+            "framing": "f1",
+            "quote": "Burnham vuole abbattere la Thatcher e ricostruire il Regno",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117802525630643138"
           }
         ]
+      },
+      "avengers-doomsday-reviews": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "81d6450fb509"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "i 10 film da vedere prima di andare al cinema per Avengers Doomsday",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117807948652060751"
+          }
+        ]
+      },
+      "lutnick-senate-hearing-on-nvidia-chip-smuggling": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "44451d01770e"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Lutnick has defended his work very well before the Senate",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117803896708411961"
+          }
+        ]
+      },
+      "zelensky-and-trump-tensions": {
+        "counts": {
+          "none": 7
+        },
+        "seen": [
+          "d3f014e22e82",
+          "f0a42bcfe90b",
+          "4d9ff9c2b80c",
+          "f71d2251fc7a",
+          "85cefdcf3f3b",
+          "47b1e92b1f6c",
+          "1fac61cca8c4"
+        ],
+        "evidence": []
       }
     }
   },
@@ -4548,7 +4818,7 @@
         "counts": {
           "f3": 1,
           "f2": 1,
-          "f1": 3,
+          "f1": 4,
           "none": 1
         },
         "seen": [
@@ -4557,7 +4827,8 @@
           "420014512ecf",
           "7be5bb5f9a07",
           "7a37dfb1e57d",
-          "6a9e29c76808"
+          "6a9e29c76808",
+          "6325c891f0e0"
         ],
         "evidence": [
           {
@@ -5018,10 +5289,12 @@
       },
       "burnham-plan-to-abolish-house-of-lords": {
         "counts": {
-          "f1": 1
+          "f1": 1,
+          "none": 1
         },
         "seen": [
-          "04004cdede27"
+          "04004cdede27",
+          "746f60137584"
         ],
         "evidence": [
           {
@@ -5034,12 +5307,15 @@
       "lutnick-senate-hearing-on-nvidia-chip-smuggling": {
         "counts": {
           "f4": 2,
-          "f1": 1
+          "f1": 1,
+          "f2": 2
         },
         "seen": [
           "f777a4efa1e8",
           "b8acea00bbde",
-          "cdd40ed1a536"
+          "cdd40ed1a536",
+          "c9ec0d2abb48",
+          "11a779cfd958"
         ],
         "evidence": [
           {
@@ -5056,6 +5332,16 @@
             "framing": "f1",
             "quote": "Lutnick to testify before Senate over Nvidia",
             "url": "https://mastodon.social/@top_news/117801805139680262"
+          },
+          {
+            "framing": "f2",
+            "quote": "Congress found a guy they're madder at than Jensen Huang",
+            "url": "https://mastodon.social/@top_news/117804077006634126"
+          },
+          {
+            "framing": "f2",
+            "quote": "crumbled under the slightest pressure",
+            "url": "https://mastodon.social/@top_news/117802986557585491"
           }
         ]
       }
@@ -5142,6 +5428,21 @@
             "framing": "f3",
             "quote": "legends & anthems of the days",
             "url": "https://mastodon.social/@drmike/117764800648963959"
+          }
+        ]
+      },
+      "lutnick-senate-hearing-on-nvidia-chip-smuggling": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "bfc907862fc2"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "financier who may have been a bigly part of the money",
+            "url": "https://mastodon.social/@drmike/117803630694766796"
           }
         ]
       }
@@ -5368,6 +5669,21 @@
             "url": "https://thedemocracyadvocate.com/i-c-e/pretti-murder-charge/"
           }
         ]
+      },
+      "epstein-files-bill-veto": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "bee407cf3773"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "The veto override is complete: the House voted 415-5 and the Senate 98-1",
+            "url": "https://thedemocracyadvocate.com/epstein-files/veto-override/"
+          }
+        ]
       }
     }
   },
@@ -5443,14 +5759,15 @@
       },
       "iran-war": {
         "counts": {
-          "f1": 3,
+          "f1": 4,
           "none": 1
         },
         "seen": [
           "185924ceb97f",
           "d87d21a46aab",
           "1da46e541109",
-          "9df47b722a97"
+          "9df47b722a97",
+          "663570beed89"
         ],
         "evidence": [
           {
@@ -5467,6 +5784,11 @@
             "framing": "f1",
             "quote": "five tankers were struck and burned in the Strait of Hormuz",
             "url": "https://mastodon.social/@astigdotph/117738822993979573"
+          },
+          {
+            "framing": "f1",
+            "quote": "Iran hit eight tankers in 24 hours",
+            "url": "https://mastodon.social/@astigdotph/117805362856151650"
           }
         ]
       },
@@ -5572,6 +5894,15 @@
           "8d78e944c47f",
           "3b6c02374012",
           "5d46715ad758"
+        ],
+        "evidence": []
+      },
+      "zelensky-and-trump-tensions": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "94fb5e3dfe68"
         ],
         "evidence": []
       }
@@ -6289,6 +6620,21 @@
             "url": "https://flipboard.social/@fediboard_mix/117744279990209993"
           }
         ]
+      },
+      "lutnick-senate-hearing-on-nvidia-chip-smuggling": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "b1630862e0d2"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Lutnick's very bad day on the Hill",
+            "url": "https://flipboard.social/@fediboard_mix/117806625010476659"
+          }
+        ]
       }
     }
   },
@@ -6535,10 +6881,10 @@
       },
       "iran-war": {
         "counts": {
-          "f3": 2,
+          "f3": 3,
           "f2": 1,
-          "f1": 2,
-          "none": 12,
+          "f1": 3,
+          "none": 14,
           "f5": 1
         },
         "seen": [
@@ -6559,7 +6905,11 @@
           "af02aac55d30",
           "fc691eacd15b",
           "6bad86ee2cee",
-          "7079940d994e"
+          "7079940d994e",
+          "1feaa4abdf1a",
+          "c2c0c8592168",
+          "d02aa0e5db6f",
+          "5adf802c9138"
         ],
         "evidence": [
           {
@@ -6796,6 +7146,28 @@
             "framing": "f5",
             "quote": "fans flying cross country for double features as fear of spoilers",
             "url": "https://mastodon.social/@variety_feed/117796642546895362"
+          }
+        ]
+      },
+      "dune-part-three-release": {
+        "counts": {
+          "f3": 1,
+          "f4": 1
+        },
+        "seen": [
+          "3d3aa3c4fca0",
+          "958c66190f82"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Dunesday Frenzy: Fans Flying Cross Country for Double Features",
+            "url": "https://mastodon.social/@variety_feed/117796642546895362"
+          },
+          {
+            "framing": "f4",
+            "quote": "Denis Villeneuve and Lance Oppenheim on Dune 3",
+            "url": "https://mastodon.social/@variety_feed/117802739123272411"
           }
         ]
       }
@@ -7855,6 +8227,21 @@
           "195b09f160e5"
         ],
         "evidence": []
+      },
+      "zelensky-and-trump-tensions": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "c2d5403c4b97"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Zelensky accuses Trump of siding with Russia",
+            "url": "https://journa.host/@africa/117801500103779607"
+          }
+        ]
       }
     }
   },
@@ -8296,14 +8683,15 @@
     "topics": {
       "iran-war": {
         "counts": {
-          "none": 5
+          "none": 6
         },
         "seen": [
           "ac55d54a8598",
           "629eb739d4a0",
           "cd4db76b6bb4",
           "59075399927b",
-          "a6753ea8f3c1"
+          "a6753ea8f3c1",
+          "549b02aab820"
         ],
         "evidence": []
       }
@@ -8399,7 +8787,7 @@
     "topics": {
       "iran-war": {
         "counts": {
-          "f3": 12,
+          "f3": 14,
           "f5": 3,
           "f2": 1
         },
@@ -8419,7 +8807,9 @@
           "6a6a0cbfab00",
           "5306cdfd962e",
           "8a6d4775fc73",
-          "43fe0abe0ff7"
+          "43fe0abe0ff7",
+          "e6d9d75dbaee",
+          "ee43ee853fb8"
         ],
         "evidence": [
           {
@@ -8499,10 +8889,12 @@
       },
       "epstein-files-bill-veto": {
         "counts": {
-          "f3": 1
+          "f3": 1,
+          "none": 1
         },
         "seen": [
-          "c0ae766d277d"
+          "c0ae766d277d",
+          "c4ffc2f5276c"
         ],
         "evidence": [
           {
@@ -8686,6 +9078,21 @@
             "url": "https://mastodon.social/@LThinkTank/117801946347412980"
           }
         ]
+      },
+      "zelensky-and-trump-tensions": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "f3e92f7f0adf"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Why does Donald Trump regularly support Vladimir Putin",
+            "url": "https://mastodon.social/@LThinkTank/117801689096347228"
+          }
+        ]
       }
     }
   },
@@ -8777,6 +9184,21 @@
             "framing": "f5",
             "quote": "Trump says the war is basically over",
             "url": "https://mastodon.social/@realTuckFrumper/117606942191944323"
+          }
+        ]
+      },
+      "lutnick-senate-hearing-on-nvidia-chip-smuggling": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "6068c4fd1272"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "America's national security now comes with a negotiating price",
+            "url": "https://mastodon.social/@realTuckFrumper/117805088574490953"
           }
         ]
       }
@@ -9114,12 +9536,23 @@
       },
       "burnham-plan-to-abolish-house-of-lords": {
         "counts": {
-          "none": 1
+          "none": 4,
+          "f1": 1
         },
         "seen": [
-          "e951b5b2697a"
+          "e951b5b2697a",
+          "8fcb2c12705e",
+          "07dab4f44e76",
+          "81932c8d9164",
+          "ecf69dd56c01"
         ],
-        "evidence": []
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Burnham proposes 400-member UK Senate and vows to consult with King Charles",
+            "url": "https://halo.nu/@theguardian_world_news/117806398224012160"
+          }
+        ]
       }
     }
   },
@@ -9178,6 +9611,21 @@
             "framing": "f1",
             "quote": "IRGC claimed 4 oil tankers destroyed by naval mines",
             "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:76e4qryfph6q4wmz3li6v2l6/post/3mzidfa75ok2x"
+          }
+        ]
+      },
+      "epstein-files-bill-veto": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "e67af8fae2f5"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "preparing a VetoOverride when they head back into session",
+            "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:76e4qryfph6q4wmz3li6v2l6/post/3mbowkdb33c2z"
           }
         ]
       }
@@ -11300,6 +11748,30 @@
             "url": "https://mstdn.social/@RomaniaTeIubesc/117614501670841324"
           }
         ]
+      },
+      "zelensky-and-trump-tensions": {
+        "counts": {
+          "f1": 2,
+          "none": 2
+        },
+        "seen": [
+          "2dcfe6a2612e",
+          "2ac74df9d52e",
+          "ae21a87467f4",
+          "507d7692f07e"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Zelensky accuses Trump of being on Russia's side",
+            "url": "https://mstdn.social/@RomaniaTeIubesc/117806618154243153"
+          },
+          {
+            "framing": "f1",
+            "quote": "What accusations he levels at Trump",
+            "url": "https://mstdn.social/@RomaniaTeIubesc/117805270254782413"
+          }
+        ]
       }
     }
   },
@@ -12464,18 +12936,37 @@
       },
       "avengers-doomsday-reviews": {
         "counts": {
-          "f3": 1
+          "f3": 1,
+          "none": 2,
+          "f5": 1
         },
         "seen": [
-          "3cd03f23095f"
+          "3cd03f23095f",
+          "69100402f9e0",
+          "0d751a361039",
+          "00225241d0cf"
         ],
         "evidence": [
           {
             "framing": "f3",
             "quote": "Wall Street Analyst to Ring Alarm Bell: This Much Money and Talent Should Have Yielded Better Reviews",
             "url": "https://mastodon.social/@hollywoodreporter/117796195567032707"
+          },
+          {
+            "framing": "f5",
+            "quote": "Critics Worldwide Give New Avengers Movie Franchise-Low Review Scores",
+            "url": "https://mastodon.social/@hollywoodreporter/117806963790936541"
           }
         ]
+      },
+      "dune-part-three-release": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "0d751a361039"
+        ],
+        "evidence": []
       }
     }
   },
@@ -12771,6 +13262,15 @@
             "url": "https://mastodon.social/@rtlnieuws/117767056740258232"
           }
         ]
+      },
+      "burnham-plan-to-abolish-house-of-lords": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "cd364d4d8da6"
+        ],
+        "evidence": []
       }
     }
   },
@@ -13947,6 +14447,15 @@
             "url": "https://mastodon.social/@newisty/117782335984066191"
           }
         ]
+      },
+      "g20-summit-in-miami": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "157e91e21681"
+        ],
+        "evidence": []
       }
     }
   },
@@ -14083,6 +14592,15 @@
             "url": "https://masto.pt/@tugatech/117643492225002030"
           }
         ]
+      },
+      "lutnick-senate-hearing-on-nvidia-chip-smuggling": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "09e5eee6e3cf"
+        ],
+        "evidence": []
       }
     }
   },
@@ -14122,6 +14640,21 @@
           "c8e9acc75091"
         ],
         "evidence": []
+      },
+      "avengers-doomsday-reviews": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "87838dd89322"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "2026's most presumptuous film",
+            "url": "https://filmstories.co.uk/reviews/avengers-doomsday-review-2026s-most-presumptuous-film/"
+          }
+        ]
       }
     }
   },
@@ -15948,6 +16481,15 @@
             "url": "https://metro.co.uk/2026/11/17/oil-tanker-sailing-strait-hormuz-explodes-fireball-attack-29799665/"
           }
         ]
+      },
+      "burnham-plan-to-abolish-house-of-lords": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "630243b22b7b"
+        ],
+        "evidence": []
       }
     }
   },
@@ -16407,6 +16949,28 @@
             "framing": "f4",
             "quote": "accuses DOJ and FBI of shielding Trump ally Jensen Huang",
             "url": "https://mastodon.social/@cbarbermd/117802033238526525"
+          }
+        ]
+      },
+      "epstein-files-bill-veto": {
+        "counts": {
+          "f4": 1,
+          "f3": 1
+        },
+        "seen": [
+          "c5c27f2a78a6",
+          "ed68e892290e"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "an alleged Epstein victim sued. Three victims then filed a class action",
+            "url": "https://mastodon.social/@cbarbermd/117807661299886318"
+          },
+          {
+            "framing": "f3",
+            "quote": "delivered an overwhelming rebuke to the White House",
+            "url": "https://mastodon.social/@cbarbermd/117803640956069135"
           }
         ]
       }
@@ -17272,6 +17836,21 @@
             "url": "https://telescoper.blog/2026/12/03/from-michael-caine-to-george-green/"
           }
         ]
+      },
+      "burnham-plan-to-abolish-house-of-lords": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "a464c8c3af19"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "the proposals don't go far enough",
+            "url": "https://telescoper.blog/2026/12/18/an-athenian-option/"
+          }
+        ]
       }
     }
   },
@@ -17575,6 +18154,21 @@
             "framing": "f5",
             "quote": "The actress who played Roxanne... was Shakira Caine. Michael's wife.",
             "url": "https://news.ycombinator.com/item?id=50721344"
+          }
+        ]
+      },
+      "burnham-plan-to-abolish-house-of-lords": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "02e6122753e5"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "designed systems often fail in subtle ways that allow concentration of power",
+            "url": "https://news.ycombinator.com/item?id=50948731"
           }
         ]
       }
@@ -18224,6 +18818,15 @@
             "url": "https://bibleforlife.uk/@news/117753409550984103"
           }
         ]
+      },
+      "burnham-plan-to-abolish-house-of-lords": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "fb1737790178"
+        ],
+        "evidence": []
       }
     }
   },
@@ -18288,6 +18891,15 @@
         },
         "seen": [
           "80b0243d5e50"
+        ],
+        "evidence": []
+      },
+      "lutnick-senate-hearing-on-nvidia-chip-smuggling": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "f6e4cc96de6e"
         ],
         "evidence": []
       }
@@ -18626,6 +19238,15 @@
             "url": "https://hear-me.social/@alt50501/117792942099694766"
           }
         ]
+      },
+      "epstein-files-bill-veto": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "697e7f20b0e3"
+        ],
+        "evidence": []
       }
     }
   },
@@ -19713,13 +20334,15 @@
       },
       "iran-war": {
         "counts": {
-          "f1": 4
+          "f1": 4,
+          "none": 1
         },
         "seen": [
           "7794b8a650ea",
           "9cd0d48c5573",
           "37133233a564",
-          "82811f46b2ac"
+          "82811f46b2ac",
+          "27289ce5f9d3"
         ],
         "evidence": [
           {
@@ -19888,6 +20511,30 @@
           "0973e26196b0"
         ],
         "evidence": []
+      },
+      "avengers-doomsday-reviews": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "8b2681a5156f"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Moviegoers are scheduling back-to-back screenings as two major film franchises debut",
+            "url": "https://mastodon.social/@earthdailyrecordnews/117807795739719956"
+          }
+        ]
+      },
+      "lutnick-senate-hearing-on-nvidia-chip-smuggling": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "b09e394b2053"
+        ],
+        "evidence": []
       }
     }
   },
@@ -19912,6 +20559,15 @@
         },
         "seen": [
           "5f0731a33e8c"
+        ],
+        "evidence": []
+      },
+      "g20-summit-in-miami": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "cd5ef060aada"
         ],
         "evidence": []
       }
@@ -20147,6 +20803,21 @@
             "framing": "f3",
             "quote": "How many times should Congress be allowed to manufacture the same crisis",
             "url": "https://universeodon.com/@TomHicks713/117761959620762021"
+          }
+        ]
+      },
+      "epstein-files-bill-veto": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "039adedb9dca"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "What happens when a president threatens to veto a bill that Congress has already made law?",
+            "url": "https://universeodon.com/@TomHicks713/117807031718011236"
           }
         ]
       }
@@ -20944,6 +21615,21 @@
             "url": "https://news.ycombinator.com/item?id=50797545"
           }
         ]
+      },
+      "epstein-files-bill-veto": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "2d29ef8deb92"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Now it's time to release the truth.",
+            "url": "https://news.ycombinator.com/item?id=50938080"
+          }
+        ]
       }
     }
   },
@@ -21257,16 +21943,52 @@
       },
       "avengers-doomsday-reviews": {
         "counts": {
-          "f3": 1
+          "f3": 1,
+          "f5": 1
         },
         "seen": [
-          "1110f2d99872"
+          "1110f2d99872",
+          "b4f1974ba13b"
         ],
         "evidence": [
           {
             "framing": "f3",
             "quote": "RottenTomatoes Score is Rotten?! 49%",
             "url": "https://mastodon.social/@phantastiknews/117794508989454861"
+          },
+          {
+            "framing": "f5",
+            "quote": "Small Details You Missed",
+            "url": "https://mastodon.social/@phantastiknews/117807366452953345"
+          }
+        ]
+      },
+      "dune-part-three-release": {
+        "counts": {
+          "f1": 1,
+          "f3": 1,
+          "f4": 1
+        },
+        "seen": [
+          "9f302f0f0163",
+          "c69a6e0d7b3c",
+          "cf2f7ae5580d"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "Finally a trilogy that doesn't screw up!",
+            "url": "https://mastodon.social/@phantastiknews/117801308535896865"
+          },
+          {
+            "framing": "f3",
+            "quote": "Offers WARNING to Timothée Chalamet Ahead of Dunesday",
+            "url": "https://mastodon.social/@phantastiknews/117800260301507661"
+          },
+          {
+            "framing": "f4",
+            "quote": "Zendaya, Timothee Chalamet say goodbye to Dune",
+            "url": "https://mastodon.social/@phantastiknews/117794532079671661"
           }
         ]
       }
@@ -21932,6 +22654,21 @@
             "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:3qwbuj4v4rln64olfdrw5py2/post/3n45xvfikvk2b"
           }
         ]
+      },
+      "zelensky-and-trump-tensions": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "a04a7c518267"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Zelensky was not invited, yet the heads of state",
+            "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:3qwbuj4v4rln64olfdrw5py2/post/3n4u5jtipuc2f"
+          }
+        ]
       }
     }
   },
@@ -22196,6 +22933,15 @@
         },
         "seen": [
           "2b6e86cea06f"
+        ],
+        "evidence": []
+      },
+      "lutnick-senate-hearing-on-nvidia-chip-smuggling": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "25838c1bff06"
         ],
         "evidence": []
       }
@@ -22465,6 +23211,16 @@
             "url": "https://nerdist.com/article/frank-miller-comic-book-legend-dies-at-69-sin-city-300-batman/"
           }
         ]
+      },
+      "dune-part-three-release": {
+        "counts": {
+          "none": 2
+        },
+        "seen": [
+          "2f3815a8d761",
+          "0a7c95b01f1b"
+        ],
+        "evidence": []
       }
     }
   },
@@ -22771,16 +23527,23 @@
     "topics": {
       "iran-war": {
         "counts": {
-          "f5": 1
+          "f5": 1,
+          "f2": 1
         },
         "seen": [
-          "5cb6d800a9e7"
+          "5cb6d800a9e7",
+          "397befe67738"
         ],
         "evidence": [
           {
             "framing": "f5",
             "quote": "exhausted troops and intelligence suggesting Tehran believes it can outlast Washington",
             "url": "https://universeodon.com/@JaZone/117750953501614325"
+          },
+          {
+            "framing": "f2",
+            "quote": "Kushner and Witkoff started working with Srivastava on Iran related issues",
+            "url": "https://universeodon.com/@JaZone/117798995321612234"
           }
         ]
       }
@@ -23345,6 +24108,21 @@
             "url": "https://mastodon.social/@mse_eu/117763007794481705"
           }
         ]
+      },
+      "g20-summit-in-miami": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "0df0146ed988"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Putin again this week at the G20 complained about sanctions",
+            "url": "https://mastodon.social/@mse_eu/117803571956233307"
+          }
+        ]
       }
     }
   },
@@ -23373,6 +24151,17 @@
             "url": "https://masto.ai/@ukraine/117801705921055272"
           }
         ]
+      },
+      "zelensky-and-trump-tensions": {
+        "counts": {
+          "none": 3
+        },
+        "seen": [
+          "e34bb1172016",
+          "54e7083b6f58",
+          "158c170f6bcb"
+        ],
+        "evidence": []
       }
     }
   },
@@ -23748,6 +24537,15 @@
             "url": "https://mastodon.uno/@giuliocavalli/117790680103861884"
           }
         ]
+      },
+      "g20-summit-in-miami": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "b3ec57e1a53d"
+        ],
+        "evidence": []
       }
     }
   },
@@ -25427,6 +26225,15 @@
           "4e1f65964228"
         ],
         "evidence": []
+      },
+      "g20-summit-in-miami": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "d6df93d1f97b"
+        ],
+        "evidence": []
       }
     }
   },
@@ -25773,6 +26580,21 @@
             "url": "https://mastodon.social/@usanewsgrid/117774432296219455"
           }
         ]
+      },
+      "avengers-doomsday-reviews": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "e29644bdda3f"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Avengers: Doomsday reviews split critics at 44% before Friday opening",
+            "url": "https://mastodon.social/@usanewsgrid/117803455483998371"
+          }
+        ]
       }
     }
   },
@@ -25969,6 +26791,21 @@
             "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:sq6w6264xndxwnfxp6be3pwr/post/5enhrf3oinbsi"
           }
         ]
+      },
+      "g20-summit-in-miami": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "53471a086eff"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Brazil Resists Trump at the G-20",
+            "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:sq6w6264xndxwnfxp6be3pwr/post/7jg5es7bhtpss"
+          }
+        ]
       }
     }
   },
@@ -26021,16 +26858,22 @@
     "topics": {
       "iran-war": {
         "counts": {
-          "f1": 1
+          "f1": 2
         },
         "seen": [
-          "bb74934ddeff"
+          "bb74934ddeff",
+          "ad929fe46ff9"
         ],
         "evidence": [
           {
             "framing": "f1",
             "quote": "Combined Zolfaghar short-range ballistic missiles and Shahed 136 one-way attack drones",
             "url": "https://mastodon.neometropolis.net/@jonelmer/117783327425608615"
+          },
+          {
+            "framing": "f1",
+            "quote": "US MQ-9 Reaper drone shot down south of Bushehr on Saturday",
+            "url": "https://mastodon.neometropolis.net/@jonelmer/117785969459298126"
           }
         ]
       }
@@ -26704,16 +27547,40 @@
       },
       "burnham-plan-to-abolish-house-of-lords": {
         "counts": {
-          "f1": 1
+          "f1": 2,
+          "none": 2
         },
         "seen": [
-          "93911f42f643"
+          "93911f42f643",
+          "00db850481a4",
+          "695b31f853d7",
+          "7bb1d052afef"
         ],
         "evidence": [
           {
             "framing": "f1",
             "quote": "Senate of the nations to replace House of Lords under Burnham's 10-year plan",
             "url": "https://twitoot.com/@theguardian/117801608320687191"
+          },
+          {
+            "framing": "f1",
+            "quote": "UK senate would have 400 members, says PM",
+            "url": "https://twitoot.com/@theguardian/117807341360421917"
+          }
+        ]
+      },
+      "g20-summit-in-miami": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "e3203eba7175"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Putin wins big at Trump's glitzy G20 summit",
+            "url": "https://twitoot.com/@theguardian/117807632386339226"
           }
         ]
       }
@@ -27471,6 +28338,21 @@
             "url": "https://g0v.social/@loaf/117795970355426127"
           }
         ]
+      },
+      "lutnick-senate-hearing-on-nvidia-chip-smuggling": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "d0b44d29b905"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "Congress wants all White House documents related to Nvidia",
+            "url": "https://g0v.social/@loaf/117807293694129742"
+          }
+        ]
       }
     }
   },
@@ -28024,6 +28906,28 @@
           "9c675f643bd7"
         ],
         "evidence": []
+      },
+      "zelensky-and-trump-tensions": {
+        "counts": {
+          "f3": 1,
+          "f4": 1
+        },
+        "seen": [
+          "e0f7b385c982",
+          "892191f44d5a"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Zelensky rejects Trump's accusations that he does not want peace",
+            "url": "https://mastodon.world/@G4Media/117801604235252338"
+          },
+          {
+            "framing": "f4",
+            "quote": "Zelensky welcomes the unity of European leaders in support of Ukraine",
+            "url": "https://mastodon.world/@G4Media/117806269143305823"
+          }
+        ]
       }
     }
   },
@@ -28171,10 +29075,28 @@
     "topics": {
       "avengers-doomsday-reviews": {
         "counts": {
+          "none": 2,
+          "f5": 1
+        },
+        "seen": [
+          "933afa4200e1",
+          "fc43cc48021a",
+          "54ffd111a974"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Post-Credit Scene Officially Removed From Thousands of Screens",
+            "url": "https://mastodon.social/@indiegenius/117807101964750428"
+          }
+        ]
+      },
+      "dune-part-three-release": {
+        "counts": {
           "none": 1
         },
         "seen": [
-          "933afa4200e1"
+          "7ea3577ca546"
         ],
         "evidence": []
       }
@@ -28493,16 +29415,22 @@
       },
       "burnham-plan-to-abolish-house-of-lords": {
         "counts": {
-          "f5": 1
+          "f5": 2
         },
         "seen": [
-          "15252d8777f7"
+          "15252d8777f7",
+          "bd76f973e489"
         ],
         "evidence": [
           {
             "framing": "f5",
             "quote": "same sh*t different day",
             "url": "https://mastodon.scot/@alexlac51/117800974552329073"
+          },
+          {
+            "framing": "f5",
+            "quote": "very much same sh*t different PM",
+            "url": "https://mastodon.scot/@alexlac51/117801896017588698"
           }
         ]
       }
@@ -29038,6 +29966,15 @@
             "url": "https://welley.social/g/hndigest/@best/posts/pt_01ma260pagea8ayv4mj4npkm3v"
           }
         ]
+      },
+      "epstein-files-bill-veto": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "5f998fd89398"
+        ],
+        "evidence": []
       }
     }
   },
@@ -29369,6 +30306,1106 @@
         "seen": [
           "5618e441996a",
           "2409cbcfbf66"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:bisdak.bsky.social@bsky.brid.gy": {
+    "topics": {
+      "epstein-files-bill-veto": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "0be8dfea815c"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Enough with the cover-up. Release the EpsteinFiles in full!",
+            "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:mimggns5bmnlieffpxyiumsp/post/3n4wqptv5dk27"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:AnimalMuppet": {
+    "topics": {
+      "epstein-files-bill-veto": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "1ea4ce5ea991"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "I conclude that there's something damning in there - damning to Trump personally",
+            "url": "https://news.ycombinator.com/item?id=50944592"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:lasky": {
+    "topics": {
+      "epstein-files-bill-veto": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "e3edded2f829"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "hackernews:ChrisArchitect": {
+    "topics": {
+      "epstein-files-bill-veto": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "f9faa9bdfe4a"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:ikluft@avgeek.social": {
+    "topics": {
+      "dune-part-three-release": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "caefbb8973c3"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "movie studios failed to coordinate and ended up releasing both",
+            "url": "https://avgeek.social/@ikluft/117801943226587636"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:Hotchka@mstdn.plus": {
+    "topics": {
+      "dune-part-three-release": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "3613419b3857"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "incredibly impressive if imperfect finale to the saga",
+            "url": "https://mstdn.plus/@Hotchka/117805134128172381"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:digitalfernsehen.de@web.brid.gy": {
+    "topics": {
+      "dune-part-three-release": {
+        "counts": {
+          "none": 2
+        },
+        "seen": [
+          "5bf18e082487",
+          "f269cc9aadb1"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:c_gajewski": {
+    "topics": {
+      "dune-part-three-release": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "e6c3d0eebdf6"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:TheMovieBlog@c.im": {
+    "topics": {
+      "dune-part-three-release": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "a7ace5d4cc5c"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Paul Atreides Returns to Fortnite in New Dune: Part Three Crossover",
+            "url": "https://c.im/@TheMovieBlog/117803010105111128"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:PhilEdwards": {
+    "topics": {
+      "dune-part-three-release": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "a46c14339afa"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:maanbasis@cultuur.social": {
+    "topics": {
+      "dune-part-three-release": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "6bf4c73d4cef"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "going to the cinema for the first time since becoming a dad",
+            "url": "https://mastodon.cultuur.social/@maanbasis/117806816083199463"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:w2tch": {
+    "topics": {
+      "dune-part-three-release": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "5a78dab0ec76"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:realcaseyrollins@social.teci.world": {
+    "topics": {
+      "dune-part-three-release": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "c08af668c875"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "doing Dunesday so I'll be seeing both",
+            "url": "https://social.teci.world/objects/3b4ed558-b4d0-4770-b3aa-804597c9ecf2"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:themovienewslive": {
+    "topics": {
+      "dune-part-three-release": {
+        "counts": {
+          "f3": 5
+        },
+        "seen": [
+          "696a53e4ad58",
+          "37cb2039fae5",
+          "aba488066ac2",
+          "444f4fbdf8d9",
+          "793f5af8ccab"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Avengers: Doomsday + Dune: Part Three open TOMORROW",
+            "url": "https://mastodon.social/@themovienewslive/117802145791580912"
+          },
+          {
+            "framing": "f3",
+            "quote": "Avengers: Doomsday eyes a record $400M opening weekend",
+            "url": "https://mastodon.social/@themovienewslive/117804537773906084"
+          },
+          {
+            "framing": "f3",
+            "quote": "Dune: Part Three holds IMAX screens for three weeks, 90% sold out",
+            "url": "https://mastodon.social/@themovienewslive/117804534816781633"
+          },
+          {
+            "framing": "f3",
+            "quote": "Critics vs fans, who wins?",
+            "url": "https://mastodon.social/@themovienewslive/117804532269727229"
+          },
+          {
+            "framing": "f3",
+            "quote": "Which one first?",
+            "url": "https://mastodon.social/@themovienewslive/117804531324699999"
+          }
+        ]
+      },
+      "avengers-doomsday-reviews": {
+        "counts": {
+          "f5": 2,
+          "f3": 1,
+          "none": 1
+        },
+        "seen": [
+          "630b51709ff1",
+          "1ea6a63dbb1a",
+          "157ca88d9c9a",
+          "0d01b2410bd8"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Audience score 84%, critics 42% widest gap in MCU history",
+            "url": "https://mastodon.social/@themovienewslive/117807340741753415"
+          },
+          {
+            "framing": "f3",
+            "quote": "The MCU's lowest critics score ever",
+            "url": "https://mastodon.social/@themovienewslive/117807357295417286"
+          },
+          {
+            "framing": "f5",
+            "quote": "no US IMAX for Doomsday",
+            "url": "https://mastodon.social/@themovienewslive/117807351288436028"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:AtlantaFilmCriticsCircle@defcon.social": {
+    "topics": {
+      "dune-part-three-release": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "c4cf32895ff3"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:spectatorul": {
+    "topics": {
+      "dune-part-three-release": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "48a598651512"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:takeemtothemoviesaustin@mastodon.art": {
+    "topics": {
+      "dune-part-three-release": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "79b45ef209a7"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:auzzy@zirk.us": {
+    "topics": {
+      "dune-part-three-release": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "520f52c73330"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:kcarr2015@mstdn.social": {
+    "topics": {
+      "dune-part-three-release": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "04ac95462707"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "One of the most unpleasant stories to ever be this beautifully shot.",
+            "url": "https://mstdn.social/@kcarr2015/117800142171352666"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:MSchilder@pixelfed.social": {
+    "topics": {
+      "dune-part-three-release": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "6f79c25b162a"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "the story felt rushed with characters not acting consistently",
+            "url": "https://pixelfed.social/p/MSchilder/1038876175919623040"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:tnoisette@mamot.fr": {
+    "topics": {
+      "dune-part-three-release": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "a2c77e23c78a"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "430 for the film 'Avengers: Doomsday' and 172 for 'Dune: Part Three'",
+            "url": "https://mamot.fr/@tnoisette/117796346037333509"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:Dan_Anton@pixelfed.social": {
+    "topics": {
+      "dune-part-three-release": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "b35d1d56256d"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Merch galore. Dr Dooms, Sentinels and Shai Huluds",
+            "url": "https://pixelfed.social/p/Dan_Anton/1038803045894693560"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:garlicfries": {
+    "topics": {
+      "dune-part-three-release": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "f6ea2ec40adb"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Doomsday: Thursday",
+            "url": "https://mastodon.social/@garlicfries/117795079815307255"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:el7arte": {
+    "topics": {
+      "dune-part-three-release": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "39e096736def"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:raurquiz@c.im": {
+    "topics": {
+      "dune-part-three-release": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "80cbb46e89fb"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "# avengersdoomsday # dunepart3 # dunesday",
+            "url": "https://c.im/@raurquiz/117791778319540567"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:OUMNetwork": {
+    "topics": {
+      "dune-part-three-release": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "7651527462f1"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Dune Fans Are Excited for a Patrick Stewart Double Feature",
+            "url": "https://mastodon.social/@OUMNetwork/117791336911594831"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:charlietvgeek@mast.lat": {
+    "topics": {
+      "dune-part-three-release": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "d76c932c7838"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Only 1 day until its arrival",
+            "url": "https://mast.lat/@charlietvgeek/117791282270629571"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:darkghosthunter": {
+    "topics": {
+      "avengers-doomsday-reviews": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "d01991819893"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "The movie was made for stupid people",
+            "url": "https://mastodon.social/@darkghosthunter/117807833612739118"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:LadyMandona@mas.to": {
+    "topics": {
+      "avengers-doomsday-reviews": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "bb02339450ec"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:csb@na.social": {
+    "topics": {
+      "avengers-doomsday-reviews": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "dca94162e192"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "truly enjoyed it",
+            "url": "https://na.social/@csb/117807650802291273"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:Maskanavin": {
+    "topics": {
+      "avengers-doomsday-reviews": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "5a4e728ba8ba"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "massive waste of talent and events",
+            "url": "https://mastodon.social/@Maskanavin/117807642940308958"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:mehdirhasan@mastox.eu": {
+    "topics": {
+      "avengers-doomsday-reviews": {
+        "counts": {
+          "f4": 2
+        },
+        "seen": [
+          "d9cf54261c49",
+          "887eb300eae8"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "I genuinely don't get why critics are nuking this movie",
+            "url": "https://mastox.eu/@mehdirhasan/117807600787229524"
+          },
+          {
+            "framing": "f4",
+            "quote": "Nothing really memorable but works well enough",
+            "url": "https://mastox.eu/@mehdirhasan/117807580582580080"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:cinealliance": {
+    "topics": {
+      "avengers-doomsday-reviews": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "cad6567ddbef"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Massive box office but divided critics",
+            "url": "https://mastodon.social/@cinealliance/117807130707656802"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:FilmBook": {
+    "topics": {
+      "avengers-doomsday-reviews": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "d2644cefeeba"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "There's No Way Home For This Franchise",
+            "url": "https://mastodon.social/@FilmBook/117807124995574776"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:thecosmiccircus.com@web.brid.gy": {
+    "topics": {
+      "avengers-doomsday-reviews": {
+        "counts": {
+          "f1": 1
+        },
+        "seen": [
+          "164239648331"
+        ],
+        "evidence": [
+          {
+            "framing": "f1",
+            "quote": "The MCU Reaches a New Peak of Creative Bankruptcy",
+            "url": "https://thecosmiccircus.com/avengers-doomsday-movie-review/"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:maeve_bkk@kolektiva.social": {
+    "topics": {
+      "lutnick-senate-hearing-on-nvidia-chip-smuggling": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "433dc7abbb87"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "fiery hearing before the US Senate Banking Committee",
+            "url": "https://kolektiva.social/@maeve_bkk/117804287397337233"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:gruez": {
+    "topics": {
+      "lutnick-senate-hearing-on-nvidia-chip-smuggling": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "78dbf7d907c6"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "due Lutnick already being caught doing corruption several times already",
+            "url": "https://news.ycombinator.com/item?id=50924684"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:goolz": {
+    "topics": {
+      "lutnick-senate-hearing-on-nvidia-chip-smuggling": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "2522c28f734f"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "the very government that Lutnick and Trump have controlling interests in",
+            "url": "https://news.ycombinator.com/item?id=50922988"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:mkwadee@mastodon.org.uk": {
+    "topics": {
+      "burnham-plan-to-abolish-house-of-lords": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "c916e4cb392d"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "best news for UK Democracy that I've heard in my lifetime",
+            "url": "https://mastodon.org.uk/@mkwadee/117801942477073240"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:hamishtpb@mewblog.thepolarbear.co.uk": {
+    "topics": {
+      "burnham-plan-to-abolish-house-of-lords": {
+        "counts": {
+          "f5": 2
+        },
+        "seen": [
+          "ee1769dd023e",
+          "74c17cd600df"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "a ten-year plan so that tomorrow never comes",
+            "url": "https://mewblog.thepolarbear.co.uk/notes/auv7hut2qptzw8gh"
+          },
+          {
+            "framing": "f5",
+            "quote": "didn't Labour promise to abolish the HoL at least once before",
+            "url": "https://mewblog.thepolarbear.co.uk/notes/auvk24sxoik6ab09"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:rq4c@mastodon.world": {
+    "topics": {
+      "burnham-plan-to-abolish-house-of-lords": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "d62a7a701f9d"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "abolishing it is a huge mistake",
+            "url": "https://mastodon.world/@rq4c/117807518710050464"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:hndigest_best30@welley.social": {
+    "topics": {
+      "burnham-plan-to-abolish-house-of-lords": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "b82b2b89dab0"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:Tony_Meredith@mastodon.me.uk": {
+    "topics": {
+      "burnham-plan-to-abolish-house-of-lords": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "aebdd5407aee"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Who wants a UK constitution where a general election delivers unfettered power",
+            "url": "https://mastodon.me.uk/@Tony_Meredith/117803127630466175"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:StellaQuasten@mastodon.nl": {
+    "topics": {
+      "burnham-plan-to-abolish-house-of-lords": {
+        "counts": {
+          "f3": 1
+        },
+        "seen": [
+          "f7830cace497"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "The system of 800 unelected members in the House of Lords is really no longer of this time",
+            "url": "https://mastodon.nl/@StellaQuasten/117804479565407404"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:OliverEscobar@mastodon.scot": {
+    "topics": {
+      "burnham-plan-to-abolish-house-of-lords": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "425fec26c08e"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Replace it with a Senate? We can do better.",
+            "url": "https://mastodon.scot/@OliverEscobar/117807120700914026"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:mistakenotmy": {
+    "topics": {
+      "burnham-plan-to-abolish-house-of-lords": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "7733fb300e48"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "I find a hair in the porridge, maybe even a wig to complain about",
+            "url": "https://mastodon.social/@mistakenotmy/117806404293778596"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:BoxOfRain": {
+    "topics": {
+      "burnham-plan-to-abolish-house-of-lords": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "7ae996657413"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "legally whether the House of Lords can be abolished against its will",
+            "url": "https://news.ycombinator.com/item?id=50952264"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:pydry": {
+    "topics": {
+      "burnham-plan-to-abolish-house-of-lords": {
+        "counts": {
+          "f4": 1
+        },
+        "seen": [
+          "c6b76e6d5f9c"
+        ],
+        "evidence": [
+          {
+            "framing": "f4",
+            "quote": "It'd be constitutionally pretty fraught",
+            "url": "https://news.ycombinator.com/item?id=50951059"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:RansomStark": {
+    "topics": {
+      "burnham-plan-to-abolish-house-of-lords": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "1c1aacfd4083"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "This plan should be terrifying for anyone that believes in British democracy",
+            "url": "https://news.ycombinator.com/item?id=50950098"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:etcetcetcetceta": {
+    "topics": {
+      "burnham-plan-to-abolish-house-of-lords": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "b1f747682ee4"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "this is cultural vandalism, the HoL is an import stop-gap",
+            "url": "https://news.ycombinator.com/item?id=50949163"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:librasteve": {
+    "topics": {
+      "burnham-plan-to-abolish-house-of-lords": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "ce55a1a965c5"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "Many parts of this 10 year plan for GOWTH are individually hard to impossible",
+            "url": "https://news.ycombinator.com/item?id=50947839"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:PeachMcD@union.place": {
+    "topics": {
+      "iran-war": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "015f966a18f8"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "blatant violation of international law",
+            "url": "https://union.place/@PeachMcD/117802113231702959"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:ErrolNZ@mastodon.nz": {
+    "topics": {
+      "iran-war": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "7de4fcd4b06c"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "There should be many more of these.",
+            "url": "https://mastodon.nz/@ErrolNZ/117803710754107372"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:milo@masto.ai": {
+    "topics": {
+      "iran-war": {
+        "counts": {
+          "f5": 1
+        },
+        "seen": [
+          "b9e1bc72d59c"
+        ],
+        "evidence": [
+          {
+            "framing": "f5",
+            "quote": "US Military May Have Used Civilians as Human Shields",
+            "url": "https://masto.ai/@milo/117803502803545553"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:theclinic@mastodon.cl": {
+    "topics": {
+      "g20-summit-in-miami": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "76c84dbb6841"
+        ],
+        "evidence": []
+      }
+    }
+  },
+  "mastodon:LaBaseAmLat@mastox.eu": {
+    "topics": {
+      "g20-summit-in-miami": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "6677a1f1735f"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "IS TRUMP PUSHING HIS PARTNERS TO SEEK ALTERNATIVES TO THE US?",
+            "url": "https://mastox.eu/@LaBaseAmLat/117807927923123076"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:ishii00141": {
+    "topics": {
+      "g20-summit-in-miami": {
+        "counts": {
+          "f3": 1,
+          "none": 1
+        },
+        "seen": [
+          "f92bb3280d99",
+          "01769ee053a6"
+        ],
+        "evidence": [
+          {
+            "framing": "f3",
+            "quote": "Divisions between Trump and US allies over Russia laid bare",
+            "url": "https://mastodon.social/@ishii00141/117804942463957381"
+          }
+        ]
+      }
+    }
+  },
+  "mastodon:xs4me2": {
+    "topics": {
+      "g20-summit-in-miami": {
+        "counts": {
+          "f2": 1
+        },
+        "seen": [
+          "acb52a0d5309"
+        ],
+        "evidence": [
+          {
+            "framing": "f2",
+            "quote": "A dead man walking.",
+            "url": "https://mastodon.social/@xs4me2/117807996003184152"
+          }
+        ]
+      }
+    }
+  },
+  "hackernews:lovich": {
+    "topics": {
+      "zelensky-and-trump-tensions": {
+        "counts": {
+          "none": 1
+        },
+        "seen": [
+          "9ff36124f2fd"
         ],
         "evidence": []
       }

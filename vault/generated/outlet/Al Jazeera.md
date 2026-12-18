@@ -41,4 +41,4 @@ tags:
 
 ## Observed
 
-51 labelled items on 34 topic(s) over 11 day(s). Framings seen: none (16), Live military operations and blockade (3), End of the Netanyahu era (3), Straight news: Senate bid replaces Schumer (2), Neutral breaking-news charge reporting (2), Market-moves tape reporting (1), Record-breaking commercial and economic phenomenon (1), Historic spectacle but few breakthroughs (1)
+55 labelled items on 35 topic(s) over 12 day(s). Framings seen: none (16), Live military operations and blockade (4), End of the Netanyahu era (3), Straight news: Senate bid replaces Schumer (2), Neutral breaking-news charge reporting (2), Straightforward announcement of reform (2), Congressional showdown and override mechanics (2), Market-moves tape reporting (1)

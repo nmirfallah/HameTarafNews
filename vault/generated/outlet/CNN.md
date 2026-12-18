@@ -26,4 +26,4 @@ tags:
 
 ## Observed
 
-55 labelled items on 32 topic(s) over 11 day(s). Framings seen: none (12), End of the Netanyahu era (6), Live military operations and blockade (4), Domestic politics and midterm fallout (2), Trade and economic deal-making (2), Market-moves tape reporting (1), Xi and Putin gain; new world order (1), Brexit reversal by stealth (1)
+57 labelled items on 33 topic(s) over 12 day(s). Framings seen: none (13), End of the Netanyahu era (6), Live military operations and blockade (4), Domestic politics and midterm fallout (2), Trade and economic deal-making (2), Market-moves tape reporting (1), Xi and Putin gain; new world order (1), Brexit reversal by stealth (1)

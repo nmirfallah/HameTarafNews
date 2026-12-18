@@ -26,4 +26,4 @@ tags:
 
 ## Observed
 
-60 labelled items on 37 topic(s) over 11 day(s). Framings seen: none (12), Domestic politics and midterm fallout (6), Neutral breaking-news announcement (4), Political and congressional fallout (3), Wider international and European roles (2), State-versus-federal jurisdiction conflict (2), Live results and vote tracking (1), Market-moves tape reporting (1)
+64 labelled items on 39 topic(s) over 12 day(s). Framings seen: none (14), Domestic politics and midterm fallout (6), Neutral breaking-news announcement (4), Political and congressional fallout (3), Wider international and European roles (2), State-versus-federal jurisdiction conflict (2), Miami spectacle and lifestyle coverage (2), Live results and vote tracking (1)

@@ -22,4 +22,4 @@ tags:
 
 ## Observed
 
-1 labelled items on 1 topic(s) over 1 day(s). Framings seen: Veto as last-minute defiance (1)
+2 labelled items on 1 topic(s) over 2 day(s). Framings seen: Veto as last-minute defiance (1), Congressional showdown and override mechanics (1)

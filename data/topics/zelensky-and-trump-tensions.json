@@ -1,0 +1,41 @@
+{
+  "topic": "Zelensky and Trump tensions",
+  "has_distinct_framings": true,
+  "framings": [
+    {
+      "id": "f1",
+      "label": "Personal feud and verbal clashes",
+      "description": "Coverage casts the story as a war of words between two leaders, stressing heated calls, public rebukes, and a timeline of spats."
+    },
+    {
+      "id": "f2",
+      "label": "Material consequences for Ukraine's war",
+      "description": "Posts focus on practical effects such as held-up Patriot missiles, delayed deliveries, and a difficult winter ahead."
+    },
+    {
+      "id": "f3",
+      "label": "Peace-deal pressure and stalling blame",
+      "description": "Items present Trump as pressing Zelensky toward a Russia deal and accusing him of stalling, while Zelensky defends Ukraine's right to defend itself."
+    },
+    {
+      "id": "f4",
+      "label": "Zelensky managing the relationship",
+      "description": "Reports show Zelensky downplaying the rift, saying it is nothing personal, seeking talks with US envoys, and leaning on European support."
+    },
+    {
+      "id": "f5",
+      "label": "G20 summit diplomatic backdrop",
+      "description": "Articles place the tensions within the Miami G20, highlighting divided leaders, Russia's presence, Ukraine's absence, and Putin's remarks."
+    }
+  ],
+  "created": "2026-12-18",
+  "history": [
+    {
+      "date": "2026-12-18",
+      "verdict": "strong",
+      "kappa": 0.81,
+      "n_items": 160,
+      "n_framed": 46
+    }
+  ]
+}

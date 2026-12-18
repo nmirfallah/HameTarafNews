@@ -23,4 +23,4 @@ tags:
 
 ## Observed
 
-2 labelled items on 2 topic(s) over 2 day(s). Framings seen: none (2)
+3 labelled items on 3 topic(s) over 3 day(s). Framings seen: none (2), Hostile grilling of embattled official (1)
